@@ -120,8 +120,10 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 .authcard input{width:100%;box-sizing:border-box;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit}
 .authcard .btn{margin-top:16px;width:100%}
 .authcard .switch{display:block;margin-top:12px;background:none;border:0;color:var(--acc);font:inherit;cursor:pointer;padding:4px}
-.auterr{color:var(--bad);font-size:13px}
-.auterr:not(:empty){margin-bottom:8px}
+.auterr{font-size:13px;font-weight:600;line-height:1.5}
+.auterr:not(:empty){padding:8px 10px;margin-bottom:10px;border-radius:6px;background:#fff8f6;border-left:3px solid #c5221f}
+.auterr.istip{background:#eef7ee;border-left-color:#2e7d32;color:#1b5e20}
+.auterr.iserr{color:#c5221f}
 .authcard input::placeholder{color:#9aa8b5;opacity:1}
 .authcard input.bad{border-color:#d93025!important;background:#fff1f0!important;color:#d93025!important}
 .authcard input.bad::placeholder{color:#d93025!important;opacity:1}
@@ -365,8 +367,8 @@ function errText(e){
   var c=e.error_code||e.code||"",q=e.requestId||e.request_id||"";
   return m+(c?"（"+c+"）":"")+(q?"，请求 ID："+q:"");
 }
-function authErr(e){var el=document.getElementById("auterr");var s=errText(e);if(el)el.textContent=s;try{console.error("[guitar-english auth]",e)}catch(x){}}
-function authTip(s){var el=document.getElementById("auterr");if(el)el.textContent=s}
+function authErr(e){var el=document.getElementById("auterr");var s=errText(e);if(el){el.className="auterr iserr";el.textContent=s}try{console.error("[guitar-english auth]",e)}catch(x){}}
+function authTip(s){var el=document.getElementById("auterr");if(el){el.className="auterr istip";el.textContent=s}}
 function setBusy(btn,on,label){if(!btn)return;btn.disabled=!!on;btn.textContent=on?"处理中…":label}
 function validUsername(u){return /^[a-z][0-9a-z_-]{5,24}$/.test(u)}
 function isAnonUser(u){
