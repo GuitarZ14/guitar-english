@@ -155,7 +155,7 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 <button class="btn" type="submit">登录</button>
 </form>
 <form id="signform" hidden>
-<label for="sg-u">用户名</label><input id="sg-u" autocomplete="username" placeholder="6-25 位，小写字母开头，数字/_/-" title="6-25 位，小写字母开头，只能用小写字母、数字、_ 和 -">
+<label for="sg-u">用户名</label><input id="sg-u" autocomplete="username" placeholder="5-24 位，字母/数字开头" title="5-24 位，字母或数字开头，可用大小写字母、数字和 - _ . : + @">
 <label for="sg-e">邮箱（接收验证码）</label><input id="sg-e" type="email" autocomplete="email">
 <label for="sg-p">密码</label><input id="sg-p" type="password" autocomplete="new-password">
 <button class="btn" id="sg-send" type="submit">发送验证码</button>
@@ -370,7 +370,7 @@ function errText(e){
 function authErr(e){var el=document.getElementById("auterr");var s=errText(e);if(el){el.className="auterr iserr";el.textContent=s}try{console.error("[guitar-english auth]",e)}catch(x){}}
 function authTip(s){var el=document.getElementById("auterr");if(el){el.className="auterr istip";el.textContent=s}}
 function setBusy(btn,on,label){if(!btn)return;btn.disabled=!!on;btn.textContent=on?"处理中…":label}
-function validUsername(u){return /^[a-z][0-9a-z_-]{5,24}$/.test(u)}
+function validUsername(u){return /^[A-Za-z0-9][A-Za-z0-9_.:+@-]{4,23}$/.test(u)}
 function isAnonUser(u){
   if(!u)return true;
   var id=String(u.uid||u.id||u.user_id||u.sub||"");
