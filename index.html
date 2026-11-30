@@ -364,7 +364,16 @@ function errText(e){
 function authErr(e){var el=document.getElementById("auterr");var s=errText(e);if(el)el.textContent=s;try{console.error("[guitar-english auth]",e)}catch(x){}}
 function authTip(s){var el=document.getElementById("auterr");if(el)el.textContent=s}
 function setBusy(btn,on,label){if(!btn)return;btn.disabled=!!on;btn.textContent=on?"处理中…":label}
+function isAnonUser(u){
+  if(!u)return true;
+  var id=String(u.uid||u.id||u.user_id||u.sub||"");
+  var who=[u.name,u.username,u.email,u.provider,u.user_type].join(" ").toLowerCase();
+  return u.is_anonymous===true||u.isAnonymous===true||u.anonymous===true||
+    id==="anon"||id==="anonymous"||/^anon(ymous)?\b/i.test(who.trim())||
+    (u.user_type==="anonymous")||/publishablekey/i.test(String(u.meta&&u.meta.platform||""));
+}
 function afterLogin(user){
+  if(isAnonUser(user)){UID=null;NICK="";acct();return}
   UID=user&&(user.uid||user.id);
   if(!UID){authErr(new Error("没有拿到用户 ID"));return}
   NICK=user.name||user.username||user.email||"";
