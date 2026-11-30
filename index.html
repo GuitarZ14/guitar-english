@@ -122,9 +122,7 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 .authcard .switch{display:block;margin-top:12px;background:none;border:0;color:var(--acc);font:inherit;cursor:pointer;padding:4px}
 .auterr{color:var(--bad);font-size:13px}
 .auterr:not(:empty){margin-bottom:8px}
-.infield{position:relative}
-.authcard .infield input{padding-bottom:26px}
-.infieldhint{position:absolute;left:11px;bottom:7px;color:var(--mute);opacity:.72;font-size:12px;line-height:1;pointer-events:none}
+.authcard input::placeholder{color:var(--mute);opacity:.72}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -153,7 +151,7 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 <button class="btn" type="submit">登录</button>
 </form>
 <form id="signform" hidden>
-<label for="sg-u">用户名</label><div class="infield"><input id="sg-u" autocomplete="username"><small class="infieldhint">6-25 位，小写字母开头，只能用小写字母、数字、_ 和 -</small></div>
+<label for="sg-u">用户名</label><input id="sg-u" autocomplete="username" placeholder="6-25 位，小写字母开头，只能用小写字母、数字、_ 和 -">
 <label for="sg-e">邮箱（接收验证码）</label><input id="sg-e" type="email" autocomplete="email">
 <label for="sg-p">密码</label><input id="sg-p" type="password" autocomplete="new-password">
 <button class="btn" id="sg-send" type="submit">发送验证码</button>
