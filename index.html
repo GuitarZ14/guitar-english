@@ -150,12 +150,12 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 <h2 id="authtitle">登录</h2>
 <div id="auterr" class="auterr"></div>
 <form id="loginform">
-<label for="lg-u">用户名</label><input id="lg-u" autocomplete="username">
+<label for="lg-u">邮箱</label><input id="lg-u" type="email" autocomplete="email">
 <label for="lg-p">密码</label><input id="lg-p" type="password" autocomplete="current-password">
 <button class="btn" type="submit">登录</button>
 </form>
 <form id="signform" hidden>
-<label for="sg-u">用户名</label><input id="sg-u" autocomplete="username" placeholder="6-25 位，小写字母开头" title="6-25 位，小写字母开头，只能用小写字母、数字、- 和 _">
+<label for="sg-u">昵称（好友榜显示，可用中文/大写）</label><input id="sg-u" autocomplete="nickname" placeholder="例如：RainyZ 或 张老师" title="好友榜显示的名字，可用中文、大写字母，1-24 字">
 <label for="sg-e">邮箱（接收验证码）</label><input id="sg-e" type="email" autocomplete="email">
 <label for="sg-p">密码</label><input id="sg-p" type="password" autocomplete="new-password">
 <button class="btn" id="sg-send" type="submit">发送验证码</button>
@@ -328,7 +328,7 @@ load();save();render();
 var ENV_ID="cloud1-d8g72uobwdbbdb2eb",SAVE_COL="en_saves",RANK_COL="en_progress";
 /* 云开发控制台 → API Key 配置 → 客户端 Publishable Key。可公开写在前端。 */
 var PUB_KEY="eyJhbGciOiJSUzI1NiIsImtpZCI6IjlkMWRjMzFlLWI0ZDAtNDQ4Yi1hNzZmLWIwY2M2M2Q4MTQ5OCJ9.eyJpc3MiOiJodHRwczovL2Nsb3VkMS1kOGc3MnVvYndkYmJkYjJlYi5hcC1zaGFuZ2hhaS50Y2ItYXBpLnRlbmNlbnRjbG91ZGFwaS5jb20iLCJzdWIiOiJhbm9uIiwiYXVkIjoiY2xvdWQxLWQ4ZzcydW9id2RiYmRiMmViIiwiZXhwIjo0MDk5NzMwNDI0LCJpYXQiOjE3OTYwNDcyMjQsIm5vbmNlIjoiSzdmWkxzNUtRS2Ezbi0xZ2F1cnQ0ZyIsImF0X2hhc2giOiJLN2ZaTHM1S1FLYTNuLTFnYXVydDRnIiwibmFtZSI6IkFub255bW91cyIsInNjb3BlIjoiYW5vbnltb3VzIiwicHJvamVjdF9pZCI6ImNsb3VkMS1kOGc3MnVvYndkYmJkYjJlYiIsIm1ldGEiOnsicGxhdGZvcm0iOiJQdWJsaXNoYWJsZUtleSJ9LCJ1c2VyX3R5cGUiOiIiLCJjbGllbnRfdHlwZSI6ImNsaWVudF91c2VyIiwiaXNfc3lzdGVtX2FkbWluIjpmYWxzZX0.m2NEj9VQwgS2YNsF4lNFNxXt-VSpuNHvFnNed05QXAijnKA0-05fhOz7WaGfgh5cOMyLCnIniHSye6g82aYuYmnvAC43Xrrn9csbxBtmTc_nkgHKRKenuwn6Mt_G9Mql5cW2R_Q5VnO60hO2C-0L2VlcImhOcvC1ou6y-ZvJNpnsGVa-C7tdsHCVBdlM_i4jL7LgJ7krBqQ-fLgs8H0QUjEcHR8Ct_O6rpPy-U_SV-nbb6iSJtpH_in_DacMGxizQmM-fl2bxvKTkmM27ZYGe2by7asYCIBFLX3MlwiFLFOphUt9Wj5Vc2Ct2qw6XD_9wGAWQCA_Zi-Ld45nRJQepQ";
-var CB=null,AUTH=null,DB=null,UID=null,NICK="",pt=null,pendingVerify=null;
+var CB=null,AUTH=null,DB=null,UID=null,NICK="",pt=null,pendingVerify=null,pendingNick="";
 function rowOf(res){var d=res&&res.data;return Array.isArray(d)?(d[0]||null):(d||null)}
 function acctMsg(h){var e=document.getElementById("acct");if(e)e.innerHTML=h}
 function acct(){
@@ -342,7 +342,7 @@ function acct(){
   }
   acctMsg("<b>已登录</b>："+esc(NICK||"你")+'，进度已云端同步。<span class="acts"><button id="btnOut">退出</button></span>');
   var o=document.getElementById("btnOut");
-  if(o)o.onclick=function(){AUTH.signOut().then(function(){UID=null;NICK="";acct();render()}).catch(function(e){alert("退出失败："+(e&&e.message||e))})}
+  if(o)o.onclick=function(){AUTH.signOut().then(function(){UID=null;NICK="";pendingNick="";acct();render()}).catch(function(e){alert("退出失败："+(e&&e.message||e))})}
 }
 function openAuth(mode){
   if(typeof cloudbase==="undefined"||!CB){alert("云服务未连接，请检查网络后刷新。");return}
@@ -370,7 +370,7 @@ function errText(e){
 function authErr(e){var el=document.getElementById("auterr");var s=errText(e);if(el){el.className="auterr iserr";el.textContent=s}try{console.error("[guitar-english auth]",e)}catch(x){}}
 function authTip(s){var el=document.getElementById("auterr");if(el){el.className="auterr istip";el.textContent=s}}
 function setBusy(btn,on,label){if(!btn)return;btn.disabled=!!on;btn.textContent=on?"处理中…":label}
-function validUsername(u){return /^[a-z][0-9a-z_-]{5,24}$/.test(u)}
+function validUsername(u){return u.length>=1&&u.length<=24}
 function isAnonUser(u){
   if(!u)return true;
   var id=String(u.uid||u.id||u.user_id||u.sub||"");
@@ -383,11 +383,12 @@ function afterLogin(user){
   if(isAnonUser(user)){UID=null;NICK="";acct();return}
   UID=user&&(user.uid||user.id);
   if(!UID){authErr(new Error("没有拿到用户 ID"));return}
-  NICK=user.name||user.username||user.email||"";
+  NICK=pendingNick||user.name||user.username||user.email||"";
   document.getElementById("authmask").hidden=true;
   acct();
   DB.collection(SAVE_COL).doc(UID).get().then(function(res){
     var row=rowOf(res),obj=row&&row.json;
+    if(row&&row.nick){NICK=row.nick;acct()}
     if(obj){
       try{
         var n=typeof obj==="string"?JSON.parse(obj):obj;
@@ -419,20 +420,21 @@ function initCloud(){
     ev.preventDefault();
     var u=document.getElementById("lg-u").value.trim(),p=document.getElementById("lg-p").value;
     if(!PUB_KEY){authErr(new Error("管理员还未配置 API Key"));return}
-    if(!u||!p){authErr(new Error("请填写用户名和密码"));return}
+    if(!u||!p){authErr(new Error("请填写邮箱和密码"));return}
     var btn=this.querySelector('button[type="submit"]');setBusy(btn,true,"");authTip("正在登录…");
-    AUTH.signInWithPassword({username:u,password:p}).then(function(r){setBusy(btn,false,"登录");takeLoginResult(r)}).catch(function(e){setBusy(btn,false,"登录");authErr(e)})
+    AUTH.signInWithPassword({email:u,password:p}).then(function(r){setBusy(btn,false,"登录");takeLoginResult(r)}).catch(function(e){setBusy(btn,false,"登录");authErr(e)})
   };
   document.getElementById("signform").onsubmit=function(ev){
     ev.preventDefault();
     var u=document.getElementById("sg-u").value.trim(),e=document.getElementById("sg-e").value.trim(),p=document.getElementById("sg-p").value;
     if(!PUB_KEY){authErr(new Error("管理员还未配置 API Key"));return}
-    if(!u||!e||!p){authErr(new Error("请填写用户名、邮箱和密码"));return}
+    if(!u||!e||!p){authErr(new Error("请填写昵称、邮箱和密码"));return}
     if(!validUsername(u)){document.getElementById("auterr").textContent="";document.getElementById("sg-u").classList.add("bad");document.getElementById("sg-u").focus();return}
+    pendingNick=u;
     var btn=document.getElementById("sg-send"),done=false;
     setBusy(btn,true,"");authTip("正在发送验证码，请稍候…");
     function fail(x){if(done)return;done=true;setBusy(btn,false,"重新发送验证码");authErr(x)}
-    AUTH.signUp({email:e,password:p,username:u,name:u}).then(function(r){
+    AUTH.signUp({email:e,password:p}).then(function(r){
       if(done)return;done=true;setBusy(btn,false,"重新发送验证码");
       if(r&&r.error){authErr(r.error);return}
       pendingVerify=r.data;
@@ -462,7 +464,7 @@ function push(){
     var s=summary();s.uid=UID;s.nick=NICK||"";
     try{
       Promise.all([
-        DB.collection(SAVE_COL).doc(UID).set({json:JSON.stringify(D),ts:Date.now(),uid:UID}),
+        DB.collection(SAVE_COL).doc(UID).set({json:JSON.stringify(D),ts:Date.now(),uid:UID,nick:NICK}),
         DB.collection(RANK_COL).doc(UID).set(s)
       ]).catch(function(){})
     }catch(e){}
