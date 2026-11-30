@@ -109,6 +109,19 @@ textarea,select{border:2px solid #000;border-radius:0;background:#fff;color:#000
 .rk{flex:none;width:36px;height:36px;border-radius:50%;background:#000;color:#fff;display:flex;align-items:center;justify-content:center}
 button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #00f;outline-offset:2px}
 @media(max-width:480px){h1{font-size:30px}.stat b{font-size:28px}nav button{padding:12px 14px}}
+.acct{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:14px}
+.acct b{color:var(--acc)}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.acts button{background:transparent;color:var(--acc);border:1px solid var(--acc);border-radius:7px;padding:6px 12px;font:inherit;cursor:pointer}
+.authmask{position:fixed;inset:0;background:rgba(10,16,22,.45);display:flex;align-items:flex-start;justify-content:center;padding:60px 16px;z-index:99}
+.authcard{background:var(--card);border:1px solid var(--line);border-radius:14px;width:100%;max-width:420px;padding:22px}
+.authcard h2{margin:0 0 14px}
+.authcard label{display:block;font-size:13px;color:var(--mute);margin:10px 0 4px}
+.authcard input{width:100%;box-sizing:border-box;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit}
+.authcard .btn{margin-top:16px;width:100%}
+.authcard .switch{display:block;margin-top:12px;background:none;border:0;color:var(--acc);font:inherit;cursor:pointer;padding:4px}
+.auterr{color:var(--bad);font-size:13px;min-height:18px}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -126,6 +139,30 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 </nav>
 <main id="view"></main>
 </div>
+<div id="authmask" class="authmask" hidden>
+<div class="authcard">
+<h2 id="authtitle">登录</h2>
+<div id="auterr" class="auterr"></div>
+<form id="loginform">
+<label for="lg-u">用户名</label><input id="lg-u" autocomplete="username">
+<label for="lg-p">密码</label><input id="lg-p" type="password" autocomplete="current-password">
+<button class="btn" type="submit">登录</button>
+</form>
+<form id="signform" hidden>
+<label for="sg-u">用户名</label><input id="sg-u" autocomplete="username">
+<label for="sg-e">邮箱（接收验证码）</label><input id="sg-e" type="email" autocomplete="email">
+<label for="sg-p">密码</label><input id="sg-p" type="password" autocomplete="new-password">
+<button class="btn" id="sg-send" type="submit">发送验证码</button>
+<div id="otpbox" hidden>
+<label for="sg-c">邮箱验证码</label><input id="sg-c" inputmode="numeric" maxlength="6">
+<button class="btn" id="sg-ok" type="button">完成注册</button>
+</div>
+</form>
+<button id="authswitch" class="switch" type="button">没有账号？去注册</button>
+<button id="authclose" class="switch" type="button">关闭</button>
+</div>
+</div>
+<script src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js"></script>
 <script>
 var S=[
 {e:"Intervals can express the pitch distance between two notes.",z:"音程可以表示两个音之间的音高距离。",k:["音程","音高","距离"],q:"What do intervals describe?",o:["The pitch distance between notes","The speed of picking","The thickness of strings"],w:["intervals","pitch","distance"]},
@@ -280,7 +317,137 @@ var rows=s.docs.map(function(d){var v=d.data()||{};v.id=d.id;return v}).sort(fun
 return CU.profiles(rows.map(function(r){return r.id})).then(function(ps){fm.textContent="共 "+rows.length+" 人，按已学单词数排序。";
 document.getElementById("fl").innerHTML=rows.map(function(r,i){var me=r.id===UID,n=(ps[r.id]&&ps[r.id].name)||"某位朋友";
 return '<div class="it fr'+(me?' me':'')+'"><b class="rk">'+(i+1)+'</b><div><b>'+esc(n)+(me?'（你）':'')+'</b><br><small>已学 '+(r.words||0)+' 词，掌握 '+(r.mastered||0)+'，连续 '+(r.streak||0)+' 天，今日新词 '+(r.day===td()?(r.today||0):0)+'，句子正确率 '+(r.acc||0)+'%</small></div></div>'}).join("")})}).catch(function(){clearTimeout(t);fm.textContent="读取失败，请刷新重试。"})}
-load();save();render();cloud();
+load();save();render();
+/* ===== CloudBase 账号层：复用已有云环境，集合与 GuitarBuddy 隔离 ===== */
+var ENV_ID="cloud1-d8g72uobwdbbdb2eb",SAVE_COL="en_saves",RANK_COL="en_progress";
+var CB=null,AUTH=null,DB=null,UID=null,NICK="",pt=null,pendingVerify=null;
+function rowOf(res){var d=res&&res.data;return Array.isArray(d)?(d[0]||null):(d||null)}
+function acctMsg(h){var e=document.getElementById("acct");if(e)e.innerHTML=h}
+function acct(){
+  if(typeof cloudbase==="undefined"||!CB){acctMsg("<b>本地模式</b>：云服务未连接，进度只保存在这个浏览器。");return}
+  if(!UID){
+    acctMsg('<b>未登录</b>：进度只保存在本机。<span class="acts"><button id="btnLogin">登录</button><button id="btnReg">注册</button></span>');
+    var l=document.getElementById("btnLogin"),r=document.getElementById("btnReg");
+    if(l)l.onclick=function(){openAuth("login")};
+    if(r)r.onclick=function(){openAuth("sign")};
+    return
+  }
+  acctMsg("<b>已登录</b>："+esc(NICK||"你")+'，进度已云端同步。<span class="acts"><button id="btnOut">退出</button></span>');
+  var o=document.getElementById("btnOut");
+  if(o)o.onclick=function(){AUTH.signOut().then(function(){UID=null;NICK="";acct();render()}).catch(function(e){alert("退出失败："+(e&&e.message||e))})}
+}
+function openAuth(mode){
+  if(typeof cloudbase==="undefined"||!CB){alert("云服务未连接，请检查网络后刷新。");return}
+  var m=document.getElementById("authmask");if(!m)return;
+  var isLogin=mode!=="sign";
+  m.hidden=false;
+  document.getElementById("authtitle").textContent=isLogin?"登录":"注册";
+  document.getElementById("loginform").hidden=!isLogin;
+  document.getElementById("signform").hidden=isLogin;
+  document.getElementById("otpbox").hidden=true;
+  document.getElementById("auterr").textContent="";
+  var sw=document.getElementById("authswitch");
+  sw.textContent=isLogin?"没有账号？去注册":"已有账号？去登录";
+  sw.onclick=function(){openAuth(isLogin?"sign":"login")}
+}
+function authErr(e){var el=document.getElementById("auterr");if(el)el.textContent=(e&&e.message)||"操作失败，请重试"}
+function afterLogin(user){
+  UID=user&&(user.uid||user.id);
+  if(!UID){authErr(new Error("没有拿到用户 ID"));return}
+  NICK=user.name||user.username||user.email||"";
+  document.getElementById("authmask").hidden=true;
+  acct();
+  DB.collection(SAVE_COL).doc(UID).get().then(function(res){
+    var row=rowOf(res),obj=row&&row.json;
+    if(obj){
+      try{
+        var n=typeof obj==="string"?JSON.parse(obj):obj;
+        if(n&&wt(n)>wt(D)){
+          D=n;D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||50;
+          try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}
+          render()
+        }
+      }catch(e){}
+    }
+    push()
+  }).catch(function(){push()})
+}
+function takeLoginResult(r){
+  if(r&&r.error){authErr(r.error);return}
+  var u=r&&r.data&&r.data.user;
+  if(u){afterLogin(u);return}
+  AUTH.getCurrentUser().then(function(x){if(x&&x.uid)afterLogin(x);else authErr(new Error("登录状态未建立"))}).catch(authErr)
+}
+function initCloud(){
+  if(typeof cloudbase==="undefined"){acct();return}
+  try{
+    CB=cloudbase.init({env:ENV_ID,region:"ap-shanghai"});
+    AUTH=CB.auth({persistence:"local"});
+    DB=CB.database()
+  }catch(e){CB=null;acct();return}
+  document.getElementById("authclose").onclick=function(){document.getElementById("authmask").hidden=true};
+  document.getElementById("loginform").onsubmit=function(ev){
+    ev.preventDefault();
+    var u=document.getElementById("lg-u").value.trim(),p=document.getElementById("lg-p").value;
+    if(!u||!p){authErr(new Error("请填写用户名和密码"));return}
+    AUTH.signInWithPassword({username:u,password:p}).then(takeLoginResult).catch(authErr)
+  };
+  document.getElementById("signform").onsubmit=function(ev){
+    ev.preventDefault();
+    var u=document.getElementById("sg-u").value.trim(),e=document.getElementById("sg-e").value.trim(),p=document.getElementById("sg-p").value;
+    if(!u||!e||!p){authErr(new Error("请填写用户名、邮箱和密码"));return}
+    AUTH.signUp({email:e,password:p,username:u,name:u}).then(function(r){
+      if(r&&r.error){authErr(r.error);return}
+      pendingVerify=r.data;
+      document.getElementById("otpbox").hidden=false;
+      document.getElementById("auterr").textContent="验证码已发到邮箱，请输入后点“完成注册”。"
+    }).catch(authErr)
+  };
+  document.getElementById("sg-ok").onclick=function(){
+    if(!pendingVerify){authErr(new Error("请先发送验证码"));return}
+    var code=document.getElementById("sg-c").value.trim();
+    if(!code){authErr(new Error("请填写验证码"));return}
+    pendingVerify.verifyOtp({token:code}).then(takeLoginResult).catch(authErr)
+  };
+  AUTH.getCurrentUser().then(function(u){if(u&&u.uid)afterLogin(u);else acct()}).catch(function(){acct()})
+}
+function push(){
+  if(!DB||!UID)return;
+  clearTimeout(pt);
+  pt=setTimeout(function(){
+    var s=summary();s.uid=UID;s.nick=NICK||"";
+    try{
+      Promise.all([
+        DB.collection(SAVE_COL).doc(UID).set({json:JSON.stringify(D),ts:Date.now(),uid:UID}),
+        DB.collection(RANK_COL).doc(UID).set(s)
+      ]).catch(function(){})
+    }catch(e){}
+  },2500)
+}
+function friends(){
+  if(typeof cloudbase==="undefined"||!DB){$('<div class="card"><h2>好友进度榜</h2><p>云服务未连接。</p></div>');return}
+  if(!UID){
+    $('<div class="card"><h2>好友进度榜</h2><p>登录后才能看到你和朋友的进度。</p><p><button class="btn" id="fLogin">登录</button></p></div>');
+    var b=document.getElementById("fLogin");
+    if(b)b.onclick=function(){openAuth("login")};
+    return
+  }
+  $('<div class="card"><h2>好友进度榜</h2><p class="sub" id="fm">加载中…</p><div id="fl"></div></div><div class="card"><h2>怎么邀请朋友</h2><p class="sub">把网址发给朋友，让他用邮箱注册。注册后学几分钟，他的进度就会出现在这里。</p></div>');
+  var fm=document.getElementById("fm"),t=setTimeout(function(){if(fm)fm.textContent="加载超时，请刷新重试。"},10000);
+  DB.collection(RANK_COL).limit(100).get().then(function(res){
+    clearTimeout(t);
+    var rows=((res&&res.data)||[]).map(function(d){var v=d||{};v.id=d._id||v.uid||"";return v}).filter(function(r){return r.id}).sort(function(a,b){return (b.words||0)-(a.words||0)});
+    if(!fm)return;
+    fm.textContent="共 "+rows.length+" 人，按已学单词数排序。";
+    var fl=document.getElementById("fl");
+    if(!fl)return;
+    fl.innerHTML=rows.map(function(r,i){
+      var me=r.id===UID,n=r.nick||r.name||"某位朋友";
+      return '<div class="it fr'+(me?' me':'')+'"><b class="rk">'+(i+1)+'</b><div><b>'+esc(n)+(me?'（你）':'')+'</b><br><small>已学 '+(r.words||0)+' 词，掌握 '+(r.mastered||0)+'，连续 '+(r.streak||0)+' 天，今日新词 '+(r.day===td()?(r.today||0):0)+'，句子正确率 '+(r.acc||0)+'%</small></div></div>'
+    }).join("")
+  }).catch(function(e){clearTimeout(t);if(fm)fm.textContent="读取失败："+((e&&e.message)||"请刷新重试")})
+}
+initCloud();
 </script>
 </body>
 </html>
