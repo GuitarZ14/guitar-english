@@ -355,7 +355,7 @@ function cloud(){if(typeof claude==="undefined"||!claude.use){acct();return}
 Promise.all([claude.use("db"),claude.use("user")]).then(function(r){DBH=r[0];CU=r[1];if(!DBH||!CU)return;return CU.id().then(function(id){UID=id;if(!id)return;return DBH.doc("data/users/"+id+"/save").get().then(function(s){var r=s.exists&&s.data();if(r&&r.json){try{var n=JSON.parse(r.json);if(wt(n)>wt(D)){D=n;D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||50;try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}render()}}catch(e){}}push()})})}).then(acct).catch(acct)}
 function friends(){
 if(!DBH||!UID){$('<div class="card"><h2>好友进度榜</h2><p>登录后才能看到你和朋友的进度。</p><p class="sub">'+(typeof claude==="undefined"?'这是独立网页版，没有账号功能。请用 claude.ai 版本打开并登录。':'你还没有登录 claude.ai，或页面没有拿到账号权限。登录后刷新页面。')+'</p></div>');return}
-$('<div class="card"><h2>好友进度榜</h2><p class="sub" id="fm">加载中…</p><div id="fl"></div></div><div class="card"><h2>怎么邀请朋友</h2><p class="sub">在页面的分享设置里邀请朋友，权限不要选只读。朋友登录 claude.ai 打开页面，学习几分钟后，他的进度就会出现在这里。</p></div>');
+$('<div class="card"><h2>好友进度榜</h2><p class="sub" id="fm">加载中…</p><div id="fl"></div></div>');
 var fm=document.getElementById("fm"),t=setTimeout(function(){fm.textContent="加载超时，请刷新重试。"},10000);
 DBH.doc("progress/"+UID).set(summary()).catch(function(){}).then(function(){return DBH.collection("progress").get()}).then(function(s){clearTimeout(t);
 var rows=s.docs.map(function(d){var v=d.data()||{};v.id=d.id;return v}).sort(function(a,b){return (b.words||0)-(a.words||0)});
@@ -523,7 +523,7 @@ function friends(){
     if(b)b.onclick=function(){openAuth("login")};
     return
   }
-  $('<div class="card"><h2>好友进度榜</h2><p class="sub" id="fm">加载中…</p><div id="fl"></div></div><div class="card"><h2>怎么邀请朋友</h2><p class="sub">把网址发给朋友，让他用邮箱注册。注册后学几分钟，他的进度就会出现在这里。</p></div>');
+  $('<div class="card"><h2>好友进度榜</h2><p class="sub" id="fm">加载中…</p><div id="fl"></div></div>');
   var fm=document.getElementById("fm"),t=setTimeout(function(){if(fm)fm.textContent="加载超时，请刷新重试。"},10000);
   DB.collection(RANK_COL).limit(100).get().then(function(res){
     clearTimeout(t);
