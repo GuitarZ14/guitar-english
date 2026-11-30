@@ -320,6 +320,8 @@ return '<div class="it fr'+(me?' me':'')+'"><b class="rk">'+(i+1)+'</b><div><b>'
 load();save();render();
 /* ===== CloudBase 账号层：复用已有云环境，集合与 GuitarBuddy 隔离 ===== */
 var ENV_ID="cloud1-d8g72uobwdbbdb2eb",SAVE_COL="en_saves",RANK_COL="en_progress";
+/* 云开发控制台 → API Key 配置 → 客户端 Publishable Key。可公开写在前端。 */
+var PUB_KEY="";
 var CB=null,AUTH=null,DB=null,UID=null,NICK="",pt=null,pendingVerify=null;
 function rowOf(res){var d=res&&res.data;return Array.isArray(d)?(d[0]||null):(d||null)}
 function acctMsg(h){var e=document.getElementById("acct");if(e)e.innerHTML=h}
@@ -345,12 +347,23 @@ function openAuth(mode){
   document.getElementById("loginform").hidden=!isLogin;
   document.getElementById("signform").hidden=isLogin;
   document.getElementById("otpbox").hidden=true;
-  document.getElementById("auterr").textContent="";
+  document.getElementById("auterr").textContent=PUB_KEY?"":"管理员还未配置 API Key，暂时无法注册或登录。";
+  setBusy(document.getElementById("sg-send"),false,"发送验证码");
+  setBusy(document.getElementById("sg-ok"),false,"完成注册");
   var sw=document.getElementById("authswitch");
   sw.textContent=isLogin?"没有账号？去注册":"已有账号？去登录";
   sw.onclick=function(){openAuth(isLogin?"sign":"login")}
 }
-function authErr(e){var el=document.getElementById("auterr");if(el)el.textContent=(e&&e.message)||"操作失败，请重试"}
+function errText(e){
+  if(typeof e==="string")return e;
+  if(!e)return "操作失败，请重试";
+  var m=e.message||e.error_description||e.error||"操作失败，请重试";
+  var c=e.code||e.error_code||"",q=e.requestId||e.request_id||"";
+  return m+(c?"（"+c+"）":"")+(q?"，请求 ID："+q:"");
+}
+function authErr(e){var el=document.getElementById("auterr");var s=errText(e);if(el)el.textContent=s;try{console.error("[guitar-english auth]",e)}catch(x){}}
+function authTip(s){var el=document.getElementById("auterr");if(el)el.textContent=s}
+function setBusy(btn,on,label){if(!btn)return;btn.disabled=!!on;btn.textContent=on?"处理中…":label}
 function afterLogin(user){
   UID=user&&(user.uid||user.id);
   if(!UID){authErr(new Error("没有拿到用户 ID"));return}
@@ -381,7 +394,7 @@ function takeLoginResult(r){
 function initCloud(){
   if(typeof cloudbase==="undefined"){acct();return}
   try{
-    CB=cloudbase.init({env:ENV_ID,region:"ap-shanghai"});
+    CB=cloudbase.init({env:ENV_ID,region:"ap-shanghai",accessKey:PUB_KEY});
     AUTH=CB.auth({persistence:"local"});
     DB=CB.database()
   }catch(e){CB=null;acct();return}
@@ -389,25 +402,35 @@ function initCloud(){
   document.getElementById("loginform").onsubmit=function(ev){
     ev.preventDefault();
     var u=document.getElementById("lg-u").value.trim(),p=document.getElementById("lg-p").value;
+    if(!PUB_KEY){authErr(new Error("管理员还未配置 API Key"));return}
     if(!u||!p){authErr(new Error("请填写用户名和密码"));return}
-    AUTH.signInWithPassword({username:u,password:p}).then(takeLoginResult).catch(authErr)
+    var btn=this.querySelector('button[type="submit"]');setBusy(btn,true,"");authTip("正在登录…");
+    AUTH.signInWithPassword({username:u,password:p}).then(function(r){setBusy(btn,false,"登录");takeLoginResult(r)}).catch(function(e){setBusy(btn,false,"登录");authErr(e)})
   };
   document.getElementById("signform").onsubmit=function(ev){
     ev.preventDefault();
     var u=document.getElementById("sg-u").value.trim(),e=document.getElementById("sg-e").value.trim(),p=document.getElementById("sg-p").value;
+    if(!PUB_KEY){authErr(new Error("管理员还未配置 API Key"));return}
     if(!u||!e||!p){authErr(new Error("请填写用户名、邮箱和密码"));return}
+    var btn=document.getElementById("sg-send"),done=false;
+    setBusy(btn,true,"");authTip("正在发送验证码，请稍候…");
+    function fail(x){if(done)return;done=true;setBusy(btn,false,"重新发送验证码");authErr(x)}
     AUTH.signUp({email:e,password:p,username:u,name:u}).then(function(r){
+      if(done)return;done=true;setBusy(btn,false,"重新发送验证码");
       if(r&&r.error){authErr(r.error);return}
       pendingVerify=r.data;
+      if(!pendingVerify||typeof pendingVerify.verifyOtp!=="function"){authErr(new Error("云服务未返回验证码校验入口，请刷新重试"));return}
       document.getElementById("otpbox").hidden=false;
-      document.getElementById("auterr").textContent="验证码已发到邮箱，请输入后点“完成注册”。"
-    }).catch(authErr)
+      authTip("验证码已发到邮箱，请输入后点“完成注册”。")
+    }).catch(fail);
+    setTimeout(function(){if(!done)fail(new Error("发送超时，请检查网络或 API Key 配置"))},15000)
   };
   document.getElementById("sg-ok").onclick=function(){
     if(!pendingVerify){authErr(new Error("请先发送验证码"));return}
     var code=document.getElementById("sg-c").value.trim();
     if(!code){authErr(new Error("请填写验证码"));return}
-    pendingVerify.verifyOtp({token:code}).then(takeLoginResult).catch(authErr)
+    var btn=this;setBusy(btn,true,"");authTip("正在验证…");
+    pendingVerify.verifyOtp({token:code}).then(function(r){setBusy(btn,false,"完成注册");takeLoginResult(r)}).catch(function(e){setBusy(btn,false,"完成注册");authErr(e)})
   };
   AUTH.getCurrentUser().then(function(u){if(u&&u.uid)afterLogin(u);else acct()}).catch(function(){acct()})
 }
