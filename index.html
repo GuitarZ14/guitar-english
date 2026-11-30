@@ -112,6 +112,8 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 .acct{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:14px}
 .acct b{color:var(--acc)}
 .acctmsg{flex:1;min-width:0}
+.syncmsg{color:#1b5e20;font-size:13px;padding:6px 0}
+.syncmsg.bad{color:#c5221f;background:#fff1f0;border-left:3px solid #c5221f;padding:8px 10px;margin:0 0 12px;line-height:1.5}
 .acts{display:flex;gap:8px;flex-wrap:wrap}
 .acts button{background:transparent;color:var(--acc);border:1px solid var(--acc);border-radius:7px;padding:6px 12px;font:inherit;cursor:pointer}
 .authmask{position:fixed;inset:0;background:rgba(10,16,22,.45);display:flex;align-items:flex-start;justify-content:center;padding:60px 16px;z-index:99}
@@ -137,6 +139,7 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 <h1>吉他老师英语训练营</h1>
 <p class="sub">90 天，每天 25 分钟。听懂 YouTube 吉他教学，并能用英语说出关键信息。</p>
 <div id="acct" class="acct">正在检查账号…</div>
+<div id="syncmsg" class="syncmsg" hidden></div>
 <nav role="tablist" id="tabs">
 <button role="tab" data-t="today" aria-selected="true">今日训练</button>
 <button role="tab" data-t="words" aria-selected="false">单词</button>
@@ -341,7 +344,7 @@ function acct(){
     if(r)r.onclick=function(){openAuth("sign")};
     return
   }
-  acctMsg('<span class="acctmsg"><b>已登录</b>：'+esc(NICK||"你")+'，进度已云端同步。</span><span class="acts"><button id="btnOut">退出</button></span>');
+  acctMsg('<span class="acctmsg"><b>已登录</b>：'+esc(NICK||"你")+'，正在同步进度…</span><span class="acts"><button id="btnOut">退出</button></span>');
   var o=document.getElementById("btnOut");
   if(o)o.onclick=function(){AUTH.signOut().then(function(){UID=null;NICK="";pendingNick="";acct();render()}).catch(function(e){alert("退出失败："+(e&&e.message||e))})}
 }
@@ -458,6 +461,12 @@ function initCloud(){
   };
   AUTH.getCurrentUser().then(function(u){if(u&&u.uid)afterLogin(u);else acct()}).catch(function(){acct()})
 }
+function syncMsg(txt,isErr){
+  var e=document.getElementById("syncmsg");if(!e)return;
+  e.textContent=txt;e.className=isErr?"syncmsg bad":"syncmsg";
+  e.hidden=false;
+  clearTimeout(e._t);e._t=setTimeout(function(){if(isErr)e.hidden=true},12000)
+}
 function push(){
   if(!DB||!UID)return;
   clearTimeout(pt);
@@ -467,8 +476,8 @@ function push(){
       Promise.all([
         DB.collection(SAVE_COL).doc(UID).set({json:JSON.stringify(D),ts:Date.now(),uid:UID,nick:NICK}),
         DB.collection(RANK_COL).doc(UID).set(s)
-      ]).catch(function(){})
-    }catch(e){}
+      ]).then(function(){syncMsg("")}).catch(function(e){syncMsg("云端同步失败："+errText(e),true);try{console.error("[guitar-english sync]",e)}catch(x){}})
+    }catch(e){syncMsg("云端同步失败："+errText(e),true)}
   },2500)
 }
 function friends(){
