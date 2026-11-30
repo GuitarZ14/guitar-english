@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+<title id="title">GUITAR ENGLISH</title>
+<rect width="240" height="240" fill="#FBF5E9"/>
+<g transform="scale(1.2 1)">
+<path d="M100 12
+C49 12 14 41 15 84
+C17 130 51 178 91 207
+C102 215 113 210 123 199
+L164 225
+L149 183
+C175 151 190 113 188 79
+C186 39 152 12 100 12 Z" fill="#D7834F"/>
+<g fill="none" stroke="#FBF5E9" stroke-width="9" stroke-linecap="round">
+<path d="M80 19 V199"/><path d="M96 19 V202"/><path d="M112 19 V196"/>
+</g>
+<circle cx="96" cy="109" r="36" fill="#FBF5E9"/>
+<g fill="none" stroke="#D7834F" stroke-width="9" stroke-linecap="round">
+<path d="M80 73 V145"/><path d="M96 73 V145"/><path d="M112 73 V145"/>
+</g>
+</g></svg>
