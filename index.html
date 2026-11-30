@@ -123,6 +123,8 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 .auterr{color:var(--bad);font-size:13px}
 .auterr:not(:empty){margin-bottom:8px}
 .authcard input::placeholder{color:var(--mute);opacity:.72}
+.authcard input.bad{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+.authcard input.bad::placeholder{color:var(--bad);opacity:.85}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -424,7 +426,7 @@ function initCloud(){
     var u=document.getElementById("sg-u").value.trim(),e=document.getElementById("sg-e").value.trim(),p=document.getElementById("sg-p").value;
     if(!PUB_KEY){authErr(new Error("管理员还未配置 API Key"));return}
     if(!u||!e||!p){authErr(new Error("请填写用户名、邮箱和密码"));return}
-    if(!validUsername(u)){document.getElementById("auterr").textContent="";document.getElementById("sg-u").focus();return}
+    if(!validUsername(u)){document.getElementById("auterr").textContent="";document.getElementById("sg-u").classList.add("bad");document.getElementById("sg-u").focus();return}
     var btn=document.getElementById("sg-send"),done=false;
     setBusy(btn,true,"");authTip("正在发送验证码，请稍候…");
     function fail(x){if(done)return;done=true;setBusy(btn,false,"重新发送验证码");authErr(x)}
@@ -437,6 +439,10 @@ function initCloud(){
       authTip("验证码已发到邮箱，请输入后点“完成注册”。")
     }).catch(fail);
     setTimeout(function(){if(!done)fail(new Error("发送超时，请检查网络或 API Key 配置"))},15000)
+  };
+  document.getElementById("sg-u").oninput=function(){
+    var v=this.value.trim();
+    if(v&&!validUsername(v))this.classList.add("bad");else this.classList.remove("bad")
   };
   document.getElementById("sg-ok").onclick=function(){
     if(!pendingVerify){authErr(new Error("请先发送验证码"));return}
