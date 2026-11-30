@@ -170,6 +170,19 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 </style>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=20261201">
 <link rel="apple-touch-icon" href="./favicon.svg?v=20261201">
+<style id="bh3">
+.speedbar{position:fixed;left:0;right:0;bottom:0;background:#000;color:#fff;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px))}
+.sb-in{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sb-l{font-weight:700;letter-spacing:.14em;font-size:12px}
+.speedbar button{width:40px;height:40px;flex:none;background:#fc0;color:#000;border:0;border-radius:0;font-weight:700;font-size:22px;line-height:1;cursor:pointer}
+.speedbar button:hover{background:#f00;color:#fff}
+.speedbar input[type=range]{flex:1;min-width:0;-webkit-appearance:none;appearance:none;height:8px;background:#fc0;border:0;border-radius:0;padding:0;margin:0;outline-offset:8px}
+.speedbar input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;background:#f00;border:3px solid #fff;border-radius:0;cursor:pointer}
+.speedbar input[type=range]::-moz-range-thumb{width:22px;height:22px;background:#f00;border:3px solid #fff;border-radius:0;cursor:pointer}
+.speedbar input[type=range]::-moz-range-track{height:8px;background:#fc0}
+.speedbar output{min-width:56px;text-align:right;font-weight:700;font-size:20px}
+body.hasspd{padding-bottom:88px}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -211,6 +224,7 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 <button id="authclose" class="switch" type="button">关闭</button>
 </div>
 </div>
+<div id="speedbar" class="speedbar" hidden role="group" aria-label="语速调节"><div class="sb-in"><span class="sb-l">语速</span><button type="button" class="sm" aria-label="减慢 0.1 倍">−</button><input type="range" min="0.5" max="1.5" step="0.1" value="0.9" aria-label="语速"><button type="button" class="sp" aria-label="加快 0.1 倍">+</button><output>0.9×</output></div></div>
 <script src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js"></script>
 <script>
 var S=[
@@ -267,6 +281,12 @@ var PH=[
 ["第 2 个月：连续讲解","第 5–8 周","把 2–3 句连成一段，常速 0.85×；能用英语复述关键信息；盲听正确率 ≥ 75%。"],
 ["第 3 个月：真实视频","第 9–12 周","每周精听 2 段真实 YouTube 吉他课；不看字幕说出大意；正确率 ≥ 85%，并能口头讲出一个完整技巧。"]
 ];
+function spd(){var b=document.getElementById("speedbar");if(!b)return;
+if(!spd.i){spd.i=1;var r=b.querySelector("input"),o=b.querySelector("output"),m=b.querySelector(".sm"),p=b.querySelector(".sp");
+spd.set=function(v,fin){v=Math.min(1.5,Math.max(0.5,Math.round(v*10)/10));D.rate=v;r.value=v;o.textContent=v.toFixed(1)+"×";if(fin){save();if(ses&&ses.step===0&&ses.i<ses.ids.length)say(S[ses.ids[ses.i]].e)}};
+r.oninput=function(){spd.set(+r.value,false)};r.onchange=function(){spd.set(+r.value,true)};
+m.onclick=function(){spd.set(D.rate-0.1,true)};p.onclick=function(){spd.set(D.rate+0.1,true)}}
+spd.set(D.rate||0.9,false);var on=!!(ses||ws);b.hidden=!on;document.body.classList.toggle("hasspd",on)}
 var KEY="gtrEnglishV1",D;
 function load(){try{D=JSON.parse(localStorage.getItem(KEY))}catch(e){D=null}
 if(!D)D={start:td(),hist:{},box:{},rate:0.85};D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||50;}
@@ -279,7 +299,7 @@ function due(){var t=td(),r=[];S.forEach(function(s,i){var b=D.box[i];if(b&&b.du
 function fresh(){var r=[];S.forEach(function(s,i){if(!D.box[i])r.push(i)});return r}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 var V=document.getElementById("view"),tab="today",ses=null;
-function $(h){V.innerHTML=h}
+function $(h){V.innerHTML=h;spd()}
 function esc(s){return s.replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
 function say(t,cb){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=D.rate;if(cb)u.onend=cb;speechSynthesis.speak(u)}catch(e){}}
 document.getElementById("tabs").onclick=function(e){var t=e.target.getAttribute("data-t");if(!t)return;tab=t;[].forEach.call(this.children,function(b){b.setAttribute("aria-selected",b.getAttribute("data-t")===t)});ses=null;try{speechSynthesis.cancel()}catch(x){}render()};
@@ -290,9 +310,9 @@ var tot=0,ok=0;for(var k in D.hist){tot+=D.hist[k].n;ok+=D.hist[k].ok}
 $('<div class="stats"><div class="stat"><b>'+streak()+'</b><span>连续天数</span></div><div class="stat"><b>'+h.n+'/8</b><span>今日句数</span></div><div class="stat"><b>'+(tot?Math.round(ok/tot*100):0)+'%</b><span>总正确率</span></div></div>'+
 '<div class="card"><h2>今日单词</h2><p class="sub">新词 '+wh().n+'/'+D.goal+' · 待复习 '+wdue().length+' 个</p><button class="btn" id="gw">去背单词</button></div>'+
 '<div class="card"><h2>开始今天的训练</h2><p class="sub">第 '+wk+' 周 · 待复习 '+dueN+' 句 · 新句 '+newN+' 句</p>'+
-'<div class="row"><label>语速 <select id="rate"><option value="0.7">慢 0.7×</option><option value="0.85">中 0.85×</option><option value="1">常速 1×</option></select></label><button class="btn" id="go">开始训练</button></div></div>'+
+'<div class="row"><span class="sub">训练时可用屏幕底部的滑条随时调整语速</span><button class="btn" id="go">开始训练</button></div></div>'+
 '<div class="card"><h2>每日流程（约 25 分钟）</h2><ol class="flow"><li><i>1</i><div><b>盲听</b><br><small>只听不看，最多重播 3 次</small></div></li><li><i>2</i><div><b>说大意</b><br><small>用中文写出意思，系统核对关键词</small></div></li><li><i>3</i><div><b>朗读</b><br><small>看原句跟读，语音识别打分</small></div></li><li><i>4</i><div><b>理解问答</b><br><small>用英语题目检查是否真懂</small></div></li><li><i>5</i><div><b>间隔复习</b><br><small>答错明天重来，答对 1、3、7、14、30 天后再见</small></div></li></ol></div>');
-var r=document.getElementById("rate");r.value=D.rate;r.onchange=function(){D.rate=+r.value;save()};
+
 document.getElementById("go").onclick=start;document.getElementById("gw").onclick=function(){go("words")}}
 function start(){var ids=due().concat(shuffle(fresh())).slice(0,8);if(!ids.length)ids=shuffle(S.map(function(s,i){return i})).slice(0,8);
 ses={ids:ids,i:0,step:0,ok:0,g:0,plays:0};step()}
@@ -332,7 +352,7 @@ var good=y&&ses.g,id=ses.ids[ses.i],bx=D.box[id]||{b:0};bx.b=good?Math.min(5,bx.
 var h=D.hist[td()]||{n:0,ok:0};h.n++;if(good)h.ok++;D.hist[td()]=h;if(good)ses.ok++;save();
 document.getElementById("r").innerHTML='<div class="fb '+(y?"y":"n")+'">'+(y?"回答正确。":"正确答案：“"+esc(s.o[0])+"”。")+'</div><p><b>原句：</b>'+esc(s.e)+'<br><b>大意：</b>'+s.z+'</p><button class="btn" id="n4">'+(ses.i+1<ses.ids.length?"下一句":"完成训练")+'</button>';
 document.getElementById("n4").onclick=function(){ses.i++;ses.step=0;step()}}})}}
-function done(){var n=ses.ids.length;$('<div class="card"><h2>今天完成了</h2><p>'+n+' 句中，听懂并答对 <b>'+ses.ok+'</b> 句。没过的句子会明天再出现。</p><p class="sub">连续训练 '+streak()+' 天。关掉页面前，试着不看屏幕，用英语把今天最难的一句说出来。</p><button class="btn" id="b">回到首页</button></div>');ses=null;document.getElementById("b").onclick=home}
+function done(){var n=ses.ids.length;$('<div class="card"><h2>今天完成了</h2><p>'+n+' 句中，听懂并答对 <b>'+ses.ok+'</b> 句。没过的句子会明天再出现。</p><p class="sub">连续训练 '+streak()+' 天。关掉页面前，试着不看屏幕，用英语把今天最难的一句说出来。</p><button class="btn" id="b">回到首页</button></div>');ses=null;spd();document.getElementById("b").onclick=home}
 function plan(){var wk=Math.min(12,Math.floor(dayDiff(D.start,td())/7)+1),cur=Math.floor((wk-1)/4),f="";
 for(var i=1;i<=12;i++)f+='<div class="fret '+(i<wk?"done":i===wk?"now":"")+'"><b></b></div>';
 var ph=PH.map(function(p,i){return '<div class="phase'+(i===cur?" cur":"")+'"><b>'+p[0]+'</b> <small>（'+p[1]+'）</small><p>'+p[2]+'</p></div>'}).join("");
