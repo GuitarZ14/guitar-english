@@ -161,18 +161,22 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 .authcard input.bad{border:3px solid #f00!important;background:#fff!important;color:#f00!important}
 .authcard input.bad::placeholder{color:#f00!important;opacity:1}
 @media(max-width:480px){.logo{width:120px}.authcard{padding:22px}.authcard::before{margin:-22px -22px 20px}.authcard h2{font-size:28px}}
+
+/* GUITAR ENGLISH brand refresh — cream, terracotta and slate */
+.brand{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0 0 20px;padding:22px 24px 18px;background:#FBF5E9;border:0}
+.logo{display:block;width:min(100%,920px);height:auto;max-height:190px;object-fit:contain;object-position:left center;flex:none}
+.brand h1{margin:0;color:#3C475C;font-size:16px;line-height:1.4;font-weight:600;letter-spacing:.02em}
+@media(max-width:600px){.brand{padding:16px 14px 14px;gap:6px;margin:0 -2px 16px}.logo{width:100%;max-height:none}.brand h1{font-size:14px}}
 </style>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 164%27%3E%3Crect x=%2741%27 width=%2718%27 height=%2724%27 fill=%27%2300f%27/%3E%3Crect x=%2747%27 y=%2724%27 width=%276%27 height=%2750%27/%3E%3Ccircle cx=%2750%27 cy=%2791%27 r=%2718%27 fill=%27%23fc0%27/%3E%3Ccircle cx=%2750%27 cy=%27135%27 r=%2726%27 fill=%27%23f00%27/%3E%3Ccircle cx=%2750%27 cy=%27133%27 r=%278%27/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg?v=20261201">
+<link rel="apple-touch-icon" href="./favicon.svg?v=20261201">
 </head>
 <body>
 <div class="wrap">
-<header class="brand"><svg class="logo" viewBox="0 0 190 164" role="img" aria-label="吉他与英语标志：红黄色吉他和蓝色对话框 Aa">
-<rect x="41" y="0" width="18" height="24" fill="#00f"/><rect x="47" y="24" width="6" height="50" fill="#000"/>
-<circle cx="50" cy="91" r="18" fill="#fc0"/><circle cx="50" cy="135" r="26" fill="#f00"/><circle cx="50" cy="133" r="8" fill="#000"/><rect x="38" y="150" width="24" height="4" fill="#fff"/>
-<rect x="108" y="46" width="82" height="64" fill="#00f"/><polygon points="120,110 142,110 116,134" fill="#00f"/>
-<text x="149" y="97" text-anchor="middle" font-family="Jost,Century Gothic,Arial,sans-serif" font-weight="700" font-size="44" fill="#fff">Aa</text></svg>
-<div><p class="eyebrow">GUITAR ENGLISH</p>
-<h1>吉他老师英语训练营</h1></div></header>
+<header class="brand">
+  <img class="logo" src="./logo.svg?v=20261201" alt="GUITAR ENGLISH — 吉他老师英语训练营">
+  <h1>吉他老师英语训练营</h1>
+</header>
 <div id="acct" class="acct">正在检查账号…</div>
 <div id="syncmsg" class="syncmsg" hidden></div>
 <nav role="tablist" id="tabs">
