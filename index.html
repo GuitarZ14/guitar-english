@@ -60,14 +60,67 @@ textarea{width:100%;min-height:84px;background:var(--bg);color:var(--ink);border
 @media(max-width:480px){.en{font-size:19px}h1{font-size:22px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;700&display=swap" rel="stylesheet">
+<style id="bh">
+:root:root,:root[data-theme="dark"]{--bg:#fff;--card:#fff;--ink:#000;--mute:#000;--line:#000;--acc:#00f;--brass:#fc0;--ok:#fff;--bad:#fff;--okbg:#00f;--badbg:#f00;color-scheme:light}
+body{font-family:"Jost","Century Gothic","PingFang SC","Microsoft YaHei",sans-serif;background:#fff;color:#000}
+.wrap{max-width:1000px;padding:24px 16px 72px}
+h1,h2,.en{font-family:inherit;font-weight:700;letter-spacing:-.02em}
+h1{font-size:44px;line-height:1.05;margin:16px 0 8px}
+h2{font-size:22px;line-height:1.1;margin:0 0 12px}
+.sub{color:#000;font-size:14px}
+.shapes{display:flex}.shapes i{width:56px;height:56px;display:block}
+.shapes i:nth-child(1){background:#f00;border-radius:50%}.shapes i:nth-child(2){background:#fc0}
+.shapes i:nth-child(3){background:#00f;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.acct{background:#fc0;border:2px solid #000;padding:10px 14px;font-size:14px;margin:0 0 20px}
+.acct a{color:#00f;font-weight:700}
+nav{border-bottom:4px solid #000;gap:0;margin-bottom:24px}
+nav button{background:#fff;color:#000;font-weight:700;letter-spacing:.08em;padding:14px 22px;border:0;border-radius:0}
+nav button:hover{background:#fc0}
+nav button[aria-selected="true"]{background:#000;color:#fff}
+.card,.stat{border:2px solid #000;border-radius:0;box-shadow:none;background:#fff;padding:24px}
+.stat{padding:16px;text-align:left}
+.stat b{font-size:40px;line-height:1;font-weight:700}
+.stat span{font-size:12px;letter-spacing:.14em}
+.stat:nth-child(1){background:#f00;color:#fff}.stat:nth-child(2){background:#fc0}.stat:nth-child(3){background:#00f;color:#fff}
+.card[style]{text-align:left!important}.row[style]{justify-content:flex-start!important}#c{text-align:left!important}
+button.btn{background:#000;color:#fff;border-radius:0;padding:14px 28px;letter-spacing:.1em;transition:background .12s}
+button.btn:hover:not(:disabled){background:#f00}
+button.btn.ghost{background:#fff;color:#000;border:2px solid #000}
+button.btn.ghost:hover:not(:disabled){background:#fc0}
+.play{background:#f00;color:#fff;margin:16px 0}
+.mini{border:2px solid #000;border-radius:0;color:#000;font-weight:700;background:#fff}.mini:hover{background:#fc0}
+.opt{border:2px solid #000;border-radius:0;background:#fff;color:#000;font-weight:700}
+.opt:hover:not(:disabled){background:#fc0}
+.opt.y,.fb.y,.chip.y{background:#00f;color:#fff;border-color:#000}
+.opt.n,.fb.n,.chip.n{background:#f00;color:#fff;border-color:#000}
+.fb{border-radius:0;font-weight:700}.chip{border-radius:0;font-weight:700}
+.bar{height:14px;border:2px solid #000;border-radius:0;background:#fff}.bar div{background:#f00}
+textarea,select{border:2px solid #000;border-radius:0;background:#fff;color:#000}
+.flow i{background:#000;color:#fff}
+.flow li:nth-child(3n+1) i{background:#f00}.flow li:nth-child(3n+2) i{background:#fc0;color:#000}.flow li:nth-child(3n+3) i{background:#00f}
+.flow small,.list small{color:#000}
+.board{border-left:6px solid #000;border-radius:0;background:linear-gradient(#000,#000) center/100% 2px no-repeat}
+.fret{border-right:2px solid #000;color:#000}
+.fret.done b{background:#f00}.fret.now b{border-color:#00f}
+.phase{border-left:8px solid #fc0}.phase.cur{border-color:#00f}.phase p{color:#000}
+.list .it{border-bottom:2px solid #000}
+.fr{display:flex;gap:14px;align-items:center}.fr.me{background:#fc0}
+.rk{flex:none;width:36px;height:36px;border-radius:50%;background:#000;color:#fff;display:flex;align-items:center;justify-content:center}
+button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #00f;outline-offset:2px}
+@media(max-width:480px){h1{font-size:30px}.stat b{font-size:28px}nav button{padding:12px 14px}}
+</style>
 </head>
 <body>
 <div class="wrap">
+<div class="shapes" aria-hidden="true"><i></i><i></i><i></i></div>
 <h1>吉他老师英语训练营</h1>
 <p class="sub">90 天，每天 25 分钟。听懂 YouTube 吉他教学，并能用英语说出关键信息。</p>
+<div id="acct" class="acct">正在检查账号…</div>
 <nav role="tablist" id="tabs">
 <button role="tab" data-t="today" aria-selected="true">今日训练</button>
 <button role="tab" data-t="words" aria-selected="false">单词</button>
+<button role="tab" data-t="friends" aria-selected="false">好友榜</button>
 <button role="tab" data-t="plan" aria-selected="false">三个月计划</button>
 <button role="tab" data-t="bank" aria-selected="false">句库</button>
 </nav>
@@ -100,7 +153,7 @@ var PH=[
 var KEY="gtrEnglishV1",D;
 function load(){try{D=JSON.parse(localStorage.getItem(KEY))}catch(e){D=null}
 if(!D)D={start:td(),hist:{},box:{},rate:0.85};D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||50;}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}push()}
 function td(){var d=new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
 function dayDiff(a,b){return Math.round((new Date(b)-new Date(a))/864e5)}
 function streak(){var n=0,d=new Date();while(true){var k=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);if((D.hist[k]&&D.hist[k].n>0)||(D.wh[k]&&D.wh[k].n+D.wh[k].r>0))n++;else if(k!==td())break;d.setDate(d.getDate()-1);}return n}
@@ -113,7 +166,7 @@ function $(h){V.innerHTML=h}
 function esc(s){return s.replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
 function say(t,cb){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=D.rate;if(cb)u.onend=cb;speechSynthesis.speak(u)}catch(e){}}
 document.getElementById("tabs").onclick=function(e){var t=e.target.getAttribute("data-t");if(!t)return;tab=t;[].forEach.call(this.children,function(b){b.setAttribute("aria-selected",b.getAttribute("data-t")===t)});ses=null;try{speechSynthesis.cancel()}catch(x){}render()};
-function render(){if(tab==="today")home();else if(tab==="words")words();else if(tab==="plan")plan();else bank()}
+function render(){if(tab==="today")home();else if(tab==="words")words();else if(tab==="friends")friends();else if(tab==="plan")plan();else bank()}
 function home(){
 var h=D.hist[td()]||{n:0,ok:0},wk=Math.min(12,Math.floor(dayDiff(D.start,td())/7)+1),dueN=due().length,newN=fresh().length;
 var tot=0,ok=0;for(var k in D.hist){tot+=D.hist[k].n;ok+=D.hist[k].ok}
@@ -209,7 +262,25 @@ document.getElementById("u").onclick=function(){s.s=0;s.t=Date.now()+INT[0];fin(
 function wend(){var h=wh(),now=Date.now(),w=[];for(var k in D.W)if(D.W[k].s<9&&D.W[k].t>now)w.push(D.W[k].t);var nx=w.length?Math.ceil((Math.min.apply(null,w)-now)/MN):0;
 var left=D.goal-h.n;
 $('<div class="card"><h2>本次完成</h2><p>今天新词 <b>'+h.n+'/'+D.goal+'</b>，复习 <b>'+h.r+'</b> 次。</p>'+(left>0&&!wnew().length?'<p class="sub">词库里的新词已经学完，请在“导入更多单词”里添加。</p>':'')+(nx?'<p class="sub">下一次复习约 '+(nx>=60?Math.round(nx/60)+" 小时":nx+" 分钟")+'后。过一会儿回来继续。</p>':'')+'<button class="btn" id="b">返回</button></div>');document.getElementById("b").onclick=function(){ws=null;words()}}
-load();save();render();
+var DBH=null,CU=null,UID=null,pt=null;
+function wt(d){var n=Object.keys(d.W||{}).length,k;for(k in d.hist||{})n+=d.hist[k].n;for(k in d.wh||{})n+=d.wh[k].n+d.wh[k].r;return n}
+function summary(){var l=0,m=0,k,tot=0,ok=0;for(k in D.W){l++;if(D.W[k].s>=9)m++}for(k in D.hist){tot+=D.hist[k].n;ok+=D.hist[k].ok}var w=D.wh[td()];return{ts:Date.now(),words:l,mastered:m,streak:streak(),sent:tot,acc:tot?Math.round(ok/tot*100):0,today:w?w.n:0,day:td()}}
+function push(){if(!DBH||!UID)return;clearTimeout(pt);pt=setTimeout(function(){try{DBH.doc("data/users/"+UID+"/save").set({json:JSON.stringify(D),ts:Date.now()}).catch(function(){});DBH.doc("progress/"+UID).set(summary()).catch(function(){})}catch(e){}},2500)}
+function acct(){var e=document.getElementById("acct");if(!e)return;
+if(!DBH||!UID){e.innerHTML=typeof claude==="undefined"?'<b>本地模式</b>：进度只保存在这个浏览器。账号和好友进度请用 claude.ai 版本登录。 <a href="https://claude.ai/artifact/8Q5VQnwmSBeaha4PpF57XY">打开 claude.ai 版本</a>':'<b>未登录</b>：进度只保存在这个浏览器。登录 claude.ai 后刷新页面，就能云端保存并查看好友榜。';return}
+CU.profiles(UID).then(function(p){var n=p&&p[UID]&&p[UID].name;e.innerHTML='<b>已登录</b>：'+esc(n||"你")+'，进度已云端同步，可跨设备使用。'}).catch(function(){e.innerHTML='<b>已登录</b>，进度已云端同步。'})}
+function cloud(){if(typeof claude==="undefined"||!claude.use){acct();return}
+Promise.all([claude.use("db"),claude.use("user")]).then(function(r){DBH=r[0];CU=r[1];if(!DBH||!CU)return;return CU.id().then(function(id){UID=id;if(!id)return;return DBH.doc("data/users/"+id+"/save").get().then(function(s){var r=s.exists&&s.data();if(r&&r.json){try{var n=JSON.parse(r.json);if(wt(n)>wt(D)){D=n;D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||50;try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}render()}}catch(e){}}push()})})}).then(acct).catch(acct)}
+function friends(){
+if(!DBH||!UID){$('<div class="card"><h2>好友进度榜</h2><p>登录后才能看到你和朋友的进度。</p><p class="sub">'+(typeof claude==="undefined"?'这是独立网页版，没有账号功能。请用 claude.ai 版本打开并登录。':'你还没有登录 claude.ai，或页面没有拿到账号权限。登录后刷新页面。')+'</p></div>');return}
+$('<div class="card"><h2>好友进度榜</h2><p class="sub" id="fm">加载中…</p><div id="fl"></div></div><div class="card"><h2>怎么邀请朋友</h2><p class="sub">在页面的分享设置里邀请朋友，权限不要选只读。朋友登录 claude.ai 打开页面，学习几分钟后，他的进度就会出现在这里。</p></div>');
+var fm=document.getElementById("fm"),t=setTimeout(function(){fm.textContent="加载超时，请刷新重试。"},10000);
+DBH.doc("progress/"+UID).set(summary()).catch(function(){}).then(function(){return DBH.collection("progress").get()}).then(function(s){clearTimeout(t);
+var rows=s.docs.map(function(d){var v=d.data()||{};v.id=d.id;return v}).sort(function(a,b){return (b.words||0)-(a.words||0)});
+return CU.profiles(rows.map(function(r){return r.id})).then(function(ps){fm.textContent="共 "+rows.length+" 人，按已学单词数排序。";
+document.getElementById("fl").innerHTML=rows.map(function(r,i){var me=r.id===UID,n=(ps[r.id]&&ps[r.id].name)||"某位朋友";
+return '<div class="it fr'+(me?' me':'')+'"><b class="rk">'+(i+1)+'</b><div><b>'+esc(n)+(me?'（你）':'')+'</b><br><small>已学 '+(r.words||0)+' 词，掌握 '+(r.mastered||0)+'，连续 '+(r.streak||0)+' 天，今日新词 '+(r.day===td()?(r.today||0):0)+'，句子正确率 '+(r.acc||0)+'%</small></div></div>'}).join("")})}).catch(function(){clearTimeout(t);fm.textContent="读取失败，请刷新重试。"})}
+load();save();render();cloud();
 </script>
 </body>
 </html>
