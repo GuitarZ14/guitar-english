@@ -121,6 +121,7 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 .authcard .btn{margin-top:16px;width:100%}
 .authcard .switch{display:block;margin-top:12px;background:none;border:0;color:var(--acc);font:inherit;cursor:pointer;padding:4px}
 .auterr{color:var(--bad);font-size:13px;min-height:18px}
+.auterr:not(:empty){background:var(--badbg);border-radius:8px;padding:8px 10px;margin-top:8px;line-height:1.5}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -357,13 +358,14 @@ function openAuth(mode){
 function errText(e){
   if(typeof e==="string")return e;
   if(!e)return "操作失败，请重试";
-  var m=e.message||e.error_description||e.error||"操作失败，请重试";
-  var c=e.code||e.error_code||"",q=e.requestId||e.request_id||"";
+  var m=e.error_description||e.message||e.error||"操作失败，请重试";
+  var c=e.error_code||e.code||"",q=e.requestId||e.request_id||"";
   return m+(c?"（"+c+"）":"")+(q?"，请求 ID："+q:"");
 }
 function authErr(e){var el=document.getElementById("auterr");var s=errText(e);if(el)el.textContent=s;try{console.error("[guitar-english auth]",e)}catch(x){}}
 function authTip(s){var el=document.getElementById("auterr");if(el)el.textContent=s}
 function setBusy(btn,on,label){if(!btn)return;btn.disabled=!!on;btn.textContent=on?"处理中…":label}
+function validUsername(u){return /^[a-z][0-9a-z_-]{5,24}$/.test(u)}
 function isAnonUser(u){
   if(!u)return true;
   var id=String(u.uid||u.id||u.user_id||u.sub||"");
@@ -421,6 +423,7 @@ function initCloud(){
     var u=document.getElementById("sg-u").value.trim(),e=document.getElementById("sg-e").value.trim(),p=document.getElementById("sg-p").value;
     if(!PUB_KEY){authErr(new Error("管理员还未配置 API Key"));return}
     if(!u||!e||!p){authErr(new Error("请填写用户名、邮箱和密码"));return}
+    if(!validUsername(u)){authErr(new Error("用户名要 6-25 位，小写字母开头，只能用小写字母、数字、_ 和 -"));return}
     var btn=document.getElementById("sg-send"),done=false;
     setBusy(btn,true,"");authTip("正在发送验证码，请稍候…");
     function fail(x){if(done)return;done=true;setBusy(btn,false,"重新发送验证码");authErr(x)}
