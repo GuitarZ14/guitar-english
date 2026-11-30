@@ -111,6 +111,7 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible
 @media(max-width:480px){h1{font-size:30px}.stat b{font-size:28px}nav button{padding:12px 14px}}
 .acct{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:14px}
 .acct b{color:var(--acc)}
+.acctmsg{flex:1;min-width:0}
 .acts{display:flex;gap:8px;flex-wrap:wrap}
 .acts button{background:transparent;color:var(--acc);border:1px solid var(--acc);border-radius:7px;padding:6px 12px;font:inherit;cursor:pointer}
 .authmask{position:fixed;inset:0;background:rgba(10,16,22,.45);display:flex;align-items:flex-start;justify-content:center;padding:60px 16px;z-index:99}
@@ -334,13 +335,13 @@ function acctMsg(h){var e=document.getElementById("acct");if(e)e.innerHTML=h}
 function acct(){
   if(typeof cloudbase==="undefined"||!CB){acctMsg("<b>本地模式</b>：云服务未连接，进度只保存在这个浏览器。");return}
   if(!UID){
-    acctMsg('<b>未登录</b>：进度只保存在本机。<span class="acts"><button id="btnLogin">登录</button><button id="btnReg">注册</button></span>');
+    acctMsg('<span class="acctmsg"><b>未登录</b>：进度只保存在本机。</span><span class="acts"><button id="btnLogin">登录</button><button id="btnReg">注册</button></span>');
     var l=document.getElementById("btnLogin"),r=document.getElementById("btnReg");
     if(l)l.onclick=function(){openAuth("login")};
     if(r)r.onclick=function(){openAuth("sign")};
     return
   }
-  acctMsg("<b>已登录</b>："+esc(NICK||"你")+'，进度已云端同步。<span class="acts"><button id="btnOut">退出</button></span>');
+  acctMsg('<span class="acctmsg"><b>已登录</b>：'+esc(NICK||"你")+'，进度已云端同步。</span><span class="acts"><button id="btnOut">退出</button></span>');
   var o=document.getElementById("btnOut");
   if(o)o.onclick=function(){AUTH.signOut().then(function(){UID=null;NICK="";pendingNick="";acct();render()}).catch(function(e){alert("退出失败："+(e&&e.message||e))})}
 }
