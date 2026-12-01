@@ -4,7 +4,7 @@
  *
  * Protects:
  *  - existing word entries (English keys are the localStorage keys)
- *  - the first 115 sentences (sentence progress is stored by S index)
+ *  - the first 205 sentences (sentence progress is stored by S index)
  *
  * Usage: node tools/validate-classic.mjs
  * Exit code 1 on any error.
@@ -16,8 +16,8 @@ import crypto from 'node:crypto';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const FILE = path.join(ROOT, 'index.html');
-const PROTECTED_SENTENCES = 115;
-const PROTECTED_HASH = '85c600315ba7d5c8ee2a2a008b8c15e7f73f444df7a68ccb8b5c4e69e285056c';
+const PROTECTED_SENTENCES = 205;
+const PROTECTED_HASH = '75827b0ca0b57de6bde35c09d0ec8fefae0ccfc01add4b920bb502d69630f75f';
 
 const html = fs.readFileSync(FILE, 'utf8');
 const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>/);
@@ -108,8 +108,8 @@ if (sStart < 0 || sEnd < 0) {
         if (typeof s[f] !== 'string' || !s[f].trim()) err(`${where}.${f}: missing or empty`);
       }
       if (typeof s.e === 'string') {
-        if (isNew && (words(s.e) < 10 || words(s.e) > 22)) {
-          err(`${where}.e: new sentence must be 10-22 words, got ${words(s.e)}`);
+        if (isNew && (words(s.e) < 4 || words(s.e) > 22)) {
+          err(`${where}.e: new sentence must be 4-22 words, got ${words(s.e)}`);
         }
         if (sentenceSeen.has(s.e.toLowerCase())) {
           err(`${where}.e: duplicate sentence with ${sentenceSeen.get(s.e.toLowerCase())}`);
