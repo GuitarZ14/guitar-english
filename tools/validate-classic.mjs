@@ -4,7 +4,7 @@
  *
  * Protects:
  *  - existing word entries (English keys are the localStorage keys)
- *  - the first 225 sentences (sentence progress is stored by S index)
+ *  - the first 255 sentences (sentence progress is stored by S index)
  *
  * Usage: node tools/validate-classic.mjs
  * Exit code 1 on any error.
@@ -16,8 +16,8 @@ import crypto from 'node:crypto';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const FILE = path.join(ROOT, 'index.html');
-const PROTECTED_SENTENCES = 225;
-const PROTECTED_HASH = 'aed2284580469f20fcebe83c583f6fc5848809c628b82532291bd54c6eea5d24';
+const PROTECTED_SENTENCES = 255;
+const PROTECTED_HASH = '363510b347bb79cf333a5022823a290e1a14e6925b8e01a3fbaf8ffa7e475b22';
 
 const html = fs.readFileSync(FILE, 'utf8');
 const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>/);
