@@ -351,7 +351,7 @@ var S=[
 S.forEach(function(s,i){s.t=s.t||(i<46?"g":"d")});
 function sok(i){var tp=D.stopic||"mix";return tp==="mix"||S[i].t===tp}
 var PH=[
-["第 1 个月：建立耳朵","第 1–4 周","每天 50 个新词，并按遗忘曲线复习；每天听 8 句，慢速 0.7×；盲听大意正确率 ≥ 60%。"],
+["第 1 个月：建立耳朵","第 1–4 周","每天 30 个新词，并按遗忘曲线复习；每天听 8 句，慢速 0.7×；盲听大意正确率 ≥ 60%。"],
 ["第 2 个月：连续讲解","第 5–8 周","把 2–3 句连成一段，常速 0.85×；能用英语复述关键信息；盲听正确率 ≥ 75%。"],
 ["第 3 个月：真实视频","第 9–12 周","每周精听 2 段真实 YouTube 吉他课；不看字幕说出大意；正确率 ≥ 85%，并能口头讲出一个完整技巧。"]
 ];
@@ -363,7 +363,7 @@ m.onclick=function(){spd.set(D.rate-0.1,true)};p.onclick=function(){spd.set(D.ra
 spd.set(D.rate||0.9,false);var on=!!(ses||ws);b.hidden=!on;document.body.classList.toggle("hasspd",on)}
 var KEY="gtrEnglishV1",D;
 function load(){try{D=JSON.parse(localStorage.getItem(KEY))}catch(e){D=null}
-if(!D)D={start:td(),hist:{},box:{},rate:0.85};D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||50;}
+if(!D)D={start:td(),hist:{},box:{},rate:0.85};D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||30;}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}push()}
 function td(){var d=new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
 function dayDiff(a,b){return Math.round((new Date(b)-new Date(a))/864e5)}
@@ -449,12 +449,12 @@ var MORE8=("major scale|大调音阶;minor scale|小调音阶;natural minor|自�
 var MORE7=("blues|布鲁斯;jazz|爵士;rock|摇滚;pop|流行音乐;folk|民谣;country|乡村音乐;funk|放克;metal|金属乐;reggae|雷鬼;bossa nova|波萨诺瓦;flamenco|弗拉门戈;ballad|抒情歌曲;unplugged|不插电;singer-songwriter|创作型歌手;classic rock|经典摇滚;indie|独立音乐;soul|灵魂乐;gospel|福音音乐;hard rock|硬摇滚;shred|飙琴;set list|演出曲目单;rehearsal|排练;sound check|试音;stage|舞台;audience|观众;gig|演出;open mic|开放麦;busking|街头卖艺;perform|表演;performance|演出;live|现场的;backing vocals|和声伴唱;lead vocal|主唱;harmonize|配和声;band|乐队;drummer|鼓手;bassist|贝斯手;keyboardist|键盘手;vocalist|歌手;audition|试奏;recital|汇报演出;ensemble|合奏;duet|二重奏;improvisation|即兴演奏;DAW|数字音频工作站;plugin|插件;amp simulator|音箱模拟器;impulse response|脉冲响应;direct input|直接输入;line in|线路输入;mic placement|话筒摆位;condenser microphone|电容麦克风;dynamic microphone|动圈麦克风;pop filter|防喷罩;mic stand|麦克风架;XLR cable|卡农线;phantom power|幻象电源;sample rate|采样率;buffer size|缓冲区大小;track|音轨;take|一次录音;overdub|叠录;mixdown|混缩;mastering|母带处理;panning|声像调节;high-pass filter|高通滤波器;low-pass filter|低通滤波器;compression|压缩;stereo|立体声;mono|单声道;dry|干声;wet|湿声;headroom|动态余量;clipping|削波失真;peak|峰值;click track|节拍轨;count-in|预备拍;fret wear|品丝磨损;fret buzz|品丝杂音;nut slot|琴枕槽;saddle|下弦枕;bone nut|牛骨琴枕;neck relief|琴颈弧度;string height|弦高;string tension|弦张力;pickup height|拾音器高度;shielding|屏蔽;pots|电位器;jack|插孔;tonewood|音木;spruce|云杉;mahogany|桃花心木;maple|枫木;rosewood|玫瑰木;ebony|乌木;scale length|弦长;cutaway|切角;dreadnought|大桶身吉他;parlor guitar|小体型吉他;solid body|实心琴身;hollow body|空心琴身;semi-hollow|半空心;bolt-on neck|螺栓琴颈;set neck|胶合琴颈;locking tuner|锁弦钮;fixed bridge|固定琴桥;floating bridge|浮动琴桥;relic|做旧;finish|琴身漆面;gloss|亮光;satin|缎面;struggle with|在……上有困难;get frustrated|感到沮丧;stay motivated|保持动力;set a goal|设定目标;track your progress|记录你的进步;improve|提高;develop|培养;strengthen|增强;train your ear|训练耳朵;ear training|听力训练;pitch recognition|音高辨识;relative pitch|相对音感;perfect pitch|绝对音感;clap|拍手;tap|轻敲;tone|音色;clarity|清晰度;attack|起音;decay|衰减;expression|表现力;phrasing|乐句处理;articulation|发音方式;touch|触弦力度;taste|品味;style|风格;technique|技巧;fundamentals|基本功;basics|基础;theory|乐理;repertoire|曲库;progress|进步;mastery|精通;discipline|自律;routine|日常安排;schedule|日程;focus|专注;patience|耐心;persistence|毅力;confidence|自信").split(";").map(function(x){var p=x.split("|");return{w:p[0],z:p[1]}});
 function ALL(){return BASE.concat(MORE,MORE2,MORE3,MORE4,MORE5,MORE6,MORE8,MORE7,D.custom)}
 function kk(x){return x.w.toLowerCase()}
-function wh(){var k=td();return D.wh[k]||(D.wh[k]={n:0,r:0})}
+function wh(){if(!D.goal||D.goal>30)D.goal=30;var k=td();return D.wh[k]||(D.wh[k]={n:0,r:0})}
 function wdue(){var now=Date.now();return ALL().filter(function(x){var s=D.W[kk(x)];return s&&s.s<9&&s.t<=now}).sort(function(a,b){return D.W[kk(a)].t-D.W[kk(b)].t})}
 function wnew(){return ALL().filter(function(x){return !D.W[kk(x)]})}
 function go(t){tab=t;[].forEach.call(document.getElementById("tabs").children,function(b){b.setAttribute("aria-selected",b.getAttribute("data-t")===t)});ses=null;ws=null;render()}
 function words(){var h=wh(),learned=0;for(var k in D.W)learned++;
-$('<div class="stats"><div class="stat"><b>'+h.n+'/'+D.goal+'</b><span>今日新词</span></div><div class="stat"><b>'+wdue().length+'</b><span>现在待复习</span></div><div class="stat"><b>'+learned+'/'+ALL().length+'</b><span>已学 / 词库</span></div></div><div class="card"><h2>按遗忘曲线背单词</h2><p class="sub">复习间隔：5 分钟、30 分钟、12 小时、1 天、2 天、4 天、7 天、15 天、30 天。认识就进入下一轮，不认识就从头再来。</p><div class="row"><label>每日新词 <select id="gl">'+[20,30,50].map(function(n){return '<option'+(n===D.goal?' selected':'')+'>'+n+'</option>'}).join("")+'</select></label><button class="btn" id="wsb">开始背单词</button></div></div><div class="card"><h2>导入更多单词</h2><p class="sub">每行一个，格式：英文,中文。例如：hammer-on,击弦</p><textarea id="wi"></textarea><div class="row" style="margin-top:10px"><button class="btn ghost" id="ad">添加到词库</button><span id="am" class="sub"></span></div></div>');
+$('<div class="stats"><div class="stat"><b>'+h.n+'/'+D.goal+'</b><span>今日新词</span></div><div class="stat"><b>'+wdue().length+'</b><span>现在待复习</span></div><div class="stat"><b>'+learned+'/'+ALL().length+'</b><span>已学 / 词库</span></div></div><div class="card"><h2>按遗忘曲线背单词</h2><p class="sub">复习间隔：5 分钟、30 分钟、12 小时、1 天、2 天、4 天、7 天、15 天、30 天。认识就进入下一轮，不认识就从头再来。</p><div class="row"><label>每日新词 <select id="gl">'+[10,20,30].map(function(n){return '<option'+(n===D.goal?' selected':'')+'>'+n+'</option>'}).join("")+'</select></label><button class="btn" id="wsb">开始背单词</button></div></div><div class="card"><h2>导入更多单词</h2><p class="sub">每行一个，格式：英文,中文。例如：hammer-on,击弦</p><textarea id="wi"></textarea><div class="row" style="margin-top:10px"><button class="btn ghost" id="ad">添加到词库</button><span id="am" class="sub"></span></div></div>');
 document.getElementById("gl").onchange=function(){D.goal=+this.value;save();words()};
 document.getElementById("wsb").onclick=function(){ws={};wnext()};
 document.getElementById("ad").onclick=function(){var n=0,have={};ALL().forEach(function(x){have[kk(x)]=1});document.getElementById("wi").value.split(/\n/).forEach(function(l){var m=l.match(/^\s*([A-Za-z][A-Za-z' -]*?)\s*[,，\t|:：]\s*(.+?)\s*$/);if(m&&!have[m[1].toLowerCase()]){D.custom.push({w:m[1],z:m[2]});have[m[1].toLowerCase()]=1;n++}});save();document.getElementById("am").textContent="已添加 "+n+" 个";if(n)setTimeout(words,900)}}
@@ -485,7 +485,7 @@ function acct(){var e=document.getElementById("acct");if(!e)return;
 if(!DBH||!UID){e.innerHTML=typeof claude==="undefined"?'<b>本地模式</b>：进度只保存在这个浏览器。账号和好友进度请用 claude.ai 版本登录。 <a href="https://claude.ai/artifact/8Q5VQnwmSBeaha4PpF57XY">打开 claude.ai 版本</a>':'<b>未登录</b>：进度只保存在这个浏览器。登录 claude.ai 后刷新页面，就能云端保存并查看好友榜。';return}
 CU.profiles(UID).then(function(p){var n=p&&p[UID]&&p[UID].name;e.innerHTML='<b>已登录</b>：'+esc(n||"你")+'，进度已云端同步，可跨设备使用。'}).catch(function(){e.innerHTML='<b>已登录</b>，进度已云端同步。'})}
 function cloud(){if(typeof claude==="undefined"||!claude.use){acct();return}
-Promise.all([claude.use("db"),claude.use("user")]).then(function(r){DBH=r[0];CU=r[1];if(!DBH||!CU)return;return CU.id().then(function(id){UID=id;if(!id)return;return DBH.doc("data/users/"+id+"/save").get().then(function(s){var r=s.exists&&s.data();if(r&&r.json){try{var n=JSON.parse(r.json);if(wt(n)>wt(D)){D=n;D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||50;try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}render()}}catch(e){}}push()})})}).then(acct).catch(acct)}
+Promise.all([claude.use("db"),claude.use("user")]).then(function(r){DBH=r[0];CU=r[1];if(!DBH||!CU)return;return CU.id().then(function(id){UID=id;if(!id)return;return DBH.doc("data/users/"+id+"/save").get().then(function(s){var r=s.exists&&s.data();if(r&&r.json){try{var n=JSON.parse(r.json);if(wt(n)>wt(D)){D=n;D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||30;try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}render()}}catch(e){}}push()})})}).then(acct).catch(acct)}
 function friends(){
 if(!DBH||!UID){$('<div class="card"><h2>好友进度榜</h2><p>登录后才能看到你和朋友的进度。</p><p class="sub">'+(typeof claude==="undefined"?'这是独立网页版，没有账号功能。请用 claude.ai 版本打开并登录。':'你还没有登录 claude.ai，或页面没有拿到账号权限。登录后刷新页面。')+'</p></div>');return}
 $('<div class="card"><h2>好友进度榜</h2><p class="sub" id="fm">加载中…</p><div id="fl"></div></div>');
@@ -565,7 +565,7 @@ function afterLogin(user){
       try{
         var n=typeof obj==="string"?JSON.parse(obj):obj;
         if(n&&wt(n)>wt(D)){
-          D=n;D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||50;
+          D=n;D.W=D.W||{};D.wh=D.wh||{};D.custom=D.custom||[];D.goal=D.goal||30;
           try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}
           render()
         }
