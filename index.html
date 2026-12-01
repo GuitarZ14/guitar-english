@@ -415,6 +415,15 @@ var PH=[
 ["第 2 个月：连续讲解","第 5–8 周","把 2–3 句连成一段，常速 0.85×；能用英语复述关键信息；盲听正确率 ≥ 75%。"],
 ["第 3 个月：真实视频","第 9–12 周","每周精听 2 段真实 YouTube 吉他课；不看字幕说出大意；正确率 ≥ 85%，并能口头讲出一个完整技巧。"]
 ];
+function enVoices(){try{return speechSynthesis.getVoices().filter(function(v){return /^en[-_]/i.test(v.lang)})}catch(e){return[]}}
+function vscore(v){var n=v.name,s=0;if(/Premium|Enhanced|Neural|Natural|Online/i.test(n))s+=4;if(/Google/i.test(n))s+=2;if(/en[-_]US/i.test(v.lang))s+=1;if(/Samantha|Ava|Allison|Susan|Zira|Aria|Jenny|Guy|Daniel|Serena|Karen|Moira/i.test(n))s+=1;if(/compact|Fred|Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Junior|Kathy|Organ|Princess|Ralph|Trinoids|Whisper|Wobble|Zarvox/i.test(n))s-=5;return s}
+function pickVoice(){var vs=enVoices();if(!vs.length)return null;if(D&&D.voice){for(var i=0;i<vs.length;i++)if(vs[i].name===D.voice)return vs[i]}return vs.slice().sort(function(a,b){return vscore(b)-vscore(a)})[0]}
+function ea(s){return esc(s).replace(/"/g,"&quot;")}
+function fillVoices(){var e=document.getElementById("vc");if(!e)return;var vs=enVoices().sort(function(a,b){return vscore(b)-vscore(a)});
+if(!vs.length){e.innerHTML="<option>当前浏览器没有可用的英文声音</option>";e.disabled=true;return}
+e.disabled=false;e.innerHTML='<option value="">自动选择最自然的（当前：'+esc(pickVoice().name)+'）</option>'+vs.map(function(v){return '<option value="'+ea(v.name)+'">'+esc(v.name)+' · '+esc(v.lang)+'</option>'}).join("");
+e.value=D.voice||"";e.onchange=function(){D.voice=e.value;save();say("Let's try this voice. Play the chord slowly and listen.")}}
+try{speechSynthesis.onvoiceschanged=function(){if(document.getElementById("vc"))fillVoices()}}catch(e){}
 function spd(){var b=document.getElementById("speedbar");if(!b)return;
 if(!spd.i){spd.i=1;var r=b.querySelector("input"),o=b.querySelector("output"),m=b.querySelector(".sm"),p=b.querySelector(".sp");
 spd.set=function(v,fin){v=Math.min(1.5,Math.max(0.5,Math.round(v*10)/10));D.rate=v;r.value=v;o.textContent=v.toFixed(1)+"×";if(fin){save();if(ses&&ses.step===0&&ses.i<ses.ids.length)say(S[ses.ids[ses.i]].e)}};
@@ -435,7 +444,7 @@ function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(M
 var V=document.getElementById("view"),tab="today",ses=null;
 function $(h){V.innerHTML=h;spd()}
 function esc(s){return s.replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
-function say(t,cb){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=D.rate;if(cb)u.onend=cb;speechSynthesis.speak(u)}catch(e){}}
+function say(t,cb){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t),v=pickVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang="en-US";u.rate=D.rate;if(cb)u.onend=cb;speechSynthesis.speak(u)}catch(e){}}
 document.getElementById("tabs").onclick=function(e){var t=e.target.getAttribute("data-t");if(!t)return;tab=t;[].forEach.call(this.children,function(b){b.setAttribute("aria-selected",b.getAttribute("data-t")===t)});ses=null;try{speechSynthesis.cancel()}catch(x){}render()};
 function render(){if(tab==="today")home();else if(tab==="words")words();else if(tab==="friends")friends();else if(tab==="plan")plan();else bank()}
 function home(){
@@ -445,9 +454,10 @@ $('<div class="stats"><div class="stat"><b>'+streak()+'</b><span>连续天数</s
 '<div class="card"><h2>今日单词</h2><p class="sub">新词 '+wh().n+'/'+D.goal+' · 待复习 '+wdue().length+' 个</p><button class="btn" id="gw">去背单词</button></div>'+
 '<div class="card"><h2>开始今天的训练</h2><p class="sub">第 '+wk+' 周 · 待复习 '+dueN+' 句 · 新句 '+newN+' 句</p>'+
 '<div class="row"><label>主题 <select id="stp"><option value="mix">吉他 + 日常</option><option value="g">只练吉他</option><option value="d">只练日常</option></select></label><label>每天句数 <select id="scn"><option>8</option><option>12</option><option>16</option><option>20</option></select></label><button class="btn" id="go">开始训练</button></div><p class="sub">训练时可用屏幕底部的滑条随时调整语速。每天至少一半是新句，复习句最多占一半。</p></div>'+
+'<div class="card"><h2>发音声音</h2><div class="row"><select id="vc" aria-label="英文声音"></select><button class="btn ghost" id="vt">试听</button></div><p class="sub">不同浏览器和系统的声音不一样，可以多试几个，选你听着最自然的。想要更自然的声音，可以在系统设置里的“朗读内容”或“语音”中下载增强版英文声音（具体菜单因系统版本而异），下载后刷新页面。</p></div>'+
 '<div class="card"><h2>每日流程（约 25 分钟）</h2><ol class="flow"><li><i>1</i><div><b>盲听</b><br><small>只听不看，最多重播 3 次</small></div></li><li><i>2</i><div><b>说大意</b><br><small>用中文写出意思，系统核对关键词</small></div></li><li><i>3</i><div><b>朗读</b><br><small>看原句跟读，语音识别打分</small></div></li><li><i>4</i><div><b>理解问答</b><br><small>用英语题目检查是否真懂</small></div></li><li><i>5</i><div><b>间隔复习</b><br><small>答错明天重来，答对 1、3、7、14、30 天后再见</small></div></li></ol></div>');
 
-document.getElementById("go").onclick=start;var tp=document.getElementById("stp"),sc=document.getElementById("scn");tp.value=D.stopic||"mix";sc.value=D.scount||8;tp.onchange=function(){D.stopic=tp.value;save();home()};sc.onchange=function(){D.scount=+sc.value;save();home()};document.getElementById("gw").onclick=function(){go("words")}}
+document.getElementById("go").onclick=start;var tp=document.getElementById("stp"),sc=document.getElementById("scn");tp.value=D.stopic||"mix";sc.value=D.scount||8;tp.onchange=function(){D.stopic=tp.value;save();home()};sc.onchange=function(){D.scount=+sc.value;save();home()};fillVoices();document.getElementById("vt").onclick=function(){say("Hey guys, welcome back. Let's take a look at this chord slowly.")};document.getElementById("gw").onclick=function(){go("words")}}
 function start(){var n=D.scount||8,dd=shuffle(due().filter(sok)),ff=shuffle(fresh().filter(sok)),nd=Math.min(dd.length,Math.ceil(n/2)),ids=dd.slice(0,nd).concat(ff.slice(0,n-nd));
 if(ids.length<n)ids=ids.concat(dd.slice(nd,nd+n-ids.length));
 if(!ids.length)ids=shuffle(S.map(function(s,i){return i}).filter(sok)).slice(0,n);
