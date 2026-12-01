@@ -1,0 +1,9473 @@
+{
+  "generatedAt": "2026-11-30T23:39:26.132Z",
+  "source": "index.html",
+  "counts": {
+    "words": 1481,
+    "sentences": 115
+  },
+  "words": [
+    {
+      "source": "BASE",
+      "index": 0,
+      "w": "note",
+      "z": "音符"
+    },
+    {
+      "source": "BASE",
+      "index": 1,
+      "w": "pitch",
+      "z": "音高"
+    },
+    {
+      "source": "BASE",
+      "index": 2,
+      "w": "interval",
+      "z": "音程"
+    },
+    {
+      "source": "BASE",
+      "index": 3,
+      "w": "scale",
+      "z": "音阶"
+    },
+    {
+      "source": "BASE",
+      "index": 4,
+      "w": "chord",
+      "z": "和弦"
+    },
+    {
+      "source": "BASE",
+      "index": 5,
+      "w": "key",
+      "z": "调"
+    },
+    {
+      "source": "BASE",
+      "index": 6,
+      "w": "major",
+      "z": "大调的"
+    },
+    {
+      "source": "BASE",
+      "index": 7,
+      "w": "minor",
+      "z": "小调的"
+    },
+    {
+      "source": "BASE",
+      "index": 8,
+      "w": "sharp",
+      "z": "升号"
+    },
+    {
+      "source": "BASE",
+      "index": 9,
+      "w": "flat",
+      "z": "降号"
+    },
+    {
+      "source": "BASE",
+      "index": 10,
+      "w": "natural",
+      "z": "还原的"
+    },
+    {
+      "source": "BASE",
+      "index": 11,
+      "w": "octave",
+      "z": "八度"
+    },
+    {
+      "source": "BASE",
+      "index": 12,
+      "w": "semitone",
+      "z": "半音"
+    },
+    {
+      "source": "BASE",
+      "index": 13,
+      "w": "whole tone",
+      "z": "全音"
+    },
+    {
+      "source": "BASE",
+      "index": 14,
+      "w": "root",
+      "z": "根音"
+    },
+    {
+      "source": "BASE",
+      "index": 15,
+      "w": "third",
+      "z": "三度音"
+    },
+    {
+      "source": "BASE",
+      "index": 16,
+      "w": "fifth",
+      "z": "五度音"
+    },
+    {
+      "source": "BASE",
+      "index": 17,
+      "w": "seventh",
+      "z": "七度音"
+    },
+    {
+      "source": "BASE",
+      "index": 18,
+      "w": "triad",
+      "z": "三和弦"
+    },
+    {
+      "source": "BASE",
+      "index": 19,
+      "w": "progression",
+      "z": "和弦进行"
+    },
+    {
+      "source": "BASE",
+      "index": 20,
+      "w": "mode",
+      "z": "调式"
+    },
+    {
+      "source": "BASE",
+      "index": 21,
+      "w": "degree",
+      "z": "级数"
+    },
+    {
+      "source": "BASE",
+      "index": 22,
+      "w": "tonic",
+      "z": "主音"
+    },
+    {
+      "source": "BASE",
+      "index": 23,
+      "w": "dominant",
+      "z": "属音"
+    },
+    {
+      "source": "BASE",
+      "index": 24,
+      "w": "melody",
+      "z": "旋律"
+    },
+    {
+      "source": "BASE",
+      "index": 25,
+      "w": "harmony",
+      "z": "和声"
+    },
+    {
+      "source": "BASE",
+      "index": 26,
+      "w": "rhythm",
+      "z": "节奏"
+    },
+    {
+      "source": "BASE",
+      "index": 27,
+      "w": "beat",
+      "z": "拍子"
+    },
+    {
+      "source": "BASE",
+      "index": 28,
+      "w": "tempo",
+      "z": "速度"
+    },
+    {
+      "source": "BASE",
+      "index": 29,
+      "w": "bar",
+      "z": "小节"
+    },
+    {
+      "source": "BASE",
+      "index": 30,
+      "w": "time signature",
+      "z": "拍号"
+    },
+    {
+      "source": "BASE",
+      "index": 31,
+      "w": "downbeat",
+      "z": "强拍"
+    },
+    {
+      "source": "BASE",
+      "index": 32,
+      "w": "upbeat",
+      "z": "弱拍"
+    },
+    {
+      "source": "BASE",
+      "index": 33,
+      "w": "rest",
+      "z": "休止符"
+    },
+    {
+      "source": "BASE",
+      "index": 34,
+      "w": "syncopation",
+      "z": "切分音"
+    },
+    {
+      "source": "BASE",
+      "index": 35,
+      "w": "groove",
+      "z": "律动"
+    },
+    {
+      "source": "BASE",
+      "index": 36,
+      "w": "accent",
+      "z": "重音"
+    },
+    {
+      "source": "BASE",
+      "index": 37,
+      "w": "pattern",
+      "z": "模式"
+    },
+    {
+      "source": "BASE",
+      "index": 38,
+      "w": "string",
+      "z": "琴弦"
+    },
+    {
+      "source": "BASE",
+      "index": 39,
+      "w": "fret",
+      "z": "品"
+    },
+    {
+      "source": "BASE",
+      "index": 40,
+      "w": "fretboard",
+      "z": "指板"
+    },
+    {
+      "source": "BASE",
+      "index": 41,
+      "w": "neck",
+      "z": "琴颈"
+    },
+    {
+      "source": "BASE",
+      "index": 42,
+      "w": "headstock",
+      "z": "琴头"
+    },
+    {
+      "source": "BASE",
+      "index": 43,
+      "w": "bridge",
+      "z": "琴桥"
+    },
+    {
+      "source": "BASE",
+      "index": 44,
+      "w": "pickup",
+      "z": "拾音器"
+    },
+    {
+      "source": "BASE",
+      "index": 45,
+      "w": "tuning peg",
+      "z": "弦钮"
+    },
+    {
+      "source": "BASE",
+      "index": 46,
+      "w": "nut",
+      "z": "上弦枕"
+    },
+    {
+      "source": "BASE",
+      "index": 47,
+      "w": "soundhole",
+      "z": "音孔"
+    },
+    {
+      "source": "BASE",
+      "index": 48,
+      "w": "body",
+      "z": "琴身"
+    },
+    {
+      "source": "BASE",
+      "index": 49,
+      "w": "capo",
+      "z": "变调夹"
+    },
+    {
+      "source": "BASE",
+      "index": 50,
+      "w": "pick",
+      "z": "拨片"
+    },
+    {
+      "source": "BASE",
+      "index": 51,
+      "w": "strap",
+      "z": "背带"
+    },
+    {
+      "source": "BASE",
+      "index": 52,
+      "w": "cable",
+      "z": "导线"
+    },
+    {
+      "source": "BASE",
+      "index": 53,
+      "w": "tuner",
+      "z": "调音器"
+    },
+    {
+      "source": "BASE",
+      "index": 54,
+      "w": "metronome",
+      "z": "节拍器"
+    },
+    {
+      "source": "BASE",
+      "index": 55,
+      "w": "strum",
+      "z": "扫弦"
+    },
+    {
+      "source": "BASE",
+      "index": 56,
+      "w": "pluck",
+      "z": "拨弦"
+    },
+    {
+      "source": "BASE",
+      "index": 57,
+      "w": "fingerpick",
+      "z": "用指拨弦"
+    },
+    {
+      "source": "BASE",
+      "index": 58,
+      "w": "barre",
+      "z": "横按"
+    },
+    {
+      "source": "BASE",
+      "index": 59,
+      "w": "hammer-on",
+      "z": "击弦"
+    },
+    {
+      "source": "BASE",
+      "index": 60,
+      "w": "pull-off",
+      "z": "勾弦"
+    },
+    {
+      "source": "BASE",
+      "index": 61,
+      "w": "slide",
+      "z": "滑音"
+    },
+    {
+      "source": "BASE",
+      "index": 62,
+      "w": "bend",
+      "z": "推弦"
+    },
+    {
+      "source": "BASE",
+      "index": 63,
+      "w": "vibrato",
+      "z": "揉弦"
+    },
+    {
+      "source": "BASE",
+      "index": 64,
+      "w": "mute",
+      "z": "闷音"
+    },
+    {
+      "source": "BASE",
+      "index": 65,
+      "w": "palm mute",
+      "z": "掌闷"
+    },
+    {
+      "source": "BASE",
+      "index": 66,
+      "w": "harmonic",
+      "z": "泛音"
+    },
+    {
+      "source": "BASE",
+      "index": 67,
+      "w": "arpeggio",
+      "z": "琶音"
+    },
+    {
+      "source": "BASE",
+      "index": 68,
+      "w": "riff",
+      "z": "重复乐句"
+    },
+    {
+      "source": "BASE",
+      "index": 69,
+      "w": "lick",
+      "z": "短乐句"
+    },
+    {
+      "source": "BASE",
+      "index": 70,
+      "w": "solo",
+      "z": "独奏"
+    },
+    {
+      "source": "BASE",
+      "index": 71,
+      "w": "alternate picking",
+      "z": "交替拨弦"
+    },
+    {
+      "source": "BASE",
+      "index": 72,
+      "w": "downstroke",
+      "z": "下拨"
+    },
+    {
+      "source": "BASE",
+      "index": 73,
+      "w": "upstroke",
+      "z": "上拨"
+    },
+    {
+      "source": "BASE",
+      "index": 74,
+      "w": "posture",
+      "z": "姿势"
+    },
+    {
+      "source": "BASE",
+      "index": 75,
+      "w": "wrist",
+      "z": "手腕"
+    },
+    {
+      "source": "BASE",
+      "index": 76,
+      "w": "thumb",
+      "z": "拇指"
+    },
+    {
+      "source": "BASE",
+      "index": 77,
+      "w": "index finger",
+      "z": "食指"
+    },
+    {
+      "source": "BASE",
+      "index": 78,
+      "w": "middle finger",
+      "z": "中指"
+    },
+    {
+      "source": "BASE",
+      "index": 79,
+      "w": "ring finger",
+      "z": "无名指"
+    },
+    {
+      "source": "BASE",
+      "index": 80,
+      "w": "pinky",
+      "z": "小指"
+    },
+    {
+      "source": "BASE",
+      "index": 81,
+      "w": "relax",
+      "z": "放松"
+    },
+    {
+      "source": "BASE",
+      "index": 82,
+      "w": "press",
+      "z": "按压"
+    },
+    {
+      "source": "BASE",
+      "index": 83,
+      "w": "release",
+      "z": "松开"
+    },
+    {
+      "source": "BASE",
+      "index": 84,
+      "w": "ring out",
+      "z": "持续响"
+    },
+    {
+      "source": "BASE",
+      "index": 85,
+      "w": "buzz",
+      "z": "打品杂音"
+    },
+    {
+      "source": "BASE",
+      "index": 86,
+      "w": "amp",
+      "z": "音箱"
+    },
+    {
+      "source": "BASE",
+      "index": 87,
+      "w": "pedal",
+      "z": "效果器踏板"
+    },
+    {
+      "source": "BASE",
+      "index": 88,
+      "w": "distortion",
+      "z": "失真"
+    },
+    {
+      "source": "BASE",
+      "index": 89,
+      "w": "overdrive",
+      "z": "过载"
+    },
+    {
+      "source": "BASE",
+      "index": 90,
+      "w": "reverb",
+      "z": "混响"
+    },
+    {
+      "source": "BASE",
+      "index": 91,
+      "w": "delay",
+      "z": "延迟"
+    },
+    {
+      "source": "BASE",
+      "index": 92,
+      "w": "chorus",
+      "z": "合唱效果"
+    },
+    {
+      "source": "BASE",
+      "index": 93,
+      "w": "gain",
+      "z": "增益"
+    },
+    {
+      "source": "BASE",
+      "index": 94,
+      "w": "volume",
+      "z": "音量"
+    },
+    {
+      "source": "BASE",
+      "index": 95,
+      "w": "treble",
+      "z": "高音"
+    },
+    {
+      "source": "BASE",
+      "index": 96,
+      "w": "bass",
+      "z": "低音"
+    },
+    {
+      "source": "BASE",
+      "index": 97,
+      "w": "clean tone",
+      "z": "干净音色"
+    },
+    {
+      "source": "BASE",
+      "index": 98,
+      "w": "plug in",
+      "z": "插入"
+    },
+    {
+      "source": "BASE",
+      "index": 99,
+      "w": "turn up",
+      "z": "调大"
+    },
+    {
+      "source": "BASE",
+      "index": 100,
+      "w": "turn down",
+      "z": "调小"
+    },
+    {
+      "source": "BASE",
+      "index": 101,
+      "w": "switch",
+      "z": "切换"
+    },
+    {
+      "source": "BASE",
+      "index": 102,
+      "w": "practice",
+      "z": "练习"
+    },
+    {
+      "source": "BASE",
+      "index": 103,
+      "w": "exercise",
+      "z": "练习曲"
+    },
+    {
+      "source": "BASE",
+      "index": 104,
+      "w": "slowly",
+      "z": "缓慢地"
+    },
+    {
+      "source": "BASE",
+      "index": 105,
+      "w": "gradually",
+      "z": "逐渐地"
+    },
+    {
+      "source": "BASE",
+      "index": 106,
+      "w": "smoothly",
+      "z": "流畅地"
+    },
+    {
+      "source": "BASE",
+      "index": 107,
+      "w": "accurately",
+      "z": "准确地"
+    },
+    {
+      "source": "BASE",
+      "index": 108,
+      "w": "clearly",
+      "z": "清晰地"
+    },
+    {
+      "source": "BASE",
+      "index": 109,
+      "w": "repeat",
+      "z": "重复"
+    },
+    {
+      "source": "BASE",
+      "index": 110,
+      "w": "make sure",
+      "z": "确保"
+    },
+    {
+      "source": "BASE",
+      "index": 111,
+      "w": "notice",
+      "z": "注意到"
+    },
+    {
+      "source": "BASE",
+      "index": 112,
+      "w": "focus on",
+      "z": "专注于"
+    },
+    {
+      "source": "BASE",
+      "index": 113,
+      "w": "avoid",
+      "z": "避免"
+    },
+    {
+      "source": "BASE",
+      "index": 114,
+      "w": "common mistake",
+      "z": "常见错误"
+    },
+    {
+      "source": "BASE",
+      "index": 115,
+      "w": "tip",
+      "z": "小技巧"
+    },
+    {
+      "source": "BASE",
+      "index": 116,
+      "w": "beginner",
+      "z": "初学者"
+    },
+    {
+      "source": "BASE",
+      "index": 117,
+      "w": "intermediate",
+      "z": "中级的"
+    },
+    {
+      "source": "BASE",
+      "index": 118,
+      "w": "advanced",
+      "z": "高级的"
+    },
+    {
+      "source": "BASE",
+      "index": 119,
+      "w": "speed up",
+      "z": "加快"
+    },
+    {
+      "source": "BASE",
+      "index": 120,
+      "w": "slow down",
+      "z": "放慢"
+    },
+    {
+      "source": "BASE",
+      "index": 121,
+      "w": "in time",
+      "z": "合拍"
+    },
+    {
+      "source": "BASE",
+      "index": 122,
+      "w": "out of tune",
+      "z": "走音"
+    },
+    {
+      "source": "BASE",
+      "index": 123,
+      "w": "tune",
+      "z": "调音"
+    },
+    {
+      "source": "BASE",
+      "index": 124,
+      "w": "stretch",
+      "z": "伸展"
+    },
+    {
+      "source": "BASE",
+      "index": 125,
+      "w": "position",
+      "z": "把位"
+    },
+    {
+      "source": "BASE",
+      "index": 126,
+      "w": "shape",
+      "z": "指型"
+    },
+    {
+      "source": "MORE",
+      "index": 0,
+      "w": "perfect fifth",
+      "z": "纯五度"
+    },
+    {
+      "source": "MORE",
+      "index": 1,
+      "w": "perfect fourth",
+      "z": "纯四度"
+    },
+    {
+      "source": "MORE",
+      "index": 2,
+      "w": "major third",
+      "z": "大三度"
+    },
+    {
+      "source": "MORE",
+      "index": 3,
+      "w": "minor third",
+      "z": "小三度"
+    },
+    {
+      "source": "MORE",
+      "index": 4,
+      "w": "major seventh",
+      "z": "大七度"
+    },
+    {
+      "source": "MORE",
+      "index": 5,
+      "w": "minor seventh",
+      "z": "小七度"
+    },
+    {
+      "source": "MORE",
+      "index": 6,
+      "w": "diminished",
+      "z": "减的"
+    },
+    {
+      "source": "MORE",
+      "index": 7,
+      "w": "augmented",
+      "z": "增的"
+    },
+    {
+      "source": "MORE",
+      "index": 8,
+      "w": "suspended",
+      "z": "挂留的"
+    },
+    {
+      "source": "MORE",
+      "index": 9,
+      "w": "dominant seventh",
+      "z": "属七和弦"
+    },
+    {
+      "source": "MORE",
+      "index": 10,
+      "w": "inversion",
+      "z": "转位"
+    },
+    {
+      "source": "MORE",
+      "index": 11,
+      "w": "slash chord",
+      "z": "分母和弦"
+    },
+    {
+      "source": "MORE",
+      "index": 12,
+      "w": "power chord",
+      "z": "强力和弦"
+    },
+    {
+      "source": "MORE",
+      "index": 13,
+      "w": "open chord",
+      "z": "开放和弦"
+    },
+    {
+      "source": "MORE",
+      "index": 14,
+      "w": "extended chord",
+      "z": "扩展和弦"
+    },
+    {
+      "source": "MORE",
+      "index": 15,
+      "w": "relative minor",
+      "z": "关系小调"
+    },
+    {
+      "source": "MORE",
+      "index": 16,
+      "w": "key signature",
+      "z": "调号"
+    },
+    {
+      "source": "MORE",
+      "index": 17,
+      "w": "accidental",
+      "z": "临时升降号"
+    },
+    {
+      "source": "MORE",
+      "index": 18,
+      "w": "chromatic",
+      "z": "半音阶的"
+    },
+    {
+      "source": "MORE",
+      "index": 19,
+      "w": "diatonic",
+      "z": "自然音阶的"
+    },
+    {
+      "source": "MORE",
+      "index": 20,
+      "w": "pentatonic",
+      "z": "五声音阶的"
+    },
+    {
+      "source": "MORE",
+      "index": 21,
+      "w": "blues scale",
+      "z": "布鲁斯音阶"
+    },
+    {
+      "source": "MORE",
+      "index": 22,
+      "w": "harmonic minor",
+      "z": "和声小调"
+    },
+    {
+      "source": "MORE",
+      "index": 23,
+      "w": "melodic minor",
+      "z": "旋律小调"
+    },
+    {
+      "source": "MORE",
+      "index": 24,
+      "w": "Ionian",
+      "z": "伊奥尼亚调式"
+    },
+    {
+      "source": "MORE",
+      "index": 25,
+      "w": "Dorian",
+      "z": "多利亚调式"
+    },
+    {
+      "source": "MORE",
+      "index": 26,
+      "w": "Phrygian",
+      "z": "弗里几亚调式"
+    },
+    {
+      "source": "MORE",
+      "index": 27,
+      "w": "Lydian",
+      "z": "利底亚调式"
+    },
+    {
+      "source": "MORE",
+      "index": 28,
+      "w": "Mixolydian",
+      "z": "混合利底亚调式"
+    },
+    {
+      "source": "MORE",
+      "index": 29,
+      "w": "Aeolian",
+      "z": "艾奥利亚调式"
+    },
+    {
+      "source": "MORE",
+      "index": 30,
+      "w": "Locrian",
+      "z": "洛克里亚调式"
+    },
+    {
+      "source": "MORE",
+      "index": 31,
+      "w": "resolve",
+      "z": "解决"
+    },
+    {
+      "source": "MORE",
+      "index": 32,
+      "w": "tension",
+      "z": "紧张感"
+    },
+    {
+      "source": "MORE",
+      "index": 33,
+      "w": "cadence",
+      "z": "终止式"
+    },
+    {
+      "source": "MORE",
+      "index": 34,
+      "w": "turnaround",
+      "z": "回转和弦"
+    },
+    {
+      "source": "MORE",
+      "index": 35,
+      "w": "chord tone",
+      "z": "和弦内音"
+    },
+    {
+      "source": "MORE",
+      "index": 36,
+      "w": "passing note",
+      "z": "经过音"
+    },
+    {
+      "source": "MORE",
+      "index": 37,
+      "w": "scale degree",
+      "z": "音阶级数"
+    },
+    {
+      "source": "MORE",
+      "index": 38,
+      "w": "consonant",
+      "z": "协和的"
+    },
+    {
+      "source": "MORE",
+      "index": 39,
+      "w": "dissonant",
+      "z": "不协和的"
+    },
+    {
+      "source": "MORE",
+      "index": 40,
+      "w": "unison",
+      "z": "同度"
+    },
+    {
+      "source": "MORE",
+      "index": 41,
+      "w": "tritone",
+      "z": "三全音"
+    },
+    {
+      "source": "MORE",
+      "index": 42,
+      "w": "half step",
+      "z": "半音"
+    },
+    {
+      "source": "MORE",
+      "index": 43,
+      "w": "whole step",
+      "z": "全音"
+    },
+    {
+      "source": "MORE",
+      "index": 44,
+      "w": "enharmonic",
+      "z": "等音的"
+    },
+    {
+      "source": "MORE",
+      "index": 45,
+      "w": "transpose",
+      "z": "移调"
+    },
+    {
+      "source": "MORE",
+      "index": 46,
+      "w": "modulate",
+      "z": "转调"
+    },
+    {
+      "source": "MORE",
+      "index": 47,
+      "w": "voicing",
+      "z": "和弦排列"
+    },
+    {
+      "source": "MORE",
+      "index": 48,
+      "w": "voice leading",
+      "z": "声部连接"
+    },
+    {
+      "source": "MORE",
+      "index": 49,
+      "w": "range",
+      "z": "音域"
+    },
+    {
+      "source": "MORE",
+      "index": 50,
+      "w": "register",
+      "z": "音区"
+    },
+    {
+      "source": "MORE",
+      "index": 51,
+      "w": "ascending",
+      "z": "上行的"
+    },
+    {
+      "source": "MORE",
+      "index": 52,
+      "w": "descending",
+      "z": "下行的"
+    },
+    {
+      "source": "MORE",
+      "index": 53,
+      "w": "sequence",
+      "z": "模进"
+    },
+    {
+      "source": "MORE",
+      "index": 54,
+      "w": "motif",
+      "z": "动机"
+    },
+    {
+      "source": "MORE",
+      "index": 55,
+      "w": "phrase",
+      "z": "乐句"
+    },
+    {
+      "source": "MORE",
+      "index": 56,
+      "w": "verse",
+      "z": "主歌"
+    },
+    {
+      "source": "MORE",
+      "index": 57,
+      "w": "pre-chorus",
+      "z": "导歌"
+    },
+    {
+      "source": "MORE",
+      "index": 58,
+      "w": "intro",
+      "z": "前奏"
+    },
+    {
+      "source": "MORE",
+      "index": 59,
+      "w": "outro",
+      "z": "尾奏"
+    },
+    {
+      "source": "MORE",
+      "index": 60,
+      "w": "interlude",
+      "z": "间奏"
+    },
+    {
+      "source": "MORE",
+      "index": 61,
+      "w": "hook",
+      "z": "记忆点"
+    },
+    {
+      "source": "MORE",
+      "index": 62,
+      "w": "lead guitar",
+      "z": "主音吉他"
+    },
+    {
+      "source": "MORE",
+      "index": 63,
+      "w": "rhythm guitar",
+      "z": "节奏吉他"
+    },
+    {
+      "source": "MORE",
+      "index": 64,
+      "w": "backing",
+      "z": "伴奏"
+    },
+    {
+      "source": "MORE",
+      "index": 65,
+      "w": "accompany",
+      "z": "为……伴奏"
+    },
+    {
+      "source": "MORE",
+      "index": 66,
+      "w": "chart",
+      "z": "和弦谱"
+    },
+    {
+      "source": "MORE",
+      "index": 67,
+      "w": "tablature",
+      "z": "六线谱"
+    },
+    {
+      "source": "MORE",
+      "index": 68,
+      "w": "notation",
+      "z": "记谱法"
+    },
+    {
+      "source": "MORE",
+      "index": 69,
+      "w": "staff",
+      "z": "五线谱"
+    },
+    {
+      "source": "MORE",
+      "index": 70,
+      "w": "clef",
+      "z": "谱号"
+    },
+    {
+      "source": "MORE",
+      "index": 71,
+      "w": "measure",
+      "z": "小节"
+    },
+    {
+      "source": "MORE",
+      "index": 72,
+      "w": "repeat sign",
+      "z": "反复记号"
+    },
+    {
+      "source": "MORE",
+      "index": 73,
+      "w": "whole note",
+      "z": "全音符"
+    },
+    {
+      "source": "MORE",
+      "index": 74,
+      "w": "half note",
+      "z": "二分音符"
+    },
+    {
+      "source": "MORE",
+      "index": 75,
+      "w": "quarter note",
+      "z": "四分音符"
+    },
+    {
+      "source": "MORE",
+      "index": 76,
+      "w": "eighth note",
+      "z": "八分音符"
+    },
+    {
+      "source": "MORE",
+      "index": 77,
+      "w": "sixteenth note",
+      "z": "十六分音符"
+    },
+    {
+      "source": "MORE",
+      "index": 78,
+      "w": "triplet",
+      "z": "三连音"
+    },
+    {
+      "source": "MORE",
+      "index": 79,
+      "w": "dotted",
+      "z": "附点的"
+    },
+    {
+      "source": "MORE",
+      "index": 80,
+      "w": "tie",
+      "z": "连音线"
+    },
+    {
+      "source": "MORE",
+      "index": 81,
+      "w": "swing",
+      "z": "摇摆节奏"
+    },
+    {
+      "source": "MORE",
+      "index": 82,
+      "w": "shuffle",
+      "z": "沙狗节奏"
+    },
+    {
+      "source": "MORE",
+      "index": 83,
+      "w": "feel",
+      "z": "律动感"
+    },
+    {
+      "source": "MORE",
+      "index": 84,
+      "w": "subdivision",
+      "z": "节拍细分"
+    },
+    {
+      "source": "MORE",
+      "index": 85,
+      "w": "count",
+      "z": "数拍"
+    },
+    {
+      "source": "MORE",
+      "index": 86,
+      "w": "polyrhythm",
+      "z": "复合节奏"
+    },
+    {
+      "source": "MORE",
+      "index": 87,
+      "w": "fill",
+      "z": "过门"
+    },
+    {
+      "source": "MORE",
+      "index": 88,
+      "w": "pause",
+      "z": "停顿"
+    },
+    {
+      "source": "MORE",
+      "index": 89,
+      "w": "fingerstyle",
+      "z": "指弹"
+    },
+    {
+      "source": "MORE",
+      "index": 90,
+      "w": "travis picking",
+      "z": "特拉维斯指弹"
+    },
+    {
+      "source": "MORE",
+      "index": 91,
+      "w": "hybrid picking",
+      "z": "混合拨弦"
+    },
+    {
+      "source": "MORE",
+      "index": 92,
+      "w": "economy picking",
+      "z": "经济拨弦"
+    },
+    {
+      "source": "MORE",
+      "index": 93,
+      "w": "sweep picking",
+      "z": "扫拨"
+    },
+    {
+      "source": "MORE",
+      "index": 94,
+      "w": "tapping",
+      "z": "点弦"
+    },
+    {
+      "source": "MORE",
+      "index": 95,
+      "w": "legato",
+      "z": "连奏"
+    },
+    {
+      "source": "MORE",
+      "index": 96,
+      "w": "staccato",
+      "z": "断奏"
+    },
+    {
+      "source": "MORE",
+      "index": 97,
+      "w": "sustain",
+      "z": "延音"
+    },
+    {
+      "source": "MORE",
+      "index": 98,
+      "w": "string skipping",
+      "z": "跳弦"
+    },
+    {
+      "source": "MORE",
+      "index": 99,
+      "w": "double stop",
+      "z": "双音"
+    },
+    {
+      "source": "MORE",
+      "index": 100,
+      "w": "trill",
+      "z": "颤音"
+    },
+    {
+      "source": "MORE",
+      "index": 101,
+      "w": "grace note",
+      "z": "装饰音"
+    },
+    {
+      "source": "MORE",
+      "index": 102,
+      "w": "whammy bar",
+      "z": "摇把"
+    },
+    {
+      "source": "MORE",
+      "index": 103,
+      "w": "pre-bend",
+      "z": "预推弦"
+    },
+    {
+      "source": "MORE",
+      "index": 104,
+      "w": "release bend",
+      "z": "放弦"
+    },
+    {
+      "source": "MORE",
+      "index": 105,
+      "w": "natural harmonic",
+      "z": "自然泛音"
+    },
+    {
+      "source": "MORE",
+      "index": 106,
+      "w": "pinch harmonic",
+      "z": "捏弦泛音"
+    },
+    {
+      "source": "MORE",
+      "index": 107,
+      "w": "dead note",
+      "z": "死音"
+    },
+    {
+      "source": "MORE",
+      "index": 108,
+      "w": "ghost note",
+      "z": "幽灵音"
+    },
+    {
+      "source": "MORE",
+      "index": 109,
+      "w": "percussive",
+      "z": "打击感的"
+    },
+    {
+      "source": "MORE",
+      "index": 110,
+      "w": "slap",
+      "z": "拍弦"
+    },
+    {
+      "source": "MORE",
+      "index": 111,
+      "w": "strumming pattern",
+      "z": "扫弦节奏型"
+    },
+    {
+      "source": "MORE",
+      "index": 112,
+      "w": "rake",
+      "z": "划弦"
+    },
+    {
+      "source": "MORE",
+      "index": 113,
+      "w": "chord melody",
+      "z": "和弦旋律"
+    },
+    {
+      "source": "MORE",
+      "index": 114,
+      "w": "walking bass",
+      "z": "行走低音"
+    },
+    {
+      "source": "MORE",
+      "index": 115,
+      "w": "bass line",
+      "z": "低音线条"
+    },
+    {
+      "source": "MORE",
+      "index": 116,
+      "w": "anchor",
+      "z": "固定住"
+    },
+    {
+      "source": "MORE",
+      "index": 117,
+      "w": "finger independence",
+      "z": "手指独立性"
+    },
+    {
+      "source": "MORE",
+      "index": 118,
+      "w": "finger placement",
+      "z": "手指位置"
+    },
+    {
+      "source": "MORE",
+      "index": 119,
+      "w": "fingertip",
+      "z": "指尖"
+    },
+    {
+      "source": "MORE",
+      "index": 120,
+      "w": "knuckle",
+      "z": "指关节"
+    },
+    {
+      "source": "MORE",
+      "index": 121,
+      "w": "calluses",
+      "z": "茧"
+    },
+    {
+      "source": "MORE",
+      "index": 122,
+      "w": "muscle memory",
+      "z": "肌肉记忆"
+    },
+    {
+      "source": "MORE",
+      "index": 123,
+      "w": "warm up",
+      "z": "热身"
+    },
+    {
+      "source": "MORE",
+      "index": 124,
+      "w": "accuracy",
+      "z": "准确度"
+    },
+    {
+      "source": "MORE",
+      "index": 125,
+      "w": "consistency",
+      "z": "稳定性"
+    },
+    {
+      "source": "MORE",
+      "index": 126,
+      "w": "control",
+      "z": "控制"
+    },
+    {
+      "source": "MORE",
+      "index": 127,
+      "w": "fret hand",
+      "z": "按弦手"
+    },
+    {
+      "source": "MORE",
+      "index": 128,
+      "w": "picking hand",
+      "z": "拨弦手"
+    },
+    {
+      "source": "MORE",
+      "index": 129,
+      "w": "fretting",
+      "z": "按弦"
+    },
+    {
+      "source": "MORE",
+      "index": 130,
+      "w": "position shift",
+      "z": "换把"
+    },
+    {
+      "source": "MORE",
+      "index": 131,
+      "w": "open position",
+      "z": "低把位"
+    },
+    {
+      "source": "MORE",
+      "index": 132,
+      "w": "barre chord",
+      "z": "横按和弦"
+    },
+    {
+      "source": "MORE",
+      "index": 133,
+      "w": "cowboy chord",
+      "z": "牛仔和弦"
+    },
+    {
+      "source": "MORE",
+      "index": 134,
+      "w": "lift",
+      "z": "抬起"
+    },
+    {
+      "source": "MORE",
+      "index": 135,
+      "w": "hold",
+      "z": "保持"
+    },
+    {
+      "source": "MORE",
+      "index": 136,
+      "w": "let ring",
+      "z": "让音延续"
+    },
+    {
+      "source": "MORE",
+      "index": 137,
+      "w": "arch",
+      "z": "弓起"
+    },
+    {
+      "source": "MORE",
+      "index": 138,
+      "w": "flatten",
+      "z": "压平"
+    },
+    {
+      "source": "MORE",
+      "index": 139,
+      "w": "grip",
+      "z": "握"
+    },
+    {
+      "source": "MORE",
+      "index": 140,
+      "w": "acoustic",
+      "z": "木吉他的"
+    },
+    {
+      "source": "MORE",
+      "index": 141,
+      "w": "electric",
+      "z": "电的"
+    },
+    {
+      "source": "MORE",
+      "index": 142,
+      "w": "classical guitar",
+      "z": "古典吉他"
+    },
+    {
+      "source": "MORE",
+      "index": 143,
+      "w": "steel string",
+      "z": "钢弦"
+    },
+    {
+      "source": "MORE",
+      "index": 144,
+      "w": "nylon string",
+      "z": "尼龙弦"
+    },
+    {
+      "source": "MORE",
+      "index": 145,
+      "w": "action",
+      "z": "弦距"
+    },
+    {
+      "source": "MORE",
+      "index": 146,
+      "w": "intonation",
+      "z": "音准"
+    },
+    {
+      "source": "MORE",
+      "index": 147,
+      "w": "truss rod",
+      "z": "调节杆"
+    },
+    {
+      "source": "MORE",
+      "index": 148,
+      "w": "setup",
+      "z": "调校"
+    },
+    {
+      "source": "MORE",
+      "index": 149,
+      "w": "string gauge",
+      "z": "弦的粗细"
+    },
+    {
+      "source": "MORE",
+      "index": 150,
+      "w": "tremolo",
+      "z": "颤音杆"
+    },
+    {
+      "source": "MORE",
+      "index": 151,
+      "w": "humbucker",
+      "z": "双线圈拾音器"
+    },
+    {
+      "source": "MORE",
+      "index": 152,
+      "w": "single coil",
+      "z": "单线圈拾音器"
+    },
+    {
+      "source": "MORE",
+      "index": 153,
+      "w": "output jack",
+      "z": "输出插孔"
+    },
+    {
+      "source": "MORE",
+      "index": 154,
+      "w": "input",
+      "z": "输入"
+    },
+    {
+      "source": "MORE",
+      "index": 155,
+      "w": "output",
+      "z": "输出"
+    },
+    {
+      "source": "MORE",
+      "index": 156,
+      "w": "volume knob",
+      "z": "音量旋钮"
+    },
+    {
+      "source": "MORE",
+      "index": 157,
+      "w": "tone knob",
+      "z": "音色旋钮"
+    },
+    {
+      "source": "MORE",
+      "index": 158,
+      "w": "pickup selector",
+      "z": "拾音器切换器"
+    },
+    {
+      "source": "MORE",
+      "index": 159,
+      "w": "preamp",
+      "z": "前级"
+    },
+    {
+      "source": "MORE",
+      "index": 160,
+      "w": "power amp",
+      "z": "功放"
+    },
+    {
+      "source": "MORE",
+      "index": 161,
+      "w": "cabinet",
+      "z": "音箱箱体"
+    },
+    {
+      "source": "MORE",
+      "index": 162,
+      "w": "speaker",
+      "z": "扬声器"
+    },
+    {
+      "source": "MORE",
+      "index": 163,
+      "w": "combo amp",
+      "z": "一体式音箱"
+    },
+    {
+      "source": "MORE",
+      "index": 164,
+      "w": "head",
+      "z": "箱头"
+    },
+    {
+      "source": "MORE",
+      "index": 165,
+      "w": "channel",
+      "z": "通道"
+    },
+    {
+      "source": "MORE",
+      "index": 166,
+      "w": "clean channel",
+      "z": "清音通道"
+    },
+    {
+      "source": "MORE",
+      "index": 167,
+      "w": "EQ",
+      "z": "均衡器"
+    },
+    {
+      "source": "MORE",
+      "index": 168,
+      "w": "compressor",
+      "z": "压缩器"
+    },
+    {
+      "source": "MORE",
+      "index": 169,
+      "w": "wah",
+      "z": "哇音"
+    },
+    {
+      "source": "MORE",
+      "index": 170,
+      "w": "fuzz",
+      "z": "法兹"
+    },
+    {
+      "source": "MORE",
+      "index": 171,
+      "w": "looper",
+      "z": "循环乐句机"
+    },
+    {
+      "source": "MORE",
+      "index": 172,
+      "w": "noise gate",
+      "z": "噪声门"
+    },
+    {
+      "source": "MORE",
+      "index": 173,
+      "w": "power supply",
+      "z": "电源"
+    },
+    {
+      "source": "MORE",
+      "index": 174,
+      "w": "patch cable",
+      "z": "短导线"
+    },
+    {
+      "source": "MORE",
+      "index": 175,
+      "w": "pedalboard",
+      "z": "效果器板"
+    },
+    {
+      "source": "MORE",
+      "index": 176,
+      "w": "signal chain",
+      "z": "信号链"
+    },
+    {
+      "source": "MORE",
+      "index": 177,
+      "w": "audio interface",
+      "z": "声卡"
+    },
+    {
+      "source": "MORE",
+      "index": 178,
+      "w": "microphone",
+      "z": "麦克风"
+    },
+    {
+      "source": "MORE",
+      "index": 179,
+      "w": "headphones",
+      "z": "耳机"
+    },
+    {
+      "source": "MORE",
+      "index": 180,
+      "w": "monitor",
+      "z": "监听音箱"
+    },
+    {
+      "source": "MORE",
+      "index": 181,
+      "w": "recording",
+      "z": "录音"
+    },
+    {
+      "source": "MORE",
+      "index": 182,
+      "w": "mix",
+      "z": "混音"
+    },
+    {
+      "source": "MORE",
+      "index": 183,
+      "w": "latency",
+      "z": "延迟"
+    },
+    {
+      "source": "MORE",
+      "index": 184,
+      "w": "feedback",
+      "z": "啸叫"
+    },
+    {
+      "source": "MORE",
+      "index": 185,
+      "w": "hum",
+      "z": "嗡嗡声"
+    },
+    {
+      "source": "MORE",
+      "index": 186,
+      "w": "noise",
+      "z": "噪音"
+    },
+    {
+      "source": "MORE",
+      "index": 187,
+      "w": "ground",
+      "z": "接地"
+    },
+    {
+      "source": "MORE",
+      "index": 188,
+      "w": "battery",
+      "z": "电池"
+    },
+    {
+      "source": "MORE",
+      "index": 189,
+      "w": "string winder",
+      "z": "绕弦器"
+    },
+    {
+      "source": "MORE",
+      "index": 190,
+      "w": "string cutter",
+      "z": "剪弦钳"
+    },
+    {
+      "source": "MORE",
+      "index": 191,
+      "w": "humidity",
+      "z": "湿度"
+    },
+    {
+      "source": "MORE",
+      "index": 192,
+      "w": "case",
+      "z": "琴盒"
+    },
+    {
+      "source": "MORE",
+      "index": 193,
+      "w": "gig bag",
+      "z": "琴包"
+    },
+    {
+      "source": "MORE",
+      "index": 194,
+      "w": "stand",
+      "z": "琴架"
+    },
+    {
+      "source": "MORE",
+      "index": 195,
+      "w": "footstool",
+      "z": "脚踏凳"
+    },
+    {
+      "source": "MORE",
+      "index": 196,
+      "w": "let's start",
+      "z": "我们开始吧"
+    },
+    {
+      "source": "MORE",
+      "index": 197,
+      "w": "go ahead",
+      "z": "请继续"
+    },
+    {
+      "source": "MORE",
+      "index": 198,
+      "w": "take your time",
+      "z": "慢慢来"
+    },
+    {
+      "source": "MORE",
+      "index": 199,
+      "w": "one more time",
+      "z": "再来一次"
+    },
+    {
+      "source": "MORE",
+      "index": 200,
+      "w": "from the top",
+      "z": "从头开始"
+    },
+    {
+      "source": "MORE",
+      "index": 201,
+      "w": "watch my hand",
+      "z": "看我的手"
+    },
+    {
+      "source": "MORE",
+      "index": 202,
+      "w": "listen closely",
+      "z": "仔细听"
+    },
+    {
+      "source": "MORE",
+      "index": 203,
+      "w": "follow along",
+      "z": "跟着做"
+    },
+    {
+      "source": "MORE",
+      "index": 204,
+      "w": "play along",
+      "z": "跟着弹"
+    },
+    {
+      "source": "MORE",
+      "index": 205,
+      "w": "count in",
+      "z": "起拍"
+    },
+    {
+      "source": "MORE",
+      "index": 206,
+      "w": "ready",
+      "z": "准备好"
+    },
+    {
+      "source": "MORE",
+      "index": 207,
+      "w": "exactly",
+      "z": "没错"
+    },
+    {
+      "source": "MORE",
+      "index": 208,
+      "w": "that's it",
+      "z": "就是这样"
+    },
+    {
+      "source": "MORE",
+      "index": 209,
+      "w": "almost",
+      "z": "差不多了"
+    },
+    {
+      "source": "MORE",
+      "index": 210,
+      "w": "not quite",
+      "z": "还不太对"
+    },
+    {
+      "source": "MORE",
+      "index": 211,
+      "w": "try again",
+      "z": "再试一次"
+    },
+    {
+      "source": "MORE",
+      "index": 212,
+      "w": "too fast",
+      "z": "太快"
+    },
+    {
+      "source": "MORE",
+      "index": 213,
+      "w": "too slow",
+      "z": "太慢"
+    },
+    {
+      "source": "MORE",
+      "index": 214,
+      "w": "too loud",
+      "z": "太响"
+    },
+    {
+      "source": "MORE",
+      "index": 215,
+      "w": "too tight",
+      "z": "太紧"
+    },
+    {
+      "source": "MORE",
+      "index": 216,
+      "w": "a bit more",
+      "z": "再多一点"
+    },
+    {
+      "source": "MORE",
+      "index": 217,
+      "w": "a little less",
+      "z": "再少一点"
+    },
+    {
+      "source": "MORE",
+      "index": 218,
+      "w": "lighter",
+      "z": "更轻"
+    },
+    {
+      "source": "MORE",
+      "index": 219,
+      "w": "harder",
+      "z": "更用力"
+    },
+    {
+      "source": "MORE",
+      "index": 220,
+      "w": "softer",
+      "z": "更柔和"
+    },
+    {
+      "source": "MORE",
+      "index": 221,
+      "w": "louder",
+      "z": "更响"
+    },
+    {
+      "source": "MORE",
+      "index": 222,
+      "w": "higher",
+      "z": "更高"
+    },
+    {
+      "source": "MORE",
+      "index": 223,
+      "w": "lower",
+      "z": "更低"
+    },
+    {
+      "source": "MORE",
+      "index": 224,
+      "w": "closer to",
+      "z": "更靠近"
+    },
+    {
+      "source": "MORE",
+      "index": 225,
+      "w": "further from",
+      "z": "离……更远"
+    },
+    {
+      "source": "MORE",
+      "index": 226,
+      "w": "behind the fret",
+      "z": "在品丝后面"
+    },
+    {
+      "source": "MORE",
+      "index": 227,
+      "w": "right behind",
+      "z": "紧贴着后面"
+    },
+    {
+      "source": "MORE",
+      "index": 228,
+      "w": "across",
+      "z": "横跨"
+    },
+    {
+      "source": "MORE",
+      "index": 229,
+      "w": "along",
+      "z": "沿着"
+    },
+    {
+      "source": "MORE",
+      "index": 230,
+      "w": "between",
+      "z": "在……之间"
+    },
+    {
+      "source": "MORE",
+      "index": 231,
+      "w": "at the same time",
+      "z": "同时"
+    },
+    {
+      "source": "MORE",
+      "index": 232,
+      "w": "one by one",
+      "z": "一个一个地"
+    },
+    {
+      "source": "MORE",
+      "index": 233,
+      "w": "in a row",
+      "z": "连续"
+    },
+    {
+      "source": "MORE",
+      "index": 234,
+      "w": "in sync",
+      "z": "同步"
+    },
+    {
+      "source": "MORE",
+      "index": 235,
+      "w": "on the beat",
+      "z": "在拍点上"
+    },
+    {
+      "source": "MORE",
+      "index": 236,
+      "w": "off the beat",
+      "z": "不在拍点上"
+    },
+    {
+      "source": "MORE",
+      "index": 237,
+      "w": "lock in",
+      "z": "对齐"
+    },
+    {
+      "source": "MORE",
+      "index": 238,
+      "w": "sound muddy",
+      "z": "听起来浑浊"
+    },
+    {
+      "source": "MORE",
+      "index": 239,
+      "w": "sound thin",
+      "z": "听起来单薄"
+    },
+    {
+      "source": "MORE",
+      "index": 240,
+      "w": "sound harsh",
+      "z": "听起来刺耳"
+    },
+    {
+      "source": "MORE",
+      "index": 241,
+      "w": "clean",
+      "z": "干净的"
+    },
+    {
+      "source": "MORE",
+      "index": 242,
+      "w": "sloppy",
+      "z": "马虎的"
+    },
+    {
+      "source": "MORE",
+      "index": 243,
+      "w": "tight",
+      "z": "紧凑的"
+    },
+    {
+      "source": "MORE",
+      "index": 244,
+      "w": "loose",
+      "z": "松散的"
+    },
+    {
+      "source": "MORE",
+      "index": 245,
+      "w": "steady",
+      "z": "稳定的"
+    },
+    {
+      "source": "MORE",
+      "index": 246,
+      "w": "even",
+      "z": "均匀的"
+    },
+    {
+      "source": "MORE",
+      "index": 247,
+      "w": "smooth",
+      "z": "流畅的"
+    },
+    {
+      "source": "MORE",
+      "index": 248,
+      "w": "crisp",
+      "z": "清脆的"
+    },
+    {
+      "source": "MORE",
+      "index": 249,
+      "w": "warm",
+      "z": "温暖的"
+    },
+    {
+      "source": "MORE",
+      "index": 250,
+      "w": "bright",
+      "z": "明亮的"
+    },
+    {
+      "source": "MORE",
+      "index": 251,
+      "w": "dark",
+      "z": "暗的"
+    },
+    {
+      "source": "MORE",
+      "index": 252,
+      "w": "full",
+      "z": "饱满的"
+    },
+    {
+      "source": "MORE",
+      "index": 253,
+      "w": "note that",
+      "z": "请注意"
+    },
+    {
+      "source": "MORE",
+      "index": 254,
+      "w": "keep in mind",
+      "z": "记住"
+    },
+    {
+      "source": "MORE",
+      "index": 255,
+      "w": "pay attention to",
+      "z": "留意"
+    },
+    {
+      "source": "MORE",
+      "index": 256,
+      "w": "make it a habit",
+      "z": "养成习惯"
+    },
+    {
+      "source": "MORE",
+      "index": 257,
+      "w": "work on",
+      "z": "着重练习"
+    },
+    {
+      "source": "MORE",
+      "index": 258,
+      "w": "get used to",
+      "z": "习惯于"
+    },
+    {
+      "source": "MORE",
+      "index": 259,
+      "w": "get the hang of",
+      "z": "掌握窍门"
+    },
+    {
+      "source": "MORE",
+      "index": 260,
+      "w": "build up",
+      "z": "逐步建立"
+    },
+    {
+      "source": "MORE",
+      "index": 261,
+      "w": "memorize",
+      "z": "背下来"
+    },
+    {
+      "source": "MORE",
+      "index": 262,
+      "w": "improvise",
+      "z": "即兴演奏"
+    },
+    {
+      "source": "MORE",
+      "index": 263,
+      "w": "transcribe",
+      "z": "扒谱"
+    },
+    {
+      "source": "MORE",
+      "index": 264,
+      "w": "figure out",
+      "z": "弄明白"
+    },
+    {
+      "source": "MORE",
+      "index": 265,
+      "w": "by ear",
+      "z": "凭听觉"
+    },
+    {
+      "source": "MORE",
+      "index": 266,
+      "w": "sight-read",
+      "z": "视奏"
+    },
+    {
+      "source": "MORE",
+      "index": 267,
+      "w": "jam",
+      "z": "即兴合奏"
+    },
+    {
+      "source": "MORE",
+      "index": 268,
+      "w": "cover",
+      "z": "翻弹"
+    },
+    {
+      "source": "MORE",
+      "index": 269,
+      "w": "original",
+      "z": "原创的"
+    },
+    {
+      "source": "MORE",
+      "index": 270,
+      "w": "arrangement",
+      "z": "编曲"
+    },
+    {
+      "source": "MORE",
+      "index": 271,
+      "w": "the secret is",
+      "z": "秘诀是"
+    },
+    {
+      "source": "MORE",
+      "index": 272,
+      "w": "homework",
+      "z": "作业"
+    },
+    {
+      "source": "MORE",
+      "index": 273,
+      "w": "weekly goal",
+      "z": "每周目标"
+    },
+    {
+      "source": "MORE2",
+      "index": 0,
+      "w": "pick up",
+      "z": "拿起"
+    },
+    {
+      "source": "MORE2",
+      "index": 1,
+      "w": "put down",
+      "z": "放下"
+    },
+    {
+      "source": "MORE2",
+      "index": 2,
+      "w": "put on",
+      "z": "戴上"
+    },
+    {
+      "source": "MORE2",
+      "index": 3,
+      "w": "take off",
+      "z": "取下"
+    },
+    {
+      "source": "MORE2",
+      "index": 4,
+      "w": "move on",
+      "z": "继续下一步"
+    },
+    {
+      "source": "MORE2",
+      "index": 5,
+      "w": "move up",
+      "z": "往上移"
+    },
+    {
+      "source": "MORE2",
+      "index": 6,
+      "w": "move down",
+      "z": "往下移"
+    },
+    {
+      "source": "MORE2",
+      "index": 7,
+      "w": "slide up",
+      "z": "向上滑"
+    },
+    {
+      "source": "MORE2",
+      "index": 8,
+      "w": "slide down",
+      "z": "向下滑"
+    },
+    {
+      "source": "MORE2",
+      "index": 9,
+      "w": "go back",
+      "z": "回到"
+    },
+    {
+      "source": "MORE2",
+      "index": 10,
+      "w": "go up",
+      "z": "上升"
+    },
+    {
+      "source": "MORE2",
+      "index": 11,
+      "w": "go down",
+      "z": "下降"
+    },
+    {
+      "source": "MORE2",
+      "index": 12,
+      "w": "line up",
+      "z": "对齐"
+    },
+    {
+      "source": "MORE2",
+      "index": 13,
+      "w": "set up",
+      "z": "设置"
+    },
+    {
+      "source": "MORE2",
+      "index": 14,
+      "w": "tune up",
+      "z": "调好音"
+    },
+    {
+      "source": "MORE2",
+      "index": 15,
+      "w": "tune down",
+      "z": "降调"
+    },
+    {
+      "source": "MORE2",
+      "index": 16,
+      "w": "break down",
+      "z": "拆解"
+    },
+    {
+      "source": "MORE2",
+      "index": 17,
+      "w": "break it down",
+      "z": "把它拆开讲"
+    },
+    {
+      "source": "MORE2",
+      "index": 18,
+      "w": "work out",
+      "z": "练出来"
+    },
+    {
+      "source": "MORE2",
+      "index": 19,
+      "w": "check out",
+      "z": "看一看"
+    },
+    {
+      "source": "MORE2",
+      "index": 20,
+      "w": "look at",
+      "z": "看"
+    },
+    {
+      "source": "MORE2",
+      "index": 21,
+      "w": "listen to",
+      "z": "听"
+    },
+    {
+      "source": "MORE2",
+      "index": 22,
+      "w": "look for",
+      "z": "寻找"
+    },
+    {
+      "source": "MORE2",
+      "index": 23,
+      "w": "look out for",
+      "z": "留意"
+    },
+    {
+      "source": "MORE2",
+      "index": 24,
+      "w": "watch out for",
+      "z": "当心"
+    },
+    {
+      "source": "MORE2",
+      "index": 25,
+      "w": "stick to",
+      "z": "坚持"
+    },
+    {
+      "source": "MORE2",
+      "index": 26,
+      "w": "stay on",
+      "z": "停留在"
+    },
+    {
+      "source": "MORE2",
+      "index": 27,
+      "w": "keep going",
+      "z": "继续"
+    },
+    {
+      "source": "MORE2",
+      "index": 28,
+      "w": "keep up",
+      "z": "跟上"
+    },
+    {
+      "source": "MORE2",
+      "index": 29,
+      "w": "catch up",
+      "z": "赶上"
+    },
+    {
+      "source": "MORE2",
+      "index": 30,
+      "w": "fall behind",
+      "z": "落后"
+    },
+    {
+      "source": "MORE2",
+      "index": 31,
+      "w": "start over",
+      "z": "重新开始"
+    },
+    {
+      "source": "MORE2",
+      "index": 32,
+      "w": "start off",
+      "z": "开始"
+    },
+    {
+      "source": "MORE2",
+      "index": 33,
+      "w": "end up",
+      "z": "最终"
+    },
+    {
+      "source": "MORE2",
+      "index": 34,
+      "w": "wrap up",
+      "z": "总结收尾"
+    },
+    {
+      "source": "MORE2",
+      "index": 35,
+      "w": "sum up",
+      "z": "总结"
+    },
+    {
+      "source": "MORE2",
+      "index": 36,
+      "w": "carry on",
+      "z": "继续"
+    },
+    {
+      "source": "MORE2",
+      "index": 37,
+      "w": "cut out",
+      "z": "去掉"
+    },
+    {
+      "source": "MORE2",
+      "index": 38,
+      "w": "leave out",
+      "z": "省略"
+    },
+    {
+      "source": "MORE2",
+      "index": 39,
+      "w": "skip over",
+      "z": "跳过"
+    },
+    {
+      "source": "MORE2",
+      "index": 40,
+      "w": "fill in",
+      "z": "填补"
+    },
+    {
+      "source": "MORE2",
+      "index": 41,
+      "w": "add in",
+      "z": "加入"
+    },
+    {
+      "source": "MORE2",
+      "index": 42,
+      "w": "take out",
+      "z": "拿出"
+    },
+    {
+      "source": "MORE2",
+      "index": 43,
+      "w": "take away",
+      "z": "拿走"
+    },
+    {
+      "source": "MORE2",
+      "index": 44,
+      "w": "give up",
+      "z": "放弃"
+    },
+    {
+      "source": "MORE2",
+      "index": 45,
+      "w": "hang on",
+      "z": "稍等"
+    },
+    {
+      "source": "MORE2",
+      "index": 46,
+      "w": "hold on",
+      "z": "稍等"
+    },
+    {
+      "source": "MORE2",
+      "index": 47,
+      "w": "hold down",
+      "z": "按住"
+    },
+    {
+      "source": "MORE2",
+      "index": 48,
+      "w": "hold back",
+      "z": "克制"
+    },
+    {
+      "source": "MORE2",
+      "index": 49,
+      "w": "press down",
+      "z": "按下去"
+    },
+    {
+      "source": "MORE2",
+      "index": 50,
+      "w": "push down",
+      "z": "往下压"
+    },
+    {
+      "source": "MORE2",
+      "index": 51,
+      "w": "pull back",
+      "z": "拉回"
+    },
+    {
+      "source": "MORE2",
+      "index": 52,
+      "w": "pull up",
+      "z": "拉起"
+    },
+    {
+      "source": "MORE2",
+      "index": 53,
+      "w": "pull off",
+      "z": "成功做到"
+    },
+    {
+      "source": "MORE2",
+      "index": 54,
+      "w": "let go",
+      "z": "放开"
+    },
+    {
+      "source": "MORE2",
+      "index": 55,
+      "w": "let go of",
+      "z": "松开"
+    },
+    {
+      "source": "MORE2",
+      "index": 56,
+      "w": "lay down",
+      "z": "录下"
+    },
+    {
+      "source": "MORE2",
+      "index": 57,
+      "w": "pick out",
+      "z": "挑出"
+    },
+    {
+      "source": "MORE2",
+      "index": 58,
+      "w": "point out",
+      "z": "指出"
+    },
+    {
+      "source": "MORE2",
+      "index": 59,
+      "w": "try out",
+      "z": "试一试"
+    },
+    {
+      "source": "MORE2",
+      "index": 60,
+      "w": "play around",
+      "z": "随便玩"
+    },
+    {
+      "source": "MORE2",
+      "index": 61,
+      "w": "mess up",
+      "z": "搞砸"
+    },
+    {
+      "source": "MORE2",
+      "index": 62,
+      "w": "slip up",
+      "z": "失误"
+    },
+    {
+      "source": "MORE2",
+      "index": 63,
+      "w": "trip up",
+      "z": "弹错"
+    },
+    {
+      "source": "MORE2",
+      "index": 64,
+      "w": "cool down",
+      "z": "放松下来"
+    },
+    {
+      "source": "MORE2",
+      "index": 65,
+      "w": "wind down",
+      "z": "逐渐放缓"
+    },
+    {
+      "source": "MORE2",
+      "index": 66,
+      "w": "ease into",
+      "z": "慢慢进入"
+    },
+    {
+      "source": "MORE2",
+      "index": 67,
+      "w": "build on",
+      "z": "在此基础上发展"
+    },
+    {
+      "source": "MORE2",
+      "index": 68,
+      "w": "rely on",
+      "z": "依赖"
+    },
+    {
+      "source": "MORE2",
+      "index": 69,
+      "w": "depend on",
+      "z": "取决于"
+    },
+    {
+      "source": "MORE2",
+      "index": 70,
+      "w": "zoom in",
+      "z": "放大聚焦"
+    },
+    {
+      "source": "MORE2",
+      "index": 71,
+      "w": "zoom out",
+      "z": "缩小视野"
+    },
+    {
+      "source": "MORE2",
+      "index": 72,
+      "w": "turn over",
+      "z": "翻面"
+    },
+    {
+      "source": "MORE2",
+      "index": 73,
+      "w": "turn around",
+      "z": "转回"
+    },
+    {
+      "source": "MORE2",
+      "index": 74,
+      "w": "turn on",
+      "z": "打开"
+    },
+    {
+      "source": "MORE2",
+      "index": 75,
+      "w": "turn off",
+      "z": "关闭"
+    },
+    {
+      "source": "MORE2",
+      "index": 76,
+      "w": "switch on",
+      "z": "打开"
+    },
+    {
+      "source": "MORE2",
+      "index": 77,
+      "w": "switch off",
+      "z": "关闭"
+    },
+    {
+      "source": "MORE2",
+      "index": 78,
+      "w": "plug into",
+      "z": "插入到"
+    },
+    {
+      "source": "MORE2",
+      "index": 79,
+      "w": "unplug",
+      "z": "拔掉"
+    },
+    {
+      "source": "MORE2",
+      "index": 80,
+      "w": "hook up",
+      "z": "连接"
+    },
+    {
+      "source": "MORE2",
+      "index": 81,
+      "w": "connect to",
+      "z": "连接到"
+    },
+    {
+      "source": "MORE2",
+      "index": 82,
+      "w": "write down",
+      "z": "写下"
+    },
+    {
+      "source": "MORE2",
+      "index": 83,
+      "w": "jot down",
+      "z": "记下"
+    },
+    {
+      "source": "MORE2",
+      "index": 84,
+      "w": "go over",
+      "z": "复习一遍"
+    },
+    {
+      "source": "MORE2",
+      "index": 85,
+      "w": "run through",
+      "z": "从头过一遍"
+    },
+    {
+      "source": "MORE2",
+      "index": 86,
+      "w": "go through",
+      "z": "仔细过一遍"
+    },
+    {
+      "source": "MORE2",
+      "index": 87,
+      "w": "read through",
+      "z": "通读"
+    },
+    {
+      "source": "MORE2",
+      "index": 88,
+      "w": "sort out",
+      "z": "理清"
+    },
+    {
+      "source": "MORE2",
+      "index": 89,
+      "w": "find out",
+      "z": "查明"
+    },
+    {
+      "source": "MORE2",
+      "index": 90,
+      "w": "make out",
+      "z": "听出来"
+    },
+    {
+      "source": "MORE2",
+      "index": 91,
+      "w": "pick up on",
+      "z": "察觉到"
+    },
+    {
+      "source": "MORE2",
+      "index": 92,
+      "w": "get across",
+      "z": "讲清楚"
+    },
+    {
+      "source": "MORE2",
+      "index": 93,
+      "w": "get through",
+      "z": "完成"
+    },
+    {
+      "source": "MORE2",
+      "index": 94,
+      "w": "get over",
+      "z": "克服"
+    },
+    {
+      "source": "MORE2",
+      "index": 95,
+      "w": "get better",
+      "z": "变好"
+    },
+    {
+      "source": "MORE2",
+      "index": 96,
+      "w": "get stuck",
+      "z": "卡住"
+    },
+    {
+      "source": "MORE2",
+      "index": 97,
+      "w": "get lost",
+      "z": "跟丢了"
+    },
+    {
+      "source": "MORE2",
+      "index": 98,
+      "w": "get into",
+      "z": "进入状态"
+    },
+    {
+      "source": "MORE2",
+      "index": 99,
+      "w": "get back to",
+      "z": "回到"
+    },
+    {
+      "source": "MORE2",
+      "index": 100,
+      "w": "get started",
+      "z": "开始"
+    },
+    {
+      "source": "MORE2",
+      "index": 101,
+      "w": "get ready",
+      "z": "准备好"
+    },
+    {
+      "source": "MORE2",
+      "index": 102,
+      "w": "get right",
+      "z": "弄对"
+    },
+    {
+      "source": "MORE2",
+      "index": 103,
+      "w": "come up with",
+      "z": "想出"
+    },
+    {
+      "source": "MORE2",
+      "index": 104,
+      "w": "come across",
+      "z": "偶然遇到"
+    },
+    {
+      "source": "MORE2",
+      "index": 105,
+      "w": "come out",
+      "z": "发出声音"
+    },
+    {
+      "source": "MORE2",
+      "index": 106,
+      "w": "come through",
+      "z": "清晰传出"
+    },
+    {
+      "source": "MORE2",
+      "index": 107,
+      "w": "stand out",
+      "z": "突出"
+    },
+    {
+      "source": "MORE2",
+      "index": 108,
+      "w": "blend in",
+      "z": "融入"
+    },
+    {
+      "source": "MORE2",
+      "index": 109,
+      "w": "fade out",
+      "z": "渐弱消失"
+    },
+    {
+      "source": "MORE2",
+      "index": 110,
+      "w": "fade in",
+      "z": "渐强进入"
+    },
+    {
+      "source": "MORE2",
+      "index": 111,
+      "w": "cut through",
+      "z": "穿透混音"
+    },
+    {
+      "source": "MORE2",
+      "index": 112,
+      "w": "kick in",
+      "z": "开始起作用"
+    },
+    {
+      "source": "MORE2",
+      "index": 113,
+      "w": "kick off",
+      "z": "开始"
+    },
+    {
+      "source": "MORE2",
+      "index": 114,
+      "w": "bring in",
+      "z": "引入"
+    },
+    {
+      "source": "MORE2",
+      "index": 115,
+      "w": "bring out",
+      "z": "突出"
+    },
+    {
+      "source": "MORE2",
+      "index": 116,
+      "w": "bring up",
+      "z": "提起"
+    },
+    {
+      "source": "MORE2",
+      "index": 117,
+      "w": "back up",
+      "z": "后退"
+    },
+    {
+      "source": "MORE2",
+      "index": 118,
+      "w": "back off",
+      "z": "减弱"
+    },
+    {
+      "source": "MORE2",
+      "index": 119,
+      "w": "play back",
+      "z": "回放"
+    },
+    {
+      "source": "MORE2",
+      "index": 120,
+      "w": "sing along",
+      "z": "跟着唱"
+    },
+    {
+      "source": "MORE2",
+      "index": 121,
+      "w": "strum along",
+      "z": "跟着扫弦"
+    },
+    {
+      "source": "MORE2",
+      "index": 122,
+      "w": "tap along",
+      "z": "跟着打拍子"
+    },
+    {
+      "source": "MORE2",
+      "index": 123,
+      "w": "clap along",
+      "z": "跟着拍手"
+    },
+    {
+      "source": "MORE2",
+      "index": 124,
+      "w": "count off",
+      "z": "报拍"
+    },
+    {
+      "source": "MORE2",
+      "index": 125,
+      "w": "ease off",
+      "z": "减轻力度"
+    },
+    {
+      "source": "MORE2",
+      "index": 126,
+      "w": "ease up",
+      "z": "放松"
+    },
+    {
+      "source": "MORE2",
+      "index": 127,
+      "w": "lean into",
+      "z": "加重"
+    },
+    {
+      "source": "MORE2",
+      "index": 128,
+      "w": "dig in",
+      "z": "用力拨"
+    },
+    {
+      "source": "MORE2",
+      "index": 129,
+      "w": "dig into",
+      "z": "深入研究"
+    },
+    {
+      "source": "MORE2",
+      "index": 130,
+      "w": "loosen up",
+      "z": "放松"
+    },
+    {
+      "source": "MORE2",
+      "index": 131,
+      "w": "tighten up",
+      "z": "弹得更紧凑"
+    },
+    {
+      "source": "MORE2",
+      "index": 132,
+      "w": "clean up",
+      "z": "弹干净"
+    },
+    {
+      "source": "MORE2",
+      "index": 133,
+      "w": "iron out",
+      "z": "解决小问题"
+    },
+    {
+      "source": "MORE2",
+      "index": 134,
+      "w": "fine-tune",
+      "z": "微调"
+    },
+    {
+      "source": "MORE2",
+      "index": 135,
+      "w": "dial in",
+      "z": "调出"
+    },
+    {
+      "source": "MORE2",
+      "index": 136,
+      "w": "dial back",
+      "z": "调回去"
+    },
+    {
+      "source": "MORE2",
+      "index": 137,
+      "w": "crank up",
+      "z": "开大"
+    },
+    {
+      "source": "MORE2",
+      "index": 138,
+      "w": "roll off",
+      "z": "衰减"
+    },
+    {
+      "source": "MORE2",
+      "index": 139,
+      "w": "and",
+      "z": "和"
+    },
+    {
+      "source": "MORE2",
+      "index": 140,
+      "w": "but",
+      "z": "但是"
+    },
+    {
+      "source": "MORE2",
+      "index": 141,
+      "w": "or",
+      "z": "或者"
+    },
+    {
+      "source": "MORE2",
+      "index": 142,
+      "w": "so",
+      "z": "所以"
+    },
+    {
+      "source": "MORE2",
+      "index": 143,
+      "w": "because",
+      "z": "因为"
+    },
+    {
+      "source": "MORE2",
+      "index": 144,
+      "w": "since",
+      "z": "既然"
+    },
+    {
+      "source": "MORE2",
+      "index": 145,
+      "w": "as",
+      "z": "因为"
+    },
+    {
+      "source": "MORE2",
+      "index": 146,
+      "w": "although",
+      "z": "虽然"
+    },
+    {
+      "source": "MORE2",
+      "index": 147,
+      "w": "though",
+      "z": "虽然"
+    },
+    {
+      "source": "MORE2",
+      "index": 148,
+      "w": "even though",
+      "z": "尽管"
+    },
+    {
+      "source": "MORE2",
+      "index": 149,
+      "w": "while",
+      "z": "而"
+    },
+    {
+      "source": "MORE2",
+      "index": 150,
+      "w": "whereas",
+      "z": "然而"
+    },
+    {
+      "source": "MORE2",
+      "index": 151,
+      "w": "if",
+      "z": "如果"
+    },
+    {
+      "source": "MORE2",
+      "index": 152,
+      "w": "unless",
+      "z": "除非"
+    },
+    {
+      "source": "MORE2",
+      "index": 153,
+      "w": "otherwise",
+      "z": "否则"
+    },
+    {
+      "source": "MORE2",
+      "index": 154,
+      "w": "once",
+      "z": "一旦"
+    },
+    {
+      "source": "MORE2",
+      "index": 155,
+      "w": "when",
+      "z": "当……时"
+    },
+    {
+      "source": "MORE2",
+      "index": 156,
+      "w": "whenever",
+      "z": "每当"
+    },
+    {
+      "source": "MORE2",
+      "index": 157,
+      "w": "until",
+      "z": "直到"
+    },
+    {
+      "source": "MORE2",
+      "index": 158,
+      "w": "before",
+      "z": "在……之前"
+    },
+    {
+      "source": "MORE2",
+      "index": 159,
+      "w": "after",
+      "z": "在……之后"
+    },
+    {
+      "source": "MORE2",
+      "index": 160,
+      "w": "as soon as",
+      "z": "一……就"
+    },
+    {
+      "source": "MORE2",
+      "index": 161,
+      "w": "as long as",
+      "z": "只要"
+    },
+    {
+      "source": "MORE2",
+      "index": 162,
+      "w": "so that",
+      "z": "以便"
+    },
+    {
+      "source": "MORE2",
+      "index": 163,
+      "w": "in order to",
+      "z": "为了"
+    },
+    {
+      "source": "MORE2",
+      "index": 164,
+      "w": "in case",
+      "z": "以防"
+    },
+    {
+      "source": "MORE2",
+      "index": 165,
+      "w": "however",
+      "z": "然而"
+    },
+    {
+      "source": "MORE2",
+      "index": 166,
+      "w": "therefore",
+      "z": "因此"
+    },
+    {
+      "source": "MORE2",
+      "index": 167,
+      "w": "thus",
+      "z": "因此"
+    },
+    {
+      "source": "MORE2",
+      "index": 168,
+      "w": "then",
+      "z": "然后"
+    },
+    {
+      "source": "MORE2",
+      "index": 169,
+      "w": "next",
+      "z": "接下来"
+    },
+    {
+      "source": "MORE2",
+      "index": 170,
+      "w": "first",
+      "z": "首先"
+    },
+    {
+      "source": "MORE2",
+      "index": 171,
+      "w": "second",
+      "z": "其次"
+    },
+    {
+      "source": "MORE2",
+      "index": 172,
+      "w": "finally",
+      "z": "最后"
+    },
+    {
+      "source": "MORE2",
+      "index": 173,
+      "w": "lastly",
+      "z": "最后"
+    },
+    {
+      "source": "MORE2",
+      "index": 174,
+      "w": "meanwhile",
+      "z": "与此同时"
+    },
+    {
+      "source": "MORE2",
+      "index": 175,
+      "w": "afterwards",
+      "z": "之后"
+    },
+    {
+      "source": "MORE2",
+      "index": 176,
+      "w": "besides",
+      "z": "此外"
+    },
+    {
+      "source": "MORE2",
+      "index": 177,
+      "w": "moreover",
+      "z": "而且"
+    },
+    {
+      "source": "MORE2",
+      "index": 178,
+      "w": "furthermore",
+      "z": "更进一步"
+    },
+    {
+      "source": "MORE2",
+      "index": 179,
+      "w": "in addition",
+      "z": "另外"
+    },
+    {
+      "source": "MORE2",
+      "index": 180,
+      "w": "also",
+      "z": "也"
+    },
+    {
+      "source": "MORE2",
+      "index": 181,
+      "w": "as well",
+      "z": "也"
+    },
+    {
+      "source": "MORE2",
+      "index": 182,
+      "w": "instead",
+      "z": "反而"
+    },
+    {
+      "source": "MORE2",
+      "index": 183,
+      "w": "instead of",
+      "z": "而不是"
+    },
+    {
+      "source": "MORE2",
+      "index": 184,
+      "w": "rather than",
+      "z": "而不是"
+    },
+    {
+      "source": "MORE2",
+      "index": 185,
+      "w": "on the other hand",
+      "z": "另一方面"
+    },
+    {
+      "source": "MORE2",
+      "index": 186,
+      "w": "in contrast",
+      "z": "相比之下"
+    },
+    {
+      "source": "MORE2",
+      "index": 187,
+      "w": "for example",
+      "z": "例如"
+    },
+    {
+      "source": "MORE2",
+      "index": 188,
+      "w": "for instance",
+      "z": "比如"
+    },
+    {
+      "source": "MORE2",
+      "index": 189,
+      "w": "such as",
+      "z": "比如"
+    },
+    {
+      "source": "MORE2",
+      "index": 190,
+      "w": "in other words",
+      "z": "换句话说"
+    },
+    {
+      "source": "MORE2",
+      "index": 191,
+      "w": "that is",
+      "z": "也就是说"
+    },
+    {
+      "source": "MORE2",
+      "index": 192,
+      "w": "in fact",
+      "z": "事实上"
+    },
+    {
+      "source": "MORE2",
+      "index": 193,
+      "w": "actually",
+      "z": "其实"
+    },
+    {
+      "source": "MORE2",
+      "index": 194,
+      "w": "basically",
+      "z": "基本上"
+    },
+    {
+      "source": "MORE2",
+      "index": 195,
+      "w": "essentially",
+      "z": "本质上"
+    },
+    {
+      "source": "MORE2",
+      "index": 196,
+      "w": "generally",
+      "z": "一般来说"
+    },
+    {
+      "source": "MORE2",
+      "index": 197,
+      "w": "usually",
+      "z": "通常"
+    },
+    {
+      "source": "MORE2",
+      "index": 198,
+      "w": "typically",
+      "z": "通常"
+    },
+    {
+      "source": "MORE2",
+      "index": 199,
+      "w": "normally",
+      "z": "正常情况下"
+    },
+    {
+      "source": "MORE2",
+      "index": 200,
+      "w": "mostly",
+      "z": "大多"
+    },
+    {
+      "source": "MORE2",
+      "index": 201,
+      "w": "mainly",
+      "z": "主要"
+    },
+    {
+      "source": "MORE2",
+      "index": 202,
+      "w": "especially",
+      "z": "尤其"
+    },
+    {
+      "source": "MORE2",
+      "index": 203,
+      "w": "particularly",
+      "z": "特别"
+    },
+    {
+      "source": "MORE2",
+      "index": 204,
+      "w": "specifically",
+      "z": "具体来说"
+    },
+    {
+      "source": "MORE2",
+      "index": 205,
+      "w": "of course",
+      "z": "当然"
+    },
+    {
+      "source": "MORE2",
+      "index": 206,
+      "w": "obviously",
+      "z": "显然"
+    },
+    {
+      "source": "MORE2",
+      "index": 207,
+      "w": "luckily",
+      "z": "幸运的是"
+    },
+    {
+      "source": "MORE2",
+      "index": 208,
+      "w": "unfortunately",
+      "z": "不幸的是"
+    },
+    {
+      "source": "MORE2",
+      "index": 209,
+      "w": "hopefully",
+      "z": "但愿"
+    },
+    {
+      "source": "MORE2",
+      "index": 210,
+      "w": "eventually",
+      "z": "最终"
+    },
+    {
+      "source": "MORE2",
+      "index": 211,
+      "w": "suddenly",
+      "z": "突然"
+    },
+    {
+      "source": "MORE2",
+      "index": 212,
+      "w": "immediately",
+      "z": "立即"
+    },
+    {
+      "source": "MORE2",
+      "index": 213,
+      "w": "right away",
+      "z": "马上"
+    },
+    {
+      "source": "MORE2",
+      "index": 214,
+      "w": "at first",
+      "z": "起初"
+    },
+    {
+      "source": "MORE2",
+      "index": 215,
+      "w": "at the beginning",
+      "z": "一开始"
+    },
+    {
+      "source": "MORE2",
+      "index": 216,
+      "w": "at the end",
+      "z": "结尾处"
+    },
+    {
+      "source": "MORE2",
+      "index": 217,
+      "w": "in the end",
+      "z": "最后"
+    },
+    {
+      "source": "MORE2",
+      "index": 218,
+      "w": "at least",
+      "z": "至少"
+    },
+    {
+      "source": "MORE2",
+      "index": 219,
+      "w": "at most",
+      "z": "至多"
+    },
+    {
+      "source": "MORE2",
+      "index": 220,
+      "w": "more or less",
+      "z": "差不多"
+    },
+    {
+      "source": "MORE2",
+      "index": 221,
+      "w": "or so",
+      "z": "大约"
+    },
+    {
+      "source": "MORE2",
+      "index": 222,
+      "w": "sort of",
+      "z": "有点"
+    },
+    {
+      "source": "MORE2",
+      "index": 223,
+      "w": "kind of",
+      "z": "有点"
+    },
+    {
+      "source": "MORE2",
+      "index": 224,
+      "w": "a bit",
+      "z": "有点"
+    },
+    {
+      "source": "MORE2",
+      "index": 225,
+      "w": "a little",
+      "z": "一点"
+    },
+    {
+      "source": "MORE2",
+      "index": 226,
+      "w": "quite",
+      "z": "相当"
+    },
+    {
+      "source": "MORE2",
+      "index": 227,
+      "w": "pretty",
+      "z": "相当"
+    },
+    {
+      "source": "MORE2",
+      "index": 228,
+      "w": "really",
+      "z": "真的"
+    },
+    {
+      "source": "MORE2",
+      "index": 229,
+      "w": "very",
+      "z": "非常"
+    },
+    {
+      "source": "MORE2",
+      "index": 230,
+      "w": "too much",
+      "z": "太多"
+    },
+    {
+      "source": "MORE2",
+      "index": 231,
+      "w": "enough",
+      "z": "足够"
+    },
+    {
+      "source": "MORE2",
+      "index": 232,
+      "w": "not enough",
+      "z": "不够"
+    },
+    {
+      "source": "MORE2",
+      "index": 233,
+      "w": "a lot of",
+      "z": "很多"
+    },
+    {
+      "source": "MORE2",
+      "index": 234,
+      "w": "a few",
+      "z": "几个"
+    },
+    {
+      "source": "MORE2",
+      "index": 235,
+      "w": "a couple of",
+      "z": "两三个"
+    },
+    {
+      "source": "MORE2",
+      "index": 236,
+      "w": "each",
+      "z": "每个"
+    },
+    {
+      "source": "MORE2",
+      "index": 237,
+      "w": "every",
+      "z": "每一个"
+    },
+    {
+      "source": "MORE2",
+      "index": 238,
+      "w": "both",
+      "z": "两者都"
+    },
+    {
+      "source": "MORE2",
+      "index": 239,
+      "w": "either",
+      "z": "两者之一"
+    },
+    {
+      "source": "MORE2",
+      "index": 240,
+      "w": "neither",
+      "z": "两者都不"
+    },
+    {
+      "source": "MORE2",
+      "index": 241,
+      "w": "all",
+      "z": "全部"
+    },
+    {
+      "source": "MORE2",
+      "index": 242,
+      "w": "none",
+      "z": "一个也没有"
+    },
+    {
+      "source": "MORE2",
+      "index": 243,
+      "w": "some",
+      "z": "一些"
+    },
+    {
+      "source": "MORE2",
+      "index": 244,
+      "w": "any",
+      "z": "任何"
+    },
+    {
+      "source": "MORE2",
+      "index": 245,
+      "w": "most",
+      "z": "大多数"
+    },
+    {
+      "source": "MORE2",
+      "index": 246,
+      "w": "several",
+      "z": "好几个"
+    },
+    {
+      "source": "MORE2",
+      "index": 247,
+      "w": "another",
+      "z": "另一个"
+    },
+    {
+      "source": "MORE2",
+      "index": 248,
+      "w": "other",
+      "z": "其他的"
+    },
+    {
+      "source": "MORE2",
+      "index": 249,
+      "w": "the same",
+      "z": "相同的"
+    },
+    {
+      "source": "MORE2",
+      "index": 250,
+      "w": "different",
+      "z": "不同的"
+    },
+    {
+      "source": "MORE2",
+      "index": 251,
+      "w": "similar",
+      "z": "相似的"
+    },
+    {
+      "source": "MORE3",
+      "index": 0,
+      "w": "Hey guys, welcome back",
+      "z": "大家好，欢迎回来"
+    },
+    {
+      "source": "MORE3",
+      "index": 1,
+      "w": "In today's lesson",
+      "z": "在今天的课程里"
+    },
+    {
+      "source": "MORE3",
+      "index": 2,
+      "w": "In this video, I'm going to show you",
+      "z": "这个视频里我会教你"
+    },
+    {
+      "source": "MORE3",
+      "index": 3,
+      "w": "Before we get started",
+      "z": "开始之前"
+    },
+    {
+      "source": "MORE3",
+      "index": 4,
+      "w": "Make sure you have your guitar ready",
+      "z": "确保你准备好了吉他"
+    },
+    {
+      "source": "MORE3",
+      "index": 5,
+      "w": "If you're new here",
+      "z": "如果你是新来的"
+    },
+    {
+      "source": "MORE3",
+      "index": 6,
+      "w": "Let's jump right in",
+      "z": "我们直接开始"
+    },
+    {
+      "source": "MORE3",
+      "index": 7,
+      "w": "Let's dive in",
+      "z": "我们深入看看"
+    },
+    {
+      "source": "MORE3",
+      "index": 8,
+      "w": "By the end of this lesson",
+      "z": "学完这节课后"
+    },
+    {
+      "source": "MORE3",
+      "index": 9,
+      "w": "You'll be able to play",
+      "z": "你就能弹出"
+    },
+    {
+      "source": "MORE3",
+      "index": 10,
+      "w": "This is a great exercise for",
+      "z": "这是很好的练习，适合"
+    },
+    {
+      "source": "MORE3",
+      "index": 11,
+      "w": "This lesson is for beginners",
+      "z": "这节课适合初学者"
+    },
+    {
+      "source": "MORE3",
+      "index": 12,
+      "w": "Let's take a look at",
+      "z": "我们来看看"
+    },
+    {
+      "source": "MORE3",
+      "index": 13,
+      "w": "Now let's move on to",
+      "z": "现在我们进入"
+    },
+    {
+      "source": "MORE3",
+      "index": 14,
+      "w": "Now, here's the thing",
+      "z": "现在，关键是这样"
+    },
+    {
+      "source": "MORE3",
+      "index": 15,
+      "w": "What I want you to do is",
+      "z": "我要你做的是"
+    },
+    {
+      "source": "MORE3",
+      "index": 16,
+      "w": "The first thing you need to do is",
+      "z": "你首先要做的是"
+    },
+    {
+      "source": "MORE3",
+      "index": 17,
+      "w": "The next step is",
+      "z": "下一步是"
+    },
+    {
+      "source": "MORE3",
+      "index": 18,
+      "w": "Once you've got that down",
+      "z": "等你掌握了这个之后"
+    },
+    {
+      "source": "MORE3",
+      "index": 19,
+      "w": "Let me show you how it works",
+      "z": "我给你演示它怎么运作"
+    },
+    {
+      "source": "MORE3",
+      "index": 20,
+      "w": "Let me explain why",
+      "z": "我来解释为什么"
+    },
+    {
+      "source": "MORE3",
+      "index": 21,
+      "w": "Here's a quick tip",
+      "z": "这里有个小技巧"
+    },
+    {
+      "source": "MORE3",
+      "index": 22,
+      "w": "Here's how it sounds",
+      "z": "听起来是这样的"
+    },
+    {
+      "source": "MORE3",
+      "index": 23,
+      "w": "Let me play it slowly",
+      "z": "我慢慢弹给你听"
+    },
+    {
+      "source": "MORE3",
+      "index": 24,
+      "w": "Let me play it at full speed",
+      "z": "我用正常速度弹给你听"
+    },
+    {
+      "source": "MORE3",
+      "index": 25,
+      "w": "Watch what my fingers are doing",
+      "z": "看我的手指在做什么"
+    },
+    {
+      "source": "MORE3",
+      "index": 26,
+      "w": "Pay close attention to",
+      "z": "特别留意"
+    },
+    {
+      "source": "MORE3",
+      "index": 27,
+      "w": "Notice how",
+      "z": "注意看……是怎样的"
+    },
+    {
+      "source": "MORE3",
+      "index": 28,
+      "w": "As you can see",
+      "z": "如你所见"
+    },
+    {
+      "source": "MORE3",
+      "index": 29,
+      "w": "As you can hear",
+      "z": "如你所听到的"
+    },
+    {
+      "source": "MORE3",
+      "index": 30,
+      "w": "You can hear the difference",
+      "z": "你能听出区别"
+    },
+    {
+      "source": "MORE3",
+      "index": 31,
+      "w": "Put your finger on",
+      "z": "把手指放在"
+    },
+    {
+      "source": "MORE3",
+      "index": 32,
+      "w": "Place your finger just behind the fret",
+      "z": "把手指放在品丝后面一点"
+    },
+    {
+      "source": "MORE3",
+      "index": 33,
+      "w": "Press down firmly but don't squeeze",
+      "z": "用力按住但别死捏"
+    },
+    {
+      "source": "MORE3",
+      "index": 34,
+      "w": "Keep your thumb behind the neck",
+      "z": "拇指放在琴颈后面"
+    },
+    {
+      "source": "MORE3",
+      "index": 35,
+      "w": "Keep your wrist straight",
+      "z": "手腕保持平直"
+    },
+    {
+      "source": "MORE3",
+      "index": 36,
+      "w": "Don't tense up",
+      "z": "别紧绷"
+    },
+    {
+      "source": "MORE3",
+      "index": 37,
+      "w": "Don't rush",
+      "z": "别着急"
+    },
+    {
+      "source": "MORE3",
+      "index": 38,
+      "w": "Don't worry if it sounds messy",
+      "z": "听起来乱也别担心"
+    },
+    {
+      "source": "MORE3",
+      "index": 39,
+      "w": "It's okay to make mistakes",
+      "z": "犯错没关系"
+    },
+    {
+      "source": "MORE3",
+      "index": 40,
+      "w": "Start with",
+      "z": "从……开始"
+    },
+    {
+      "source": "MORE3",
+      "index": 41,
+      "w": "Start slow",
+      "z": "从慢速开始"
+    },
+    {
+      "source": "MORE3",
+      "index": 42,
+      "w": "Take it slow",
+      "z": "慢慢来"
+    },
+    {
+      "source": "MORE3",
+      "index": 43,
+      "w": "Speed it up a little",
+      "z": "稍微加快一点"
+    },
+    {
+      "source": "MORE3",
+      "index": 44,
+      "w": "Bring the tempo up",
+      "z": "把速度提上来"
+    },
+    {
+      "source": "MORE3",
+      "index": 45,
+      "w": "Set your metronome to",
+      "z": "把节拍器设成"
+    },
+    {
+      "source": "MORE3",
+      "index": 46,
+      "w": "Count one, two, three, four",
+      "z": "数一二三四"
+    },
+    {
+      "source": "MORE3",
+      "index": 47,
+      "w": "Strum down on the first beat",
+      "z": "第一拍向下扫"
+    },
+    {
+      "source": "MORE3",
+      "index": 48,
+      "w": "Mute the strings with your palm",
+      "z": "用手掌闷住琴弦"
+    },
+    {
+      "source": "MORE3",
+      "index": 49,
+      "w": "Let all the notes ring together",
+      "z": "让所有音一起响"
+    },
+    {
+      "source": "MORE3",
+      "index": 50,
+      "w": "Use your ring finger for this note",
+      "z": "这个音用无名指"
+    },
+    {
+      "source": "MORE3",
+      "index": 51,
+      "w": "Slide up to the next fret",
+      "z": "滑到下一品"
+    },
+    {
+      "source": "MORE3",
+      "index": 52,
+      "w": "Bend the string up a whole step",
+      "z": "把弦推高一个全音"
+    },
+    {
+      "source": "MORE3",
+      "index": 53,
+      "w": "Release the bend slowly",
+      "z": "慢慢放弦"
+    },
+    {
+      "source": "MORE3",
+      "index": 54,
+      "w": "Pick the strings one at a time",
+      "z": "一根一根地拨弦"
+    },
+    {
+      "source": "MORE3",
+      "index": 55,
+      "w": "Switch between the two chords",
+      "z": "在两个和弦之间切换"
+    },
+    {
+      "source": "MORE3",
+      "index": 56,
+      "w": "Change chords smoothly",
+      "z": "流畅地换和弦"
+    },
+    {
+      "source": "MORE3",
+      "index": 57,
+      "w": "Keep your fingers close to the fretboard",
+      "z": "手指贴近指板"
+    },
+    {
+      "source": "MORE3",
+      "index": 58,
+      "w": "Don't lift your fingers too high",
+      "z": "手指别抬太高"
+    },
+    {
+      "source": "MORE3",
+      "index": 59,
+      "w": "This is called",
+      "z": "这叫做"
+    },
+    {
+      "source": "MORE3",
+      "index": 60,
+      "w": "This is known as",
+      "z": "这被称为"
+    },
+    {
+      "source": "MORE3",
+      "index": 61,
+      "w": "It's basically the same as",
+      "z": "这基本上和……一样"
+    },
+    {
+      "source": "MORE3",
+      "index": 62,
+      "w": "The difference is",
+      "z": "区别在于"
+    },
+    {
+      "source": "MORE3",
+      "index": 63,
+      "w": "The reason is",
+      "z": "原因是"
+    },
+    {
+      "source": "MORE3",
+      "index": 64,
+      "w": "That's why",
+      "z": "这就是为什么"
+    },
+    {
+      "source": "MORE3",
+      "index": 65,
+      "w": "It all comes down to",
+      "z": "归根结底是"
+    },
+    {
+      "source": "MORE3",
+      "index": 66,
+      "w": "It depends on",
+      "z": "这取决于"
+    },
+    {
+      "source": "MORE3",
+      "index": 67,
+      "w": "Think of it as",
+      "z": "把它想成"
+    },
+    {
+      "source": "MORE3",
+      "index": 68,
+      "w": "The key is",
+      "z": "关键是"
+    },
+    {
+      "source": "MORE3",
+      "index": 69,
+      "w": "The trick is",
+      "z": "窍门是"
+    },
+    {
+      "source": "MORE3",
+      "index": 70,
+      "w": "The idea is",
+      "z": "思路是"
+    },
+    {
+      "source": "MORE3",
+      "index": 71,
+      "w": "What this means is",
+      "z": "这意味着"
+    },
+    {
+      "source": "MORE3",
+      "index": 72,
+      "w": "To put it simply",
+      "z": "简单来说"
+    },
+    {
+      "source": "MORE3",
+      "index": 73,
+      "w": "Let's say",
+      "z": "假设"
+    },
+    {
+      "source": "MORE3",
+      "index": 74,
+      "w": "Let's say we're in the key of C",
+      "z": "假设我们在 C 调"
+    },
+    {
+      "source": "MORE3",
+      "index": 75,
+      "w": "This chord is built from",
+      "z": "这个和弦由……构成"
+    },
+    {
+      "source": "MORE3",
+      "index": 76,
+      "w": "These notes belong to the scale",
+      "z": "这些音属于这个音阶"
+    },
+    {
+      "source": "MORE3",
+      "index": 77,
+      "w": "It creates a feeling of tension",
+      "z": "它制造出紧张感"
+    },
+    {
+      "source": "MORE3",
+      "index": 78,
+      "w": "It resolves to the root",
+      "z": "它解决到根音"
+    },
+    {
+      "source": "MORE3",
+      "index": 79,
+      "w": "This gives it a bluesy sound",
+      "z": "这让它有布鲁斯味道"
+    },
+    {
+      "source": "MORE3",
+      "index": 80,
+      "w": "It's a really common progression",
+      "z": "这是个非常常见的和弦进行"
+    },
+    {
+      "source": "MORE3",
+      "index": 81,
+      "w": "You'll hear this in a lot of songs",
+      "z": "很多歌里都会听到这个"
+    },
+    {
+      "source": "MORE3",
+      "index": 82,
+      "w": "That sounds great",
+      "z": "听起来很棒"
+    },
+    {
+      "source": "MORE3",
+      "index": 83,
+      "w": "Much better",
+      "z": "好多了"
+    },
+    {
+      "source": "MORE3",
+      "index": 84,
+      "w": "You're getting there",
+      "z": "你快到了"
+    },
+    {
+      "source": "MORE3",
+      "index": 85,
+      "w": "You've got it",
+      "z": "你掌握了"
+    },
+    {
+      "source": "MORE3",
+      "index": 86,
+      "w": "That's a common mistake",
+      "z": "这是个常见错误"
+    },
+    {
+      "source": "MORE3",
+      "index": 87,
+      "w": "Try not to",
+      "z": "尽量不要"
+    },
+    {
+      "source": "MORE3",
+      "index": 88,
+      "w": "Try to keep",
+      "z": "尽量保持"
+    },
+    {
+      "source": "MORE3",
+      "index": 89,
+      "w": "Make sure you're not",
+      "z": "确保你没有"
+    },
+    {
+      "source": "MORE3",
+      "index": 90,
+      "w": "If you hear a buzz",
+      "z": "如果你听到杂音"
+    },
+    {
+      "source": "MORE3",
+      "index": 91,
+      "w": "Check your finger position",
+      "z": "检查手指位置"
+    },
+    {
+      "source": "MORE3",
+      "index": 92,
+      "w": "Move your finger closer to the fret",
+      "z": "手指再靠近品丝"
+    },
+    {
+      "source": "MORE3",
+      "index": 93,
+      "w": "Practice this every day",
+      "z": "每天练习这个"
+    },
+    {
+      "source": "MORE3",
+      "index": 94,
+      "w": "Practice it slowly first",
+      "z": "先慢慢练"
+    },
+    {
+      "source": "MORE3",
+      "index": 95,
+      "w": "Do this for five minutes a day",
+      "z": "每天练五分钟"
+    },
+    {
+      "source": "MORE3",
+      "index": 96,
+      "w": "Repeat this ten times",
+      "z": "重复十遍"
+    },
+    {
+      "source": "MORE3",
+      "index": 97,
+      "w": "Record yourself",
+      "z": "录下自己"
+    },
+    {
+      "source": "MORE3",
+      "index": 98,
+      "w": "Listen back to the recording",
+      "z": "回听录音"
+    },
+    {
+      "source": "MORE3",
+      "index": 99,
+      "w": "Play it over and over",
+      "z": "反复弹"
+    },
+    {
+      "source": "MORE3",
+      "index": 100,
+      "w": "Once it feels comfortable",
+      "z": "等你觉得顺手了"
+    },
+    {
+      "source": "MORE3",
+      "index": 101,
+      "w": "Until it feels natural",
+      "z": "直到感觉自然"
+    },
+    {
+      "source": "MORE3",
+      "index": 102,
+      "w": "Gradually speed it up",
+      "z": "逐渐加快"
+    },
+    {
+      "source": "MORE3",
+      "index": 103,
+      "w": "Don't move on until",
+      "z": "在……之前别往下学"
+    },
+    {
+      "source": "MORE3",
+      "index": 104,
+      "w": "Take it one step at a time",
+      "z": "一步一步来"
+    },
+    {
+      "source": "MORE3",
+      "index": 105,
+      "w": "Be patient with yourself",
+      "z": "对自己有耐心"
+    },
+    {
+      "source": "MORE3",
+      "index": 106,
+      "w": "It takes time",
+      "z": "这需要时间"
+    },
+    {
+      "source": "MORE3",
+      "index": 107,
+      "w": "Consistency is more important than speed",
+      "z": "稳定比速度更重要"
+    },
+    {
+      "source": "MORE3",
+      "index": 108,
+      "w": "Quality over quantity",
+      "z": "质量比数量重要"
+    },
+    {
+      "source": "MORE3",
+      "index": 109,
+      "w": "I'll put the tab on screen",
+      "z": "我会把六线谱放在屏幕上"
+    },
+    {
+      "source": "MORE3",
+      "index": 110,
+      "w": "You can find the tab in the description",
+      "z": "你可以在简介里找到谱子"
+    },
+    {
+      "source": "MORE3",
+      "index": 111,
+      "w": "Here's the chord chart",
+      "z": "这是和弦图"
+    },
+    {
+      "source": "MORE3",
+      "index": 112,
+      "w": "Download the backing track",
+      "z": "下载伴奏音轨"
+    },
+    {
+      "source": "MORE3",
+      "index": 113,
+      "w": "Play along with the backing track",
+      "z": "跟着伴奏音轨弹"
+    },
+    {
+      "source": "MORE3",
+      "index": 114,
+      "w": "That's it for this lesson",
+      "z": "这节课就到这里"
+    },
+    {
+      "source": "MORE3",
+      "index": 115,
+      "w": "Thanks for watching",
+      "z": "谢谢观看"
+    },
+    {
+      "source": "MORE3",
+      "index": 116,
+      "w": "Leave a comment below",
+      "z": "在下面留言"
+    },
+    {
+      "source": "MORE3",
+      "index": 117,
+      "w": "Let me know in the comments",
+      "z": "在评论里告诉我"
+    },
+    {
+      "source": "MORE3",
+      "index": 118,
+      "w": "Don't forget to subscribe",
+      "z": "别忘了订阅"
+    },
+    {
+      "source": "MORE3",
+      "index": 119,
+      "w": "See you in the next one",
+      "z": "下个视频见"
+    },
+    {
+      "source": "MORE3",
+      "index": 120,
+      "w": "Link in the description",
+      "z": "链接在简介里"
+    },
+    {
+      "source": "MORE3",
+      "index": 121,
+      "w": "Happy practicing",
+      "z": "练习愉快"
+    },
+    {
+      "source": "MORE3",
+      "index": 122,
+      "w": "Keep practicing",
+      "z": "继续练习"
+    },
+    {
+      "source": "MORE3",
+      "index": 123,
+      "w": "Have fun with it",
+      "z": "好好享受"
+    },
+    {
+      "source": "MORE4",
+      "index": 0,
+      "w": "When you change chords, move all your fingers at the same time.",
+      "z": "换和弦时，所有手指同时移动。"
+    },
+    {
+      "source": "MORE4",
+      "index": 1,
+      "w": "Look for the fingers that stay in the same place.",
+      "z": "找出位置不变的手指。"
+    },
+    {
+      "source": "MORE4",
+      "index": 2,
+      "w": "The ring finger acts as an anchor between the two chords.",
+      "z": "无名指是两个和弦之间的支点。"
+    },
+    {
+      "source": "MORE4",
+      "index": 3,
+      "w": "Try to see each chord as a shape, not as separate notes.",
+      "z": "把每个和弦看成一个整体指型，而不是单独的音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 4,
+      "w": "Practice the change without strumming first.",
+      "z": "先不扫弦，只练换和弦的动作。"
+    },
+    {
+      "source": "MORE4",
+      "index": 5,
+      "w": "Switch back and forth between the two chords ten times.",
+      "z": "在两个和弦之间来回切换十次。"
+    },
+    {
+      "source": "MORE4",
+      "index": 6,
+      "w": "Don't stop the strumming hand while your fingers are moving.",
+      "z": "手指换位时，扫弦的手不要停。"
+    },
+    {
+      "source": "MORE4",
+      "index": 7,
+      "w": "Prepare the next chord before the downbeat.",
+      "z": "在强拍到来之前先准备好下一个和弦。"
+    },
+    {
+      "source": "MORE4",
+      "index": 8,
+      "w": "Your fingers should move in a small, efficient motion.",
+      "z": "手指的动作要小而高效。"
+    },
+    {
+      "source": "MORE4",
+      "index": 9,
+      "w": "Lift your fingers just enough to clear the strings.",
+      "z": "手指只需抬到刚好离开琴弦。"
+    },
+    {
+      "source": "MORE4",
+      "index": 10,
+      "w": "If the change feels slow, you're probably lifting too high.",
+      "z": "如果换得慢，多半是手指抬得太高。"
+    },
+    {
+      "source": "MORE4",
+      "index": 11,
+      "w": "Use the open strings to buy yourself a little time.",
+      "z": "利用空弦给自己争取一点时间。"
+    },
+    {
+      "source": "MORE4",
+      "index": 12,
+      "w": "Start by setting the metronome at sixty beats per minute.",
+      "z": "先把节拍器设成每分钟六十拍。"
+    },
+    {
+      "source": "MORE4",
+      "index": 13,
+      "w": "Only increase the speed when you can play it ten times without a mistake.",
+      "z": "连续十次不出错才提速。"
+    },
+    {
+      "source": "MORE4",
+      "index": 14,
+      "w": "The hardest change is usually between the barre chord and the open chord.",
+      "z": "最难的换和弦通常是横按和弦和开放和弦之间。"
+    },
+    {
+      "source": "MORE4",
+      "index": 15,
+      "w": "Check that every string rings out after the change.",
+      "z": "换完和弦后检查每根弦是否都响。"
+    },
+    {
+      "source": "MORE4",
+      "index": 16,
+      "w": "Count how many clean changes you can make in one minute.",
+      "z": "数一数一分钟内能干净地换多少次。"
+    },
+    {
+      "source": "MORE4",
+      "index": 17,
+      "w": "Keep your thumb relaxed during the change.",
+      "z": "换和弦时拇指保持放松。"
+    },
+    {
+      "source": "MORE4",
+      "index": 18,
+      "w": "Let your fingers find the shape without looking at the fretboard.",
+      "z": "不看指板，让手指自己找到指型。"
+    },
+    {
+      "source": "MORE4",
+      "index": 19,
+      "w": "The rhythm is just as important as the notes.",
+      "z": "节奏和音符同样重要。"
+    },
+    {
+      "source": "MORE4",
+      "index": 20,
+      "w": "Start by tapping your foot to the beat.",
+      "z": "先用脚打拍子。"
+    },
+    {
+      "source": "MORE4",
+      "index": 21,
+      "w": "Count the beats out loud while you play.",
+      "z": "弹的时候大声数拍。"
+    },
+    {
+      "source": "MORE4",
+      "index": 22,
+      "w": "Strum down on the numbers and up on the ands.",
+      "z": "数字时向下扫，and 时向上扫。"
+    },
+    {
+      "source": "MORE4",
+      "index": 23,
+      "w": "The numbers fall on the downbeats and the ands fall on the upbeats.",
+      "z": "数字落在强拍上，and 落在弱拍上。"
+    },
+    {
+      "source": "MORE4",
+      "index": 24,
+      "w": "Your strumming hand should never stop moving.",
+      "z": "扫弦的手应该始终不停地摆动。"
+    },
+    {
+      "source": "MORE4",
+      "index": 25,
+      "w": "Skip the strum, but keep the motion going.",
+      "z": "可以不扫到弦，但手的动作要继续。"
+    },
+    {
+      "source": "MORE4",
+      "index": 26,
+      "w": "This pattern has a bit of syncopation.",
+      "z": "这个节奏型有一点切分。"
+    },
+    {
+      "source": "MORE4",
+      "index": 27,
+      "w": "The accent falls on the second and fourth beats.",
+      "z": "重音落在第二拍和第四拍。"
+    },
+    {
+      "source": "MORE4",
+      "index": 28,
+      "w": "Listen to where the drummer plays the snare.",
+      "z": "听鼓手在哪里打军鼓。"
+    },
+    {
+      "source": "MORE4",
+      "index": 29,
+      "w": "Lock in with the drums and the bass.",
+      "z": "和鼓与贝斯对齐。"
+    },
+    {
+      "source": "MORE4",
+      "index": 30,
+      "w": "Try to stay right in the pocket.",
+      "z": "尽量稳稳地踩在节奏点上。"
+    },
+    {
+      "source": "MORE4",
+      "index": 31,
+      "w": "Play the pattern with the metronome clicking only on two and four.",
+      "z": "让节拍器只在第二、四拍响，来练这个节奏型。"
+    },
+    {
+      "source": "MORE4",
+      "index": 32,
+      "w": "Mute the strings on the second beat to get a percussive sound.",
+      "z": "第二拍闷音，做出打击感。"
+    },
+    {
+      "source": "MORE4",
+      "index": 33,
+      "w": "A good groove is about feel, not just timing.",
+      "z": "好的律动不只关乎准确，更关乎感觉。"
+    },
+    {
+      "source": "MORE4",
+      "index": 34,
+      "w": "Try playing a little behind the beat for a relaxed feel.",
+      "z": "试着稍微拖后一点点，会有放松的感觉。"
+    },
+    {
+      "source": "MORE4",
+      "index": 35,
+      "w": "This song is in six eight time.",
+      "z": "这首歌是八分之六拍。"
+    },
+    {
+      "source": "MORE4",
+      "index": 36,
+      "w": "There are three beats in each bar.",
+      "z": "每小节有三拍。"
+    },
+    {
+      "source": "MORE4",
+      "index": 37,
+      "w": "A triplet feel makes it swing.",
+      "z": "三连音的感觉让它摇摆起来。"
+    },
+    {
+      "source": "MORE4",
+      "index": 38,
+      "w": "To bend a string, push it up toward the ceiling.",
+      "z": "推弦时，把弦往天花板方向推。"
+    },
+    {
+      "source": "MORE4",
+      "index": 39,
+      "w": "Use your ring finger and support it with your other fingers.",
+      "z": "用无名指推弦，并用其他手指帮忙支撑。"
+    },
+    {
+      "source": "MORE4",
+      "index": 40,
+      "w": "Your wrist does most of the work, not your fingers.",
+      "z": "主要靠手腕发力，而不是手指。"
+    },
+    {
+      "source": "MORE4",
+      "index": 41,
+      "w": "A whole step bend raises the pitch by two frets.",
+      "z": "全音推弦会把音高升高两个品。"
+    },
+    {
+      "source": "MORE4",
+      "index": 42,
+      "w": "A half step bend raises the pitch by one fret.",
+      "z": "半音推弦把音高升高一个品。"
+    },
+    {
+      "source": "MORE4",
+      "index": 43,
+      "w": "Play the target note first so you can hear it in your head.",
+      "z": "先弹目标音，让它在脑子里有声音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 44,
+      "w": "Bend slowly until you match the pitch.",
+      "z": "慢慢推弦，直到音高对上。"
+    },
+    {
+      "source": "MORE4",
+      "index": 45,
+      "w": "If the bend is flat, push a little further.",
+      "z": "如果推弦偏低，再多推一点。"
+    },
+    {
+      "source": "MORE4",
+      "index": 46,
+      "w": "If it's sharp, pull back slightly.",
+      "z": "如果偏高，稍微收回一点。"
+    },
+    {
+      "source": "MORE4",
+      "index": 47,
+      "w": "Check your pitch against the open string or a tuner.",
+      "z": "用空弦或调音器核对音高。"
+    },
+    {
+      "source": "MORE4",
+      "index": 48,
+      "w": "Hold the bend for a second before you release it.",
+      "z": "推到位后停一秒再放弦。"
+    },
+    {
+      "source": "MORE4",
+      "index": 49,
+      "w": "Add some vibrato at the top of the bend.",
+      "z": "在推弦最高点加一点揉弦。"
+    },
+    {
+      "source": "MORE4",
+      "index": 50,
+      "w": "Put your thumb over the top of the neck for more leverage.",
+      "z": "把拇指绕到琴颈上方，借力更多。"
+    },
+    {
+      "source": "MORE4",
+      "index": 51,
+      "w": "Mute the other strings so they don't ring out.",
+      "z": "把其他弦闷住，别让它们乱响。"
+    },
+    {
+      "source": "MORE4",
+      "index": 52,
+      "w": "Don't let the string slip out from under your finger.",
+      "z": "别让琴弦从手指下滑出去。"
+    },
+    {
+      "source": "MORE4",
+      "index": 53,
+      "w": "A pre-bend means you bend first and then pick the note.",
+      "z": "预推弦是先推好再拨弦。"
+    },
+    {
+      "source": "MORE4",
+      "index": 54,
+      "w": "Bend up and then let it fall back slowly.",
+      "z": "先推上去，再慢慢放回来。"
+    },
+    {
+      "source": "MORE4",
+      "index": 55,
+      "w": "Heavier strings are harder to bend.",
+      "z": "弦越粗越难推。"
+    },
+    {
+      "source": "MORE4",
+      "index": 56,
+      "w": "A capo lets you play in a different key without changing the chord shapes.",
+      "z": "变调夹让你不改指型就能换调弹奏。"
+    },
+    {
+      "source": "MORE4",
+      "index": 57,
+      "w": "Put the capo on the third fret and play the same chords.",
+      "z": "把变调夹夹在三品，弹同样的和弦。"
+    },
+    {
+      "source": "MORE4",
+      "index": 58,
+      "w": "Each fret raises the pitch by one half step.",
+      "z": "每升一品，音高升高一个半音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 59,
+      "w": "Place the capo right behind the fret, not on top of it.",
+      "z": "变调夹要夹在品丝后面，不要压在品丝上。"
+    },
+    {
+      "source": "MORE4",
+      "index": 60,
+      "w": "Make sure the capo is straight and all the strings ring clearly.",
+      "z": "确保变调夹夹得平直，所有弦都响得清楚。"
+    },
+    {
+      "source": "MORE4",
+      "index": 61,
+      "w": "If the strings buzz, move the capo closer to the fret.",
+      "z": "如果有杂音，把变调夹再往品丝靠近一点。"
+    },
+    {
+      "source": "MORE4",
+      "index": 62,
+      "w": "Don't squeeze the capo too tight or the strings will go sharp.",
+      "z": "变调夹别夹太紧，否则弦会偏高。"
+    },
+    {
+      "source": "MORE4",
+      "index": 63,
+      "w": "Retune after you put the capo on.",
+      "z": "夹上变调夹后要重新调音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 64,
+      "w": "A capo is useful when a song is too low for your voice.",
+      "z": "歌曲对你的嗓音太低时，变调夹很有用。"
+    },
+    {
+      "source": "MORE4",
+      "index": 65,
+      "w": "Move the capo up until the key suits your voice.",
+      "z": "把变调夹往上移，直到调适合你的嗓音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 66,
+      "w": "You are still playing the same chord shapes, but the real key has changed.",
+      "z": "你弹的指型没变，但实际调已经变了。"
+    },
+    {
+      "source": "MORE4",
+      "index": 67,
+      "w": "With the capo on the second fret, a G shape sounds like an A.",
+      "z": "变调夹夹二品时，G 指型听起来是 A 和弦。"
+    },
+    {
+      "source": "MORE4",
+      "index": 68,
+      "w": "Take the capo off when you play in the original key.",
+      "z": "用原调弹的时候就把变调夹取下来。"
+    },
+    {
+      "source": "MORE4",
+      "index": 69,
+      "w": "Check the tuning every time you move the capo.",
+      "z": "每次移动变调夹都要检查调音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 70,
+      "w": "First, plug your guitar into the amp with a cable.",
+      "z": "首先，用导线把吉他连到音箱上。"
+    },
+    {
+      "source": "MORE4",
+      "index": 71,
+      "w": "Turn the volume all the way down before you plug in.",
+      "z": "插线前先把音量调到最小。"
+    },
+    {
+      "source": "MORE4",
+      "index": 72,
+      "w": "Switch on the amp and let it warm up.",
+      "z": "打开音箱，让它预热。"
+    },
+    {
+      "source": "MORE4",
+      "index": 73,
+      "w": "Start with the gain at about halfway.",
+      "z": "增益先调到一半左右。"
+    },
+    {
+      "source": "MORE4",
+      "index": 74,
+      "w": "If it sounds too muddy, turn the bass down.",
+      "z": "如果听起来太浑浊，把低音调小。"
+    },
+    {
+      "source": "MORE4",
+      "index": 75,
+      "w": "If it sounds too harsh, roll off some treble.",
+      "z": "如果太刺耳，削减一些高音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 76,
+      "w": "Boost the mids to cut through the mix.",
+      "z": "提升中频，让声音在混音里更突出。"
+    },
+    {
+      "source": "MORE4",
+      "index": 77,
+      "w": "Set the reverb low so the sound stays clear.",
+      "z": "混响调低一点，声音才清晰。"
+    },
+    {
+      "source": "MORE4",
+      "index": 78,
+      "w": "Put the overdrive pedal before the delay.",
+      "z": "把过载踏板放在延迟前面。"
+    },
+    {
+      "source": "MORE4",
+      "index": 79,
+      "w": "The order of your pedals changes the sound.",
+      "z": "效果器的顺序会改变声音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 80,
+      "w": "Check that your power supply matches the pedal.",
+      "z": "检查电源和效果器是否匹配。"
+    },
+    {
+      "source": "MORE4",
+      "index": 81,
+      "w": "If you hear a hum, try moving away from the amp.",
+      "z": "如果听到嗡嗡声，试着离音箱远一点。"
+    },
+    {
+      "source": "MORE4",
+      "index": 82,
+      "w": "A noisy cable can cause crackling.",
+      "z": "导线有问题会产生啧啡声。"
+    },
+    {
+      "source": "MORE4",
+      "index": 83,
+      "w": "Feedback happens when the guitar is too close to the speaker.",
+      "z": "吉他离音箱太近就会啸叫。"
+    },
+    {
+      "source": "MORE4",
+      "index": 84,
+      "w": "Turn down the gain to reduce the noise.",
+      "z": "调低增益来减少噪音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 85,
+      "w": "Tune your guitar before you adjust the sound.",
+      "z": "先调音，再调音色。"
+    },
+    {
+      "source": "MORE4",
+      "index": 86,
+      "w": "Use a clip-on tuner and pluck each string one at a time.",
+      "z": "用夹式调音器，一根一根地拨弦。"
+    },
+    {
+      "source": "MORE4",
+      "index": 87,
+      "w": "Tune up to the note instead of down.",
+      "z": "调音时从下往上调到目标音。"
+    },
+    {
+      "source": "MORE4",
+      "index": 88,
+      "w": "Stretch new strings so they stay in tune.",
+      "z": "新弦要拉伸几次，音才会稳定。"
+    },
+    {
+      "source": "MORE4",
+      "index": 89,
+      "w": "Change your strings every few months.",
+      "z": "每隔几个月换一次弦。"
+    },
+    {
+      "source": "MORE4",
+      "index": 90,
+      "w": "If the action is too high, the guitar is hard to play.",
+      "z": "如果弦距太高，吉他会很难按。"
+    },
+    {
+      "source": "MORE4",
+      "index": 91,
+      "w": "Ask a technician to do a setup.",
+      "z": "请技师帮忙做一次调校。"
+    },
+    {
+      "source": "MORE4",
+      "index": 92,
+      "w": "Connect the audio interface to your computer with a USB cable.",
+      "z": "用 USB 线把声卡连到电脑。"
+    },
+    {
+      "source": "MORE4",
+      "index": 93,
+      "w": "Monitor with headphones to avoid feedback.",
+      "z": "用耳机监听，避免啸叫。"
+    },
+    {
+      "source": "MORE4",
+      "index": 94,
+      "w": "Record a dry signal and add effects later.",
+      "z": "先录干声，之后再加效果"
+    },
+    {
+      "source": "MORE5",
+      "index": 0,
+      "w": "Student: Why do my fingers hurt when I play?",
+      "z": "学生：我弹琴时手指为什么会疼？"
+    },
+    {
+      "source": "MORE5",
+      "index": 1,
+      "w": "Teacher: That's normal at first, and your fingertips will get tougher in a few weeks.",
+      "z": "老师：一开始这很正常，几周后指尖会变得更耐磨。"
+    },
+    {
+      "source": "MORE5",
+      "index": 2,
+      "w": "Student: How long should I practice every day?",
+      "z": "学生：每天该练多久？"
+    },
+    {
+      "source": "MORE5",
+      "index": 3,
+      "w": "Teacher: Twenty minutes of focused practice is better than two hours of rushing.",
+      "z": "老师：二十分钟专注的练习好过两小时的赶进度。"
+    },
+    {
+      "source": "MORE5",
+      "index": 4,
+      "w": "Student: Why do my strings buzz?",
+      "z": "学生：我的琴弦为什么打品？"
+    },
+    {
+      "source": "MORE5",
+      "index": 5,
+      "w": "Teacher: Move your finger closer to the fret and press a little harder.",
+      "z": "老师：手指靠近品丝，再稍微用力一点。"
+    },
+    {
+      "source": "MORE5",
+      "index": 6,
+      "w": "Student: Why does my barre chord sound dead?",
+      "z": "学生：我的横按和弦为什么发闷？"
+    },
+    {
+      "source": "MORE5",
+      "index": 7,
+      "w": "Teacher: Roll your index finger slightly onto its side and press just behind the fret.",
+      "z": "老师：食指稍微侧过来一点，按在品丝后面。"
+    },
+    {
+      "source": "MORE5",
+      "index": 8,
+      "w": "Student: I can't switch chords fast enough.",
+      "z": "学生：我换和弦不够快。"
+    },
+    {
+      "source": "MORE5",
+      "index": 9,
+      "w": "Teacher: Slow down, and practice just the change without strumming.",
+      "z": "老师：放慢速度，只练换位，不要扫弦。"
+    },
+    {
+      "source": "MORE5",
+      "index": 10,
+      "w": "Student: How do I keep time?",
+      "z": "学生：怎么才能节奏稳？"
+    },
+    {
+      "source": "MORE5",
+      "index": 11,
+      "w": "Teacher: Practice with a metronome and tap your foot.",
+      "z": "老师：用节拍器练，并用脚打拍子。"
+    },
+    {
+      "source": "MORE5",
+      "index": 12,
+      "w": "Student: My strumming sounds uneven.",
+      "z": "学生：我的扫弦不均匀。"
+    },
+    {
+      "source": "MORE5",
+      "index": 13,
+      "w": "Teacher: Keep your wrist loose and let your hand keep moving down and up.",
+      "z": "老师：手腕放松，让手一直上下摆动。"
+    },
+    {
+      "source": "MORE5",
+      "index": 14,
+      "w": "Student: Should I use a pick or my fingers?",
+      "z": "学生：该用拨片还是手指？"
+    },
+    {
+      "source": "MORE5",
+      "index": 15,
+      "w": "Teacher: Both are fine, so choose what suits the style of the song.",
+      "z": "老师：都可以，看歌曲风格选。"
+    },
+    {
+      "source": "MORE5",
+      "index": 16,
+      "w": "Student: How do I know if my guitar is in tune?",
+      "z": "学生：怎么知道琴有没有调准？"
+    },
+    {
+      "source": "MORE5",
+      "index": 17,
+      "w": "Teacher: Use a tuner and check every string before you start.",
+      "z": "老师：用调音器，开始前检查每根弦。"
+    },
+    {
+      "source": "MORE5",
+      "index": 18,
+      "w": "Student: How often should I change my strings?",
+      "z": "学生：多久换一次弦？"
+    },
+    {
+      "source": "MORE5",
+      "index": 19,
+      "w": "Teacher: Every two or three months, or sooner if they sound dull.",
+      "z": "老师：每两三个月一次，声音发闷就提前换。"
+    },
+    {
+      "source": "MORE5",
+      "index": 20,
+      "w": "Student: Can I learn songs before I learn music theory?",
+      "z": "学生：可以不学乐理先学歌吗？"
+    },
+    {
+      "source": "MORE5",
+      "index": 21,
+      "w": "Teacher: Yes, and theory will make more sense once you have played some songs.",
+      "z": "老师：可以，弹过一些歌后乐理会更好理解。"
+    },
+    {
+      "source": "MORE5",
+      "index": 22,
+      "w": "Student: What should I learn first, chords or scales?",
+      "z": "学生：先学和弦还是音阶？"
+    },
+    {
+      "source": "MORE5",
+      "index": 23,
+      "w": "Teacher: Start with chords, because they help you play songs sooner.",
+      "z": "老师：先学和弦，它们能让你更快弹歌。"
+    },
+    {
+      "source": "MORE5",
+      "index": 24,
+      "w": "Student: What's the difference between a major and a minor chord?",
+      "z": "学生：大和弦和小和弦有什么区别？"
+    },
+    {
+      "source": "MORE5",
+      "index": 25,
+      "w": "Teacher: The third note is different, and that makes the minor chord sound sadder.",
+      "z": "老师：三音不同，所以小和弦听起来更忧伤。"
+    },
+    {
+      "source": "MORE5",
+      "index": 26,
+      "w": "Student: How do I read a chord chart?",
+      "z": "学生：怎么看和弦图？"
+    },
+    {
+      "source": "MORE5",
+      "index": 27,
+      "w": "Teacher: The dots show where to put your fingers, and the numbers tell you which finger to use.",
+      "z": "老师：圆点是手指的位置，数字告诉你用哪根手指。"
+    },
+    {
+      "source": "MORE5",
+      "index": 28,
+      "w": "Student: How do I read tab?",
+      "z": "学生：怎么看六线谱？"
+    },
+    {
+      "source": "MORE5",
+      "index": 29,
+      "w": "Teacher: Each line is a string and each number is a fret.",
+      "z": "老师：每条线是一根弦，每个数字是一个品位。"
+    },
+    {
+      "source": "MORE5",
+      "index": 30,
+      "w": "Student: Is it too late for me to start?",
+      "z": "学生：我现在开始是不是太晚？"
+    },
+    {
+      "source": "MORE5",
+      "index": 31,
+      "w": "Teacher: It's never too late, and many adults learn very well.",
+      "z": "老师：永远不晚，很多成年人学得很好。"
+    },
+    {
+      "source": "MORE5",
+      "index": 32,
+      "w": "Student: Why do I forget what I practiced?",
+      "z": "学生：为什么我练过的会忘？"
+    },
+    {
+      "source": "MORE5",
+      "index": 33,
+      "w": "Teacher: Short daily practice works better than one long session each week.",
+      "z": "老师：每天短练比每周一次长练更有效。"
+    },
+    {
+      "source": "MORE5",
+      "index": 34,
+      "w": "Student: How can I play faster?",
+      "z": "学生：怎么才能弹得更快？"
+    },
+    {
+      "source": "MORE5",
+      "index": 35,
+      "w": "Teacher: Start slow, stay relaxed, and increase the speed bit by bit.",
+      "z": "老师：从慢速开始，保持放松，一点点加速。"
+    },
+    {
+      "source": "MORE5",
+      "index": 36,
+      "w": "Student: My left hand gets tired quickly.",
+      "z": "学生：我的左手很快就累。"
+    },
+    {
+      "source": "MORE5",
+      "index": 37,
+      "w": "Teacher: Take short breaks, and make sure you're not squeezing too hard.",
+      "z": "老师：多休息一会儿，注意别捏得太用力。"
+    },
+    {
+      "source": "MORE5",
+      "index": 38,
+      "w": "Student: Why does my sound feel thin?",
+      "z": "学生：为什么我的声音听起来很单薄？"
+    },
+    {
+      "source": "MORE5",
+      "index": 39,
+      "w": "Teacher: Check your technique and try playing closer to the soundhole.",
+      "z": "老师：检查你的技术，试着在靠近音孔处弹。"
+    },
+    {
+      "source": "MORE5",
+      "index": 40,
+      "w": "Student: Which guitar should I buy?",
+      "z": "学生：该买哪把吉他？"
+    },
+    {
+      "source": "MORE5",
+      "index": 41,
+      "w": "Teacher: Pick one that feels comfortable and stays in tune.",
+      "z": "老师：选手感舒服、音准稳定的。"
+    },
+    {
+      "source": "MORE5",
+      "index": 42,
+      "w": "Student: Do I need an amp?",
+      "z": "学生：我需要音箱吗？"
+    },
+    {
+      "source": "MORE5",
+      "index": 43,
+      "w": "Teacher: Only for an electric guitar, and a small practice amp is enough.",
+      "z": "老师：只有电吉他需要，小型练习音箱就够了。"
+    },
+    {
+      "source": "MORE5",
+      "index": 44,
+      "w": "Student: What does a capo do?",
+      "z": "学生：变调夹有什么用？"
+    },
+    {
+      "source": "MORE5",
+      "index": 45,
+      "w": "Teacher: It raises the pitch, so you can play in a different key with the same shapes.",
+      "z": "老师：它会升高音高，让你用同样的指型弹不同的调。"
+    },
+    {
+      "source": "MORE5",
+      "index": 46,
+      "w": "Student: How do I sing and play at the same time?",
+      "z": "学生：怎么才能边弹边唱？"
+    },
+    {
+      "source": "MORE5",
+      "index": 47,
+      "w": "Teacher: Get the strumming pattern on autopilot first, then add the vocals.",
+      "z": "老师：先把扫弦节奏练到不用想，再加上唱。"
+    },
+    {
+      "source": "MORE5",
+      "index": 48,
+      "w": "Student: How do I find the key of a song?",
+      "z": "学生：怎么找出一首歌的调？"
+    },
+    {
+      "source": "MORE5",
+      "index": 49,
+      "w": "Teacher: Listen for the chord that sounds like home, and that's usually the key.",
+      "z": "老师：听最像“回家”的那个和弦，通常就是主调。"
+    },
+    {
+      "source": "MORE5",
+      "index": 50,
+      "w": "Student: How do I play by ear?",
+      "z": "学生：怎么凭耳朵扒歌？"
+    },
+    {
+      "source": "MORE5",
+      "index": 51,
+      "w": "Teacher: Hum the melody first, then search for the notes on the fretboard.",
+      "z": "老师：先哼出旋律，再在指板上找音。"
+    },
+    {
+      "source": "MORE5",
+      "index": 52,
+      "w": "Student: Can you play it again, a little slower?",
+      "z": "学生：你能再慢一点弹一遍吗？"
+    },
+    {
+      "source": "MORE5",
+      "index": 53,
+      "w": "Teacher: Of course, watch my right hand this time.",
+      "z": "老师：当然可以，这次注意看我的右手。"
+    },
+    {
+      "source": "MORE5",
+      "index": 54,
+      "w": "Student: Can you show me that part again?",
+      "z": "学生：你能再演示一下那一段吗？"
+    },
+    {
+      "source": "MORE5",
+      "index": 55,
+      "w": "Teacher: Sure, let me break it down into small steps.",
+      "z": "老师：好的，我把它拆成几个小步骤。"
+    },
+    {
+      "source": "MORE5",
+      "index": 56,
+      "w": "Student: I don't understand this part.",
+      "z": "学生：我不明白这一部分。"
+    },
+    {
+      "source": "MORE5",
+      "index": 57,
+      "w": "Teacher: No problem, let's go through it one step at a time.",
+      "z": "老师：没关系，我们一步一步来。"
+    },
+    {
+      "source": "MORE5",
+      "index": 58,
+      "w": "Student: Is this right?",
+      "z": "学生：这样对吗？"
+    },
+    {
+      "source": "MORE5",
+      "index": 59,
+      "w": "Teacher: Almost, but your second finger is slightly off the string.",
+      "z": "老师：差不多了，但你的二指有点离开了琴弦。"
+    },
+    {
+      "source": "MORE5",
+      "index": 60,
+      "w": "Student: Why does it sound different from the video?",
+      "z": "学生：为什么和视频里的声音不一样？"
+    },
+    {
+      "source": "MORE5",
+      "index": 61,
+      "w": "Teacher: The tuning or the capo position might be different, so let's check.",
+      "z": "老师：可能是调音或变调夹位置不同，我们检查一下。"
+    },
+    {
+      "source": "MORE5",
+      "index": 62,
+      "w": "Student: Did I make any mistakes?",
+      "z": "学生：我有没有弹错？"
+    },
+    {
+      "source": "MORE5",
+      "index": 63,
+      "w": "Teacher: Only a few, and the first part was very clean.",
+      "z": "老师：只有几处，第一段非常干净。"
+    },
+    {
+      "source": "MORE5",
+      "index": 64,
+      "w": "Student: What should I practice this week?",
+      "z": "学生：这周该练什么？"
+    },
+    {
+      "source": "MORE5",
+      "index": 65,
+      "w": "Teacher: Work on the chord changes and the strumming pattern from today's lesson.",
+      "z": "老师：练今天课上的换和弦和扫弦节奏。"
+    },
+    {
+      "source": "MORE5",
+      "index": 66,
+      "w": "Student: How will I know that I'm improving?",
+      "z": "学生：我怎么知道自己在进步？"
+    },
+    {
+      "source": "MORE5",
+      "index": 67,
+      "w": "Teacher: Record yourself now and compare it with a recording next month.",
+      "z": "老师：现在录一段，下个月再对比。"
+    },
+    {
+      "source": "MORE5",
+      "index": 68,
+      "w": "Student: I don't have time to practice.",
+      "z": "学生：我没时间练习。"
+    },
+    {
+      "source": "MORE5",
+      "index": 69,
+      "w": "Teacher: Even ten minutes a day will help, so try to keep a regular schedule.",
+      "z": "老师：每天十分钟也有帮助，尽量保持固定的时间。"
+    },
+    {
+      "source": "MORE5",
+      "index": 70,
+      "w": "Student: I feel stuck and I'm losing motivation.",
+      "z": "学生：我卡住了，也没动力了。"
+    },
+    {
+      "source": "MORE5",
+      "index": 71,
+      "w": "Teacher: That happens to everyone, so let's pick a song you really love.",
+      "z": "老师：每个人都会这样，我们来选一首你真正喜欢的歌。"
+    },
+    {
+      "source": "MORE5",
+      "index": 72,
+      "w": "Student: Is my posture okay?",
+      "z": "学生：我的姿势对吗？"
+    },
+    {
+      "source": "MORE5",
+      "index": 73,
+      "w": "Teacher: Sit up straight, and keep the guitar close to your body.",
+      "z": "老师：坐直，把琴贴近身体。"
+    },
+    {
+      "source": "MORE5",
+      "index": 74,
+      "w": "Student: How do I stop my thumb from tensing up?",
+      "z": "学生：怎么避免拇指紧张？"
+    },
+    {
+      "source": "MORE5",
+      "index": 75,
+      "w": "Teacher: Keep it behind the neck and imagine holding a small ball.",
+      "z": "老师：放在琴颈后面，想象握着一个小球。"
+    },
+    {
+      "source": "MORE5",
+      "index": 76,
+      "w": "Student: How do I mute the other strings?",
+      "z": "学生：怎么闷住其他弦？"
+    },
+    {
+      "source": "MORE5",
+      "index": 77,
+      "w": "Teacher: Lightly touch them with the side of your finger or the palm of your hand.",
+      "z": "老师：用手指侧面或手掌轻轻碰住它们。"
+    },
+    {
+      "source": "MORE5",
+      "index": 78,
+      "w": "Student: How do I make my chords sound cleaner?",
+      "z": "学生：怎么让和弦更干净？"
+    },
+    {
+      "source": "MORE5",
+      "index": 79,
+      "w": "Teacher: Check that every finger is on its fingertip and not touching the next string.",
+      "z": "老师：确认每根手指都用指尖，没有碰到相邻的弦。"
+    },
+    {
+      "source": "MORE5",
+      "index": 80,
+      "w": "Student: What does it mean to play with feeling?",
+      "z": "学生：有感情地弹是什么意思？"
+    },
+    {
+      "source": "MORE5",
+      "index": 81,
+      "w": "Teacher: It means to follow the dynamics, and don't play every note at the same volume.",
+      "z": "老师：意思是注意强弱变化，别每个音都一样响。"
+    },
+    {
+      "source": "MORE5",
+      "index": 82,
+      "w": "Student: What should I do before a performance?",
+      "z": "学生：演出前该做什么？"
+    },
+    {
+      "source": "MORE5",
+      "index": 83,
+      "w": "Teacher: Practice the song slowly, then play it through without stopping.",
+      "z": "老师：先慢慢练，然后不停地完整弹一遍。"
+    },
+    {
+      "source": "MORE5",
+      "index": 84,
+      "w": "Student: I get nervous when I play in front of people.",
+      "z": "学生：在别人面前弹我会紧张。"
+    },
+    {
+      "source": "MORE5",
+      "index": 85,
+      "w": "Teacher: Play for a friend first, and breathe slowly before you start.",
+      "z": "老师：先弹给朋友听，开始前慢慢呼吸。"
+    },
+    {
+      "source": "MORE5",
+      "index": 86,
+      "w": "Student: Where can I find good practice material?",
+      "z": "学生：哪里能找到好的练习材料？"
+    },
+    {
+      "source": "MORE5",
+      "index": 87,
+      "w": "Teacher: I'll send you a backing track and the chord chart after class.",
+      "z": "老师：下课后我把伴奏音轨和和弦图发给你。"
+    },
+    {
+      "source": "MORE5",
+      "index": 88,
+      "w": "Student: When is our next lesson?",
+      "z": "学生：下节课什么时候？"
+    },
+    {
+      "source": "MORE5",
+      "index": 89,
+      "w": "Teacher: Same time next week, and please bring your guitar and your notebook.",
+      "z": "老师：下周同一时间，记得带上吉他和笔记本。"
+    },
+    {
+      "source": "MORE6",
+      "index": 0,
+      "w": "supertonic",
+      "z": "上主音"
+    },
+    {
+      "source": "MORE6",
+      "index": 1,
+      "w": "mediant",
+      "z": "中音"
+    },
+    {
+      "source": "MORE6",
+      "index": 2,
+      "w": "subdominant",
+      "z": "下属音"
+    },
+    {
+      "source": "MORE6",
+      "index": 3,
+      "w": "submediant",
+      "z": "下中音"
+    },
+    {
+      "source": "MORE6",
+      "index": 4,
+      "w": "leading tone",
+      "z": "导音"
+    },
+    {
+      "source": "MORE6",
+      "index": 5,
+      "w": "major chord",
+      "z": "大和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 6,
+      "w": "minor chord",
+      "z": "小和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 7,
+      "w": "diminished chord",
+      "z": "减和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 8,
+      "w": "augmented chord",
+      "z": "增和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 9,
+      "w": "seventh chord",
+      "z": "七和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 10,
+      "w": "ninth chord",
+      "z": "九和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 11,
+      "w": "sus2",
+      "z": "挂二和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 12,
+      "w": "sus4",
+      "z": "挂四和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 13,
+      "w": "add9",
+      "z": "加九和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 14,
+      "w": "minor seventh chord",
+      "z": "小七和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 15,
+      "w": "major seventh chord",
+      "z": "大七和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 16,
+      "w": "half diminished",
+      "z": "半减七和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 17,
+      "w": "chord quality",
+      "z": "和弦性质"
+    },
+    {
+      "source": "MORE6",
+      "index": 18,
+      "w": "chord symbol",
+      "z": "和弦标记"
+    },
+    {
+      "source": "MORE6",
+      "index": 19,
+      "w": "Roman numeral",
+      "z": "罗马数字级数"
+    },
+    {
+      "source": "MORE6",
+      "index": 20,
+      "w": "circle of fifths",
+      "z": "五度圈"
+    },
+    {
+      "source": "MORE6",
+      "index": 21,
+      "w": "parallel minor",
+      "z": "同主音小调"
+    },
+    {
+      "source": "MORE6",
+      "index": 22,
+      "w": "relative major",
+      "z": "关系大调"
+    },
+    {
+      "source": "MORE6",
+      "index": 23,
+      "w": "borrowed chord",
+      "z": "借用和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 24,
+      "w": "secondary dominant",
+      "z": "副属和弦"
+    },
+    {
+      "source": "MORE6",
+      "index": 25,
+      "w": "tritone substitution",
+      "z": "三全音替代"
+    },
+    {
+      "source": "MORE6",
+      "index": 26,
+      "w": "plagal cadence",
+      "z": "变格终止"
+    },
+    {
+      "source": "MORE6",
+      "index": 27,
+      "w": "authentic cadence",
+      "z": "正格终止"
+    },
+    {
+      "source": "MORE6",
+      "index": 28,
+      "w": "deceptive cadence",
+      "z": "阻碍终止"
+    },
+    {
+      "source": "MORE6",
+      "index": 29,
+      "w": "half cadence",
+      "z": "半终止"
+    },
+    {
+      "source": "MORE6",
+      "index": 30,
+      "w": "modal interchange",
+      "z": "调式交换"
+    },
+    {
+      "source": "MORE6",
+      "index": 31,
+      "w": "compound interval",
+      "z": "复合音程"
+    },
+    {
+      "source": "MORE6",
+      "index": 32,
+      "w": "melodic interval",
+      "z": "旋律音程"
+    },
+    {
+      "source": "MORE6",
+      "index": 33,
+      "w": "harmonic interval",
+      "z": "和声音程"
+    },
+    {
+      "source": "MORE6",
+      "index": 34,
+      "w": "leap",
+      "z": "跳进"
+    },
+    {
+      "source": "MORE6",
+      "index": 35,
+      "w": "stepwise",
+      "z": "级进的"
+    },
+    {
+      "source": "MORE6",
+      "index": 36,
+      "w": "root position",
+      "z": "原位"
+    },
+    {
+      "source": "MORE6",
+      "index": 37,
+      "w": "bass note",
+      "z": "低音音符"
+    },
+    {
+      "source": "MORE6",
+      "index": 38,
+      "w": "pedal tone",
+      "z": "持续音"
+    },
+    {
+      "source": "MORE6",
+      "index": 39,
+      "w": "drone",
+      "z": "持续低音"
+    },
+    {
+      "source": "MORE6",
+      "index": 40,
+      "w": "ostinato",
+      "z": "固定音型"
+    },
+    {
+      "source": "MORE6",
+      "index": 41,
+      "w": "counterpoint",
+      "z": "对位"
+    },
+    {
+      "source": "MORE6",
+      "index": 42,
+      "w": "polyphony",
+      "z": "复调"
+    },
+    {
+      "source": "MORE6",
+      "index": 43,
+      "w": "texture",
+      "z": "织体"
+    },
+    {
+      "source": "MORE6",
+      "index": 44,
+      "w": "dynamics",
+      "z": "力度变化"
+    },
+    {
+      "source": "MORE6",
+      "index": 45,
+      "w": "forte",
+      "z": "强"
+    },
+    {
+      "source": "MORE6",
+      "index": 46,
+      "w": "piano",
+      "z": "弱"
+    },
+    {
+      "source": "MORE6",
+      "index": 47,
+      "w": "crescendo",
+      "z": "渐强"
+    },
+    {
+      "source": "MORE6",
+      "index": 48,
+      "w": "diminuendo",
+      "z": "渐弱"
+    },
+    {
+      "source": "MORE6",
+      "index": 49,
+      "w": "fermata",
+      "z": "延长记号"
+    },
+    {
+      "source": "MORE6",
+      "index": 50,
+      "w": "ritardando",
+      "z": "渐慢"
+    },
+    {
+      "source": "MORE6",
+      "index": 51,
+      "w": "accelerando",
+      "z": "渐快"
+    },
+    {
+      "source": "MORE6",
+      "index": 52,
+      "w": "a tempo",
+      "z": "回到原速"
+    },
+    {
+      "source": "MORE6",
+      "index": 53,
+      "w": "rubato",
+      "z": "自由速度"
+    },
+    {
+      "source": "MORE6",
+      "index": 54,
+      "w": "allegro",
+      "z": "快板"
+    },
+    {
+      "source": "MORE6",
+      "index": 55,
+      "w": "andante",
+      "z": "行板"
+    },
+    {
+      "source": "MORE6",
+      "index": 56,
+      "w": "adagio",
+      "z": "慢板"
+    },
+    {
+      "source": "MORE6",
+      "index": 57,
+      "w": "moderato",
+      "z": "中速"
+    },
+    {
+      "source": "MORE6",
+      "index": 58,
+      "w": "coda",
+      "z": "结尾段"
+    },
+    {
+      "source": "MORE6",
+      "index": 59,
+      "w": "da capo",
+      "z": "从头反复"
+    },
+    {
+      "source": "MORE6",
+      "index": 60,
+      "w": "segno",
+      "z": "记号处反复"
+    },
+    {
+      "source": "MORE6",
+      "index": 61,
+      "w": "lead sheet",
+      "z": "旋律和弦谱"
+    },
+    {
+      "source": "MORE6",
+      "index": 62,
+      "w": "fake book",
+      "z": "和弦乐谱集"
+    },
+    {
+      "source": "MORE6",
+      "index": 63,
+      "w": "vamp",
+      "z": "循环即兴段"
+    },
+    {
+      "source": "MORE6",
+      "index": 64,
+      "w": "consonance",
+      "z": "协和"
+    },
+    {
+      "source": "MORE6",
+      "index": 65,
+      "w": "dissonance",
+      "z": "不协和"
+    },
+    {
+      "source": "MORE6",
+      "index": 66,
+      "w": "harmonic series",
+      "z": "泛音列"
+    },
+    {
+      "source": "MORE6",
+      "index": 67,
+      "w": "fundamental",
+      "z": "基音"
+    },
+    {
+      "source": "MORE6",
+      "index": 68,
+      "w": "frequency",
+      "z": "频率"
+    },
+    {
+      "source": "MORE6",
+      "index": 69,
+      "w": "timbre",
+      "z": "音色"
+    },
+    {
+      "source": "MORE6",
+      "index": 70,
+      "w": "amplitude",
+      "z": "振幅"
+    },
+    {
+      "source": "MORE6",
+      "index": 71,
+      "w": "vibration",
+      "z": "振动"
+    },
+    {
+      "source": "MORE6",
+      "index": 72,
+      "w": "resonance",
+      "z": "共鸣"
+    },
+    {
+      "source": "MORE6",
+      "index": 73,
+      "w": "In fingerstyle, each finger has its own job.",
+      "z": "指弹时，每根手指各有各的任务。"
+    },
+    {
+      "source": "MORE6",
+      "index": 74,
+      "w": "Use your thumb for the bass strings and your fingers for the treble strings.",
+      "z": "拇指弹低音弦，其他手指弹高音弦。"
+    },
+    {
+      "source": "MORE6",
+      "index": 75,
+      "w": "Assign your index, middle and ring fingers to the three treble strings.",
+      "z": "把食指、中指和无名指分配给三根高音弦。"
+    },
+    {
+      "source": "MORE6",
+      "index": 76,
+      "w": "Rest your thumb on the sixth string before you start.",
+      "z": "开始前先把拇指放在六弦上。"
+    },
+    {
+      "source": "MORE6",
+      "index": 77,
+      "w": "Keep your picking hand relaxed and your fingers curved.",
+      "z": "拨弦手保持放松，手指微微弯曲。"
+    },
+    {
+      "source": "MORE6",
+      "index": 78,
+      "w": "Pluck the string with the tip of your finger, not the flat part.",
+      "z": "用指尖拨弦，不要用指腹平的部分。"
+    },
+    {
+      "source": "MORE6",
+      "index": 79,
+      "w": "Pull the string slightly toward your palm.",
+      "z": "把弦稍微往掌心方向拨。"
+    },
+    {
+      "source": "MORE6",
+      "index": 80,
+      "w": "Don't pull the string up away from the guitar.",
+      "z": "不要把弦往上拉离吉他。"
+    },
+    {
+      "source": "MORE6",
+      "index": 81,
+      "w": "Let your thumb move independently from your fingers.",
+      "z": "让拇指独立于其他手指运动。"
+    },
+    {
+      "source": "MORE6",
+      "index": 82,
+      "w": "The thumb keeps a steady pulse while the fingers play the melody.",
+      "z": "拇指保持稳定的脉动，手指弹旋律。"
+    },
+    {
+      "source": "MORE6",
+      "index": 83,
+      "w": "Alternate between two bass notes with your thumb.",
+      "z": "用拇指在两个低音之间交替。"
+    },
+    {
+      "source": "MORE6",
+      "index": 84,
+      "w": "This is called an alternating bass pattern.",
+      "z": "这叫交替低音型。"
+    },
+    {
+      "source": "MORE6",
+      "index": 85,
+      "w": "The pattern repeats every bar.",
+      "z": "这个模式每小节重复一次。"
+    },
+    {
+      "source": "MORE6",
+      "index": 86,
+      "w": "Start by playing the pattern on open strings.",
+      "z": "先在空弦上练这个模式。"
+    },
+    {
+      "source": "MORE6",
+      "index": 87,
+      "w": "Once the pattern feels automatic, add the chord shapes.",
+      "z": "模式变成自动之后，再加上和弦指型。"
+    },
+    {
+      "source": "MORE6",
+      "index": 88,
+      "w": "Play each note evenly so no single note sticks out.",
+      "z": "每个音弹得均匀，别让某个音突出。"
+    },
+    {
+      "source": "MORE6",
+      "index": 89,
+      "w": "Hold down the chord for as long as possible.",
+      "z": "尽量长时间按住和弦。"
+    },
+    {
+      "source": "MORE6",
+      "index": 90,
+      "w": "Let the notes ring into each other.",
+      "z": "让音互相延续、交融。"
+    },
+    {
+      "source": "MORE6",
+      "index": 91,
+      "w": "Play the melody a little louder than the accompaniment.",
+      "z": "旋律比伴奏稍微响一点。"
+    },
+    {
+      "source": "MORE6",
+      "index": 92,
+      "w": "Bring out the melody with your ring finger.",
+      "z": "用无名指把旋律突出出来。"
+    },
+    {
+      "source": "MORE6",
+      "index": 93,
+      "w": "Don't look at your picking hand, feel the strings instead.",
+      "z": "别看拨弦手，靠感觉找弦。"
+    },
+    {
+      "source": "MORE6",
+      "index": 94,
+      "w": "Practice slowly with a metronome until each note is clean.",
+      "z": "用节拍器慢练，直到每个音都干净。"
+    },
+    {
+      "source": "MORE6",
+      "index": 95,
+      "w": "Use the tab and the notation together.",
+      "z": "同时看六线谱和五线谱。"
+    },
+    {
+      "source": "MORE6",
+      "index": 96,
+      "w": "The rest in the tab means you should stay silent.",
+      "z": "谱上的休止表示这里要保持安静。"
+    },
+    {
+      "source": "MORE6",
+      "index": 97,
+      "w": "Notice how the bass and melody work together.",
+      "z": "注意低音和旋律是怎么配合的。"
+    },
+    {
+      "source": "MORE6",
+      "index": 98,
+      "w": "Try to play the song without looking at the tab.",
+      "z": "试着不看谱子弹这首歌。"
+    },
+    {
+      "source": "MORE6",
+      "index": 99,
+      "w": "Fingerstyle lets you play the melody, the bass, and the chords at the same time.",
+      "z": "指弹能让你同时弹旋律、低音和和弦。"
+    },
+    {
+      "source": "MORE6",
+      "index": 100,
+      "w": "Add a slide before the second note to give it character.",
+      "z": "在第二个音前加一个滑音，增加特色。"
+    },
+    {
+      "source": "MORE6",
+      "index": 101,
+      "w": "Use a hammer-on from the open string to the second fret.",
+      "z": "用击弦从空弦到二品。"
+    },
+    {
+      "source": "MORE6",
+      "index": 102,
+      "w": "A pull-off helps you play the notes smoothly.",
+      "z": "勾弦帮助你流畅地弹音。"
+    },
+    {
+      "source": "MORE6",
+      "index": 103,
+      "w": "Pick the strings in this order: bass, third string, second string, first string.",
+      "z": "按这个顺序拨弦：低音、三弦、二弦、一弦。"
+    },
+    {
+      "source": "MORE6",
+      "index": 104,
+      "w": "A harmonic is a bell-like sound you get by touching the string lightly.",
+      "z": "泛音是轻触琴弦得到的像钟声一样的音。"
+    },
+    {
+      "source": "MORE6",
+      "index": 105,
+      "w": "Touch the string directly above the fret, not behind it.",
+      "z": "轻触品丝正上方，而不是品丝后面。"
+    },
+    {
+      "source": "MORE6",
+      "index": 106,
+      "w": "Don't press the string down to the fretboard.",
+      "z": "不要把弦按到指板上。"
+    },
+    {
+      "source": "MORE6",
+      "index": 107,
+      "w": "Lift your finger right after you pluck the string.",
+      "z": "拨弦之后立刻抬起手指。"
+    },
+    {
+      "source": "MORE6",
+      "index": 108,
+      "w": "The twelfth fret gives you a harmonic one octave above the open string.",
+      "z": "十二品泛音比空弦高一个八度。"
+    },
+    {
+      "source": "MORE6",
+      "index": 109,
+      "w": "The seventh fret harmonic is an octave and a fifth above the open string.",
+      "z": "七品泛音比空弦高一个八度加五度。"
+    },
+    {
+      "source": "MORE6",
+      "index": 110,
+      "w": "The fifth fret harmonic is two octaves above the open string.",
+      "z": "五品泛音比空弦高两个八度。"
+    },
+    {
+      "source": "MORE6",
+      "index": 111,
+      "w": "These are called natural harmonics.",
+      "z": "这些叫自然泛音。"
+    },
+    {
+      "source": "MORE6",
+      "index": 112,
+      "w": "Artificial harmonics need your picking hand to touch the string.",
+      "z": "人工泛音需要拨弦手去触弦。"
+    },
+    {
+      "source": "MORE6",
+      "index": 113,
+      "w": "Touch the string twelve frets above the fretted note.",
+      "z": "在按住的音上方十二品处触弦。"
+    },
+    {
+      "source": "MORE6",
+      "index": 114,
+      "w": "The harmonic will be clear only if you hit the exact spot.",
+      "z": "只有触到准确位置，泛音才清晰。"
+    },
+    {
+      "source": "MORE6",
+      "index": 115,
+      "w": "If the harmonic sounds dead, move your finger a tiny bit.",
+      "z": "如果泛音发闷，把手指稍微移一点。"
+    },
+    {
+      "source": "MORE6",
+      "index": 116,
+      "w": "A pinch harmonic needs the thumb to brush the string right after the pick.",
+      "z": "捏弦泛音需要拇指在拨片之后立刻擦过琴弦。"
+    },
+    {
+      "source": "MORE6",
+      "index": 117,
+      "w": "Harmonics sound best on a guitar with fresh strings.",
+      "z": "新弦的吉他泛音最好听。"
+    },
+    {
+      "source": "MORE6",
+      "index": 118,
+      "w": "Add some harmonics at the end of the phrase to make it sparkle.",
+      "z": "在乐句末尾加一些泛音，会很闪亮。"
+    },
+    {
+      "source": "MORE6",
+      "index": 119,
+      "w": "Use a bit of reverb to make the harmonics ring.",
+      "z": "加一点混响让泛音更悠长。"
+    },
+    {
+      "source": "MORE6",
+      "index": 120,
+      "w": "Harmonics are produced at the nodes of the string.",
+      "z": "泛音产生在琴弦的节点上。"
+    },
+    {
+      "source": "MORE7",
+      "index": 0,
+      "w": "blues",
+      "z": "布鲁斯"
+    },
+    {
+      "source": "MORE7",
+      "index": 1,
+      "w": "jazz",
+      "z": "爵士"
+    },
+    {
+      "source": "MORE7",
+      "index": 2,
+      "w": "rock",
+      "z": "摇滚"
+    },
+    {
+      "source": "MORE7",
+      "index": 3,
+      "w": "pop",
+      "z": "流行音乐"
+    },
+    {
+      "source": "MORE7",
+      "index": 4,
+      "w": "folk",
+      "z": "民谣"
+    },
+    {
+      "source": "MORE7",
+      "index": 5,
+      "w": "country",
+      "z": "乡村音乐"
+    },
+    {
+      "source": "MORE7",
+      "index": 6,
+      "w": "funk",
+      "z": "放克"
+    },
+    {
+      "source": "MORE7",
+      "index": 7,
+      "w": "metal",
+      "z": "金属乐"
+    },
+    {
+      "source": "MORE7",
+      "index": 8,
+      "w": "reggae",
+      "z": "雷鬼"
+    },
+    {
+      "source": "MORE7",
+      "index": 9,
+      "w": "bossa nova",
+      "z": "波萨诺瓦"
+    },
+    {
+      "source": "MORE7",
+      "index": 10,
+      "w": "flamenco",
+      "z": "弗拉门戈"
+    },
+    {
+      "source": "MORE7",
+      "index": 11,
+      "w": "ballad",
+      "z": "抒情歌曲"
+    },
+    {
+      "source": "MORE7",
+      "index": 12,
+      "w": "unplugged",
+      "z": "不插电"
+    },
+    {
+      "source": "MORE7",
+      "index": 13,
+      "w": "singer-songwriter",
+      "z": "创作型歌手"
+    },
+    {
+      "source": "MORE7",
+      "index": 14,
+      "w": "classic rock",
+      "z": "经典摇滚"
+    },
+    {
+      "source": "MORE7",
+      "index": 15,
+      "w": "indie",
+      "z": "独立音乐"
+    },
+    {
+      "source": "MORE7",
+      "index": 16,
+      "w": "soul",
+      "z": "灵魂乐"
+    },
+    {
+      "source": "MORE7",
+      "index": 17,
+      "w": "gospel",
+      "z": "福音音乐"
+    },
+    {
+      "source": "MORE7",
+      "index": 18,
+      "w": "hard rock",
+      "z": "硬摇滚"
+    },
+    {
+      "source": "MORE7",
+      "index": 19,
+      "w": "shred",
+      "z": "飙琴"
+    },
+    {
+      "source": "MORE7",
+      "index": 20,
+      "w": "set list",
+      "z": "演出曲目单"
+    },
+    {
+      "source": "MORE7",
+      "index": 21,
+      "w": "rehearsal",
+      "z": "排练"
+    },
+    {
+      "source": "MORE7",
+      "index": 22,
+      "w": "sound check",
+      "z": "试音"
+    },
+    {
+      "source": "MORE7",
+      "index": 23,
+      "w": "stage",
+      "z": "舞台"
+    },
+    {
+      "source": "MORE7",
+      "index": 24,
+      "w": "audience",
+      "z": "观众"
+    },
+    {
+      "source": "MORE7",
+      "index": 25,
+      "w": "gig",
+      "z": "演出"
+    },
+    {
+      "source": "MORE7",
+      "index": 26,
+      "w": "open mic",
+      "z": "开放麦"
+    },
+    {
+      "source": "MORE7",
+      "index": 27,
+      "w": "busking",
+      "z": "街头卖艺"
+    },
+    {
+      "source": "MORE7",
+      "index": 28,
+      "w": "perform",
+      "z": "表演"
+    },
+    {
+      "source": "MORE7",
+      "index": 29,
+      "w": "performance",
+      "z": "演出"
+    },
+    {
+      "source": "MORE7",
+      "index": 30,
+      "w": "live",
+      "z": "现场的"
+    },
+    {
+      "source": "MORE7",
+      "index": 31,
+      "w": "backing vocals",
+      "z": "和声伴唱"
+    },
+    {
+      "source": "MORE7",
+      "index": 32,
+      "w": "lead vocal",
+      "z": "主唱"
+    },
+    {
+      "source": "MORE7",
+      "index": 33,
+      "w": "harmonize",
+      "z": "配和声"
+    },
+    {
+      "source": "MORE7",
+      "index": 34,
+      "w": "band",
+      "z": "乐队"
+    },
+    {
+      "source": "MORE7",
+      "index": 35,
+      "w": "drummer",
+      "z": "鼓手"
+    },
+    {
+      "source": "MORE7",
+      "index": 36,
+      "w": "bassist",
+      "z": "贝斯手"
+    },
+    {
+      "source": "MORE7",
+      "index": 37,
+      "w": "keyboardist",
+      "z": "键盘手"
+    },
+    {
+      "source": "MORE7",
+      "index": 38,
+      "w": "vocalist",
+      "z": "歌手"
+    },
+    {
+      "source": "MORE7",
+      "index": 39,
+      "w": "audition",
+      "z": "试奏"
+    },
+    {
+      "source": "MORE7",
+      "index": 40,
+      "w": "recital",
+      "z": "汇报演出"
+    },
+    {
+      "source": "MORE7",
+      "index": 41,
+      "w": "ensemble",
+      "z": "合奏"
+    },
+    {
+      "source": "MORE7",
+      "index": 42,
+      "w": "duet",
+      "z": "二重奏"
+    },
+    {
+      "source": "MORE7",
+      "index": 43,
+      "w": "improvisation",
+      "z": "即兴演奏"
+    },
+    {
+      "source": "MORE7",
+      "index": 44,
+      "w": "DAW",
+      "z": "数字音频工作站"
+    },
+    {
+      "source": "MORE7",
+      "index": 45,
+      "w": "plugin",
+      "z": "插件"
+    },
+    {
+      "source": "MORE7",
+      "index": 46,
+      "w": "amp simulator",
+      "z": "音箱模拟器"
+    },
+    {
+      "source": "MORE7",
+      "index": 47,
+      "w": "impulse response",
+      "z": "脉冲响应"
+    },
+    {
+      "source": "MORE7",
+      "index": 48,
+      "w": "direct input",
+      "z": "直接输入"
+    },
+    {
+      "source": "MORE7",
+      "index": 49,
+      "w": "line in",
+      "z": "线路输入"
+    },
+    {
+      "source": "MORE7",
+      "index": 50,
+      "w": "mic placement",
+      "z": "话筒摆位"
+    },
+    {
+      "source": "MORE7",
+      "index": 51,
+      "w": "condenser microphone",
+      "z": "电容麦克风"
+    },
+    {
+      "source": "MORE7",
+      "index": 52,
+      "w": "dynamic microphone",
+      "z": "动圈麦克风"
+    },
+    {
+      "source": "MORE7",
+      "index": 53,
+      "w": "pop filter",
+      "z": "防喷罩"
+    },
+    {
+      "source": "MORE7",
+      "index": 54,
+      "w": "mic stand",
+      "z": "麦克风架"
+    },
+    {
+      "source": "MORE7",
+      "index": 55,
+      "w": "XLR cable",
+      "z": "卡农线"
+    },
+    {
+      "source": "MORE7",
+      "index": 56,
+      "w": "phantom power",
+      "z": "幻象电源"
+    },
+    {
+      "source": "MORE7",
+      "index": 57,
+      "w": "sample rate",
+      "z": "采样率"
+    },
+    {
+      "source": "MORE7",
+      "index": 58,
+      "w": "buffer size",
+      "z": "缓冲区大小"
+    },
+    {
+      "source": "MORE7",
+      "index": 59,
+      "w": "track",
+      "z": "音轨"
+    },
+    {
+      "source": "MORE7",
+      "index": 60,
+      "w": "take",
+      "z": "一次录音"
+    },
+    {
+      "source": "MORE7",
+      "index": 61,
+      "w": "overdub",
+      "z": "叠录"
+    },
+    {
+      "source": "MORE7",
+      "index": 62,
+      "w": "mixdown",
+      "z": "混缩"
+    },
+    {
+      "source": "MORE7",
+      "index": 63,
+      "w": "mastering",
+      "z": "母带处理"
+    },
+    {
+      "source": "MORE7",
+      "index": 64,
+      "w": "panning",
+      "z": "声像调节"
+    },
+    {
+      "source": "MORE7",
+      "index": 65,
+      "w": "high-pass filter",
+      "z": "高通滤波器"
+    },
+    {
+      "source": "MORE7",
+      "index": 66,
+      "w": "low-pass filter",
+      "z": "低通滤波器"
+    },
+    {
+      "source": "MORE7",
+      "index": 67,
+      "w": "compression",
+      "z": "压缩"
+    },
+    {
+      "source": "MORE7",
+      "index": 68,
+      "w": "stereo",
+      "z": "立体声"
+    },
+    {
+      "source": "MORE7",
+      "index": 69,
+      "w": "mono",
+      "z": "单声道"
+    },
+    {
+      "source": "MORE7",
+      "index": 70,
+      "w": "dry",
+      "z": "干声"
+    },
+    {
+      "source": "MORE7",
+      "index": 71,
+      "w": "wet",
+      "z": "湿声"
+    },
+    {
+      "source": "MORE7",
+      "index": 72,
+      "w": "headroom",
+      "z": "动态余量"
+    },
+    {
+      "source": "MORE7",
+      "index": 73,
+      "w": "clipping",
+      "z": "削波失真"
+    },
+    {
+      "source": "MORE7",
+      "index": 74,
+      "w": "peak",
+      "z": "峰值"
+    },
+    {
+      "source": "MORE7",
+      "index": 75,
+      "w": "click track",
+      "z": "节拍轨"
+    },
+    {
+      "source": "MORE7",
+      "index": 76,
+      "w": "count-in",
+      "z": "预备拍"
+    },
+    {
+      "source": "MORE7",
+      "index": 77,
+      "w": "fret wear",
+      "z": "品丝磨损"
+    },
+    {
+      "source": "MORE7",
+      "index": 78,
+      "w": "fret buzz",
+      "z": "品丝杂音"
+    },
+    {
+      "source": "MORE7",
+      "index": 79,
+      "w": "nut slot",
+      "z": "琴枕槽"
+    },
+    {
+      "source": "MORE7",
+      "index": 80,
+      "w": "saddle",
+      "z": "下弦枕"
+    },
+    {
+      "source": "MORE7",
+      "index": 81,
+      "w": "bone nut",
+      "z": "牛骨琴枕"
+    },
+    {
+      "source": "MORE7",
+      "index": 82,
+      "w": "neck relief",
+      "z": "琴颈弧度"
+    },
+    {
+      "source": "MORE7",
+      "index": 83,
+      "w": "string height",
+      "z": "弦高"
+    },
+    {
+      "source": "MORE7",
+      "index": 84,
+      "w": "string tension",
+      "z": "弦张力"
+    },
+    {
+      "source": "MORE7",
+      "index": 85,
+      "w": "pickup height",
+      "z": "拾音器高度"
+    },
+    {
+      "source": "MORE7",
+      "index": 86,
+      "w": "shielding",
+      "z": "屏蔽"
+    },
+    {
+      "source": "MORE7",
+      "index": 87,
+      "w": "pots",
+      "z": "电位器"
+    },
+    {
+      "source": "MORE7",
+      "index": 88,
+      "w": "jack",
+      "z": "插孔"
+    },
+    {
+      "source": "MORE7",
+      "index": 89,
+      "w": "tonewood",
+      "z": "音木"
+    },
+    {
+      "source": "MORE7",
+      "index": 90,
+      "w": "spruce",
+      "z": "云杉"
+    },
+    {
+      "source": "MORE7",
+      "index": 91,
+      "w": "mahogany",
+      "z": "桃花心木"
+    },
+    {
+      "source": "MORE7",
+      "index": 92,
+      "w": "maple",
+      "z": "枫木"
+    },
+    {
+      "source": "MORE7",
+      "index": 93,
+      "w": "rosewood",
+      "z": "玫瑰木"
+    },
+    {
+      "source": "MORE7",
+      "index": 94,
+      "w": "ebony",
+      "z": "乌木"
+    },
+    {
+      "source": "MORE7",
+      "index": 95,
+      "w": "scale length",
+      "z": "弦长"
+    },
+    {
+      "source": "MORE7",
+      "index": 96,
+      "w": "cutaway",
+      "z": "切角"
+    },
+    {
+      "source": "MORE7",
+      "index": 97,
+      "w": "dreadnought",
+      "z": "大桶身吉他"
+    },
+    {
+      "source": "MORE7",
+      "index": 98,
+      "w": "parlor guitar",
+      "z": "小体型吉他"
+    },
+    {
+      "source": "MORE7",
+      "index": 99,
+      "w": "solid body",
+      "z": "实心琴身"
+    },
+    {
+      "source": "MORE7",
+      "index": 100,
+      "w": "hollow body",
+      "z": "空心琴身"
+    },
+    {
+      "source": "MORE7",
+      "index": 101,
+      "w": "semi-hollow",
+      "z": "半空心"
+    },
+    {
+      "source": "MORE7",
+      "index": 102,
+      "w": "bolt-on neck",
+      "z": "螺栓琴颈"
+    },
+    {
+      "source": "MORE7",
+      "index": 103,
+      "w": "set neck",
+      "z": "胶合琴颈"
+    },
+    {
+      "source": "MORE7",
+      "index": 104,
+      "w": "locking tuner",
+      "z": "锁弦钮"
+    },
+    {
+      "source": "MORE7",
+      "index": 105,
+      "w": "fixed bridge",
+      "z": "固定琴桥"
+    },
+    {
+      "source": "MORE7",
+      "index": 106,
+      "w": "floating bridge",
+      "z": "浮动琴桥"
+    },
+    {
+      "source": "MORE7",
+      "index": 107,
+      "w": "relic",
+      "z": "做旧"
+    },
+    {
+      "source": "MORE7",
+      "index": 108,
+      "w": "finish",
+      "z": "琴身漆面"
+    },
+    {
+      "source": "MORE7",
+      "index": 109,
+      "w": "gloss",
+      "z": "亮光"
+    },
+    {
+      "source": "MORE7",
+      "index": 110,
+      "w": "satin",
+      "z": "缎面"
+    },
+    {
+      "source": "MORE7",
+      "index": 111,
+      "w": "struggle with",
+      "z": "在……上有困难"
+    },
+    {
+      "source": "MORE7",
+      "index": 112,
+      "w": "get frustrated",
+      "z": "感到沮丧"
+    },
+    {
+      "source": "MORE7",
+      "index": 113,
+      "w": "stay motivated",
+      "z": "保持动力"
+    },
+    {
+      "source": "MORE7",
+      "index": 114,
+      "w": "set a goal",
+      "z": "设定目标"
+    },
+    {
+      "source": "MORE7",
+      "index": 115,
+      "w": "track your progress",
+      "z": "记录你的进步"
+    },
+    {
+      "source": "MORE7",
+      "index": 116,
+      "w": "improve",
+      "z": "提高"
+    },
+    {
+      "source": "MORE7",
+      "index": 117,
+      "w": "develop",
+      "z": "培养"
+    },
+    {
+      "source": "MORE7",
+      "index": 118,
+      "w": "strengthen",
+      "z": "增强"
+    },
+    {
+      "source": "MORE7",
+      "index": 119,
+      "w": "train your ear",
+      "z": "训练耳朵"
+    },
+    {
+      "source": "MORE7",
+      "index": 120,
+      "w": "ear training",
+      "z": "听力训练"
+    },
+    {
+      "source": "MORE7",
+      "index": 121,
+      "w": "pitch recognition",
+      "z": "音高辨识"
+    },
+    {
+      "source": "MORE7",
+      "index": 122,
+      "w": "relative pitch",
+      "z": "相对音感"
+    },
+    {
+      "source": "MORE7",
+      "index": 123,
+      "w": "perfect pitch",
+      "z": "绝对音感"
+    },
+    {
+      "source": "MORE7",
+      "index": 124,
+      "w": "clap",
+      "z": "拍手"
+    },
+    {
+      "source": "MORE7",
+      "index": 125,
+      "w": "tap",
+      "z": "轻敲"
+    },
+    {
+      "source": "MORE7",
+      "index": 126,
+      "w": "tone",
+      "z": "音色"
+    },
+    {
+      "source": "MORE7",
+      "index": 127,
+      "w": "clarity",
+      "z": "清晰度"
+    },
+    {
+      "source": "MORE7",
+      "index": 128,
+      "w": "attack",
+      "z": "起音"
+    },
+    {
+      "source": "MORE7",
+      "index": 129,
+      "w": "decay",
+      "z": "衰减"
+    },
+    {
+      "source": "MORE7",
+      "index": 130,
+      "w": "expression",
+      "z": "表现力"
+    },
+    {
+      "source": "MORE7",
+      "index": 131,
+      "w": "phrasing",
+      "z": "乐句处理"
+    },
+    {
+      "source": "MORE7",
+      "index": 132,
+      "w": "articulation",
+      "z": "发音方式"
+    },
+    {
+      "source": "MORE7",
+      "index": 133,
+      "w": "touch",
+      "z": "触弦力度"
+    },
+    {
+      "source": "MORE7",
+      "index": 134,
+      "w": "taste",
+      "z": "品味"
+    },
+    {
+      "source": "MORE7",
+      "index": 135,
+      "w": "style",
+      "z": "风格"
+    },
+    {
+      "source": "MORE7",
+      "index": 136,
+      "w": "technique",
+      "z": "技巧"
+    },
+    {
+      "source": "MORE7",
+      "index": 137,
+      "w": "fundamentals",
+      "z": "基本功"
+    },
+    {
+      "source": "MORE7",
+      "index": 138,
+      "w": "basics",
+      "z": "基础"
+    },
+    {
+      "source": "MORE7",
+      "index": 139,
+      "w": "theory",
+      "z": "乐理"
+    },
+    {
+      "source": "MORE7",
+      "index": 140,
+      "w": "repertoire",
+      "z": "曲库"
+    },
+    {
+      "source": "MORE7",
+      "index": 141,
+      "w": "progress",
+      "z": "进步"
+    },
+    {
+      "source": "MORE7",
+      "index": 142,
+      "w": "mastery",
+      "z": "精通"
+    },
+    {
+      "source": "MORE7",
+      "index": 143,
+      "w": "discipline",
+      "z": "自律"
+    },
+    {
+      "source": "MORE7",
+      "index": 144,
+      "w": "routine",
+      "z": "日常安排"
+    },
+    {
+      "source": "MORE7",
+      "index": 145,
+      "w": "schedule",
+      "z": "日程"
+    },
+    {
+      "source": "MORE7",
+      "index": 146,
+      "w": "focus",
+      "z": "专注"
+    },
+    {
+      "source": "MORE7",
+      "index": 147,
+      "w": "patience",
+      "z": "耐心"
+    },
+    {
+      "source": "MORE7",
+      "index": 148,
+      "w": "persistence",
+      "z": "毅力"
+    },
+    {
+      "source": "MORE7",
+      "index": 149,
+      "w": "confidence",
+      "z": "自信"
+    },
+    {
+      "source": "MORE8",
+      "index": 0,
+      "w": "major scale",
+      "z": "大调音阶"
+    },
+    {
+      "source": "MORE8",
+      "index": 1,
+      "w": "minor scale",
+      "z": "小调音阶"
+    },
+    {
+      "source": "MORE8",
+      "index": 2,
+      "w": "natural minor",
+      "z": "自然小调"
+    },
+    {
+      "source": "MORE8",
+      "index": 3,
+      "w": "scale tone",
+      "z": "音阶内音"
+    },
+    {
+      "source": "MORE8",
+      "index": 4,
+      "w": "scale pattern",
+      "z": "音阶指型"
+    },
+    {
+      "source": "MORE8",
+      "index": 5,
+      "w": "tetrachord",
+      "z": "四音列"
+    },
+    {
+      "source": "MORE8",
+      "index": 6,
+      "w": "heptatonic",
+      "z": "七声音阶的"
+    },
+    {
+      "source": "MORE8",
+      "index": 7,
+      "w": "whole tone scale",
+      "z": "全音阶"
+    },
+    {
+      "source": "MORE8",
+      "index": 8,
+      "w": "diminished scale",
+      "z": "减音阶"
+    },
+    {
+      "source": "MORE8",
+      "index": 9,
+      "w": "altered scale",
+      "z": "变化音阶"
+    },
+    {
+      "source": "MORE8",
+      "index": 10,
+      "w": "Lydian dominant",
+      "z": "利底亚属音阶"
+    },
+    {
+      "source": "MORE8",
+      "index": 11,
+      "w": "Phrygian dominant",
+      "z": "弗里几亚属音阶"
+    },
+    {
+      "source": "MORE8",
+      "index": 12,
+      "w": "bebop scale",
+      "z": "比波普音阶"
+    },
+    {
+      "source": "MORE8",
+      "index": 13,
+      "w": "modal",
+      "z": "调式的"
+    },
+    {
+      "source": "MORE8",
+      "index": 14,
+      "w": "tonal",
+      "z": "调性的"
+    },
+    {
+      "source": "MORE8",
+      "index": 15,
+      "w": "atonal",
+      "z": "无调性的"
+    },
+    {
+      "source": "MORE8",
+      "index": 16,
+      "w": "key center",
+      "z": "调中心"
+    },
+    {
+      "source": "MORE8",
+      "index": 17,
+      "w": "minor second",
+      "z": "小二度"
+    },
+    {
+      "source": "MORE8",
+      "index": 18,
+      "w": "major second",
+      "z": "大二度"
+    },
+    {
+      "source": "MORE8",
+      "index": 19,
+      "w": "perfect octave",
+      "z": "纯八度"
+    },
+    {
+      "source": "MORE8",
+      "index": 20,
+      "w": "minor sixth",
+      "z": "小六度"
+    },
+    {
+      "source": "MORE8",
+      "index": 21,
+      "w": "major sixth",
+      "z": "大六度"
+    },
+    {
+      "source": "MORE8",
+      "index": 22,
+      "w": "augmented fourth",
+      "z": "增四度"
+    },
+    {
+      "source": "MORE8",
+      "index": 23,
+      "w": "diminished fifth",
+      "z": "减五度"
+    },
+    {
+      "source": "MORE8",
+      "index": 24,
+      "w": "ninth",
+      "z": "九度"
+    },
+    {
+      "source": "MORE8",
+      "index": 25,
+      "w": "eleventh",
+      "z": "十一度"
+    },
+    {
+      "source": "MORE8",
+      "index": 26,
+      "w": "thirteenth",
+      "z": "十三度"
+    },
+    {
+      "source": "MORE8",
+      "index": 27,
+      "w": "chord function",
+      "z": "和弦功能"
+    },
+    {
+      "source": "MORE8",
+      "index": 28,
+      "w": "tonic chord",
+      "z": "主和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 29,
+      "w": "dominant chord",
+      "z": "属和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 30,
+      "w": "subdominant chord",
+      "z": "下属和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 31,
+      "w": "diatonic chord",
+      "z": "自然音阶和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 32,
+      "w": "chord substitution",
+      "z": "和弦替代"
+    },
+    {
+      "source": "MORE8",
+      "index": 33,
+      "w": "chord extension",
+      "z": "和弦延伸音"
+    },
+    {
+      "source": "MORE8",
+      "index": 34,
+      "w": "altered chord",
+      "z": "变化和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 35,
+      "w": "pivot chord",
+      "z": "枢纽和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 36,
+      "w": "drop two voicing",
+      "z": "Drop 2 和弦排列"
+    },
+    {
+      "source": "MORE8",
+      "index": 37,
+      "w": "shell voicing",
+      "z": "骨架和弦排列"
+    },
+    {
+      "source": "MORE8",
+      "index": 38,
+      "w": "rootless voicing",
+      "z": "无根音排列"
+    },
+    {
+      "source": "MORE8",
+      "index": 39,
+      "w": "quartal chord",
+      "z": "四度叠置和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 40,
+      "w": "dominant ninth",
+      "z": "属九和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 41,
+      "w": "major ninth",
+      "z": "大九和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 42,
+      "w": "minor ninth",
+      "z": "小九和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 43,
+      "w": "sixth chord",
+      "z": "六和弦"
+    },
+    {
+      "source": "MORE8",
+      "index": 44,
+      "w": "chord progression",
+      "z": "和弦进行"
+    },
+    {
+      "source": "MORE8",
+      "index": 45,
+      "w": "two-five-one",
+      "z": "二五一进行"
+    },
+    {
+      "source": "MORE8",
+      "index": 46,
+      "w": "twelve-bar blues",
+      "z": "十二小节布鲁斯"
+    },
+    {
+      "source": "MORE8",
+      "index": 47,
+      "w": "minor key",
+      "z": "小调"
+    },
+    {
+      "source": "MORE8",
+      "index": 48,
+      "w": "major key",
+      "z": "大调"
+    },
+    {
+      "source": "MORE8",
+      "index": 49,
+      "w": "functional harmony",
+      "z": "功能和声"
+    },
+    {
+      "source": "MORE8",
+      "index": 50,
+      "w": "harmonic rhythm",
+      "z": "和声节奏"
+    },
+    {
+      "source": "MORE8",
+      "index": 51,
+      "w": "harmonic analysis",
+      "z": "和声分析"
+    },
+    {
+      "source": "MORE8",
+      "index": 52,
+      "w": "parallel motion",
+      "z": "平行进行"
+    },
+    {
+      "source": "MORE8",
+      "index": 53,
+      "w": "contrary motion",
+      "z": "反向进行"
+    },
+    {
+      "source": "MORE8",
+      "index": 54,
+      "w": "oblique motion",
+      "z": "斜向进行"
+    },
+    {
+      "source": "MORE8",
+      "index": 55,
+      "w": "common tone",
+      "z": "共同音"
+    },
+    {
+      "source": "MORE8",
+      "index": 56,
+      "w": "chromatic approach",
+      "z": "半音接近"
+    },
+    {
+      "source": "MORE8",
+      "index": 57,
+      "w": "neighbor tone",
+      "z": "邻音"
+    },
+    {
+      "source": "MORE8",
+      "index": 58,
+      "w": "suspension",
+      "z": "挂留音"
+    },
+    {
+      "source": "MORE8",
+      "index": 59,
+      "w": "anticipation",
+      "z": "先现音"
+    },
+    {
+      "source": "MORE8",
+      "index": 60,
+      "w": "appoggiatura",
+      "z": "倚音"
+    },
+    {
+      "source": "MORE8",
+      "index": 61,
+      "w": "modulation",
+      "z": "转调"
+    },
+    {
+      "source": "MORE8",
+      "index": 62,
+      "w": "key change",
+      "z": "转调"
+    },
+    {
+      "source": "MORE8",
+      "index": 63,
+      "w": "meter",
+      "z": "拍子"
+    },
+    {
+      "source": "MORE8",
+      "index": 64,
+      "w": "simple meter",
+      "z": "单拍子"
+    },
+    {
+      "source": "MORE8",
+      "index": 65,
+      "w": "compound meter",
+      "z": "复拍子"
+    },
+    {
+      "source": "MORE8",
+      "index": 66,
+      "w": "duple meter",
+      "z": "二拍子"
+    },
+    {
+      "source": "MORE8",
+      "index": 67,
+      "w": "triple meter",
+      "z": "三拍子"
+    },
+    {
+      "source": "MORE8",
+      "index": 68,
+      "w": "odd meter",
+      "z": "奇数拍子"
+    },
+    {
+      "source": "MORE8",
+      "index": 69,
+      "w": "four four time",
+      "z": "四四拍"
+    },
+    {
+      "source": "MORE8",
+      "index": 70,
+      "w": "three four time",
+      "z": "四分之三拍"
+    },
+    {
+      "source": "MORE8",
+      "index": 71,
+      "w": "cut time",
+      "z": "二二拍"
+    },
+    {
+      "source": "MORE8",
+      "index": 72,
+      "w": "tempo marking",
+      "z": "速度标记"
+    },
+    {
+      "source": "MORE8",
+      "index": 73,
+      "w": "beats per minute",
+      "z": "每分钟拍数"
+    },
+    {
+      "source": "MORE8",
+      "index": 74,
+      "w": "pulse",
+      "z": "脉动"
+    },
+    {
+      "source": "MORE8",
+      "index": 75,
+      "w": "offbeat",
+      "z": "反拍"
+    },
+    {
+      "source": "MORE8",
+      "index": 76,
+      "w": "backbeat",
+      "z": "后拍"
+    },
+    {
+      "source": "MORE8",
+      "index": 77,
+      "w": "strong beat",
+      "z": "强拍"
+    },
+    {
+      "source": "MORE8",
+      "index": 78,
+      "w": "weak beat",
+      "z": "弱拍"
+    },
+    {
+      "source": "MORE8",
+      "index": 79,
+      "w": "anacrusis",
+      "z": "弱起"
+    },
+    {
+      "source": "MORE8",
+      "index": 80,
+      "w": "rhythmic pattern",
+      "z": "节奏型"
+    },
+    {
+      "source": "MORE8",
+      "index": 81,
+      "w": "dotted rhythm",
+      "z": "附点节奏"
+    },
+    {
+      "source": "MORE8",
+      "index": 82,
+      "w": "note value",
+      "z": "音符时值"
+    },
+    {
+      "source": "MORE8",
+      "index": 83,
+      "w": "straight feel",
+      "z": "平均律动"
+    },
+    {
+      "source": "MORE8",
+      "index": 84,
+      "w": "half time",
+      "z": "半速节奏"
+    },
+    {
+      "source": "MORE8",
+      "index": 85,
+      "w": "double time",
+      "z": "双倍速节奏"
+    },
+    {
+      "source": "MORE8",
+      "index": 86,
+      "w": "tempo change",
+      "z": "速度变化"
+    },
+    {
+      "source": "MORE8",
+      "index": 87,
+      "w": "song form",
+      "z": "曲式"
+    },
+    {
+      "source": "MORE8",
+      "index": 88,
+      "w": "verse chorus form",
+      "z": "主副歌结构"
+    },
+    {
+      "source": "MORE8",
+      "index": 89,
+      "w": "refrain",
+      "z": "叠句"
+    },
+    {
+      "source": "MORE8",
+      "index": 90,
+      "w": "double bar line",
+      "z": "双小节线"
+    },
+    {
+      "source": "MORE8",
+      "index": 91,
+      "w": "first ending",
+      "z": "第一结尾"
+    },
+    {
+      "source": "MORE8",
+      "index": 92,
+      "w": "second ending",
+      "z": "第二结尾"
+    },
+    {
+      "source": "MORE8",
+      "index": 93,
+      "w": "ledger line",
+      "z": "加线"
+    },
+    {
+      "source": "MORE8",
+      "index": 94,
+      "w": "grand staff",
+      "z": "大谱表"
+    },
+    {
+      "source": "MORE8",
+      "index": 95,
+      "w": "treble clef",
+      "z": "高音谱号"
+    },
+    {
+      "source": "MORE8",
+      "index": 96,
+      "w": "bass clef",
+      "z": "低音谱号"
+    },
+    {
+      "source": "MORE8",
+      "index": 97,
+      "w": "middle C",
+      "z": "中央 C"
+    },
+    {
+      "source": "MORE8",
+      "index": 98,
+      "w": "pitch class",
+      "z": "音级类别"
+    },
+    {
+      "source": "MORE8",
+      "index": 99,
+      "w": "note name",
+      "z": "音名"
+    },
+    {
+      "source": "MORE8",
+      "index": 100,
+      "w": "solfege",
+      "z": "唱名法"
+    },
+    {
+      "source": "MORE8",
+      "index": 101,
+      "w": "movable do",
+      "z": "首调唱名"
+    },
+    {
+      "source": "MORE8",
+      "index": 102,
+      "w": "fixed do",
+      "z": "固定唱名"
+    },
+    {
+      "source": "MORE8",
+      "index": 103,
+      "w": "Nashville number system",
+      "z": "纳什维尔数字谱"
+    },
+    {
+      "source": "MORE8",
+      "index": 104,
+      "w": "sight reading",
+      "z": "视奏"
+    },
+    {
+      "source": "MORE8",
+      "index": 105,
+      "w": "mezzo forte",
+      "z": "中强"
+    },
+    {
+      "source": "MORE8",
+      "index": 106,
+      "w": "pianissimo",
+      "z": "很弱"
+    },
+    {
+      "source": "MORE8",
+      "index": 107,
+      "w": "fortissimo",
+      "z": "很强"
+    },
+    {
+      "source": "MORE8",
+      "index": 108,
+      "w": "sforzando",
+      "z": "突强"
+    },
+    {
+      "source": "MORE8",
+      "index": 109,
+      "w": "marcato",
+      "z": "强调"
+    },
+    {
+      "source": "MORE8",
+      "index": 110,
+      "w": "tenuto",
+      "z": "保持音"
+    },
+    {
+      "source": "MORE8",
+      "index": 111,
+      "w": "slur",
+      "z": "圆滑线"
+    },
+    {
+      "source": "MORE8",
+      "index": 112,
+      "w": "How are you doing",
+      "z": "你最近怎么样"
+    },
+    {
+      "source": "MORE8",
+      "index": 113,
+      "w": "Nice to meet you",
+      "z": "很高兴认识你"
+    },
+    {
+      "source": "MORE8",
+      "index": 114,
+      "w": "Long time no see",
+      "z": "好久不见"
+    },
+    {
+      "source": "MORE8",
+      "index": 115,
+      "w": "What's up",
+      "z": "最近怎么样"
+    },
+    {
+      "source": "MORE8",
+      "index": 116,
+      "w": "How's it going",
+      "z": "进展如何"
+    },
+    {
+      "source": "MORE8",
+      "index": 117,
+      "w": "Take care",
+      "z": "保重"
+    },
+    {
+      "source": "MORE8",
+      "index": 118,
+      "w": "See you later",
+      "z": "回头见"
+    },
+    {
+      "source": "MORE8",
+      "index": 119,
+      "w": "Have a good one",
+      "z": "祝你愉快"
+    },
+    {
+      "source": "MORE8",
+      "index": 120,
+      "w": "Thanks a lot",
+      "z": "多谢"
+    },
+    {
+      "source": "MORE8",
+      "index": 121,
+      "w": "You're welcome",
+      "z": "不客气"
+    },
+    {
+      "source": "MORE8",
+      "index": 122,
+      "w": "No worries",
+      "z": "没关系"
+    },
+    {
+      "source": "MORE8",
+      "index": 123,
+      "w": "My pleasure",
+      "z": "我的荣幸"
+    },
+    {
+      "source": "MORE8",
+      "index": 124,
+      "w": "Excuse me",
+      "z": "打扰一下"
+    },
+    {
+      "source": "MORE8",
+      "index": 125,
+      "w": "Sorry about that",
+      "z": "对此很抱歉"
+    },
+    {
+      "source": "MORE8",
+      "index": 126,
+      "w": "I beg your pardon",
+      "z": "请再说一遍"
+    },
+    {
+      "source": "MORE8",
+      "index": 127,
+      "w": "Could you repeat that",
+      "z": "你能重复一遍吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 128,
+      "w": "Could you speak more slowly",
+      "z": "你能说慢一点吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 129,
+      "w": "What do you mean",
+      "z": "你是什么意思"
+    },
+    {
+      "source": "MORE8",
+      "index": 130,
+      "w": "I'm not sure",
+      "z": "我不确定"
+    },
+    {
+      "source": "MORE8",
+      "index": 131,
+      "w": "I didn't catch that",
+      "z": "我没听清"
+    },
+    {
+      "source": "MORE8",
+      "index": 132,
+      "w": "I see",
+      "z": "我明白了"
+    },
+    {
+      "source": "MORE8",
+      "index": 133,
+      "w": "Got it",
+      "z": "懂了"
+    },
+    {
+      "source": "MORE8",
+      "index": 134,
+      "w": "That makes sense",
+      "z": "有道理"
+    },
+    {
+      "source": "MORE8",
+      "index": 135,
+      "w": "I agree",
+      "z": "我同意"
+    },
+    {
+      "source": "MORE8",
+      "index": 136,
+      "w": "I disagree",
+      "z": "我不同意"
+    },
+    {
+      "source": "MORE8",
+      "index": 137,
+      "w": "In my opinion",
+      "z": "在我看来"
+    },
+    {
+      "source": "MORE8",
+      "index": 138,
+      "w": "I guess",
+      "z": "我猜"
+    },
+    {
+      "source": "MORE8",
+      "index": 139,
+      "w": "Probably",
+      "z": "大概"
+    },
+    {
+      "source": "MORE8",
+      "index": 140,
+      "w": "Definitely",
+      "z": "肯定"
+    },
+    {
+      "source": "MORE8",
+      "index": 141,
+      "w": "Absolutely",
+      "z": "绝对"
+    },
+    {
+      "source": "MORE8",
+      "index": 142,
+      "w": "Sure",
+      "z": "当然"
+    },
+    {
+      "source": "MORE8",
+      "index": 143,
+      "w": "Sounds good",
+      "z": "听起来不错"
+    },
+    {
+      "source": "MORE8",
+      "index": 144,
+      "w": "By the way",
+      "z": "顺便说一下"
+    },
+    {
+      "source": "MORE8",
+      "index": 145,
+      "w": "Speaking of",
+      "z": "说到……"
+    },
+    {
+      "source": "MORE8",
+      "index": 146,
+      "w": "Let me think",
+      "z": "让我想想"
+    },
+    {
+      "source": "MORE8",
+      "index": 147,
+      "w": "Let me check",
+      "z": "让我查一下"
+    },
+    {
+      "source": "MORE8",
+      "index": 148,
+      "w": "Hold on a second",
+      "z": "稍等一下"
+    },
+    {
+      "source": "MORE8",
+      "index": 149,
+      "w": "Just a moment",
+      "z": "稍等"
+    },
+    {
+      "source": "MORE8",
+      "index": 150,
+      "w": "Be right back",
+      "z": "马上回来"
+    },
+    {
+      "source": "MORE8",
+      "index": 151,
+      "w": "Anyway",
+      "z": "不管怎样"
+    },
+    {
+      "source": "MORE8",
+      "index": 152,
+      "w": "Honestly",
+      "z": "老实说"
+    },
+    {
+      "source": "MORE8",
+      "index": 153,
+      "w": "To be honest",
+      "z": "说实话"
+    },
+    {
+      "source": "MORE8",
+      "index": 154,
+      "w": "Good job",
+      "z": "干得好"
+    },
+    {
+      "source": "MORE8",
+      "index": 155,
+      "w": "Well done",
+      "z": "做得好"
+    },
+    {
+      "source": "MORE8",
+      "index": 156,
+      "w": "Keep it up",
+      "z": "继续保持"
+    },
+    {
+      "source": "MORE8",
+      "index": 157,
+      "w": "That's right",
+      "z": "对的"
+    },
+    {
+      "source": "MORE8",
+      "index": 158,
+      "w": "Be careful",
+      "z": "小心"
+    },
+    {
+      "source": "MORE8",
+      "index": 159,
+      "w": "Hurry up",
+      "z": "快点"
+    },
+    {
+      "source": "MORE8",
+      "index": 160,
+      "w": "Calm down",
+      "z": "冷静"
+    },
+    {
+      "source": "MORE8",
+      "index": 161,
+      "w": "Don't give up",
+      "z": "别放弃"
+    },
+    {
+      "source": "MORE8",
+      "index": 162,
+      "w": "Good luck",
+      "z": "祝你好运"
+    },
+    {
+      "source": "MORE8",
+      "index": 163,
+      "w": "Congratulations",
+      "z": "恭喜"
+    },
+    {
+      "source": "MORE8",
+      "index": 164,
+      "w": "See you tomorrow",
+      "z": "明天见"
+    },
+    {
+      "source": "MORE8",
+      "index": 165,
+      "w": "See you next week",
+      "z": "下周见"
+    },
+    {
+      "source": "MORE8",
+      "index": 166,
+      "w": "What time works for you",
+      "z": "你什么时候方便"
+    },
+    {
+      "source": "MORE8",
+      "index": 167,
+      "w": "Are you free on",
+      "z": "你……有空吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 168,
+      "w": "I'm available",
+      "z": "我有空"
+    },
+    {
+      "source": "MORE8",
+      "index": 169,
+      "w": "I'm busy",
+      "z": "我很忙"
+    },
+    {
+      "source": "MORE8",
+      "index": 170,
+      "w": "I can't make it",
+      "z": "我去不了"
+    },
+    {
+      "source": "MORE8",
+      "index": 171,
+      "w": "I'll be late",
+      "z": "我会迟到"
+    },
+    {
+      "source": "MORE8",
+      "index": 172,
+      "w": "I'm on my way",
+      "z": "我在路上"
+    },
+    {
+      "source": "MORE8",
+      "index": 173,
+      "w": "Sorry I'm late",
+      "z": "抱歉我迟到了"
+    },
+    {
+      "source": "MORE8",
+      "index": 174,
+      "w": "Never mind",
+      "z": "没关系"
+    },
+    {
+      "source": "MORE8",
+      "index": 175,
+      "w": "It's up to you",
+      "z": "由你决定"
+    },
+    {
+      "source": "MORE8",
+      "index": 176,
+      "w": "It depends",
+      "z": "看情况"
+    },
+    {
+      "source": "MORE8",
+      "index": 177,
+      "w": "I have no idea",
+      "z": "我不知道"
+    },
+    {
+      "source": "MORE8",
+      "index": 178,
+      "w": "I'm looking forward to",
+      "z": "我很期待"
+    },
+    {
+      "source": "MORE8",
+      "index": 179,
+      "w": "I'd like to",
+      "z": "我想要"
+    },
+    {
+      "source": "MORE8",
+      "index": 180,
+      "w": "Would you like",
+      "z": "你想要吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 181,
+      "w": "Do you mind",
+      "z": "你介意吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 182,
+      "w": "Can I ask a question",
+      "z": "我能问个问题吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 183,
+      "w": "May I come in",
+      "z": "我可以进来吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 184,
+      "w": "Have a seat",
+      "z": "请坐"
+    },
+    {
+      "source": "MORE8",
+      "index": 185,
+      "w": "Help yourself",
+      "z": "请随意取用"
+    },
+    {
+      "source": "MORE8",
+      "index": 186,
+      "w": "Could you help me",
+      "z": "你能帮我吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 187,
+      "w": "Can you give me a hand",
+      "z": "你能帮我一下吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 188,
+      "w": "How much is it",
+      "z": "这个多少钱"
+    },
+    {
+      "source": "MORE8",
+      "index": 189,
+      "w": "How do I get to",
+      "z": "怎么去……"
+    },
+    {
+      "source": "MORE8",
+      "index": 190,
+      "w": "What does it mean",
+      "z": "这是什么意思"
+    },
+    {
+      "source": "MORE8",
+      "index": 191,
+      "w": "How do you say",
+      "z": "……怎么说"
+    },
+    {
+      "source": "MORE8",
+      "index": 192,
+      "w": "How do you spell",
+      "z": "……怎么拼"
+    },
+    {
+      "source": "MORE8",
+      "index": 193,
+      "w": "What is this called",
+      "z": "这个叫什么"
+    },
+    {
+      "source": "MORE8",
+      "index": 194,
+      "w": "Can you explain",
+      "z": "你能解释一下吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 195,
+      "w": "Could you write it down",
+      "z": "你能写下来吗"
+    },
+    {
+      "source": "MORE8",
+      "index": 196,
+      "w": "I'll send you",
+      "z": "我会发给你"
+    },
+    {
+      "source": "MORE8",
+      "index": 197,
+      "w": "Call me back",
+      "z": "给我回电话"
+    },
+    {
+      "source": "MORE8",
+      "index": 198,
+      "w": "Send me a message",
+      "z": "给我发条消息"
+    },
+    {
+      "source": "MORE8",
+      "index": 199,
+      "w": "Let me know",
+      "z": "告诉我一声"
+    },
+    {
+      "source": "MORE8",
+      "index": 200,
+      "w": "Keep in touch",
+      "z": "保持联系"
+    },
+    {
+      "source": "MORE8",
+      "index": 201,
+      "w": "Say hi to",
+      "z": "代我问好"
+    },
+    {
+      "source": "MORE8",
+      "index": 202,
+      "w": "borrow",
+      "z": "借入"
+    },
+    {
+      "source": "MORE8",
+      "index": 203,
+      "w": "lend",
+      "z": "借出"
+    },
+    {
+      "source": "MORE8",
+      "index": 204,
+      "w": "forget",
+      "z": "忘记"
+    },
+    {
+      "source": "MORE8",
+      "index": 205,
+      "w": "remember",
+      "z": "记得"
+    },
+    {
+      "source": "MORE8",
+      "index": 206,
+      "w": "suggest",
+      "z": "建议"
+    },
+    {
+      "source": "MORE8",
+      "index": 207,
+      "w": "recommend",
+      "z": "推荐"
+    },
+    {
+      "source": "MORE8",
+      "index": 208,
+      "w": "prefer",
+      "z": "更喜欢"
+    },
+    {
+      "source": "MORE8",
+      "index": 209,
+      "w": "enjoy",
+      "z": "享受"
+    },
+    {
+      "source": "MORE8",
+      "index": 210,
+      "w": "decide",
+      "z": "决定"
+    },
+    {
+      "source": "MORE8",
+      "index": 211,
+      "w": "worry",
+      "z": "担心"
+    },
+    {
+      "source": "MORE8",
+      "index": 212,
+      "w": "wonder",
+      "z": "想知道"
+    },
+    {
+      "source": "MORE8",
+      "index": 213,
+      "w": "expect",
+      "z": "预期"
+    },
+    {
+      "source": "MORE8",
+      "index": 214,
+      "w": "hope",
+      "z": "希望"
+    },
+    {
+      "source": "MORE8",
+      "index": 215,
+      "w": "agree",
+      "z": "同意"
+    },
+    {
+      "source": "MORE8",
+      "index": 216,
+      "w": "mention",
+      "z": "提到"
+    },
+    {
+      "source": "MORE8",
+      "index": 217,
+      "w": "promise",
+      "z": "承诺"
+    },
+    {
+      "source": "MORE8",
+      "index": 218,
+      "w": "apologize",
+      "z": "道歉"
+    },
+    {
+      "source": "MORE8",
+      "index": 219,
+      "w": "appreciate",
+      "z": "感激"
+    },
+    {
+      "source": "MORE8",
+      "index": 220,
+      "w": "complain",
+      "z": "抱怨"
+    },
+    {
+      "source": "MORE8",
+      "index": 221,
+      "w": "compliment",
+      "z": "称赞"
+    },
+    {
+      "source": "MORE8",
+      "index": 222,
+      "w": "encourage",
+      "z": "鼓励"
+    },
+    {
+      "source": "MORE8",
+      "index": 223,
+      "w": "confused",
+      "z": "困惑的"
+    },
+    {
+      "source": "MORE8",
+      "index": 224,
+      "w": "nervous",
+      "z": "紧张的"
+    },
+    {
+      "source": "MORE8",
+      "index": 225,
+      "w": "excited",
+      "z": "兴奋的"
+    },
+    {
+      "source": "MORE8",
+      "index": 226,
+      "w": "proud",
+      "z": "自豪的"
+    },
+    {
+      "source": "MORE8",
+      "index": 227,
+      "w": "embarrassed",
+      "z": "尴尬的"
+    },
+    {
+      "source": "MORE8",
+      "index": 228,
+      "w": "comfortable",
+      "z": "舒服的"
+    },
+    {
+      "source": "MORE8",
+      "index": 229,
+      "w": "available",
+      "z": "有空的"
+    },
+    {
+      "source": "MORE8",
+      "index": 230,
+      "w": "convenient",
+      "z": "方便的"
+    },
+    {
+      "source": "MORE8",
+      "index": 231,
+      "w": "difficult",
+      "z": "困难的"
+    },
+    {
+      "source": "MORE8",
+      "index": 232,
+      "w": "simple",
+      "z": "简单的"
+    },
+    {
+      "source": "MORE8",
+      "index": 233,
+      "w": "obvious",
+      "z": "明显的"
+    },
+    {
+      "source": "MORE8",
+      "index": 234,
+      "w": "necessary",
+      "z": "必要的"
+    },
+    {
+      "source": "MORE8",
+      "index": 235,
+      "w": "possible",
+      "z": "可能的"
+    },
+    {
+      "source": "MORE8",
+      "index": 236,
+      "w": "impossible",
+      "z": "不可能的"
+    },
+    {
+      "source": "MORE8",
+      "index": 237,
+      "w": "important",
+      "z": "重要的"
+    },
+    {
+      "source": "MORE8",
+      "index": 238,
+      "w": "useful",
+      "z": "有用的"
+    },
+    {
+      "source": "MORE8",
+      "index": 239,
+      "w": "helpful",
+      "z": "有帮助的"
+    },
+    {
+      "source": "MORE8",
+      "index": 240,
+      "w": "interesting",
+      "z": "有趣的"
+    },
+    {
+      "source": "MORE8",
+      "index": 241,
+      "w": "boring",
+      "z": "无聊的"
+    },
+    {
+      "source": "MORE8",
+      "index": 242,
+      "w": "tired",
+      "z": "疲倦的"
+    },
+    {
+      "source": "MORE8",
+      "index": 243,
+      "w": "busy",
+      "z": "忙的"
+    },
+    {
+      "source": "MORE8",
+      "index": 244,
+      "w": "late",
+      "z": "迟的"
+    },
+    {
+      "source": "MORE8",
+      "index": 245,
+      "w": "early",
+      "z": "早的"
+    },
+    {
+      "source": "MORE8",
+      "index": 246,
+      "w": "wrong",
+      "z": "错的"
+    },
+    {
+      "source": "MORE8",
+      "index": 247,
+      "w": "right",
+      "z": "对的"
+    }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "e": "Intervals can express the pitch distance between two notes.",
+      "z": "音程可以表示两个音之间的音高距离。"
+    },
+    {
+      "index": 1,
+      "e": "A major scale has seven notes, and the pattern is whole, whole, half, whole, whole, whole, half.",
+      "z": "大调音阶有七个音，音程模式是全、全、半、全、全、全、半。"
+    },
+    {
+      "index": 2,
+      "e": "Play the chord slowly and make sure every string rings out clearly.",
+      "z": "慢慢弹这个和弦，确保每根弦都清楚地响。"
+    },
+    {
+      "index": 3,
+      "e": "Put your index finger across the fifth fret to form a barre.",
+      "z": "把食指横按在五品上，形成一个横按。"
+    },
+    {
+      "index": 4,
+      "e": "The Dorian mode is like a natural minor scale with a raised sixth.",
+      "z": "多利亚调式就像自然小调，只是第六音升高。"
+    },
+    {
+      "index": 5,
+      "e": "Keep your strumming hand relaxed and follow the downbeat.",
+      "z": "保持扫弦的手放松，跟着强拍走。"
+    },
+    {
+      "index": 6,
+      "e": "Use alternate picking to keep the rhythm steady at higher speeds.",
+      "z": "用交替拨弦，让节奏在高速时保持稳定。"
+    },
+    {
+      "index": 7,
+      "e": "Turn the gain down a little if the distortion sounds too harsh.",
+      "z": "如果失真听起来太刺耳，就把增益调低一点。"
+    },
+    {
+      "index": 8,
+      "e": "Plug your guitar into the pedal first, then connect the pedal to the amp.",
+      "z": "先把吉他插到效果器上，再把效果器连到音箱。"
+    },
+    {
+      "index": 9,
+      "e": "The minor pentatonic scale has five notes and is great for beginner solos.",
+      "z": "小调五声音阶有五个音，很适合初学者即兴独奏。"
+    },
+    {
+      "index": 10,
+      "e": "The major third sounds bright, while the minor third sounds darker.",
+      "z": "大三度听起来明亮，而小三度听起来更暗。"
+    },
+    {
+      "index": 11,
+      "e": "Place the capo on the second fret to play in a higher key.",
+      "z": "把变调夹夹在二品，就能用更高的调来弹。"
+    },
+    {
+      "index": 12,
+      "e": "Practice the chord change slowly with a metronome, then gradually increase the tempo.",
+      "z": "用节拍器慢慢练换和弦，然后逐渐加快速度。"
+    },
+    {
+      "index": 13,
+      "e": "Let the open strings ring while you hammer on with your ring finger.",
+      "z": "让空弦继续响，同时用无名指击弦。"
+    },
+    {
+      "index": 14,
+      "e": "The progression goes from the one chord to the four chord, then back to the one.",
+      "z": "和弦进行从一级到四级，然后回到一级。"
+    },
+    {
+      "index": 15,
+      "e": "In fingerstyle, use the thumb for bass notes and the other fingers for the melody.",
+      "z": "指弹时，拇指弹低音，其他手指弹旋律。"
+    },
+    {
+      "index": 16,
+      "e": "The pinky is the weakest finger, so give it extra practice every day.",
+      "z": "小指是最弱的手指，所以每天要多加练习它。"
+    },
+    {
+      "index": 17,
+      "e": "Before you play along with the song, make sure your guitar is in the same key.",
+      "z": "跟着歌曲弹之前，先确保你的吉他调和歌曲一样。"
+    },
+    {
+      "index": 18,
+      "e": "If your chords sound muddy, check whether your fingers are touching the neighboring strings.",
+      "z": "如果和弦听起来浑浊，检查一下手指是否碰到了相邻的弦。"
+    },
+    {
+      "index": 19,
+      "e": "The song starts with a short intro, then moves into the first verse.",
+      "z": "这首歌先是一段短前奏，然后进入第一段主歌。"
+    },
+    {
+      "index": 20,
+      "e": "In the chorus, the chords change twice per bar instead of once.",
+      "z": "在副歌里，和弦每小节换两次，而不是一次。"
+    },
+    {
+      "index": 21,
+      "e": "To play this lick cleanly, use a hammer-on followed by a quick pull-off.",
+      "z": "要把这个乐句弹得干净，先用击弦再快速勾弦。"
+    },
+    {
+      "index": 22,
+      "e": "Most pop songs use only four chords, which is why they are easy to learn.",
+      "z": "大多数流行歌只用四个和弦，所以很容易学。"
+    },
+    {
+      "index": 23,
+      "e": "A common mistake is to grip the neck too tightly, which makes your hand tire quickly.",
+      "z": "常见的错误是把琴颈握得太紧，这会让手很快就累。"
+    },
+    {
+      "index": 24,
+      "e": "Slide your finger along the string without lifting it to connect the two notes.",
+      "z": "手指沿着琴弦滑动但不要抬起，把两个音连起来。"
+    },
+    {
+      "index": 25,
+      "e": "The bass note falls on the first beat, and the other strings are strummed on the offbeat.",
+      "z": "低音落在第一拍上，其他弦在反拍上扫。"
+    },
+    {
+      "index": 26,
+      "e": "Relative minor chords share the same notes as the major key, but start from a different root.",
+      "z": "关系小调和弦和大调用的是同样的音，只是从不同的根音开始。"
+    },
+    {
+      "index": 27,
+      "e": "Tune the sixth string to E, then tune the other strings relative to it.",
+      "z": "把六弦调成 E，然后相对于它调其他弦。"
+    },
+    {
+      "index": 28,
+      "e": "If you can't hear the beat, turn up the metronome or tap your foot.",
+      "z": "如果听不清拍子，就把节拍器调大声，或者用脚打拍子。"
+    },
+    {
+      "index": 29,
+      "e": "The song uses a capo on the fourth fret, so the chord shapes are easy but the key is higher.",
+      "z": "这首歌把变调夹夹在四品，所以指型简单，但调更高。"
+    },
+    {
+      "index": 30,
+      "e": "Don't worry about speed at the beginning, because accuracy always comes first.",
+      "z": "一开始别担心速度，因为准确永远是第一位的。"
+    },
+    {
+      "index": 31,
+      "e": "Let the last chord ring for four full beats and then stop all the strings with your palm.",
+      "z": "让最后一个和弦响满四拍，然后用手掌把所有弦闷住。"
+    },
+    {
+      "index": 32,
+      "e": "When you change from G to C, keep your third finger on the same string.",
+      "z": "从 G 换到 C 的时候，三指保持在同一根弦上。"
+    },
+    {
+      "index": 33,
+      "e": "Try to hear the melody in your head before you play it on the guitar.",
+      "z": "在吉他上弹之前，先试着在脑子里听到这段旋律。"
+    },
+    {
+      "index": 34,
+      "e": "The tab shows the fret number, and the line tells you which string to play.",
+      "z": "六线谱上的数字是品位，线告诉你弹哪根弦。"
+    },
+    {
+      "index": 35,
+      "e": "Keep your strumming hand moving even on the beats where you don't hit the strings.",
+      "z": "即使在没有扫到弦的拍子上，扫弦的手也要一直动。"
+    },
+    {
+      "index": 36,
+      "e": "A good tone starts with fresh strings, a clean setup, and a relaxed picking hand.",
+      "z": "好的音色来自新弦、调校到位和放松的拨弦手。"
+    },
+    {
+      "index": 37,
+      "e": "If the note sounds flat, you can bend the string slightly until it matches the pitch.",
+      "z": "如果这个音偏低，可以稍微推弦，直到音高对上。"
+    },
+    {
+      "index": 38,
+      "e": "Practice the song in small sections instead of playing the whole thing every time.",
+      "z": "把歌分成小段来练，而不是每次都弹完整首。"
+    },
+    {
+      "index": 39,
+      "e": "The solo is played over the same chord progression as the verse.",
+      "z": "独奏部分用的和弦进行和主歌一样。"
+    },
+    {
+      "index": 40,
+      "e": "Turn the tone knob down if you want a warmer, rounder sound.",
+      "z": "如果想要更温暖、更圆润的声音，就把音色旋钮调低。"
+    },
+    {
+      "index": 41,
+      "e": "Fingerstyle players often use the thumb and three fingers, but some use all five.",
+      "z": "指弹的人常用拇指加三根手指，但有些人五根手指都用。"
+    },
+    {
+      "index": 42,
+      "e": "Slow down the video to half speed so you can see exactly where the fingers go.",
+      "z": "把视频调到半速，这样你能看清手指具体放在哪里。"
+    },
+    {
+      "index": 43,
+      "e": "If you play with a pick, hold it between your thumb and index finger and keep the grip loose.",
+      "z": "用拨片的话，夹在拇指和食指之间，握得松一点。"
+    },
+    {
+      "index": 44,
+      "e": "The chord has four notes, so make sure you press down all four strings.",
+      "z": "这个和弦有四个音，所以要确保四根弦都按到。"
+    },
+    {
+      "index": 45,
+      "e": "After you finish the exercise, take a short break to let your hand rest.",
+      "z": "练完这个练习后，休息一会儿让手放松。"
+    },
+    {
+      "index": 46,
+      "e": "Hi, it's good to see you again. How have you been?",
+      "z": "嗨，很高兴再见到你。你最近怎么样？"
+    },
+    {
+      "index": 47,
+      "e": "I'm doing well, thanks. I've been practicing a lot this week.",
+      "z": "我挺好的，谢谢。这周我练了很多。"
+    },
+    {
+      "index": 48,
+      "e": "Nice to meet you. I've heard a lot about you from my friend.",
+      "z": "很高兴认识你。我从朋友那里听说了很多关于你的事。"
+    },
+    {
+      "index": 49,
+      "e": "Sorry, I didn't catch your name. Could you say it again?",
+      "z": "抱歉，我没听清你的名字。你能再说一遍吗？"
+    },
+    {
+      "index": 50,
+      "e": "How was your weekend? Did you do anything fun?",
+      "z": "你周末过得怎么样？有做什么好玩的事吗？"
+    },
+    {
+      "index": 51,
+      "e": "It's been a long day, so I'm a little tired, but I'm happy to be here.",
+      "z": "今天过得很漫长，所以我有点累，但很高兴来到这里。"
+    },
+    {
+      "index": 52,
+      "e": "Are you free on Thursday afternoon for a lesson?",
+      "z": "你周四下午有空上课吗？"
+    },
+    {
+      "index": 53,
+      "e": "I'm available after six, but I can't make it before that.",
+      "z": "我六点以后有空，但在那之前去不了。"
+    },
+    {
+      "index": 54,
+      "e": "Could we move our lesson to next Monday? Something came up at work.",
+      "z": "我们能把课改到下周一吗？我工作上临时有事。"
+    },
+    {
+      "index": 55,
+      "e": "Let me check my calendar and I'll get back to you tonight.",
+      "z": "让我看看日程，今晚给你回复。"
+    },
+    {
+      "index": 56,
+      "e": "That time works for me. I'll see you at four o'clock on Saturday.",
+      "z": "那个时间我可以。周六四点见。"
+    },
+    {
+      "index": 57,
+      "e": "I'm running a few minutes late, so please start without me.",
+      "z": "我会晚到几分钟，所以请不用等我先开始。"
+    },
+    {
+      "index": 58,
+      "e": "Do you want to do it online or in person this time?",
+      "z": "这次你想线上上课还是当面上课？"
+    },
+    {
+      "index": 59,
+      "e": "I'm not sure what you mean. Could you explain that a little more?",
+      "z": "我不确定你的意思。你能再多解释一点吗？"
+    },
+    {
+      "index": 60,
+      "e": "Let me put it another way, so it's easier to understand.",
+      "z": "让我换一种说法，这样更容易理解。"
+    },
+    {
+      "index": 61,
+      "e": "What I'm trying to say is that I want to learn songs, not just exercises.",
+      "z": "我想说的是，我想学歌，而不只是练习曲。"
+    },
+    {
+      "index": 62,
+      "e": "Could you speak a little more slowly? My English is still improving.",
+      "z": "你能说得慢一点吗？我的英语还在进步中。"
+    },
+    {
+      "index": 63,
+      "e": "In other words, you want to play faster without making mistakes.",
+      "z": "换句话说，你想弹得更快，同时不出错。"
+    },
+    {
+      "index": 64,
+      "e": "I understand the first part, but the second part is still confusing.",
+      "z": "第一部分我懂了，但第二部分还是有点乱。"
+    },
+    {
+      "index": 65,
+      "e": "I'm really sorry about that. I should have told you earlier.",
+      "z": "对此我真的很抱歉。我应该早点告诉你的。"
+    },
+    {
+      "index": 66,
+      "e": "Sorry for the mix-up. I thought the lesson was on Tuesday.",
+      "z": "抱歉搞混了。我以为课是周二。"
+    },
+    {
+      "index": 67,
+      "e": "No worries at all. It happens to everyone.",
+      "z": "完全没关系，每个人都会这样。"
+    },
+    {
+      "index": 68,
+      "e": "I apologize for the delay in replying. I was away for a few days.",
+      "z": "抱歉回复晚了。我离开了几天。"
+    },
+    {
+      "index": 69,
+      "e": "I'm afraid I can't come this week, but I'll make up for it next time.",
+      "z": "恐怕这周我来不了，但下次我会补上。"
+    },
+    {
+      "index": 70,
+      "e": "Thank you so much for your help. I really appreciate it.",
+      "z": "非常感谢你的帮助，我真的很感激。"
+    },
+    {
+      "index": 71,
+      "e": "Thanks for being so patient with me. I know I make a lot of mistakes.",
+      "z": "谢谢你对我这么有耐心。我知道我犯很多错。"
+    },
+    {
+      "index": 72,
+      "e": "You're very welcome. I'm glad I could help.",
+      "z": "不客气，我很高兴能帮上忙。"
+    },
+    {
+      "index": 73,
+      "e": "That was a great lesson. I learned so much today.",
+      "z": "这节课太棒了，我今天学到了很多。"
+    },
+    {
+      "index": 74,
+      "e": "Thank you for the feedback. I'll work on it this week.",
+      "z": "谢谢你的反馈，我这周会好好练。"
+    },
+    {
+      "index": 75,
+      "e": "Could you recommend a good place to buy strings near here?",
+      "z": "你能推荐附近一个买琴弦的好地方吗？"
+    },
+    {
+      "index": 76,
+      "e": "I'd like to make an appointment for next week, please.",
+      "z": "我想预约下周的时间，麻烦你了。"
+    },
+    {
+      "index": 77,
+      "e": "Can you send me the tab and the backing track by message?",
+      "z": "你能把谱子和伴奏音轨用消息发给我吗？"
+    },
+    {
+      "index": 78,
+      "e": "Let me know if you have any questions, and keep in touch.",
+      "z": "如果有任何问题就告诉我，保持联系。"
+    },
+    {
+      "index": 79,
+      "e": "Have a great weekend, and see you next week!",
+      "z": "周末愉快，下周见！"
+    },
+    {
+      "index": 80,
+      "e": "Could I see the menu, please? I'd like a table for two.",
+      "z": "能给我看一下菜单吗？我想要一张两个人的桌子。"
+    },
+    {
+      "index": 81,
+      "e": "I'll have the chicken noodle soup and a glass of water, please.",
+      "z": "我要鸡肉面汤，再来一杯水。"
+    },
+    {
+      "index": 82,
+      "e": "Does this dish come with rice, or do I have to order it separately?",
+      "z": "这道菜配米饭吗，还是要单点？"
+    },
+    {
+      "index": 83,
+      "e": "Can I have the bill, please? We'd like to pay separately.",
+      "z": "能给我账单吗？我们想分开付。"
+    },
+    {
+      "index": 84,
+      "e": "Excuse me, I didn't order this. I asked for the tea, not coffee.",
+      "z": "打扰一下，这不是我点的。我要的是茶，不是咖啡。"
+    },
+    {
+      "index": 85,
+      "e": "Could you make it less spicy, please? I can't eat very spicy food.",
+      "z": "能做得不那么辣吗？我吃不了很辣的东西。"
+    },
+    {
+      "index": 86,
+      "e": "That was delicious. Could we get a box to take the rest home?",
+      "z": "太好吃了。能给我们一个盒子把剩下的带回家吗？"
+    },
+    {
+      "index": 87,
+      "e": "Excuse me, how do I get to the nearest subway station?",
+      "z": "打扰一下，去最近的地铁站怎么走？"
+    },
+    {
+      "index": 88,
+      "e": "Go straight for two blocks, then turn left at the traffic light.",
+      "z": "直走两个街区，然后在红绿灯处左转。"
+    },
+    {
+      "index": 89,
+      "e": "The music store is on your right, next to the bank.",
+      "z": "乐器店在你右边，银行旁边。"
+    },
+    {
+      "index": 90,
+      "e": "It's about a ten-minute walk from here, so you don't need a taxi.",
+      "z": "从这里走大约十分钟，所以你不需要打车。"
+    },
+    {
+      "index": 91,
+      "e": "I think I'm lost. Could you show me where we are on the map?",
+      "z": "我想我迷路了。你能在地图上指给我看我们在哪吗？"
+    },
+    {
+      "index": 92,
+      "e": "Is it far from here, or can I walk there?",
+      "z": "离这里远吗，还是我能走过去？"
+    },
+    {
+      "index": 93,
+      "e": "You can't miss it. It's the big red building at the end of the street.",
+      "z": "你不会错过的，就是街尽头那栋红色大楼。"
+    },
+    {
+      "index": 94,
+      "e": "How much is this one? Do you have it in a bigger size?",
+      "z": "这个多少钱？有大一点的尺码吗？"
+    },
+    {
+      "index": 95,
+      "e": "I'm just looking, thanks. I'll let you know if I need help.",
+      "z": "我只是随便看看，谢谢。需要帮忙我会告诉你。"
+    },
+    {
+      "index": 96,
+      "e": "Is there any discount if I buy two of them?",
+      "z": "如果我买两个，有折扣吗？"
+    },
+    {
+      "index": 97,
+      "e": "I'll take this one. Can I pay by card or do you only take cash?",
+      "z": "我要这个。能刷卡吗，还是只收现金？"
+    },
+    {
+      "index": 98,
+      "e": "Could I get a receipt, please? I might need to return it.",
+      "z": "能给我一张收据吗？我可能要退货。"
+    },
+    {
+      "index": 99,
+      "e": "This doesn't work. I'd like to exchange it for a new one.",
+      "z": "这个坏了。我想换一个新的。"
+    },
+    {
+      "index": 100,
+      "e": "Do you have this in stock, or should I order it online?",
+      "z": "这个有现货吗，还是我应该在线上订？"
+    },
+    {
+      "index": 101,
+      "e": "Excuse me, which gate does the flight to Shanghai leave from?",
+      "z": "打扰一下，去上海的航班从哪个登机口出发？"
+    },
+    {
+      "index": 102,
+      "e": "I'd like to book a room for two nights, please.",
+      "z": "我想订一间房，住两晚。"
+    },
+    {
+      "index": 103,
+      "e": "What time is check-out, and can I leave my luggage here after that?",
+      "z": "几点退房，退房以后我能把行李寄存在这里吗？"
+    },
+    {
+      "index": 104,
+      "e": "Does this bus go to the city center, and how often does it run?",
+      "z": "这路公交去市中心吗？多久一班？"
+    },
+    {
+      "index": 105,
+      "e": "My flight was delayed, so I'll arrive two hours later than planned.",
+      "z": "我的航班延误了，所以会比计划晚两个小时到。"
+    },
+    {
+      "index": 106,
+      "e": "I'd like a window seat, if possible. And one checked bag, please.",
+      "z": "如果可以的话，我想要靠窗的座位，还有托运一件行李。"
+    },
+    {
+      "index": 107,
+      "e": "Is breakfast included, and what time does it start in the morning?",
+      "z": "含早餐吗？早上几点开始？"
+    },
+    {
+      "index": 108,
+      "e": "Hello, this is Anna speaking. May I speak to Mr. Zhang, please?",
+      "z": "你好，我是安娜。请问我可以和张先生通话吗？"
+    },
+    {
+      "index": 109,
+      "e": "I'm sorry, he's not available right now. Can I take a message?",
+      "z": "抱歉，他现在不方便接电话。我能帮你留言吗？"
+    },
+    {
+      "index": 110,
+      "e": "Could you ask him to call me back as soon as possible?",
+      "z": "能请他尽快给我回电话吗？"
+    },
+    {
+      "index": 111,
+      "e": "I'm sorry, the line is bad. Could you say that again, please?",
+      "z": "抱歉，信号不好。能请你再说一遍吗？"
+    },
+    {
+      "index": 112,
+      "e": "Can you hold on a moment? I'll put you through to the right person.",
+      "z": "请稍等一下好吗？我帮你转接给合适的人。"
+    },
+    {
+      "index": 113,
+      "e": "I'm calling about the lesson I booked for next Friday.",
+      "z": "我打电话是想问我下周五预约的那节课。"
+    },
+    {
+      "index": 114,
+      "e": "Thanks for calling. Have a nice day, and talk to you soon.",
+      "z": "谢谢来电。祝你今天愉快，回头聊。"
+    }
+  ]
+}

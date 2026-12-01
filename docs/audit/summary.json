@@ -1,0 +1,785 @@
+{
+  "generatedAt": "2026-11-30T23:26:00.261Z",
+  "source": {
+    "file": "index.html",
+    "bytes": 137428,
+    "lines": 673,
+    "inlineScriptBytes": 119320,
+    "sha256": "58f8f47a5df4f096765d17d3181cffddf9244189771c1283860c82d41ea6c93f",
+    "gitCommit": "1e17e2b"
+  },
+  "content": {
+    "sourceCounts": {
+      "BASE": 127,
+      "MORE": 274,
+      "MORE2": 252,
+      "MORE3": 124,
+      "MORE4": 95,
+      "MORE5": 90,
+      "MORE6": 121,
+      "MORE7": 150,
+      "MORE8": 248
+    },
+    "totalWordEntries": 1481,
+    "uniqueNormalizedTerms": 1479,
+    "typeBuckets": {
+      "one": 550,
+      "two": 475,
+      "three": 95,
+      "four": 67,
+      "five": 29,
+      "six": 37,
+      "sevenPlus": 228
+    },
+    "bySourceTypes": {
+      "BASE": {
+        "total": 127,
+        "sentenceLike7Plus": 0,
+        "terms2OrLess": 126
+      },
+      "MORE": {
+        "total": 274,
+        "sentenceLike7Plus": 0,
+        "terms2OrLess": 256
+      },
+      "MORE2": {
+        "total": 252,
+        "sentenceLike7Plus": 0,
+        "terms2OrLess": 234
+      },
+      "MORE3": {
+        "total": 124,
+        "sentenceLike7Plus": 17,
+        "terms2OrLess": 10
+      },
+      "MORE4": {
+        "total": 95,
+        "sentenceLike7Plus": 88,
+        "terms2OrLess": 0
+      },
+      "MORE5": {
+        "total": 90,
+        "sentenceLike7Plus": 77,
+        "terms2OrLess": 0
+      },
+      "MORE6": {
+        "total": 121,
+        "sentenceLike7Plus": 46,
+        "terms2OrLess": 70
+      },
+      "MORE7": {
+        "total": 150,
+        "sentenceLike7Plus": 0,
+        "terms2OrLess": 147
+      },
+      "MORE8": {
+        "total": 248,
+        "sentenceLike7Plus": 0,
+        "terms2OrLess": 182
+      }
+    },
+    "metadataCoverage": {
+      "ipa": 0,
+      "pos": 0,
+      "example": 0,
+      "collocation": 0,
+      "level": 0
+    },
+    "normalizedDuplicates": [
+      {
+        "key": "pull off",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "pull-off",
+            "z": "勾弦"
+          },
+          {
+            "source": "MORE2",
+            "w": "pull off",
+            "z": "成功做到"
+          }
+        ]
+      },
+      {
+        "key": "count in",
+        "entries": [
+          {
+            "source": "MORE",
+            "w": "count in",
+            "z": "起拍"
+          },
+          {
+            "source": "MORE7",
+            "w": "count-in",
+            "z": "预备拍"
+          }
+        ]
+      }
+    ],
+    "sameChineseGroupCount": 42,
+    "sameChineseGroups": [
+      {
+        "zh": "半音",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "semitone"
+          },
+          {
+            "source": "MORE",
+            "w": "half step"
+          }
+        ]
+      },
+      {
+        "zh": "全音",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "whole tone"
+          },
+          {
+            "source": "MORE",
+            "w": "whole step"
+          }
+        ]
+      },
+      {
+        "zh": "和弦进行",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "progression"
+          },
+          {
+            "source": "MORE8",
+            "w": "chord progression"
+          }
+        ]
+      },
+      {
+        "zh": "拍子",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "beat"
+          },
+          {
+            "source": "MORE8",
+            "w": "meter"
+          }
+        ]
+      },
+      {
+        "zh": "小节",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "bar"
+          },
+          {
+            "source": "MORE",
+            "w": "measure"
+          }
+        ]
+      },
+      {
+        "zh": "强拍",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "downbeat"
+          },
+          {
+            "source": "MORE8",
+            "w": "strong beat"
+          }
+        ]
+      },
+      {
+        "zh": "弱拍",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "upbeat"
+          },
+          {
+            "source": "MORE8",
+            "w": "weak beat"
+          }
+        ]
+      },
+      {
+        "zh": "放松",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "relax"
+          },
+          {
+            "source": "MORE2",
+            "w": "ease up"
+          },
+          {
+            "source": "MORE2",
+            "w": "loosen up"
+          }
+        ]
+      },
+      {
+        "zh": "松开",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "release"
+          },
+          {
+            "source": "MORE2",
+            "w": "let go of"
+          }
+        ]
+      },
+      {
+        "zh": "延迟",
+        "entries": [
+          {
+            "source": "BASE",
+            "w": "delay"
+          },
+          {
+            "source": "MORE",
+            "w": "latency"
+          }
+        ]
+      },
+      {
+        "zh": "转调",
+        "entries": [
+          {
+            "source": "MORE",
+            "w": "modulate"
+          },
+          {
+            "source": "MORE8",
+            "w": "modulation"
+          },
+          {
+            "source": "MORE8",
+            "w": "key change"
+          }
+        ]
+      },
+      {
+        "zh": "慢慢来",
+        "entries": [
+          {
+            "source": "MORE",
+            "w": "take your time"
+          },
+          {
+            "source": "MORE3",
+            "w": "Take it slow"
+          }
+        ]
+      },
+      {
+        "zh": "准备好",
+        "entries": [
+          {
+            "source": "MORE",
+            "w": "ready"
+          },
+          {
+            "source": "MORE2",
+            "w": "get ready"
+          }
+        ]
+      },
+      {
+        "zh": "对齐",
+        "entries": [
+          {
+            "source": "MORE",
+            "w": "lock in"
+          },
+          {
+            "source": "MORE2",
+            "w": "line up"
+          }
+        ]
+      },
+      {
+        "zh": "留意",
+        "entries": [
+          {
+            "source": "MORE",
+            "w": "pay attention to"
+          },
+          {
+            "source": "MORE2",
+            "w": "look out for"
+          }
+        ]
+      },
+      {
+        "zh": "即兴演奏",
+        "entries": [
+          {
+            "source": "MORE",
+            "w": "improvise"
+          },
+          {
+            "source": "MORE7",
+            "w": "improvisation"
+          }
+        ]
+      },
+      {
+        "zh": "视奏",
+        "entries": [
+          {
+            "source": "MORE",
+            "w": "sight-read"
+          },
+          {
+            "source": "MORE8",
+            "w": "sight reading"
+          }
+        ]
+      },
+      {
+        "zh": "回到",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "go back"
+          },
+          {
+            "source": "MORE2",
+            "w": "get back to"
+          }
+        ]
+      },
+      {
+        "zh": "继续",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "keep going"
+          },
+          {
+            "source": "MORE2",
+            "w": "carry on"
+          }
+        ]
+      },
+      {
+        "zh": "开始",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "start off"
+          },
+          {
+            "source": "MORE2",
+            "w": "get started"
+          },
+          {
+            "source": "MORE2",
+            "w": "kick off"
+          }
+        ]
+      },
+      {
+        "zh": "最终",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "end up"
+          },
+          {
+            "source": "MORE2",
+            "w": "eventually"
+          }
+        ]
+      },
+      {
+        "zh": "稍等",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "hang on"
+          },
+          {
+            "source": "MORE2",
+            "w": "hold on"
+          },
+          {
+            "source": "MORE8",
+            "w": "Just a moment"
+          }
+        ]
+      },
+      {
+        "zh": "打开",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "turn on"
+          },
+          {
+            "source": "MORE2",
+            "w": "switch on"
+          }
+        ]
+      },
+      {
+        "zh": "关闭",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "turn off"
+          },
+          {
+            "source": "MORE2",
+            "w": "switch off"
+          }
+        ]
+      },
+      {
+        "zh": "突出",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "stand out"
+          },
+          {
+            "source": "MORE2",
+            "w": "bring out"
+          }
+        ]
+      },
+      {
+        "zh": "衰减",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "roll off"
+          },
+          {
+            "source": "MORE7",
+            "w": "decay"
+          }
+        ]
+      },
+      {
+        "zh": "因为",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "because"
+          },
+          {
+            "source": "MORE2",
+            "w": "as"
+          }
+        ]
+      },
+      {
+        "zh": "虽然",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "although"
+          },
+          {
+            "source": "MORE2",
+            "w": "though"
+          }
+        ]
+      },
+      {
+        "zh": "然而",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "whereas"
+          },
+          {
+            "source": "MORE2",
+            "w": "however"
+          }
+        ]
+      },
+      {
+        "zh": "因此",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "therefore"
+          },
+          {
+            "source": "MORE2",
+            "w": "thus"
+          }
+        ]
+      },
+      {
+        "zh": "最后",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "finally"
+          },
+          {
+            "source": "MORE2",
+            "w": "lastly"
+          },
+          {
+            "source": "MORE2",
+            "w": "in the end"
+          }
+        ]
+      },
+      {
+        "zh": "也",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "also"
+          },
+          {
+            "source": "MORE2",
+            "w": "as well"
+          }
+        ]
+      },
+      {
+        "zh": "而不是",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "instead of"
+          },
+          {
+            "source": "MORE2",
+            "w": "rather than"
+          }
+        ]
+      },
+      {
+        "zh": "比如",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "for instance"
+          },
+          {
+            "source": "MORE2",
+            "w": "such as"
+          }
+        ]
+      },
+      {
+        "zh": "通常",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "usually"
+          },
+          {
+            "source": "MORE2",
+            "w": "typically"
+          }
+        ]
+      },
+      {
+        "zh": "当然",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "of course"
+          },
+          {
+            "source": "MORE8",
+            "w": "Sure"
+          }
+        ]
+      },
+      {
+        "zh": "有点",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "sort of"
+          },
+          {
+            "source": "MORE2",
+            "w": "kind of"
+          },
+          {
+            "source": "MORE2",
+            "w": "a bit"
+          }
+        ]
+      },
+      {
+        "zh": "相当",
+        "entries": [
+          {
+            "source": "MORE2",
+            "w": "quite"
+          },
+          {
+            "source": "MORE2",
+            "w": "pretty"
+          }
+        ]
+      },
+      {
+        "zh": "音色",
+        "entries": [
+          {
+            "source": "MORE6",
+            "w": "timbre"
+          },
+          {
+            "source": "MORE7",
+            "w": "tone"
+          }
+        ]
+      },
+      {
+        "zh": "演出",
+        "entries": [
+          {
+            "source": "MORE7",
+            "w": "gig"
+          },
+          {
+            "source": "MORE7",
+            "w": "performance"
+          }
+        ]
+      },
+      {
+        "zh": "没关系",
+        "entries": [
+          {
+            "source": "MORE8",
+            "w": "No worries"
+          },
+          {
+            "source": "MORE8",
+            "w": "Never mind"
+          }
+        ]
+      },
+      {
+        "zh": "对的",
+        "entries": [
+          {
+            "source": "MORE8",
+            "w": "That's right"
+          },
+          {
+            "source": "MORE8",
+            "w": "right"
+          }
+        ]
+      }
+    ]
+  },
+  "sentences": {
+    "total": 115,
+    "guitarCore": 46,
+    "dailyConversation": 69,
+    "avgWords": 12.8,
+    "minWords": 8,
+    "maxWords": 20,
+    "lengthBuckets": {
+      "upTo8": 2,
+      "from9To15": 101,
+      "from16": 12
+    },
+    "roughStageDistribution": {
+      "1": 108,
+      "2": 7,
+      "3": 0,
+      "4": 0
+    },
+    "grammarCoverage": {
+      "because": 1,
+      "since": 0,
+      "if": 10,
+      "unless": 0,
+      "althoughEvenThough": 0,
+      "relativeClause": 7,
+      "contractions": 38
+    },
+    "keywordCounts": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "optionCounts": [
+      3
+    ]
+  },
+  "srs": {
+    "wordIntervalsMinutes": [
+      5,
+      30,
+      720,
+      1440,
+      2880,
+      5760,
+      10080,
+      21600,
+      43200
+    ],
+    "wordStageCount": 9,
+    "wordReviewPerItemIfAllGood": 9,
+    "wordDailyReviewLoadAtSteadyState": {
+      "new15": 135,
+      "new18": 162,
+      "new20": 180,
+      "new50": 450
+    },
+    "sentenceIntervalsDays": [
+      0,
+      1,
+      3,
+      7,
+      14,
+      30
+    ],
+    "sentenceStageMax": 5,
+    "sentenceMasteredThresholdInPlan": 3,
+    "sentenceSessionCap": 8,
+    "wordMasteredThresholdInSummary": 9
+  },
+  "crossLinks": {
+    "wordEntriesAlsoInSentenceBankExact": 0,
+    "explicitRelatedFieldsInSentenceBank": 0,
+    "explicitRelatedFieldsInWordBank": 0
+  },
+  "storage": {
+    "key": "gtrEnglishV1",
+    "shape": [
+      "start",
+      "hist",
+      "box",
+      "rate",
+      "W",
+      "wh",
+      "custom",
+      "goal"
+    ],
+    "sentenceStateKeyedBy": "array index",
+    "wordStateKeyedBy": "lowercased term",
+    "schemaVersion": null
+  }
+}

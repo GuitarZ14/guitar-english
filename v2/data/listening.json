@@ -1,0 +1,71 @@
+{
+  "pack": "pack1",
+  "module": "D",
+  "version": 1,
+  "count": 3,
+  "items": [
+    {
+      "id": "d-01",
+      "module": "D",
+      "type": "listening",
+      "title": "Warm-up and posture",
+      "level": 1,
+      "accent": "US",
+      "wpm": 110,
+      "duration": "0:50",
+      "transcript": "Hi, and welcome back. Before we play anything, let's check your posture. Sit up straight, keep both feet on the floor, and hold the guitar close to your body. Now relax your shoulders. Your thumb should sit behind the neck, not over the top. Your wrist should be straight, not bent. Take a slow breath, and let your hand relax. Good. Now play a simple open G chord and let it ring. If anything feels tight, stop and shake out your hand. We want relaxed hands before we worry about speed.",
+      "keywords": ["posture", "shoulders", "thumb", "wrist", "relaxed"],
+      "gist_question": {"q": "What is the teacher's main point?", "options": ["Check posture and relax before playing", "Play as fast as possible", "Buy a new guitar"], "answer": 0},
+      "detail_questions": [
+        {"q": "Where should the thumb sit?", "options": ["Behind the neck", "Over the top of the neck", "On the strings"], "answer": 0},
+        {"q": "What should you do if something feels tight?", "options": ["Stop and shake out your hand", "Press harder", "Play faster"], "answer": 0}
+      ],
+      "inference_question": {"q": "Why does the teacher check posture first?", "options": ["To avoid tension and play relaxed", "To make the guitar look better", "To tune the strings"], "answer": 0},
+      "shadow_chunks": ["keep both feet on the floor", "your thumb should sit behind the neck", "let your hand relax"],
+      "retell_prompt": "用英语说出老师提到的三个姿势要点。",
+      "output_task": "录一段 60 秒：描述你练琴前会检查哪些姿势，以及为什么。"
+    },
+    {
+      "id": "d-02",
+      "module": "D",
+      "type": "listening",
+      "title": "Why your barre chords buzz",
+      "level": 2,
+      "accent": "UK",
+      "wpm": 130,
+      "duration": "1:05",
+      "transcript": "Okay, let's talk about why your barre chords buzz. The first thing to check is finger placement. Your index finger should sit just behind the fret, not on top of it. Next, check the shape of the finger. Roll it slightly onto its side, so the bony part presses the strings. Then check your thumb. If your thumb is wrapped over the top, your hand has less control. Keep it behind the neck. Finally, don't squeeze harder than you need to. Press just enough to make the strings ring. If one string still buzzes, move your finger a tiny bit and try again. It's usually a small adjustment, not more force.",
+      "keywords": ["barre", "finger placement", "index finger", "thumb", "buzz"],
+      "gist_question": {"q": "What is the teacher explaining?", "options": ["How to fix buzzing barre chords", "How to change strings", "How to play faster solos"], "answer": 0},
+      "detail_questions": [
+        {"q": "Where should the index finger sit?", "options": ["Just behind the fret", "On top of the fret", "In the middle of the fret"], "answer": 0},
+        {"q": "What should you do if one string still buzzes?", "options": ["Move your finger a tiny bit", "Squeeze much harder", "Change the strings"], "answer": 0}
+      ],
+      "inference_question": {"q": "What does the teacher think is the usual solution?", "options": ["A small adjustment, not more force", "A new guitar", "A louder amp"], "answer": 0},
+      "shadow_chunks": ["just behind the fret", "roll it slightly onto its side", "a small adjustment, not more force"],
+      "retell_prompt": "用英语复述老师给的三个检查步骤。",
+      "output_task": "录一段 75 秒：描述你按横按和弦时遇到的问题，并说出你会先检查什么。"
+    },
+    {
+      "id": "d-03",
+      "module": "D",
+      "type": "listening",
+      "title": "Dialing in a clean tone",
+      "level": 3,
+      "accent": "US",
+      "wpm": 145,
+      "duration": "1:10",
+      "transcript": "Today I want to help you dial in a clean tone. Start with everything at twelve o'clock: gain, bass, middle, treble, and reverb. Play a chord and listen. If it sounds muddy, roll the bass back a little before you touch anything else. If it sounds harsh, ease off the treble. If the sound disappears in the mix, add a small amount of mids. Don't crank the gain just to get louder; use the volume for that. A little reverb can make the room feel bigger, but too much will smear your articulation. Once you have a tone you like, play the same lick at three different dynamic levels: soft, medium, and strong. Notice how the amp responds. That's the beginning of touch control.",
+      "keywords": ["clean tone", "gain", "bass", "treble", "mids", "reverb", "dynamics"],
+      "gist_question": {"q": "What is the lesson mainly about?", "options": ["Dialing in a clean tone and controlling dynamics", "Learning a new scale", "Recording a full song"], "answer": 0},
+      "detail_questions": [
+        {"q": "What should you do if the sound is muddy?", "options": ["Roll the bass back a little", "Add more gain", "Turn up the reverb"], "answer": 0},
+        {"q": "Why should you not crank the gain to get louder?", "options": ["Use the volume instead", "The amp will break", "The guitar will go out of tune"], "answer": 0}
+      ],
+      "inference_question": {"q": "What does the teacher mean by 'touch control'?", "options": ["Controlling tone and dynamics with your playing", "Touching the amp knobs", "Using a pedal"], "answer": 0},
+      "shadow_chunks": ["start with everything at twelve o'clock", "roll the bass back a little", "the beginning of touch control"],
+      "retell_prompt": "用英语说出调清音色的顺序，以及三个常见问题的处理。",
+      "output_task": "录一段 90 秒：描述你现在的音色设置，并说明你想怎么调整。"
+    }
+  ]
+}

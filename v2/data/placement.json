@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "title": "英语水平校准",
+  "intro": "12 道题，约 8 分钟。没有及格线，只是为了决定你从哪一层开始。听不懂就选最接近的，不要查词典。",
+  "questions": [
+    {"id":"p1","type":"mc","skill":"A","q":"What does \"muddy\" mean when describing a chord?","options":["Unclear or muffled","Bright and sharp","Very loud"],"answer":0},
+    {"id":"p2","type":"mc","skill":"A","q":"Which word means the distance between two notes?","options":["Interval","Tempo","Capo"],"answer":0},
+    {"id":"p3","type":"mc","skill":"A","q":"What is the part you press the strings against?","options":["The fret","The bridge","The headstock"],"answer":0},
+    {"id":"p4","type":"mc","skill":"A","q":"Which word means the speed of a song?","options":["Tempo","Tone","Gain"],"answer":0},
+    {"id":"p5","type":"mc","skill":"B","q":"Teacher: \"Let's run through it one more time.\" What does the teacher want?","options":["Play it again from the start","Stop playing","Change the strings"],"answer":0},
+    {"id":"p6","type":"mc","skill":"B","q":"\"Break it down\" in a lesson means:","options":["Explain or practice it in smaller steps","Play it much faster","Turn down the volume"],"answer":0},
+    {"id":"p7","type":"mc","skill":"S","q":"\"If your chords sound muddy, check whether your fingers are touching the neighboring strings.\" What should you check?","options":["Whether your fingers touch other strings","Whether the amp is on","Whether the strings are new"],"answer":0},
+    {"id":"p8","type":"mc","skill":"S","q":"\"Even though the riff looks simple, the timing is actually quite tricky.\" What is the main point?","options":["It looks easy but the timing is hard","The riff is impossible","The timing is easy"],"answer":0},
+    {"id":"p9","type":"listen","skill":"D","audio":"Keep your thumb behind the neck and relax your wrist.","q":"What are the two instructions?","options":["Thumb behind the neck, relax the wrist","Thumb over the neck, bend the wrist","Press harder, play faster"],"answer":0},
+    {"id":"p10","type":"listen","skill":"D","audio":"Dial in a warm tone with the gain at nine o'clock.","q":"What should you adjust?","options":["The gain","The strings","The capo"],"answer":0},
+    {"id":"p11","type":"self","skill":"output","q":"I can describe a problem with my playing in English.","options":["Not yet","With help","Yes, comfortably"]},
+    {"id":"p12","type":"self","skill":"listening","q":"I can understand a 30-second guitar lesson without subtitles.","options":["Not yet","Some parts","Yes, most of it"]}
+  ]
+}
