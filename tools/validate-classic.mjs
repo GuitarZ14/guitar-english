@@ -153,6 +153,31 @@ if (sStart < 0 || sEnd < 0) {
       }
     }
 
+    // ---- extra quality gates for NEW sentences (added after review rounds) ----
+    {
+      const N = S.slice(PROTECTED_SENTENCES);
+      const norm = (x) => String(x || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+      const qSeen = new Map();
+      let longest = 0;
+      let counted = 0;
+      N.forEach((s, j) => {
+        const where = `S[${PROTECTED_SENTENCES + j}]`;
+        if (!Array.isArray(s.o) || s.o.length !== 3 || !Array.isArray(s.k)) return;
+        const ks = s.k.map((x) => String(x).trim());
+        for (const a of ks) for (const b of ks) if (a !== b && a.includes(b)) err(`${where}.k: keyword "${b}" is contained in "${a}"`);
+        if (norm(s.o[0]) === norm(s.e)) err(`${where}.o: correct option repeats the sentence`);
+        for (let a = 0; a < 3; a++) for (let b = 0; b < 3; b++) {
+          const na = norm(s.o[a]), nb = norm(s.o[b]);
+          if (a !== b && nb.length > 3 && na.includes(nb)) err(`${where}.o: option ${a} contains option ${b}`);
+        }
+        if (/^why\b/i.test(String(s.q)) && /^(how|what|which|where|when|who)\b/i.test(String(s.o[0]).trim())) err(`${where}: Why question has a non-reason answer`);
+        const qk = norm(s.q);
+        if (qSeen.has(qk)) err(`${where}.q: duplicate of S[${qSeen.get(qk)}]`); else qSeen.set(qk, PROTECTED_SENTENCES + j);
+        counted++;
+        if (String(s.o[0]).length > Math.max(String(s.o[1]).length, String(s.o[2]).length)) longest++;
+      });
+      if (counted >= 10 && longest / counted > 0.45) err(`S(new): correct option is the longest in ${longest}/${counted} (${Math.round((longest / counted) * 100)}%), limit 45%`);
+    }
     const newCount = Math.max(0, S.length - PROTECTED_SENTENCES);
     const gCount = S.filter((s) => s.t === 'g').length;
     const dCount = S.filter((s) => s.t === 'd').length;
