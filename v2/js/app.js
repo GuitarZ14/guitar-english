@@ -443,13 +443,52 @@ function cardA(e) {
   return `<div class="card"><p class="muted">看中文和例句，拼出这个词；可以听发音。</p><div class="answer"><b>${esc(it.zh)}</b><p class="small">${example}</p></div><div class="field"><label>拼写/短语</label><input class="input" id="prod-input" autocomplete="off" spellcheck="false" value="${esc(e.input || "")}"></div><div class="row"><button class="btn" onclick="gtr.checkA()">检查</button><button class="btn ghost" onclick="gtr.say('${esc(it.term).replace(/'/g, "\'")}')">🔊 听发音</button></div>${e.checked ? `<div class="${e.inputCorrect ? "success" : "error"} mt">${e.inputCorrect ? "拼对了。" : `正确拼写：<b>${esc(it.term)}</b>`}</div>` : ""}${gradeButtons()}</div>`;
 }
 
+// 选择题选项：按题目 id 做稳定打乱，同一题每次进入顺序一致；旧数据无 options 时回退到填空。
+const e_orderCache = new Map();
+function choiceOptions(it) {
+  const src = Array.isArray(it.options) && it.options.length === 4 ? it.options.slice() : null;
+  if (!src) return null;
+  if (!e_orderCache.has(it.id)) {
+    let h = 2166136261;
+    for (const ch of String(it.id)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
+    e_orderCache.set(it.id, src.map((_, i) => ({ i, k: (h = (Math.imul(h ^ i, 2654435761) >>> 0)) })).sort((a, b) => a.k - b.k).map((x) => x.i));
+  }
+  return e_orderCache.get(it.id).map((i) => src[i]);
+}
+
 function cardB(e) {
+  const it = e.item;
+  const opts = choiceOptions(it);
+  if (!opts) return cardBLegacy(e); // 兼容旧题库（无 options 字段）
+  if (!e.revealed) {
+    const context = esc(it.context || "");
+    const picked = e.input || "";
+    const cls = (o) => {
+      if (!e.checked) return picked === o ? "option picked" : "option";
+      if (o === it.phrase) return "option correct";
+      if (picked === o) return "option wrong";
+      return "option";
+    };
+    const buttons = opts.map((o, i) => `<button class="${cls(o)}" data-opt="${esc(o)}" onclick="gtr.pickB(${JSON.stringify(o)})">${String.fromCharCode(65 + i)}. ${esc(o)}</button>`).join("");
+    return `<div class="card"><p class="muted">读句子，选出最合适的动短/搭配。</p><div class="answer">${context}</div><p class="muted small">中文提示：${esc(it.zh)}</p><div class="options">${buttons}</div><div class="row"><button class="btn" onclick="gtr.checkB()" ${e.checked ? "disabled" : ""}>检查</button><button class="btn ghost" onclick="gtr.reveal()">显示答案</button></div>${e.checked ? `<div class="${e.inputCorrect ? "success" : "error"} mt">${e.inputCorrect ? "对了。" : `正确答案：<b>${esc(it.phrase)}</b>`}</div>` : ""}${e.checked || e.revealed ? `<div class="answer mt"><b>${esc(it.zh)}</b><p class="small">${esc(it.example)}</p></div>` : ""}</div>`;
+  }
+  return `<div class="card"><div class="big en">${esc(it.phrase)}</div><div class="answer"><b>${esc(it.zh)}</b><p class="small">${esc(it.context)}</p><p class="small">近义：${esc(it.synonym || "—")}</p><p class="small">易混：${esc(it.contrast || "—")}</p></div>${gradeButtons()}</div>`;
+}
+
+function cardBLegacy(e) {
   const it = e.item;
   if (!e.revealed) {
     const context = blankExample(it.context, it.phrase);
     return `<div class="card"><p class="muted">在语境里补全动短/搭配。</p><div class="answer">${context}</div><div class="field"><label>你的答案</label><input class="input" id="prod-input" autocomplete="off" spellcheck="false" value="${esc(e.input || "")}"></div><div class="row"><button class="btn" onclick="gtr.checkB()">检查</button><button class="btn ghost" onclick="gtr.reveal()">显示答案</button></div>${e.checked ? `<div class="${e.inputCorrect ? "success" : "error"} mt">${e.inputCorrect ? "对了。" : `参考答案：<b>${esc(it.phrase)}</b>`}</div>` : ""}${e.checked || e.revealed ? `<div class="answer mt"><b>${esc(it.zh)}</b><p class="small">${esc(it.example)}</p></div>` : ""}</div>`;
   }
   return `<div class="card"><div class="big en">${esc(it.phrase)}</div><div class="answer"><b>${esc(it.zh)}</b><p class="small">${esc(it.context)}</p><p class="small">近义：${esc(it.synonym || "—")}</p><p class="small">易混：${esc(it.contrast || "—")}</p></div>${gradeButtons()}</div>`;
+}
+
+function pickB(opt) {
+  const e = sessionEntry();
+  if (!e || e.checked) return;
+  e.input = opt;
+  render();
 }
 
 function cardC(e) {
@@ -509,8 +548,14 @@ function checkA() {
 function checkB() {
   const e = sessionEntry();
   if (!e) return;
-  e.input = readProdInput();
-  e.inputCorrect = norm(e.input) === norm(e.item.phrase);
+  const it = e.item;
+  if (Array.isArray(it.options) && it.options.length === 4) {
+    // 选择题：选中项即答案，不做模糊匹配（选项唯一，避免多解）。
+    e.inputCorrect = e.input === it.phrase;
+  } else {
+    e.input = readProdInput();
+    e.inputCorrect = norm(e.input) === norm(it.phrase);
+  }
   e.checked = true;
   render();
 }
@@ -913,7 +958,7 @@ function say(text) {
 
 window.gtr = {
   go, startPlacement, skipPlacement, pickPlacement, playPlacement, migrateNow, closeModal,
-  startReview, startLegacyReview, startSession, finishSession, reveal, checkA, checkB, checkC, grade, say,
+  startReview, startLegacyReview, startSession, finishSession, reveal, checkA, checkB, checkC, pickB, grade, say,
   sentenceStep, sentenceGist, openListening, closeListening, answerListening, submitListening,
   toggleTranscript, openSentence, closeSentence, toggleSentence, saveQuotas, setRate, setVoice,
   saveAI, testAI, clearAI, exportData, downloadExport, copyExport, importData, doImport, resetV2,

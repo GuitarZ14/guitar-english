@@ -78,6 +78,8 @@ p{margin:0 0 10px}
 .options{display:grid;gap:8px;margin:12px 0}
 .option{text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 14px}
 .option:hover{border-color:var(--accent)}
+.option.picked{border-color:var(--accent);background:var(--warnbg)}
+.option:disabled{cursor:default}
 .option.correct{border-color:var(--ok);background:var(--okbg)}
 .option.wrong{border-color:var(--bad);background:var(--badbg)}
 .field{display:grid;gap:5px;margin:12px 0}

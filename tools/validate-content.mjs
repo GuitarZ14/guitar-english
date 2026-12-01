@@ -57,6 +57,19 @@ for (const [i, item] of phrasal.items.entries()) {
   require(item.contrast, `${w}: contrast missing`);
   require(words(item.example) >= 6, `${w}: example too short`);
   require([1,2,3].includes(item.level), `${w}: level must be 1-3`);
+  // B 模块选择题：4 选项、无重复、含正确答案，context 恰好一个空。
+  require(Array.isArray(item.options) && item.options.length === 4, `${w}: options must have exactly 4 choices`);
+  if (Array.isArray(item.options)) {
+    require(new Set(item.options).size === item.options.length, `${w}: duplicate options`);
+    require(item.options.includes(item.phrase), `${w}: options missing correct answer ${item.phrase}`);
+    const syns = String(item.synonym || '').split('/').map((s) => norm(s)).filter(Boolean);
+    for (const o of item.options) {
+      if (o === item.phrase) continue;
+      require(!syns.includes(norm(o)), `${w}: distractor "${o}" is a listed synonym (ambiguous)`);
+      require(norm(o) !== norm(item.phrase), `${w}: distractor equals answer`);
+    }
+  }
+  require(String(item.context || '').split('____').length === 2, `${w}: context must contain exactly one ____`);
   checkRelated(item, w);
 }
 for (const [i, item] of phrases.items.entries()) {
