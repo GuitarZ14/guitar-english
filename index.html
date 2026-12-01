@@ -415,14 +415,15 @@ var PH=[
 ["第 2 个月：连续讲解","第 5–8 周","把 2–3 句连成一段，常速 0.85×；能用英语复述关键信息；盲听正确率 ≥ 75%。"],
 ["第 3 个月：真实视频","第 9–12 周","每周精听 2 段真实 YouTube 吉他课；不看字幕说出大意；正确率 ≥ 85%，并能口头讲出一个完整技巧。"]
 ];
-function enVoices(){try{return speechSynthesis.getVoices().filter(function(v){return /^en[-_]/i.test(v.lang)})}catch(e){return[]}}
-function vscore(v){var n=v.name,s=0;if(/Premium|Enhanced|Neural|Natural|Online/i.test(n))s+=4;if(/Google/i.test(n))s+=2;if(/en[-_]US/i.test(v.lang))s+=1;if(/Samantha|Ava|Allison|Susan|Zira|Aria|Jenny|Guy|Daniel|Serena|Karen|Moira/i.test(n))s+=1;if(/compact|Fred|Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Junior|Kathy|Organ|Princess|Ralph|Trinoids|Whisper|Wobble|Zarvox/i.test(n))s-=5;return s}
+var VOK=["Google UK English Female","Google UK English Male","Tessa"];
+function enVoices(){try{var all=speechSynthesis.getVoices().filter(function(v){return /^en[-_]/i.test(v.lang)}),ok=all.filter(function(v){return VOK.indexOf(v.name)>-1});return ok.length?ok:all}catch(e){return[]}}
+function vscore(v){var n=v.name,s=0,k=VOK.indexOf(n);if(k>-1)s+=20-k;if(/Premium|Enhanced|Neural|Natural|Online/i.test(n))s+=4;if(/Google/i.test(n))s+=2;if(/en[-_]US/i.test(v.lang))s+=1;if(/Samantha|Ava|Allison|Susan|Zira|Aria|Jenny|Guy|Daniel|Serena|Karen|Moira/i.test(n))s+=1;if(/compact|Fred|Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Junior|Kathy|Organ|Princess|Ralph|Trinoids|Whisper|Wobble|Zarvox/i.test(n))s-=5;return s}
 function pickVoice(){var vs=enVoices();if(!vs.length)return null;if(D&&D.voice){for(var i=0;i<vs.length;i++)if(vs[i].name===D.voice)return vs[i]}return vs.slice().sort(function(a,b){return vscore(b)-vscore(a)})[0]}
 function ea(s){return esc(s).replace(/"/g,"&quot;")}
 function fillVoices(){var e=document.getElementById("vc");if(!e)return;var vs=enVoices().sort(function(a,b){return vscore(b)-vscore(a)});
 if(!vs.length){e.innerHTML="<option>当前浏览器没有可用的英文声音</option>";e.disabled=true;return}
 e.disabled=false;e.innerHTML='<option value="">自动选择最自然的（当前：'+esc(pickVoice().name)+'）</option>'+vs.map(function(v){return '<option value="'+ea(v.name)+'">'+esc(v.name)+' · '+esc(v.lang)+'</option>'}).join("");
-e.value=D.voice||"";e.onchange=function(){D.voice=e.value;save();say("Let's try this voice. Play the chord slowly and listen.")}}
+e.value=D.voice||"";if(e.value!==(D.voice||"")){D.voice="";e.value=""}e.onchange=function(){D.voice=e.value;save();say("Let's try this voice. Play the chord slowly and listen.")}}
 try{speechSynthesis.onvoiceschanged=function(){if(document.getElementById("vc"))fillVoices()}}catch(e){}
 function spd(){var b=document.getElementById("speedbar");if(!b)return;
 if(!spd.i){spd.i=1;var r=b.querySelector("input"),o=b.querySelector("output"),m=b.querySelector(".sm"),p=b.querySelector(".sp");
