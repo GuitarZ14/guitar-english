@@ -348,6 +348,8 @@ var S=[
 {e:"I'm calling about the lesson I booked for next Friday.",z:"我打电话是想问我下周五预约的那节课。",k:["打电话","课","下周五","预约"],q:"What is the call about?",o:["A lesson booked for next Friday","A broken amp","A lost phone"],w:["calling","lesson","booked","next","friday"]},
 {e:"Thanks for calling. Have a nice day, and talk to you soon.",z:"谢谢来电。祝你今天愉快，回头聊。",k:["来电","愉快","回头聊"],q:"How does the call end?",o:["With a friendly goodbye","With an argument","With a question"],w:["thanks","calling","nice","day","talk","soon"]}
 ];
+S.forEach(function(s,i){s.t=s.t||(i<46?"g":"d")});
+function sok(i){var tp=D.stopic||"mix";return tp==="mix"||S[i].t===tp}
 var PH=[
 ["第 1 个月：建立耳朵","第 1–4 周","每天 50 个新词，并按遗忘曲线复习；每天听 8 句，慢速 0.7×；盲听大意正确率 ≥ 60%。"],
 ["第 2 个月：连续讲解","第 5–8 周","把 2–3 句连成一段，常速 0.85×；能用英语复述关键信息；盲听正确率 ≥ 75%。"],
@@ -377,16 +379,18 @@ function say(t,cb){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtteran
 document.getElementById("tabs").onclick=function(e){var t=e.target.getAttribute("data-t");if(!t)return;tab=t;[].forEach.call(this.children,function(b){b.setAttribute("aria-selected",b.getAttribute("data-t")===t)});ses=null;try{speechSynthesis.cancel()}catch(x){}render()};
 function render(){if(tab==="today")home();else if(tab==="words")words();else if(tab==="friends")friends();else if(tab==="plan")plan();else bank()}
 function home(){
-var h=D.hist[td()]||{n:0,ok:0},wk=Math.min(12,Math.floor(dayDiff(D.start,td())/7)+1),dueN=due().length,newN=fresh().length;
+var h=D.hist[td()]||{n:0,ok:0},wk=Math.min(12,Math.floor(dayDiff(D.start,td())/7)+1),dueN=due().filter(sok).length,newN=fresh().filter(sok).length;
 var tot=0,ok=0;for(var k in D.hist){tot+=D.hist[k].n;ok+=D.hist[k].ok}
-$('<div class="stats"><div class="stat"><b>'+streak()+'</b><span>连续天数</span></div><div class="stat"><b>'+h.n+'/8</b><span>今日句数</span></div><div class="stat"><b>'+(tot?Math.round(ok/tot*100):0)+'%</b><span>总正确率</span></div></div>'+
+$('<div class="stats"><div class="stat"><b>'+streak()+'</b><span>连续天数</span></div><div class="stat"><b>'+h.n+'/'+(D.scount||8)+'</b><span>今日句数</span></div><div class="stat"><b>'+(tot?Math.round(ok/tot*100):0)+'%</b><span>总正确率</span></div></div>'+
 '<div class="card"><h2>今日单词</h2><p class="sub">新词 '+wh().n+'/'+D.goal+' · 待复习 '+wdue().length+' 个</p><button class="btn" id="gw">去背单词</button></div>'+
 '<div class="card"><h2>开始今天的训练</h2><p class="sub">第 '+wk+' 周 · 待复习 '+dueN+' 句 · 新句 '+newN+' 句</p>'+
-'<div class="row"><span class="sub">训练时可用屏幕底部的滑条随时调整语速</span><button class="btn" id="go">开始训练</button></div></div>'+
+'<div class="row"><label>主题 <select id="stp"><option value="mix">吉他 + 日常</option><option value="g">只练吉他</option><option value="d">只练日常</option></select></label><label>每天句数 <select id="scn"><option>8</option><option>12</option><option>16</option><option>20</option></select></label><button class="btn" id="go">开始训练</button></div><p class="sub">训练时可用屏幕底部的滑条随时调整语速。每天至少一半是新句，复习句最多占一半。</p></div>'+
 '<div class="card"><h2>每日流程（约 25 分钟）</h2><ol class="flow"><li><i>1</i><div><b>盲听</b><br><small>只听不看，最多重播 3 次</small></div></li><li><i>2</i><div><b>说大意</b><br><small>用中文写出意思，系统核对关键词</small></div></li><li><i>3</i><div><b>朗读</b><br><small>看原句跟读，语音识别打分</small></div></li><li><i>4</i><div><b>理解问答</b><br><small>用英语题目检查是否真懂</small></div></li><li><i>5</i><div><b>间隔复习</b><br><small>答错明天重来，答对 1、3、7、14、30 天后再见</small></div></li></ol></div>');
 
-document.getElementById("go").onclick=start;document.getElementById("gw").onclick=function(){go("words")}}
-function start(){var ids=due().concat(shuffle(fresh())).slice(0,8);if(!ids.length)ids=shuffle(S.map(function(s,i){return i})).slice(0,8);
+document.getElementById("go").onclick=start;var tp=document.getElementById("stp"),sc=document.getElementById("scn");tp.value=D.stopic||"mix";sc.value=D.scount||8;tp.onchange=function(){D.stopic=tp.value;save();home()};sc.onchange=function(){D.scount=+sc.value;save();home()};document.getElementById("gw").onclick=function(){go("words")}}
+function start(){var n=D.scount||8,dd=shuffle(due().filter(sok)),ff=shuffle(fresh().filter(sok)),nd=Math.min(dd.length,Math.ceil(n/2)),ids=dd.slice(0,nd).concat(ff.slice(0,n-nd));
+if(ids.length<n)ids=ids.concat(dd.slice(nd,nd+n-ids.length));
+if(!ids.length)ids=shuffle(S.map(function(s,i){return i}).filter(sok)).slice(0,n);
 ses={ids:ids,i:0,step:0,ok:0,g:0,plays:0};step()}
 function shell(inner){var p=Math.round((ses.i*4+ses.step)/(ses.ids.length*4)*100);
 $('<div class="bar"><div style="width:'+p+'%"></div></div><div class="card">'+inner+'</div>')}
