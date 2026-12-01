@@ -4,7 +4,7 @@
  *
  * Protects:
  *  - existing word entries (English keys are the localStorage keys)
- *  - the first 205 sentences (sentence progress is stored by S index)
+ *  - the first 225 sentences (sentence progress is stored by S index)
  *
  * Usage: node tools/validate-classic.mjs
  * Exit code 1 on any error.
@@ -16,8 +16,8 @@ import crypto from 'node:crypto';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const FILE = path.join(ROOT, 'index.html');
-const PROTECTED_SENTENCES = 205;
-const PROTECTED_HASH = '75827b0ca0b57de6bde35c09d0ec8fefae0ccfc01add4b920bb502d69630f75f';
+const PROTECTED_SENTENCES = 225;
+const PROTECTED_HASH = 'aed2284580469f20fcebe83c583f6fc5848809c628b82532291bd54c6eea5d24';
 
 const html = fs.readFileSync(FILE, 'utf8');
 const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>/);
@@ -128,6 +128,7 @@ if (sStart < 0 || sEnd < 0) {
         }
         s.k.forEach((x, j) => { if (typeof x !== 'string' || !x.trim()) err(`${where}.k[${j}]: empty`); });
         if (new Set(s.k.map((x) => String(x).trim())).size !== s.k.length) warn(`${where}.k: duplicate keywords`);
+        if (isNew) { const miss = s.k.filter((x) => !String(s.z || '').includes(String(x).trim())); if (miss.length) err(`${where}.k: keywords not found in z: ${miss.join(', ')}`); }
       }
       if (!Array.isArray(s.o)) {
         err(`${where}.o: not an array`);
