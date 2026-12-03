@@ -13,6 +13,33 @@ try{
  await b.call('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});await b.call('Network.enable');await b.call('Network.setBlockedURLs',{urls:['*static.cloudbase.net*']});
  await b.open(base);
  await check('real Chrome loads root, brand and all navigation',async()=>{assert.equal(await run('S.length'),514);assert.equal(await run('document.querySelectorAll("#tabs button").length'),6);assert.equal(await run('getComputedStyle(document.body).backgroundColor'),'rgb(247, 242, 232)')});
+ await check('all non-home routes and training stages expose a home button that safely resumes',async()=>{
+  const routes=['study','setup','words','review','mistakes','favorites','bank','progress','plan','profile','settings','scenarios','special','about','data','friends'];
+  for(const width of [1440,390,320]){
+   await b.call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<=390});
+   for(const route of routes){
+    await run('go('+JSON.stringify(route)+')');
+    assert.ok(await run('(()=>{const t=document.querySelector(".return-home");return t?.checkVisibility()&&t.offsetHeight>=44&&t.getBoundingClientRect().right<=innerWidth})()'),route+' '+width);
+   }
+   for(const stage of ['keywords','chunks','listening','test','speaking']){
+    await run(reset+'beginSession([39],"导航测试");ses.stage='+JSON.stringify(stage)+';step()');
+    assert.equal(await run('document.querySelectorAll(".return-home").length'),1,stage);
+    const round=await run('ses.id');await click('return-home');
+    assert.equal(await run('tab'),'today');assert.equal(await run('document.querySelectorAll(".return-home").length'),0);
+    assert.equal(await run('document.activeElement.tagName'),'H1');
+    await click('resume');assert.equal(await run('ses.id'),round);assert.equal(await run('ses.stage'),stage);
+   }
+  }
+  await run(reset+'go("words");startWords("recall",false,ALL().slice(0,2));ws.i=1;ws.draft="draft word";wordStep()');
+  const original=await run('ws.id');await click('return-home');assert.equal(await run('tab'),'today');
+  await b.open(base);await click('resume-words');assert.equal(await run('ws.id'),original);
+  assert.equal(await run('ws.i'),1);assert.equal(await run('ws.draft'),'draft word');await click('return-home');
+  await b.open(new URL('v2/',base).href);
+  assert.ok(await run('document.querySelector("a.beta-home").checkVisibility()'));
+  await run('document.querySelector("a.beta-home").click()');await b.open(base);
+  await b.call('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});
+  await run(reset+'clearWordPause();home()');
+ });
  await check('desktop click starts beginner with keywords; keyword/chunk controls are wired',async()=>{await run(reset+'home()');const bounds=await run('(()=>{let r=document.querySelector("[data-action=start]").getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()');await b.call('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...bounds});await b.call('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...bounds});assert.equal(await run('ses.stage'),'keywords');await run(reset+'beginSession([2],"浏览器验收")');await click('next');assert.equal(await run('ses.stage'),'chunks');await run('handleAction("subtitles",{dataset:{value:"none"}})');assert.equal(await run('document.querySelector("#view").innerText.includes(S[2].e)'),false);await click('next');assert.equal(await run('ses.mode'),'subtitle')});
  await check('514 lessons surface in the main sentence bank; screenshot sentence has three chunks',async()=>{
   await run(reset+'go("bank");var x=document.getElementById("bank-search");x.value="The solo is played over";x.dispatchEvent(new Event("input",{bubbles:true}));');
