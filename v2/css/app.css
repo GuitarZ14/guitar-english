@@ -123,3 +123,5 @@ textarea{min-height:100px;resize:vertical}
 .mt{margin-top:14px}.mb{margin-bottom:14px}
 .kbd{font-family:ui-monospace,Menlo,monospace;background:#f0e9dd;padding:1px 5px;border-radius:4px;font-size:13px}
 details summary{cursor:pointer;font-weight:700;padding:6px 0}
+
+.beta-home-row{padding:4px 16px 0}.beta-home-row .beta-home{min-height:44px;padding:6px 12px;font-size:14px}
