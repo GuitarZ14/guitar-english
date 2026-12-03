@@ -1,0 +1,15 @@
+{
+  "engine": "real headless Chrome using local file, network blocked",
+  "code": [
+    "s-26"
+  ],
+  "expanded": true,
+  "answer": true,
+  "words": 28,
+  "category": 1,
+  "catOK": true,
+  "wide": 390,
+  "viewport": 390,
+  "ttsControls": 514,
+  "scope": "Offline loading and filter, fold and answer reveal checked. Real speaker and phone not tested."
+}

@@ -31,6 +31,25 @@ try{
   const point=await run('(()=>{const r=document.querySelector("[data-action=start]").getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()');
   await b.call('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[point]});await b.call('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await b.sleep(100);assert.equal(await run('ses.stage'),'keywords');assert.equal(await run('getComputedStyle(document.querySelector(".foot")).display'),'none');
  });
+ await check('reopening an answered listening question restores feedback without duplicate scoring',async()=>{
+  for(const mode of ['keyword','blind']){
+   await run(reset+`beginSession([2],"已答听力回归");ses.mode="${mode}";ses.stage="listening";step()`);
+   await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>Number(x.dataset.value)===1).click()');
+   assert.equal(await run('ses.stage'),'test');
+   const first=await run('JSON.stringify(itemState().results[ses.mode])');
+   const history=await run('JSON.stringify(D.hist)');
+   for(const viaMode of [false,true]){
+    if(viaMode)await run(`handleAction("mode",{dataset:{value:"${mode}"}})`);else await click('back');
+    assert.equal(await run('ses.stage'),'listening');
+    await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>Number(x.dataset.value)===0).click()');
+    assert.equal(await run('ses.stage'),'test');
+    assert.equal(await run('document.querySelectorAll("[data-action=answer]:disabled").length'),3);
+    assert.equal(await run('JSON.stringify(itemState().results[ses.mode])'),first);
+    assert.equal(await run('JSON.stringify(D.hist)'),history);
+    assert.equal(await run('Object.values(D.learn.events).filter(e=>e.type==="answer").length'),1);
+   }
+  }
+ });
  const states=[
  ['01-home','home()'],['02-study-center','go("study")'],['03-training-setup','beginSession([2,3],"断点示例");go("setup")'],
  ['04-keyword-preview','beginSession([2,3],"布局验收")'],['05-phrase-chunks','beginSession([2],"布局验收");nextStage()'],['06-subtitle-listening','beginSession([2],"布局验收");nextStage();nextStage()'],
