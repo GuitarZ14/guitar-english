@@ -15,6 +15,23 @@ const run=code=>vm.runInContext(code,context);let count=0;
 function test(name,fn){fn();count++;console.log('PASS',name)}
 function reset(){run('ses=null;ws=null;D=ensureData(initialData());activeOwner="guest";UID=null;DB=null;')}
 test('syntax, protected source cardinality and safe new defaults',()=>{assert.equal(run('S.length'),514);assert.equal(run('ALL().length'),1769);assert.equal(run('D.difficulty'),'beginner');assert.equal(run('D.rate'),.8)});
+test('word cards match examples to a sense, and missing examples are not guessed',()=>{
+ reset();
+ const audit=JSON.parse(run(`JSON.stringify(ALL().reduce((a,x)=>{
+   const entry=wordSenses(x),n=entry.senses.reduce((sum,y)=>sum+y.examples.length,0);
+   if(n)a.covered++;
+   if(n>=2)a.multiple++;
+   return a;
+ },{covered:0,multiple:0}))`));
+ assert.ok(audit.covered>0);assert.ok(audit.multiple>0);
+ assert.match(run('wordExample({w:"as long as",z:"只要"}).gloss'),/只要/);
+ assert.ok(!run('wordExample({w:"as long as",z:"只要"}).e').includes('as long as possible'));
+ assert.ok(run('wordSenses({w:"as long as",z:"只要"}).senses.some(s=>s.examples.some(e=>e[0].includes("as long as possible")) )'));
+ assert.ok(run('wordSenses({w:"in order to",z:"为了"}).senses.reduce((n,s)=>n+s.examples.length,0)')>=3);
+ assert.equal(run('wordExample({w:"Intervals",z:"不可能匹配的释义xxx"})')?.e??null, null);
+ assert.equal(run('wordExample({w:"made up no match",z:"占位"})'),null);
+ console.log('DICTIONARY_COVERAGE',JSON.stringify(audit));
+});
 test('legacy data preserved; no inferred independent ability',()=>{run('D=ensureData({start:"2026-01-01",box:{2:{b:5,due:"2026-12-04"}},hist:{"2026-12-01":{n:9,ok:8}},W:{chord:{s:7,t:12345}},wh:{},custom:[],goal:30,rate:.9})');assert.equal(run('D.box[2].due'),'2026-12-04');assert.equal(run('mastery(2).level'),0);assert.equal(run('D.W.chord.t'),12345);assert.equal(run('D.hist["2026-12-01"].n'),9)});
 test('all 514 lessons reconstruct spoken English and contain translated chunks and an answer',()=>{
  assert.equal(run('TEACHING_BANK.length'),514);
@@ -52,6 +69,16 @@ test('L4 requires explicit no-reference self-assessment after L3',()=>{run('even
 test('relearning resets capability, simple preference never grants ability',()=>{run('eventOnce({id:"easy",type:"difficulty",sid:2,value:"easy"})');assert.equal(run('mastery(2).level'),4);run('eventOnce({id:"reset",type:"difficulty",sid:2,value:"relearn"})');assert.equal(run('mastery(2).level'),0)});
 test('checkpoint restores round, hints, submitted answers and cursor',()=>{reset();run('beginSession([2,3],"test");itemState().hint=2;ses.stage="test";submitAnswer(1);var sessionId=ses.id;checkpoint();ses=null;resume()');assert.equal(run('ses.id'),run('sessionId'));assert.equal(run('itemState().hint'),2);assert.equal(run('itemState().results.subtitle.correct'),false);const n=run('D.hist[td()].n');run('submitAnswer(0)');assert.equal(run('D.hist[td()].n'),n)});
 test('keyword and standalone word learning share original key and do not overwrite existing due',()=>{reset();run('beginSession([2],"test");var key=keywords(S[2])[0][0];D.W[key]={s:5,t:123456};addWordFromSentence(0,"unknown",true)');assert.equal(run('D.W[key].t'),123456);assert.equal(run('Object.keys(D.W).length'),1)});
+test('every one of the 514 keyword previews has at least two distinct context-based entries',()=>{
+ run(`S.forEach(function(s,id){const v=keywords(s);if(v.length<2||v.length>5||new Set(v.map(x=>x[0])).size!==v.length||v.some(x=>!x[0]||!x[1]))throw Error("Invalid keywords: "+id)})`);
+});
+test('hiking and mood get contextual keyword cards; explicit add works without a preexisting dictionary term',()=>{
+ reset();run('beginSession([491],"徒步关键词");');
+ assert.deepEqual(JSON.parse(run('JSON.stringify(keywords(S[491]).map(x=>x[0]))')),['hiking','mood','done wonders for']);
+ assert.match(run('keywordsUI(S[491])'),/心情；情绪/);assert.doesNotMatch(run('keywordsUI(S[491])'),/想知道/);
+ run('addWordFromSentence(1,"unknown",true);addWordFromSentence(1,"unknown",true);');
+ assert.equal(run('ALL().filter(x=>kk(x)==="mood").length'),1);assert.ok(run('D.W.mood'));
+});
 test('word scheduling preserves legacy intervals and deduplicates event',()=>{reset();run('var x=ALL()[0];scheduleWord(x,"unknown","word1")');assert.equal(run('D.W.note.s'),0);assert.ok(run('D.W.note.t>Date.now()'));run('scheduleWord(x,"known","word1")');assert.equal(run('D.W.note.s'),0);assert.equal(run('D.wh[td()].n'),1)});
 test('account isolation guest/A/B survives switches and reload without automatic guest import',()=>{reset();storage.clear();run('D.W.note={s:2,t:123};save();switchOwner("account:A");D.W.chord={s:3,t:456};save();switchOwner("account:B")');assert.equal(run('Object.keys(D.W).length'),0);run('switchOwner("guest")');assert.equal(run('D.W.note.t'),123);assert.equal(run('D.W.chord'),undefined);run('switchOwner("account:A")');assert.equal(run('D.W.chord.t'),456);run('load()');assert.equal(run('activeOwner'),'guest');assert.equal(run('D.W.note.t'),123)});
 test('header and profile share the personal nickname, never the login email',()=>{

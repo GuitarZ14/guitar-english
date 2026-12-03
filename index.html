@@ -146,6 +146,21 @@ dialog:has(.pause-summary){width:700px;max-width:calc(100vw - 32px)}
 .tile-buttons>button{min-width:0;padding:7px 5px;font-size:14px}
 .home-review{margin-top:16px}
 @media(max-width:820px){.training-pair{grid-template-columns:minmax(0,1fr)}.training-tile{padding:14px;gap:10px}.training-tile .tile-head h2{font-size:19px}.training-tile .tile-progress b{font-size:16px}}
+/* Vocabulary answers show meanings and examples together, below the recall prompt. */
+.word-sense-guide{display:grid;gap:10px;margin-top:12px;text-align:left}
+.word-sense-guide .sense-block{padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);min-width:0}
+.word-sense-guide .sense-summary{display:flex;align-items:baseline;gap:6px 10px;flex-wrap:wrap}
+.word-sense-guide .sense-summary h3{font-size:17px}
+.word-sense-guide .sense-examples{margin:8px 0 0;padding-inline-start:22px}
+.word-sense-guide .sense-examples li{margin-top:8px}
+.word-sense-guide .sense-examples p{font-size:.9rem;overflow-wrap:anywhere}
+.word-sense-guide .sense-note{padding:10px 14px;border-radius:8px;background:var(--blue)}
+@media(max-width:390px){.word-sense-guide .sense-block{padding:12px}}
+/* Inline glossary: stays in the text flow; one screen-clamped tooltip. */
+button.word-lookup{display:inline-block;min-height:24px;min-width:24px;max-width:100%;padding:0 2px;border:0;border-radius:2px;color:#30566a;background:transparent;font:inherit;line-height:inherit;text-decoration:underline dotted;text-underline-offset:.18em;cursor:help;touch-action:manipulation}
+button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue);filter:none}
+.word-tooltip{position:fixed;z-index:15;max-width:min(260px,calc(100vw - 16px));padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--ink);color:var(--card);box-shadow:0 3px 12px #0003;font-size:14px;line-height:1.45;overflow-wrap:anywhere;pointer-events:none}
+.word-tooltip b{display:block;color:#f3d29f}
 </style>
 </head>
 <body>
@@ -1950,11 +1965,11 @@ function setSpeed(value){
 // Voice selection uses the same player/controller, preserving the existing preview behavior.
 function previewVoice(){var el=document.querySelector('[data-audio-id="voice-preview"]');if(el)startAudio(audioElementSource(el))}
 
-function $(h){stopAudio();stopRecognition();V.innerHTML=(tab==='today'&&!ses&&!ws?'':'<div class="return-home-bar">'+button(icon('home')+'返回首页','return-home','return-home')+'</div>')+h;audioStatus();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav()}
-function syncNav(){document.querySelectorAll('[data-t]').forEach(function(b){var t=b.dataset.t,group={setup:'study',words:'study',scenarios:'study',special:'study',mistakes:'review',favorites:'review',bank:'bank',plan:'progress',settings:'profile',friends:'profile',about:'profile',data:'profile'}[tab]||tab;b.setAttribute('aria-selected',String(t===group));b.classList.toggle('active',t===group)});document.getElementById('pause-top').hidden=!(ses||ws)}
+function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=(tab==='today'&&!ses&&!ws?'':'<div class="return-home-bar">'+button(icon('home')+'返回首页','return-home','return-home')+'</div>')+(ws&&ws.recentOnly?card('<b>今天学过的词 · 即时巩固</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav()}
+function syncNav(){document.querySelectorAll('[data-t]').forEach(function(b){var t=b.dataset.t,group={setup:'study',words:'study',scenarios:'study',special:'study',mistakes:'review',favorites:'review',bank:'bank',plan:'progress',settings:'profile',friends:'profile',about:'profile',data:'profile'}[tab]||tab;b.setAttribute('aria-selected',String(t===group));b.classList.toggle('active',t===group)});document.getElementById('pause-top').hidden=!(ses||ws&&!ws.recentOnly)}
 function wordPauseKey(){return KEY+':paused-words:'+activeOwner}
 function rememberWords(){
- if(!ws||ws.i>=ws.ids.length)return;
+ if(!ws||ws.recentOnly||ws.i>=ws.ids.length)return;
  var pending={round:clone(ws),route:tab==='review'?'review':'words'};
  pausedWordsByOwner[activeOwner]=pending;
  try{sessionStorage.setItem(wordPauseKey(),JSON.stringify(pending))}catch(e){}
@@ -2027,7 +2042,7 @@ function checkpoint(){if(!ses)return;if(D.learn.completedSessions[ses.id]){D.lea
 function resume(){var s=D.learn.session;if(!s||s.i>=s.ids.length){go('setup');return}ses=clone(s);tab='study';step()}
 function stageName(s){return {keywords:'关键词预习',chunks:'意群拆解',listening:'辅助听力',test:'理解测试',speaking:'朗读与主动表达'}[s]||'开始学习'}
 function stepsUI(){var names=['关键词','意群','听力','理解','跟读'],idx=['keywords','chunks','listening','test','speaking'].indexOf(ses.stage);return '<div class="stepbar">'+names.map(function(n,i){return '<div class="step '+(idx===i?'on':idx>i?'done':'')+'"><b>'+(idx>i?'✓':i+1)+'</b>'+n+'</div>'}).join('')+'</div><div class="row mb"><div class="grow">'+bar(ses.i/ses.ids.length*100)+'</div>'+pill('第 '+(ses.i+1)+' / '+ses.ids.length+' 句','blue')+'</div>'}
-function sentenceBlock(s,translation){return '<div class="sentence"><div class="en">'+esc(s.e)+'</div>'+(translation?'<p>'+esc(s.z)+'</p>':'')+'</div>'}
+function sentenceBlock(s,translation){return '<div class="sentence"><div class="en">'+(translation?lookupText(s.e):esc(s.e))+'</div>'+(translation?'<p>'+esc(s.z)+'</p>':'')+'</div>'}
 function step(){
  if(!ses)return;if(ses.i>=ses.ids.length)return done();var s=S[ses.ids[ses.i]],r=itemState();
  if(ses.stage==='keywords'||ses.stage==='chunks'||(ses.stage==='listening'&&ses.mode!=='blind')){r.exposed=true;r.reference=true}if(ses.stage==='speaking'&&r.speakingMode==='shadow')r.reference=true;
@@ -2039,15 +2054,45 @@ function step(){
  var primary=ses.stage==='test'&&currentTest?(currentTest.correct?button('继续下一阶段','to-speaking','primary'):button('重新测试','retry','primary')):ses.stage==='keywords'?button('进入意群学习','next','primary'):ses.stage==='chunks'?button('进入辅助听力','next','primary'):'';
  $(heading(title,description,pill(DIFFICULTIES[ses.difficulty].name,'blue'))+stepsUI()+body+'<div class="actions training-actions'+(ses.stage==='listening'?' listening-back':'')+'">'+button('上一步','back','ghost')+primary+'</div>'+card('<details><summary>本句难度与复习安排</summary>'+field('训练难度','difficulty',Object.keys(DIFFICULTIES).map(function(k){return [k,DIFFICULTIES[k].name]}),ses.difficulty)+'<div class="actions">'+button('这句太简单','difficulty-easy')+button('这句有点难','difficulty-hard')+button('重新学习','difficulty-relearn')+button('稍后复习','difficulty-later')+'</div><p class="tiny mt">调整练习难度不会直接提升掌握等级。</p></details>'));audio.state='准备播放';audioStatus();var position=ses.id+':'+ses.i+':'+ses.stage+':'+ses.mode;if(step.position!==position)window.scrollTo(0,0);step.position=position;
 }
-function keywords(s){var list=kwList(s);if(!list.length){var norm=' '+s.e.toLowerCase().replace(/[^a-z' -]/g,' ')+' ';ALL().forEach(function(x){if(list.length<5&&x.w.length>3&&norm.indexOf(' '+x.w.toLowerCase()+' ')>=0)list.push([x.w.toLowerCase(),x.z])})}return list}
-function keywordsUI(s){var list=keywords(s);return card('<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,true)+'</div>'+lessonArt()+'</div>')+'<div class="grid g2 mt keyword-grid">'+(list.length?list.map(function(x,i){var key=x[0],state=D.learn.wordFlags[key];return card('<div class="row"><span class="iconbox '+(i%2?'gold':'blue')+'">'+icon(i%2?'layers':'volume')+'</span><div class="grow"><h3>'+esc(key)+'</h3><p>'+esc(x[1])+'</p></div>'+favoriteButton('w:'+key)+'</div>'+audioUI({id:'keyword:'+i,text:key,label:'关键词发音',proof:false,compact:true})+'<div class="actions keyword-actions">'+button('不熟悉','word-unfamiliar',state&&state.value==='unknown'?'selected':'','data-index="'+i+'"')+button('已熟悉','word-familiar',state&&state.value==='known'?'selected':'','data-index="'+i+'"')+button('加入复习','word-add','','data-index="'+i+'"')+'</div>','keyword-card')}).join(''):card('<p>这句话没有匹配到独立词条。先结合中文理解完整原句，词库记录不会被重复创建。</p>'))+'</div>'+lessonNotes(ses.ids[ses.i],'vocab')}
+var lessonKeywordFix={
+ 1:[['major scale','大调音阶'],['pattern','排列顺序'],['whole','全音（whole step 的简称）'],['half','半音（half step 的简称）']],
+ 2:[['chord','和弦'],['make sure','确保'],['rings out','清晰、持续地发声']],
+ 30:[['at the beginning','一开始；刚开始时'],['accuracy','准确性；这里指弹得准'],['comes first','最重要；排在第一位'],['worry about','为……担心']],
+ 36:[['fresh strings','新换的琴弦'],['clean setup','良好的吉他调校'],['relaxed picking hand','放松的拨弦手']],
+ 351:[['neck','琴颈'],['behind the neck','在琴颈后面'],['imagine holding','想象握着']],
+ 97:[["I'll take this one",'我就要这件了'],['take cash','收现金'],['pay by card','刷卡；用银行卡付款']],
+ 256:[['small, efficient motion','幅度小、效率高的动作'],['fingers should move','手指要动，注意控制动作幅度']],
+ 401:[['having a few friends over','请几位朋友来家里做客'],['something to drink','喝的东西；饮料'],['if you can','如果方便的话']],
+ 408:[['signed us up for','替我们报了名参加'],['even though','尽管'],['is beyond me','超出我的能力；这个我做不来']],
+ 412:[['have no idea','完全不知道'],['reached you','传到你那里；送达给你']],
+ 423:[['hold for a second','请稍等一下（通话中请对方别挂断）'],['could you','能请你……吗？']],
+ 424:[['barre chord','横按和弦'],['sound dull','声音发闷、不够清脆'],['angle your index finger','把食指稍微斜一点']],
+ 429:[['the edge of your picking hand','拨弦手的掌缘'],['just in front of the bridge','紧挨着琴桥的前面'],['rest','轻轻搁放；搭上去']],
+ 460:[['owe you an apology','我该向你道歉'],['keeping you waiting','让你久等']],
+ 492:[['getting better','正在进步；越来越好'],['cooking','做饭；烹饪']],
+ 495:[['tight around the shoulders','肩部有点紧'],['swap it for a medium','把它换成中号']],
+ 496:[['for less','以更低的价格'],['match that price','按那个价格卖；给到同样的价']],
+ 500:[['work for you','对你方便；时间合适'],['before noon','中午前']],
+ 491:[['hiking','徒步、远足'],['mood','心情；情绪'],['done wonders for','对……很有帮助；效果很好（do wonders for 的用法）']]
+};
+function keywords(s){
+ var id=S.indexOf(s),lesson=lessonData(id),out=[],seen=new Set();
+ if(lessonKeywordFix[id])return lessonKeywordFix[id];
+ if(lesson){
+  var v=lesson.v,p=lesson.p;
+  v.slice(0,3).concat(p.slice(0,2),v.slice(3),p.slice(2)).forEach(function(x){var term=x[0].toLowerCase().trim();if(out.length<5&&term&&!seen.has(term)){seen.add(term);out.push([term,x[1]])}});
+  if(out.length)return out;
+ }
+ return kwList(s);
+}
+function keywordsUI(s){var list=keywords(s);return card('<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,true)+'</div>'+lessonArt()+'</div>')+'<div class="grid g2 mt keyword-grid">'+(list.length?list.map(function(x,i){var key=x[0],state=D.learn.wordFlags[key],knownWord=ALL().some(function(w){return kk(w)===key});return card('<div class="row"><span class="iconbox '+(i%2?'gold':'blue')+'">'+icon(i%2?'layers':'volume')+'</span><div class="grow"><h3>'+esc(key)+'</h3><p>'+esc(x[1])+'</p></div>'+(knownWord?favoriteButton('w:'+key):'')+'</div>'+audioUI({id:'keyword:'+i,text:key,label:'关键词发音',proof:false,compact:true})+'<div class="actions keyword-actions">'+button('不熟悉','word-unfamiliar',state&&state.value==='unknown'?'selected':'','data-index="'+i+'"')+button('已熟悉','word-familiar',state&&state.value==='known'?'selected':'','data-index="'+i+'"')+button('加入复习','word-add','','data-index="'+i+'"')+'</div>','keyword-card')}).join(''):card('<p>这句话暂无已整理的关键词，先结合中文读懂原句。</p>'))+'</div>'+lessonNotes(ses.ids[ses.i],'vocab')}
 function lessonData(id){return TEACHING_BANK[id]||null}
 function chunkData(id){var d=lessonData(id);return d?d.c:null}
 function lessonPairs(pairs){return '<ul class="lesson-pairs">'+pairs.map(function(x){return '<li><b lang="en">'+esc(x[0])+'</b> · '+esc(x[1])+'</li>'}).join('')+'</ul>'}
 function lessonNotes(id,scope){
  var d=lessonData(id);if(!d)return '';
  var study='<p><b>句型：</b>'+esc(d.note)+'</p>'+(d.context?'<p><b>使用场景：</b>'+esc(d.context)+'</p>':'')+'<p><b>举一反三：</b></p>'+lessonPairs(d.examples);
- var vocab='<p><b>重点词汇：</b></p>'+lessonPairs(d.v)+'<p><b>常用短语：</b></p>'+lessonPairs(d.p);
+ var vocab='<p><b>重点词汇：</b></p>'+lessonPairs(lessonKeywordFix[id]||d.v)+'<p><b>常用短语：</b></p>'+lessonPairs(d.p);
  if(scope==='vocab')return '<details class="mt lesson-notes"><summary>查看本句词汇和短语</summary>'+vocab+'</details>';
  if(scope==='bank')return '<details class="mt lesson-notes" data-bank-lesson="'+id+'"><summary>教学资料</summary><p>'+esc(d.cat)+' · '+esc(d.level)+(d.role?' · '+esc(d.role==='Teacher'?'老师':d.role==='Student'?'学生':d.role):'')+'</p><p><b>参考译文：</b>'+esc(d.zh)+'</p><p><b>'+(d.c.length>1?'意群拆解':'短句整体听读')+'：</b></p>'+lessonPairs(d.c)+vocab+study+'<details><summary>理解题与参考答案</summary><p>'+esc(d.q[0])+'</p><p>'+esc(d.q[1])+'。'+esc(d.q[4])+'</p></details></details>';
  return '<details class="mt lesson-notes"><summary>句型、场景和例句</summary>'+study+'</details>';
@@ -2188,10 +2233,10 @@ function weakIds(){return S.map(function(s,i){return i}).filter(function(i){retu
 function collection(kind){var fav=kind==='favorites',ids=fav?S.map(function(s,i){return i}).filter(function(i){var x=D.learn.favorites['s:'+i];return x&&x.value}):weakIds(),wkeys=ALL().filter(function(x){var f=D.learn.favorites['w:'+kk(x)],flag=D.learn.wordFlags[kk(x)];return fav?f&&f.value:flag&&flag.value==='unknown'});$('<div class="collection-page">'+heading(fav?'我的收藏':'我的错题',fav?'随时回顾重要句子与专业词汇。':'首次错误与薄弱标记，集中安排练习。')+card(field('内容','collection-tab',[['sentences','句子'],['words','单词']],collectionTab)+(collectionTab==='sentences'?sentenceRows(ids,kind):wordRows(wkeys))+'<div class="actions">'+button(fav?'练习收藏内容':'开始薄弱专项','collection-start','primary full','data-kind="'+kind+'"')+'</div>')+'</div>')}
 function wordRows(words){return words.length?'<div class="record-list">'+words.slice(0,60).map(function(x){return '<div class="listrow audio-sentence-entry record-row">'+audioUI({id:'word-list:'+kk(x),text:x.w,label:'单词发音',proof:false,compact:true,inline:true,actions:'<div class="record-actions">'+favoriteButton('w:'+kk(x))+'</div>',content:'<div class="chunk-copy"><b class="en">'+esc(x.w)+'</b><p>'+esc(x.z)+'</p></div>'})+'</div>'}).join('')+'</div>':'<div class="empty"><p>暂无单词记录</p></div>'}
 
-function reviewCenter(){var dd=due(),ww=wdue(),empty=!dd.length&&!ww.length;
+function reviewCenter(){var dd=due(),ww=wdue(),empty=!dd.length&&!ww.length,recent=recentWordReviewCard();
  var metrics='<div class="grid g2">'+metric('headphones',dd.length,'待复习句子')+metric('layers',ww.length,'待复习单词','gold')+'</div>';
  var entries='<div class="grid g2 mt">'+linkCard('headphones','句子复习','所有主题到期句子','review-sentences')+linkCard('layers','单词复习','根据遗忘曲线复习','review-words','gold')+linkCard('alert','我的错题','集中练习薄弱内容','mistakes','blue')+linkCard('bookmark','我的收藏','反复学习重要表达','favorites','green')+'</div><div class="mt">'+card('<div class="row between"><h3>复习主题</h3>'+pill('全部主题','blue')+'</div><p class="mt">默认覆盖所有主题，不漏掉到期内容。</p>')+'</div>';
- $('<div class="review-page">'+heading('复习中心',empty?'按自己的节奏学习。':'优先巩固刚学过的内容；默认覆盖全部主题。')+(empty?card('<div class="empty review-empty"><span class="iconbox green">'+icon('check')+'</span><h2>现在没有到期复习</h2><p>可以继续学习新句，或复习收藏的表达。</p><div class="actions">'+button('查看收藏','favorites','ghost')+button('开始新学习','setup','primary')+'</div></div>')+'<details class="review-more mt"><summary>复习入口与统计</summary>'+metrics+entries+'</details>':metrics+entries)+'</div>')}
+ $('<div class="review-page">'+heading('复习中心',empty?'按自己的节奏学习。':'优先巩固刚学过的内容；默认覆盖全部主题。')+recent+(empty?card('<div class="empty review-empty"><span class="iconbox green">'+icon('check')+'</span><h2>现在没有到期复习</h2><p>可以继续学习新句，或复习收藏的表达。</p><div class="actions">'+button('查看收藏','favorites','ghost')+button('开始新学习','setup','primary')+'</div></div>')+'<details class="review-more mt"><summary>复习入口与统计</summary>'+metrics+entries+'</details>':metrics+entries)+'</div>')}
 
 function progress(){var ev=Object.values(D.learn.events),a=ev.filter(function(e){return e.type==='answer'&&e.first}),counts=[0,0,0,0,0],expression=ev.filter(function(e){return e.type==='expression'});S.forEach(function(s,i){counts[mastery(i).level]++});var known=Object.values(D.W).filter(function(x){return x.s>=9}).length;
  var history=Array.from({length:7},function(_,i){var d=new Date();d.setDate(d.getDate()-(6-i));var k=dateKey(d),h=D.hist[k]||{n:0};return {day:k,n:Number(h.n)||0}}),max=Math.max.apply(null,history.map(function(h){return h.n}).concat([1]));
@@ -2225,22 +2270,151 @@ var SCENARIOS=[
 ];
 var scenarioIndex=0,scenarioHint=false,scenarioReference=false;
 function scenarios(){var s=SCENARIOS[scenarioIndex];$('<div class="scenario-page">'+heading('模拟外教吉他课','预设情景练习，不是实时 AI 对话。')+'<div class="split">'+card(pill('场景：'+s[0],'blue')+'<div class="bubble"><b>Teacher</b><div class="en">'+esc(s[1])+'</div><p>'+s[2]+'</p></div>'+audioUI({id:'scenario-question',text:s[1],label:'教师提问',proof:false})+'<div class="actions">'+button('关键词提示','scenario-hint')+button('参考表达','scenario-reference')+'</div>'+(scenarioHint?'<p class="mt">'+esc(s[3])+'</p>':'')+(scenarioReference?'<div class="bubble me"><b>参考表达</b><div class="en">'+esc(s[4])+'</div><p>'+s[5]+'</p></div>':'')+'<div class="bubble me scenario-answer"><label for="scenario-input">我的回答</label><textarea id="scenario-input" placeholder="输入英文或点击语音识别"></textarea></div><div class="center scenario-mic">'+button(icon('mic'),'recognize','primary mic','aria-label="开始课堂回答识别"')+'<b>开口回答</b><p class="tiny">也可以手动输入英文完成练习。</p></div><div id="recognition-feedback" class="feedback" hidden></div><div class="actions">'+button('手动完成情景练习','scenario-finish','primary')+'</div><p class="tiny mt">只记录实际练习，不产生虚构能力评分。</p>')+card('<h2>课堂场景</h2>'+SCENARIOS.map(function(x,i){return '<div class="listrow">'+icon('chat')+'<span class="grow">'+x[0]+'</span>'+button(i===scenarioIndex?'当前':'练习','scenario-select',i===scenarioIndex?'selected':'','data-index="'+i+'"')+'</div>'}).join(''))+'</div></div>')}
-function words() {var h=wh(),n=Object.keys(D.W).length; $('<div class="vocabulary-page">'+heading('单词学习','不只要认得词，还要能够主动讲出来。')+'<div class="grid g3">'+metric('layers',h.n+'/'+D.goal,'今日新词')+metric('refresh',wdue().length,'待复习','blue')+metric('layers',n,'已学词条','gold')+'</div><div class="mt">'+wordResumeCard()+card('<h2>本轮单词设置</h2>'+trainingSettingsGrid(true)+'<p class="tiny mt">难度按英文表达长度分档：初级 1–2 词，进阶 3–4 词，实战 5 词及以上，不是 CEFR 等级。本轮数量含到期词和新词；到期词优先，新词不超过今日剩余额度。</p>')+'</div><div class="grid g2 mt catalog-options">'+linkCard('book','单词记忆','英文 → 中文','word-memory')+linkCard('target','主动回忆','中文 → 英文','word-recall','gold')+linkCard('headphones','单词听力','听发音辨认词义','word-listening','blue')+linkCard('chat','情境应用','在真实句库中理解词义','word-context','green')+'</div><div class="mt">'+card('<details class="word-management"><summary><span class="grow"><strong>词库管理</strong><span class="smalltext">导入、查看及管理词汇</span></span><span class="manage-label">管理</span></summary>'+field('每日新词','goal',[[10,10],[20,20],[30,30]],D.goal)+'<p class="mt">复习间隔沿用原有遗忘曲线。句子预习与单词学习共用词条及复习时间。</p><details class="mt"><summary>导入更多单词</summary><label for="word-import">每行一个，格式：英文,中文</label><textarea id="word-import" placeholder="hammer-on,击弦"></textarea>'+button('添加到词库','word-import')+'<p id="word-import-result" role="status"></p></details></details>')+'</div></div>')}
+function words() {var h=wh(),n=Object.keys(D.W).length; $('<div class="vocabulary-page">'+heading('单词学习','不只要认得词，还要能够主动讲出来。')+'<div class="grid g3">'+metric('layers',h.n+'/'+D.goal,'今日新词')+metric('refresh',wdue().length,'待复习','blue')+metric('layers',n,'已学词条','gold')+'</div>'+recentWordReviewCard()+'<div class="mt">'+wordResumeCard()+card('<h2>本轮单词设置</h2>'+trainingSettingsGrid(true)+'<p class="tiny mt">难度按英文表达长度分档：初级 1–2 词，进阶 3–4 词，实战 5 词及以上，不是 CEFR 等级。本轮数量含到期词和新词；到期词优先，新词不超过今日剩余额度。</p>')+'</div><div class="grid g2 mt catalog-options">'+linkCard('book','单词记忆','英文 → 中文','word-memory')+linkCard('target','主动回忆','中文 → 英文','word-recall','gold')+linkCard('headphones','单词听力','听发音辨认词义','word-listening','blue')+linkCard('chat','情境应用','在真实句库中理解词义','word-context','green')+'</div><div class="mt">'+card('<details class="word-management"><summary><span class="grow"><strong>词库管理</strong><span class="smalltext">导入、查看及管理词汇</span></span><span class="manage-label">管理</span></summary>'+field('每日新词','goal',[[10,10],[20,20],[30,30]],D.goal)+'<p class="mt">复习间隔沿用原有遗忘曲线。句子预习与单词学习共用词条及复习时间。</p><details class="mt"><summary>导入更多单词</summary><label for="word-import">每行一个，格式：英文,中文</label><textarea id="word-import" placeholder="hammer-on,击弦"></textarea>'+button('添加到词库','word-import')+'<p id="word-import-result" role="status"></p></details></details>')+'</div></div>')}
+function recentlyLearnedWordIds(){
+ var day=td(),known=new Set(ALL().map(kk)),events=Object.values(D.learn.events).filter(function(e){
+  return e.type==='word'&&e.day===day&&e.isNew===true&&known.has(e.word)&&Object.prototype.hasOwnProperty.call(D.W,e.word);
+ });
+ events.sort(function(a,b){return (a.at||0)-(b.at||0)});
+ return Array.from(new Set(events.map(function(e){return e.word})));
+}
+function recentWordReviewCard(){
+ var n=recentlyLearnedWordIds().length;if(!n)return '';
+ return '<div class="mt mb">'+card('<div class="row"><span class="iconbox gold">'+icon('refresh')+'</span><div class="grow"><h2>复习今天学过的词</h2><p>今天新学了 '+n+' 词，现在就能巩固，不必等到期。</p></div></div><div class="actions">'+button('复习今天学过的词','review-today-words','primary')+'</div><p class="tiny mt">只做练习，不改掌握状态、到期时间，也不重复计入新词数。</p>')+'</div>';
+}
+function startRecentWordReview(){
+ var ids=recentlyLearnedWordIds();if(!ids.length){notice('暂时没有可回顾的今日新词。');return}
+ var dialog=document.getElementById('app-dialog');if(dialog&&dialog.open)dialog.close();
+ if(ses)checkpoint();
+ rememberWords();
+ var route=tab==='review'?'review':'words';
+ ses=null;tab=route;
+ ws={id:uid(),mode:'memory',ids:ids,i:0,revealed:false,submitted:false,recentOnly:true,returnRoute:route};
+ wordStep();
+}
+function leaveRecentWordReview(){
+ var route=ws.returnRoute==='review'?'review':'words';ws=null;go(route);
+}
 function startWords(mode,onlyReview,items,planned){
  var list=planned?trainingWordQueue(mode):items||wdue().concat(onlyReview?[]:wnew().slice(0,Math.max(0,D.goal-wh().n)));
  if(!planned&&mode==='context')list=list.filter(function(x){return !!wordExample(x)});
- if(!list.length){notice(planned?'本轮设置下没有待学单词。可以换主题或难度，也可在复习中心练所有到期词。':mode==='context'?'暂无有句库例句的待学词；可先学习其他模式或复习收藏词。':'现在没有待学单词，稍后再来复习。');return}
+ if(!list.length){
+  if(planned&&recentlyLearnedWordIds().length){
+   var complete=wh().n>=D.goal;
+   showDialog(complete?'今日新词已学完':'本轮没有待学单词','<p>'+(complete?'今天的 '+D.goal+' 词目标已完成。还想练，可以马上回顾今天学过的词。':'当前设置没有匹配的待学单词。可以调整设置，或先回顾今天学过的词。')+'</p><div class="actions">'+button('复习今天学过的词','review-today-words','primary')+button('返回','dialog-close','ghost')+'</div>');
+  }else notice(planned?'本轮设置下没有待学单词。可以换主题或难度，也可在复习中心练所有到期词。':mode==='context'?'暂无有句库例句的待学词；可先学习其他模式或复习收藏词。':'现在没有待学单词，稍后再来复习。');
+  return;
+ }
  if(ses)checkpoint();ses=null;clearWordPause();
  if(planned)tab='words';
  ws={id:uid(),mode:mode,ids:list.slice(0,planned?D.wcount:Math.max(30,D.goal)).map(kk),i:0,revealed:false,submitted:false};wordStep();
 }
-function wordExample(x){var word=x.w.toLowerCase().replace(/[-]/g,' ');return S.find(function(s){return (' '+s.e.toLowerCase().replace(/[^a-z' -]/g,' ').replace(/-/g,' ')+' ').indexOf(' '+word+' ')>=0})}
-function wordChoices(x){var all=ALL(),position=all.findIndex(function(y){return kk(y)===kk(x)});var candidates=all.map(function(y,i){return {word:y,distance:Math.abs(i-position)}}).filter(function(y){return kk(y.word)!==kk(x)&&y.word.w.split(/\s+/).length<=4&&y.word.z.length<=12&&!/[：？。！?!]/.test(y.word.z)&&y.word.z!==x.z&&x.z.indexOf(y.word.z)<0&&y.word.z.indexOf(x.z)<0}).sort(function(a,b){return a.distance-b.distance}).slice(0,12).map(function(y){return y.word});return shuffle([x].concat(shuffle(candidates).slice(0,2)))}
-function wordStep(){if(!ws)return;if(ws.i>=ws.ids.length){ws=null;clearWordPause();words();return}var x=ALL().find(function(v){return kk(v)===ws.ids[ws.i]});if(!x){ws.i++;wordStep();return}var example=wordExample(x),rev=ws.revealed,choices=ws.choices||(ws.choices=wordChoices(x)),context=example&&example.e,at=context?context.toLowerCase().indexOf(x.w.toLowerCase()):-1;
+/* Curated word senses */ var WORD_SENSES={"as long as":{"senses":[{"label":"表示条件","zh":"只要；条件是","examples":[["As long as you keep a steady beat, you can play slowly.","只要节拍稳，就可以慢慢弹。"],["You can borrow my tuner as long as you return it tomorrow.","只要你明天还给我，就可以借我的调音器。"]]},{"label":"比较长短或持续时间","zh":"和……一样长／久","examples":[["The second solo is as long as the first one.","第二段独奏和第一段一样长。"],["This guitar cable is as long as mine.","这根吉他连接线和我的一样长。"]]},{"label":"表示持续","zh":"在……期间；……持续多久，就持续多久","examples":[["I’ll keep playing as long as the audience is listening.","只要观众还在听，我就会继续弹。"],["The light stays on for as long as you hold down the pedal.","你按住踏板多久，灯就亮多久。"]]},{"label":"固定搭配 for as long as possible","zh":"尽可能久","examples":[["Hold down the chord for as long as possible.","把和弦按住，能维持多久就维持多久。"],["Let the last chord ring for as long as possible.","让最后一个和弦尽可能久地延响。"]]}],"note":"`as long as` 要看上下文；「尽量」来自 `as … as possible`。`as soon as possible` 是「尽快」，不是「尽可能久」。"},"in order to":{"senses":[{"label":"表示目的","zh":"为了……；以便……","examples":[["I practice with a metronome in order to keep a steady beat.","我用节拍器练习，为了把节拍稳住。"],["Turn down the amp in order to hear the acoustic guitar more clearly.","把音箱音量调小，好让原声吉他听得更清楚。"],["I set an alarm in order to catch the early train.","我设了闹钟，好赶上早班火车。"]]},{"label":"否定目的 in order not to","zh":"为了不……；免得……","examples":[["I mark the tricky bars in order not to skip them.","我标出难弹的小节，免得练习时跳过。"],["She wrote down the address in order not to forget it.","她把地址记下来，免得忘了。"]]}],"note":"`in order to` 后接动词原形；口语里若目的已经很清楚，通常直接用 `to` 就够了。"},"as soon as":{"senses":[{"label":"表示紧接着发生","zh":"一……就……","examples":[["As soon as you hear the click, start playing.","一听到节拍声就开始弹。"],["I’ll call you as soon as I get home.","我一到家就给你打电话。"]]},{"label":"固定搭配 as soon as possible","zh":"尽快","examples":[["Send me the chord chart as soon as possible.","请尽快把和弦谱发给我。"],["Please reply as soon as possible.","请尽快回复。"]]}],"note":"`as soon as` 后可接完整从句；`as soon as possible` 是整个短语。"},"note":{"senses":[{"label":"名词 · 音乐","zh":"音；音符","examples":[["Let the last note ring.","让最后一个音延响。"],["That note is an F sharp.","那个音是升 F。"]]},{"label":"名词 · 记录","zh":"便条；简短笔记","examples":[["I left a note on the music stand.","我在谱架上留了一张便条。"],["Make a note of the tempo.","把速度记下来。"]]},{"label":"动词","zh":"留意；注意到","examples":[["Note how softly she plays the first chord.","留意她第一个和弦弹得有多轻。"],["Please note that the lesson starts at seven.","请注意，课七点开始。"]]}]},"key":{"senses":[{"label":"名词 · 音乐","zh":"调","examples":[["What key is this song in?","这首歌是什么调？"],["Let’s play it in the key of G.","我们用 G 调弹吧。"]]},{"label":"名词 · 物件","zh":"钥匙；键","examples":[["Where is the key to the studio?","录音室的钥匙在哪儿？"],["Press the space key to pause the track.","按空格键暂停音轨。"]]},{"label":"形容词","zh":"关键的；最重要的","examples":[["Timing is a key part of this exercise.","节奏把握是这个练习的关键。"],["The key difference is the rhythm.","关键区别在节奏。"]]}]},"fret":{"senses":[{"label":"名词 · 吉他","zh":"品位；也指金属品丝","examples":[["Put your index finger at the second fret.","把食指放在第二品。"],["The fifth fret on the low E string gives you an A.","低音 E 弦的第五品是 A 音。"]]},{"label":"动词 · 吉他","zh":"在指板上按弦","examples":[["Fret the note just behind the metal fret.","把弦按在品丝后方一点的位置。"],["Use your index finger to fret the first note.","用食指按第一个音。"]]},{"label":"动词 · 日常","zh":"烦恼；担心","examples":[["Don’t fret about the missed note.","别为漏掉的那个音烦恼。"],["There’s no need to fret about the delay.","不用为耽搁这件事发愁。"]]}]},"string":{"senses":[{"label":"名词 · 乐器","zh":"（吉他等的）弦","examples":[["The first string is the thinnest one on this guitar.","这把吉他的一弦最细。"],["Mute the low E string with your thumb.","用拇指闷住低音 E 弦。"]]},{"label":"名词 · 日常","zh":"细绳；一连串","examples":[["Tie the parcel with a piece of string.","用一段细绳把包裹扎起来。"],["We played a string of small shows that summer.","那年夏天我们接连演了好几场小型演出。"]]}]},"pick":{"senses":[{"label":"名词 · 吉他","zh":"拨片","examples":[["Try a thinner pick for this strumming pattern.","弹这个扫弦节奏时，试试薄一点的拨片。"],["Hold the pick lightly between your thumb and index finger.","拇指和食指轻轻夹住拨片。"]]},{"label":"动词 · 吉他","zh":"拨弦；拨奏","examples":[["Pick each string separately.","一根一根地拨弦。"],["Pick the third string, then the second.","先拨三弦，再拨二弦。"]]},{"label":"动词 · 日常","zh":"挑选；选择","examples":[["Pick a song you know well.","选一首你熟悉的歌。"],["You can pick any seat in the room.","你可以随便挑个座位。"]]}]},"pick up":{"senses":[{"label":"拿起","zh":"从某处拿起来","examples":[["Pick up your guitar and check the tuning.","拿起吉他，检查一下调弦。"],["Could you pick up that pick under the chair?","能把椅子底下那个拨片捡起来吗？"]]},{"label":"去接或取","zh":"开车接某人；到某处取东西","examples":[["I’ll pick up my student at the station.","我会去车站接我的学生。"],["Can you pick up the new strings on your way home?","你回家路上能顺便取一下新琴弦吗？"]]},{"label":"逐渐学会","zh":"通过接触、观察或练习学会","examples":[["You’ll pick up a few useful phrases by listening to guitar lessons in English.","多听英语吉他课，就能学到几句实用表达。"],["I started to pick up the rhythm after a few tries.","试了几次之后，我开始找到这个节奏的感觉。"]]}]},"hold down":{"senses":[{"label":"按住","zh":"持续向下按或压住","examples":[["Hold down the D string at the second fret.","把 D 弦按在第二品。"],["Hold down the power button for three seconds.","按住电源键三秒。"]]},{"label":"维持工作","zh":"长期保住一份工作","examples":[["She manages to hold down a full-time job while studying music.","她一边学音乐，一边还能维持一份全职工作。"],["It was hard to hold down a regular job while touring.","巡演期间很难维持一份固定工作。"]]}]},"work out":{"senses":[{"label":"想出或解决","zh":"想明白；找出办法或答案","examples":[["Let’s work out the chords by ear.","我们靠听音找出和弦。"],["We need to work out how to play this part without a capo.","我们得想办法不用变调夹弹这段。"]]},{"label":"健身","zh":"做体育锻炼","examples":[["I work out before my first guitar lesson on Fridays.","周五我会在第一节吉他课前锻炼。"],["Do you prefer to work out at home or at the gym?","你更喜欢在家锻炼，还是去健身房？"]]},{"label":"结果顺利","zh":"行得通；进展顺利","examples":[["If Saturday doesn’t work out, we can try Sunday.","如果周六不行，我们就试试周日。"],["I hope the new schedule will work out for everyone.","希望新时间表大家都能接受。"]]}]},"turn down":{"senses":[{"label":"调低","zh":"调低音量、温度等","examples":[["Turn down the amp before you plug in the guitar.","插吉他之前先把音箱音量调小。"],["Can you turn down the backing track a little?","能把伴奏的音量调小一点吗？"]]},{"label":"拒绝","zh":"拒绝请求、邀请或提议","examples":[["I had to turn down the gig because I was teaching that night.","那晚我要上课，只好谢绝那场演出。"],["She decided to turn down the offer.","她决定拒绝这个提议。"]]}]},"scale":{"senses":[{"label":"名词 · 音乐","zh":"音阶","examples":[["Play the G major scale slowly.","慢慢弹 G 大调音阶。"],["Practice the scale in two positions.","用两个把位练这个音阶。"]]},{"label":"名词 · 衡量","zh":"刻度；量表","examples":[["Rate your confidence on a scale from one to ten.","用一到十分给自己的信心打分。"],["The left side of the chart uses a different scale.","图表左边用的是另一种刻度。"]]},{"label":"动词","zh":"扩大规模（常搭配 scale up）","examples":[["The school plans to scale up its online lessons.","学校计划扩大网课规模。"],["Start with one group before you scale up the program.","先从一个小组做起，再扩大项目规模。"]]}]},"bridge":{"senses":[{"label":"名词 · 吉他","zh":"琴桥","examples":[["Rest the edge of your palm near the bridge.","把掌缘轻放在琴桥附近。"],["The saddle sits in the bridge.","下弦枕装在琴桥上。"]]},{"label":"名词 · 歌曲","zh":"桥段；连接歌段的过渡部分","examples":[["The bridge has a different chord progression.","桥段用的是另一套和弦进行。"],["Save the biggest dynamic change for the bridge.","把最大的力度变化留到桥段。"]]},{"label":"名词 · 日常","zh":"桥梁","examples":[["We crossed the bridge to get to the venue.","我们过桥去演出场地。"],["There’s a small bridge over the stream.","溪流上有一座小桥。"]]}]},"verse":{"senses":[{"label":"名词 · 歌曲","zh":"主歌段","examples":[["Keep the strumming light in the first verse.","第一段主歌的扫弦要轻一些。"],["The second verse uses the same chords.","第二段主歌用了相同的和弦。"]]},{"label":"名词 · 诗歌","zh":"诗节；在诗歌语境也可泛指韵文","examples":[["Read the first verse aloud.","把第一节诗朗读出来。"],["The second verse has four lines.","第二节诗有四行。"]]}]},"break down":{"senses":[{"label":"拆开讲或练","zh":"分解成较小、容易理解的部分","examples":[["Let’s break down the riff into two short phrases.","我们把这段吉他乐句拆成两个小段来练。"],["Can you break down the picking pattern for me?","你能把这个拨弦型拆开给我讲讲吗？"]]},{"label":"出故障或失败","zh":"机器坏掉；谈判等无法继续","examples":[["Old amps sometimes break down during a show.","老音箱有时会在演出中出故障。"],["The talks could break down if neither side compromises.","如果双方都不让步，谈判可能破裂。"]]}]},"put on":{"senses":[{"label":"穿戴","zh":"穿上；戴上","examples":[["Put on your headphones to hear the details.","戴上耳机听细节。"],["He stopped to put on his jacket.","他停下来穿上夹克。"]]},{"label":"播放或举办","zh":"播放音乐；组织一次活动或演出","examples":[["Could you put on the backing track?","能放一下伴奏吗？"],["We plan to put on a short concert for the students.","我们打算为学生办一场小型音乐会。"]]}]},"set up":{"senses":[{"label":"安装布置","zh":"安置设备或设置到可使用状态","examples":[["Let’s set up the microphones before the lesson.","我们在上课前把麦克风架好。"],["I’ll set up a loop so we can practice this bar.","我来设置循环，这样我们就能反复练这一小节。"]]},{"label":"安排或建立","zh":"安排会面等；建立组织、账户等","examples":[["Can we set up a lesson for next Thursday?","能安排下周四上课吗？"],["You can set up an account with your email address.","你可以用邮箱注册一个账户。"]]}]},"take off":{"senses":[{"label":"脱下或取下","zh":"脱掉衣物；摘下或拿掉物件","examples":[["Take off the capo before tuning the guitar.","调弦前先取下变调夹。"],["I usually take off my watch before playing.","我弹琴前通常会摘下手表。"]]},{"label":"起飞","zh":"飞机离开地面","examples":[["Our flight is due to take off at nine.","我们的航班预计九点起飞。"],["The plane can’t take off in this weather.","这种天气飞机无法起飞。"]]},{"label":"突然走红","zh":"人气、销量或事业迅速上升","examples":[["Her music started to take off after that performance.","那场演出之后，她的音乐开始走红。"],["The course didn’t take off until we added shorter lessons.","直到我们加入更短的课程，这个课才真正火起来。"]]}]},"at the beginning":{"senses":[{"label":"表示起点","zh":"一开始；在开头。at the beginning of + 名词：在……之初","examples":[["Don't worry about speed at the beginning, because accuracy always comes first.","一开始别担心速度，因为准确性永远是第一位的。"],["Play an open E chord at the beginning of the song.","在歌曲开头弹一个开放 E 和弦。"],["We introduced ourselves at the beginning of the meeting.","会议一开始，我们互相作了自我介绍。"]]}],"note":"at the beginning of 明确指出什么事物的开头；单独说 at the beginning，所指的开头通常由上下文交代。"},"in the end":{"senses":[{"label":"表示最终结果","zh":"最后；最终。强调经过一番尝试、讨论或变化之后的结果","examples":[["We tried three different keys, but in the end we played it in G.","我们试了三个不同的调，最后还是用 G 调弹。"],["In the end, I decided to keep the original strumming pattern.","最后我还是决定保留原来的扫弦节奏型。"],["We missed the bus, but in the end we got there on time.","我们没赶上公交车，但最终还是准时到了。"]]}],"note":"in the end 强调结果；at the end (of …) 指某件事结束的那个时点或某个东西的末端。例如 at the end of the song 是「在歌曲的结尾」。"},"more or less":{"senses":[{"label":"估计数量或时间","zh":"大约；差不多（不是精确数值）","examples":[["We have more or less ten minutes before the next lesson.","离下一节课还有大约十分钟。"],["The guitar repair will cost fifty dollars, more or less.","这把吉他修起来差不多要五十美元。"]]},{"label":"表示程度","zh":"大体上；基本上；几乎","examples":[["I more or less know how to play the chorus.","副歌部分我基本会弹了。"],["The two recordings sound more or less the same.","这两段录音听起来大体一样。"]]}],"note":"跟数字搭配时是「大约」，修饰动作、状态或相似程度时是「基本上」；跟数字搭配也可以用 about。"},"accuracy":{"senses":[{"label":"名词 · 准确程度","zh":"准确性；准确度","examples":[["Don't worry about speed at the beginning, because accuracy always comes first.","刚开始别急着提速，先把音弹准。"],["Practice slowly to improve your accuracy when you change chords.","慢速练习，提高换和弦时的准确度。"],["Please check the accuracy of these figures before you send the report.","发报告之前，请核对这些数字是否准确。"]]}],"note":"accuracy 是名词，指「有多准」；accurate 是形容词，意思是「准确的」。"},"hiking":{"senses":[{"label":"户外活动","zh":"徒步；远足","examples":[["We go hiking on Sundays.","我们周日去徒步。"],["I bought a lighter backpack for hiking.","我买了个更轻的背包去徒步。"]]}]},"mood":{"senses":[{"label":"心情","zh":"心情；情绪","examples":[["A short walk puts me in a better mood.","出去走一小会儿，我的心情就会好一点。"],["I wasn't in the mood to practice that day.","那天我没心情练琴。"]]},{"label":"氛围","zh":"氛围；气氛","examples":[["The quiet intro sets the mood for the song.","安静的前奏给整首歌定下了氛围。"],["Warm lighting changed the mood of the room.","暖色灯光改变了房间的气氛。"]]}]},"done wonders for":{"senses":[{"label":"固定搭配","zh":"对……很有帮助；效果很好","examples":[["I've started hiking every Sunday, and it's done wonders for my mood.","我开始每周日徒步，心情好多了。"],["Slower practice has done wonders for my timing.","慢练让我的节奏稳了很多。"]]}],"note":"do wonders for 表示效果很好；done 是它在完成时里的形式，和 wonder「想知道」不是一个用法。"}}; /* End word senses */
+var teachingWordIndex=null;
+function wordTokens(value){return String(value||'').toLowerCase().replace(/[’‘]/g,"'").match(/[a-z0-9]+(?:'[a-z0-9]+)*/g)||[]}
+function glossParts(value){return String(value||'').replace(/[（(][^）)]*[）)]/g,'').split(/[、，,；;／/]/).map(function(x){return x.replace(/[。\s]/g,'')}).filter(Boolean)}
+function getTeachingWordIndex(){
+ if(teachingWordIndex)return teachingWordIndex;
+ teachingWordIndex=Object.create(null);
+ TEACHING_BANK.forEach(function(row){
+  var spoken=' '+wordTokens(row.spoken).join(' ')+' ';
+  row.v.concat(row.p).forEach(function(pair){
+   var words=wordTokens(pair[0]).join(' ');
+   if(!words||spoken.indexOf(' '+words+' ')<0)return;
+   var item={e:row.spoken,z:row.zh,glosses:glossParts(pair[1])};
+   if(!item.e||!item.z||!item.glosses.length)return;
+   (teachingWordIndex[words]||(teachingWordIndex[words]=[])).push(item);
+  });
+ });
+ return teachingWordIndex;
+}
+function wordSenses(x){
+ var key=kk(x);
+ if(Object.prototype.hasOwnProperty.call(WORD_SENSES,key))return WORD_SENSES[key];
+ var matches=getTeachingWordIndex()[wordTokens(x.w).join(' ')]||[],wanted=glossParts(x.z),seen=new Set(),examples=[];
+ matches.forEach(function(m){
+  if(examples.length<3&&!seen.has(m.e)&&m.glosses.some(function(g){return wanted.includes(g)})){
+   seen.add(m.e);examples.push([m.e,m.z]);
+  }
+ });
+ return {senses:[{label:'词库释义',zh:x.z,examples:examples}]};
+}
+function wordExample(x){
+ var sense=wordSenses(x).senses[0],ex=sense&&sense.examples[0];
+ return ex?{e:ex[0],z:ex[1],gloss:sense.zh}:null;
+}
+var LOOKUP_CORE=Object.assign(Object.create(null),{
+ 'accuracy':'准确性；在练琴时指弹得准、弹得对。','hiking':'徒步、远足。','mood':'心情；情绪。','done wonders for':'对……很有帮助；效果很好。',
+ 'cleanly':'干净、清楚地；弹琴时指声音干净、不带杂音。',
+ 'passage':'（乐曲、文章的）一段；这里指一小段乐曲。',
+ 'fretboard':'吉他的指板。','strumming':'扫弦。','voicing':'和弦各音的排列或配置。','backing track':'伴奏音轨。',
+ 'steady':'稳定的、持续平稳的。','groove':'律动；听起来想跟着动的节奏感。'
+});
+var LOOKUP_IGNORE=new Set('actually always about after again also answer before begin beginning best better both bring call come comes could day does doing down every find first from give goes good great have here into just keep know last later like little look make mean more most move much need next nice only open over part play plays please quite really right said same show some take tell than that them then they thing think this time today together turn under used very want week well went were what when where which will work would year your'.split(' '));
+var lookupLexicon=null,lookupContexts=null;
+function prepareLookup(){
+ if(lookupLexicon)return;
+ lookupLexicon=Object.create(null);lookupContexts=Object.create(null);
+ var customTerms=new Set(D.custom);ALL().filter(function(x){return !customTerms.has(x)}).forEach(function(x){var key=wordTokens(x.w).join(' ');if(key&&!lookupLexicon[key]&&x.z)lookupLexicon[key]=x.z});
+ Object.keys(WORD_SENSES).forEach(function(k){lookupLexicon[k]=WORD_SENSES[k].senses.slice(0,3).map(function(v){return v.zh}).join('；')});
+ TEACHING_BANK.forEach(function(row){
+  var key=wordTokens(row.spoken).join(' '),map=lookupContexts[key]||(lookupContexts[key]=Object.create(null));
+  row.v.concat(row.p).forEach(function(pair){var term=wordTokens(pair[0]).join(' ');if(term&&!map[term]&&pair[1])map[term]=pair[1]});
+ });
+}
+function lookupText(text,headword){
+ prepareLookup();
+ var words=Array.from(text.matchAll(/[a-z0-9]+(?:['’][a-z0-9]+)*/gi)),tokens=words.map(function(m){return m[0].toLowerCase().replace(/’/g,"'")}),head=wordTokens(headword).join(' '),context=lookupContexts[tokens.join(' ')]||Object.create(null),reserved=new Set(),matches=[];
+ if(head){for(var h=0;h<tokens.length;h++)for(var n=1;n<=tokens.length-h&&n<=head.split(' ').length;n++)if(tokens.slice(h,h+n).join(' ')===head)for(var z=0;z<n;z++)reserved.add(h+z)}
+ for(var i=0;i<words.length;i++){
+  for(var len=Math.min(tokens.length-i,4);len>=1;len--){
+   if(tokens.slice(i,i+len).some(function(_,j){return reserved.has(i+j)}))continue;
+   var term=tokens.slice(i,i+len).join(' '),meaning=LOOKUP_CORE[term]||context[term]||lookupLexicon[term],priority=LOOKUP_CORE[term]?30:context[term]?20:len>1?10:0;
+   if(!meaning&&len===1&&term.length>=6&&term.endsWith('s')){
+    var singular=term.replace(/ies$/,'y');if(singular===term)singular=term.slice(0,-1);
+    if(!LOOKUP_IGNORE.has(singular))meaning=LOOKUP_CORE[singular]||context[singular]||lookupLexicon[singular];
+   }
+   if(!meaning||(len===1&&!LOOKUP_CORE[term]&&(term.length<5||LOOKUP_IGNORE.has(term))))continue;
+   matches.push({first:i,last:i+len-1,priority:priority+len,meaning:meaning});break;
+  }
+ }
+ var selected=[],used=new Set();
+ matches.sort(function(a,b){return b.priority-a.priority||a.first-b.first}).forEach(function(m){
+  if(selected.length>=5||tokens.slice(m.first,m.last+1).some(function(_,i){return used.has(m.first+i)}))return;
+  for(var i=m.first;i<=m.last;i++)used.add(i);selected.push(m);
+ });
+ var out='',cursor=0;
+ selected.sort(function(a,b){return a.first-b.first}).forEach(function(m){
+  var first=words[m.first].index,end=words[m.last].index+words[m.last][0].length,t=text.slice(first,end);
+  out+=esc(text.slice(cursor,first))+'<button type="button" class="word-lookup" data-word-tip="'+esc(m.meaning)+'" aria-label="'+esc(t+'，查看释义')+'">'+esc(t)+'</button>';cursor=end;
+ });
+ return out+esc(text.slice(cursor));
+}
+function wordSenseGuide(x){
+ var entry=wordSenses(x),hasExamples=entry.senses.some(function(sense){return sense.examples.length});
+ return '<section class="word-sense-guide" aria-label="释义与例句">'+entry.senses.map(function(sense,i){
+  return '<article class="sense-block"><div class="sense-summary"><h3>'+esc(sense.label)+'</h3><p>'+esc(sense.zh)+'</p></div>'+
+    (sense.examples.length?'<ol class="sense-examples">'+sense.examples.map(function(ex){return '<li><b lang="en">'+lookupText(ex[0],x.w)+'</b><p>'+esc(ex[1])+'</p></li>'}).join('')+'</ol>':'')+'</article>';
+ }).join('')+(entry.note?'<p class="sense-note">'+esc(entry.note)+'</p>':'')+(hasExamples?'':'<p class="tiny">这条还没有核对过的例句。</p>')+'</section>';
+}
+function wordChoices(x,gloss){
+ var all=ALL(),position=all.findIndex(function(y){return kk(y)===kk(x)}),correct=gloss||x.z,seen=new Set();
+ var candidates=all.map(function(y,i){return {word:y,distance:Math.abs(i-position)}}).filter(function(y){return kk(y.word)!==kk(x)&&y.word.w.split(/\s+/).length<=4&&y.word.z.length<=12&&!/[：？。！?!]/.test(y.word.z)&&y.word.z!==correct&&correct.indexOf(y.word.z)<0&&y.word.z.indexOf(correct)<0}).sort(function(a,b){return a.distance-b.distance}).filter(function(y){if(seen.has(y.word.z))return false;seen.add(y.word.z);return true}).slice(0,12).map(function(y){return y.word});
+ return shuffle([{w:x.w,z:correct}].concat(shuffle(candidates).slice(0,2)));
+}
+function wordStep(){if(!ws)return;if(ws.i>=ws.ids.length){if(ws.recentOnly){leaveRecentWordReview();return}ws=null;clearWordPause();words();return}var x=ALL().find(function(v){return kk(v)===ws.ids[ws.i]});if(!x){ws.i++;wordStep();return}var example=wordExample(x),rev=ws.revealed,inContext=ws.mode==='context'&&!!example,context=inContext?example.e:null,gloss=inContext?example.gloss:null,at=context?context.toLowerCase().indexOf(x.w.toLowerCase()):-1;
+ if(!ws.choices||ws.choices.find(function(y){return kk(y)===kk(x)})?.z!==(gloss||x.z))ws.choices=wordChoices(x,gloss);var choices=ws.choices;
  var contextUI=context?'<div class="sentence"><div class="en">'+(at>=0?esc(context.slice(0,at))+'<mark>'+esc(context.slice(at,at+x.w.length))+'</mark>'+esc(context.slice(at+x.w.length)):esc(context))+'</div></div>':'';
- $('<div class="word-training word-mode-'+ws.mode+'">'+heading(tab==='review'?'单词复习':{memory:'单词记忆',recall:'主动回忆',listening:'单词听力',context:'情境应用'}[ws.mode],ws.mode==='listening'?'先听发音，再选择对应词义。':ws.mode==='context'?'结合真实例句，理解词语在句中的含义。':'先回忆，再查看答案。')+'<div class="row mb"><div class="grow">'+bar(ws.i/ws.ids.length*100)+'</div>'+pill('第 '+(ws.i+1)+' / '+ws.ids.length+' 词','blue')+'</div>'+card('<div class="row">'+pill(D.W[kk(x)]?'到期 / 巩固复习':'新词','blue')+'<div class="grow"></div>'+favoriteButton('w:'+kk(x))+'</div><div class="wordcard'+(ws.mode==='listening'&&!rev?' listening-intro':'')+'">'+(ws.mode==='listening'?'<span class="iconbox blue">'+icon('headphones')+'</span><h3>听发音辨认词义</h3>':ws.mode==='recall'?'<h2>'+esc(x.z)+'</h2><input id="expression-input" aria-label="回忆英文单词" placeholder="输入英文单词" value="'+esc(ws.draft||'')+'">':ws.mode==='context'?contextUI:'<div class="en">'+esc(x.w)+'</div>')+(rev?'<p class="word-meaning">'+esc(x.z)+'</p><div class="line"></div>'+(example?'<div class="en word-example">'+esc(example.e)+'</div><p>'+esc(example.z)+'</p>':'<p>词库暂无对应例句。</p>'):'')+'</div>'+audioUI({id:'word-card',text:ws.mode==='context'?example.e:x.w,label:ws.mode==='context'?'例句发音':'单词发音',proof:false})+(!rev&&(ws.mode==='listening'||ws.mode==='context')?'<h3 class="mt">'+(ws.mode==='context'?'这里的 '+esc(x.w)+' 是什么意思？':'你听到的单词是什么意思？')+'</h3>'+choices.map(function(v,i){return button(esc(v.z),'word-choice','choice full','data-index="'+i+'"')}).join(''):'')+'<div class="actions">'+(rev?'':button('显示答案','word-reveal','ghost full'))+(ws.mode==='recall'&&!rev?button('核对拼写','word-check','primary'):'')+'</div>'+(rev?'<p class="tiny mt">按真实回忆程度选择。查看答案后的自评不会当作自动验收。</p><div class="segments mt">'+button('不认识','word-rate','','data-value="unknown"')+button('模糊','word-rate','','data-value="fuzzy"')+button('认识','word-rate','','data-value="known"')+'</div>':'')+(ws.feedback?'<div class="feedback">'+esc(ws.feedback)+'</div>':''))+'<div class="actions">'+button('结束本次','word-exit','ghost')+'</div></div>');var position=ws.id+':'+ws.i;if(wordStep.position!==position)window.scrollTo(0,0);wordStep.position=position}
+ $('<div class="word-training word-mode-'+ws.mode+'">'+heading(tab==='review'?'单词复习':{memory:'单词记忆',recall:'主动回忆',listening:'单词听力',context:'情境应用'}[ws.mode],ws.mode==='listening'?'先听发音，再选择对应词义。':ws.mode==='context'?'结合真实例句，理解词语在句中的含义。':'先回忆，再查看答案。')+'<div class="row mb"><div class="grow">'+bar(ws.i/ws.ids.length*100)+'</div>'+pill('第 '+(ws.i+1)+' / '+ws.ids.length+' 词','blue')+'</div>'+card('<div class="row">'+pill(D.W[kk(x)]?'到期 / 巩固复习':'新词','blue')+'<div class="grow"></div>'+favoriteButton('w:'+kk(x))+'</div><div class="wordcard'+(ws.mode==='listening'&&!rev?' listening-intro':'')+'">'+(ws.mode==='listening'?'<span class="iconbox blue">'+icon('headphones')+'</span><h3>听发音辨认词义</h3>':ws.mode==='recall'?'<h2>'+esc(x.z)+'</h2><input id="expression-input" aria-label="回忆英文单词" placeholder="输入英文单词" value="'+esc(ws.draft||'')+'">':inContext?contextUI:'<div class="en">'+esc(x.w)+'</div>')+(rev&&inContext?'<p class="word-meaning">'+esc(example.z)+'</p>':'')+'</div>'+audioUI({id:'word-card',text:inContext?example.e:x.w,label:inContext?'例句发音':'单词发音',proof:false})+(rev?wordSenseGuide(x):'')+(!rev&&(ws.mode==='listening'||inContext)?'<h3 class="mt">'+(ws.mode==='context'?'这里的 '+esc(x.w)+' 是什么意思？':'你听到的单词是什么意思？')+'</h3>'+choices.map(function(v,i){return button(esc(v.z),'word-choice','choice full','data-index="'+i+'"')}).join(''):'')+'<div class="actions">'+(rev?'':button('显示答案','word-reveal','ghost full'))+(ws.mode==='recall'&&!rev?button('核对拼写','word-check','primary'):'')+'</div>'+(rev?wordRatingControls():'')+(ws.feedback?'<div class="feedback">'+esc(ws.feedback)+'</div>':''))+'<div class="actions">'+button('结束本次','word-exit','ghost')+'</div></div>');var position=ws.id+':'+ws.i;if(wordStep.position!==position)window.scrollTo(0,0);wordStep.position=position}
+function wordRatingControls(){
+ if(ws.recentOnly)return '<div class="actions">'+button(ws.i+1===ws.ids.length?'完成巩固':'下一个词','review-today-next','primary')+'</div>';
+ return '<p class="tiny mt">按真实回忆程度选择。查看答案后的自评不会当作自动验收。</p><div class="segments mt">'+button('不认识','word-rate','','data-value="unknown"')+button('模糊','word-rate','','data-value="fuzzy"')+button('认识','word-rate','','data-value="known"')+'</div>';
+}
+function advanceWord(){
+ ws.i++;ws.revealed=false;ws.submitted=false;ws.choices=null;ws.draft='';ws.feedback='';ws.correct=null;wordStep();
+}
 function scheduleWord(x,rating,eventId){var key=kk(x),s=D.W[key],isNew=!s,sn=s?Number(s.s)||0:0,now=Date.now();if(D.learn.events[eventId])return false;var next=rating==='known'&&s?Math.min(9,sn+1):rating==='unknown'?0:sn;var delay=rating==='fuzzy'?10*MN:INT[next]||0;D.W[key]={s:next,t:next>=9?null:now+delay,updatedAt:now};D.learn.wordFlags[key]={value:rating,at:now};return eventOnce({id:eventId,type:'word',word:key,rating:rating,isNew:isNew,mode:ws?ws.mode:'keyword',automatic:false})}
-function addWordFromSentence(index,rating,add){var x=keywords(S[ses.ids[ses.i]])[index];if(!x)return;var key=x[0],word=ALL().find(function(v){return kk(v)===key});if(!word)return;D.learn.wordFlags[key]={value:rating,at:Date.now()};if(add&&!D.W[key])scheduleWord(word,'unknown',ses.id+':keyword:'+key);else save();checkpoint();step()}
+function addWordFromSentence(index,rating,add){var x=keywords(S[ses.ids[ses.i]])[index];if(!x)return;var key=x[0],word=ALL().find(function(v){return kk(v)===key});if(add&&!word){word={w:key,z:x[1]};D.custom.push(word);WM=null}D.learn.wordFlags[key]={value:rating,at:Date.now()};if(add&&!D.W[key])scheduleWord(word,'unknown',ses.id+':keyword:'+key);else save();checkpoint();step()}
 function download(name,data){var url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(function(){URL.revokeObjectURL(url)},1000)}
 function rememberPreference(field,value){D[field]=value;D.learn.preferences[field]={value:value,at:Date.now()}}
 function changePreference(action,value){if(action==='topic')rememberPreference('stopic',value);else if(action==='count')rememberPreference('scount',+value);else if(action==='difficulty'){rememberPreference('difficulty',value);rememberPreference('rate',DIFFICULTIES[value].rate);if(ses){ses.difficulty=value;checkpoint()}}else if(action==='rate')rememberPreference('rate',+value);else if(action==='goal')rememberPreference('goal',+value);else if(action==='word-topic'&&['mix','g','d'].includes(value))rememberPreference('wtopic',value);else if(action==='word-difficulty'&&WORD_LEVELS.some(function(o){return o[0]===value}))rememberPreference('wdifficulty',value);else if(action==='word-count'&&[10,20,30].includes(+value))rememberPreference('wcount',+value);save();if(ses)step();else render()}
@@ -2289,6 +2463,7 @@ function handleAction(action,b){
  case 'independent':start(shuffle(S.map(function(x,i){return i}).filter(function(i){return mastery(i).level>=1})).slice(0,D.scount),'独立盲听验收','blind');break;
  case 'expression':start(shuffle(S.map(function(x,i){return i}).filter(function(i){return mastery(i).level>=1})).slice(0,D.scount),'主动表达专项','expression');break;
  case 'review-sentences':start(due().slice(0,D.scount),'到期句子复习');break;case 'review-words':startWords('memory',true);break;
+ case 'review-today-words':startRecentWordReview();break;
  case 'restart-plan':confirmDialog('重新开始学习计划？','只重置日期进度，历史句子、单词及所有学习记录均保留。',function(){D.start=td();save();render()});break;
  case 'account':go('profile');document.getElementById('acct').scrollIntoView({block:'center'});break;
  case 'edit-profile':showDialog('编辑本机显示名','<label for="profile-name">个人显示名（不更改好友榜昵称）</label><input id="profile-name" maxlength="24" value="'+esc(D.learn.profileName||'')+'">'+button('保存','profile-save','primary'));break;
@@ -2300,8 +2475,9 @@ function handleAction(action,b){
  case 'word-reveal':ws.revealed=true;wordStep();break;
  case 'word-choice':if(ws.revealed)break;ws.feedback=kk(ws.choices[index])===kk(word)?'首次选择正确。请按实际熟悉程度安排复习。':'本次选择有误，请重新学习此词。';ws.correct=kk(ws.choices[index])===kk(word);ws.revealed=true;wordStep();break;
  case 'word-check':if(ws.revealed)break;ws.draft=document.getElementById('expression-input').value;ws.correct=ws.draft.trim().toLowerCase()===kk(word);ws.feedback=ws.correct?'拼写匹配。':'拼写未匹配，请核对参考；也可能有其他有效表达。';ws.revealed=true;wordStep();break;
- case 'word-rate':if(ws.submitted)break;ws.submitted=true;scheduleWord(word,ws.correct===false?'unknown':value,ws.id+':'+ws.i);ws.i++;ws.revealed=false;ws.submitted=false;ws.choices=null;ws.draft='';ws.feedback='';ws.correct=null;wordStep();break;
- case 'word-exit':ws=null;words();break;
+ case 'review-today-next':if(ws&&ws.recentOnly&&ws.revealed)advanceWord();break;
+ case 'word-rate':if(!ws||ws.recentOnly||ws.submitted)break;ws.submitted=true;scheduleWord(word,ws.correct===false?'unknown':value,ws.id+':'+ws.i);advanceWord();break;
+ case 'word-exit':if(ws&&ws.recentOnly){leaveRecentWordReview();break}ws=null;words();break;
  case 'word-import':var count=0,have={};ALL().forEach(function(x){have[kk(x)]=true});document.getElementById('word-import').value.split(/\n/).forEach(function(line){var m=line.match(/^\s*([A-Za-z][A-Za-z' -]*?)\s*[,，\t|:：]\s*(.+?)\s*$/);if(m&&!have[m[1].toLowerCase()]){D.custom.push({w:m[1],z:m[2]});have[m[1].toLowerCase()]=true;count++}});WM=null;save();document.getElementById('word-import-result').textContent='已添加 '+count+' 个词条；重复词条已跳过。';break;
  case 'scenario-select':scenarioIndex=index;scenarioHint=false;scenarioReference=false;scenarios();break;
  case 'scenario-hint':scenarioHint=true;scenarios();break;case 'scenario-reference':scenarioReference=true;scenarios();break;
@@ -2312,6 +2488,32 @@ function handleAction(action,b){
 function recognizeScenario(){recognize()}
 function wt(d){var n=Object.keys(d.W||{}).length;for(var k in d.hist||{})n+=d.hist[k].n;return n}
 function summary(){var words=Object.keys(D.W).length,mastered=Object.values(D.W).filter(function(x){return x.s>=9}).length,answers=Object.values(D.learn.events).filter(function(e){return e.type==='answer'&&e.first&&e.independent}),w=D.wh[td()]||{n:0};return {ts:Date.now(),words:words,mastered:mastered,streak:streak(),sent:Object.values(D.hist).reduce(function(n,h){return n+h.n},0),acc:answers.length?Math.round(answers.filter(function(e){return e.correct}).length/answers.length*100):null,accType:"independent",today:w.n,day:td()}}
+var activeWordTooltip=null,wordTooltipPinned=false;
+function hideWordTooltip(){
+ var t=document.getElementById('word-tooltip');if(t)t.hidden=true;
+ if(activeWordTooltip)activeWordTooltip.removeAttribute('aria-describedby');
+ activeWordTooltip=null;wordTooltipPinned=false;
+}
+function showWordTooltip(button,pin){
+ if(activeWordTooltip!==button)hideWordTooltip();
+ activeWordTooltip=button;wordTooltipPinned=pin||wordTooltipPinned;
+ var t=document.getElementById('word-tooltip');if(!t){
+  t=document.createElement('div');t.id='word-tooltip';t.className='word-tooltip';t.setAttribute('role','tooltip');document.body.appendChild(t);
+ }
+ t.innerHTML='<b lang="en">'+esc(button.textContent)+'</b><span>'+esc(button.dataset.wordTip)+'</span>';
+ t.hidden=false;button.setAttribute('aria-describedby',t.id);
+ var rect=button.getBoundingClientRect(),left=rect.left+rect.width/2-t.offsetWidth/2;
+ t.style.left=Math.max(8,Math.min(left,window.innerWidth-t.offsetWidth-8))+'px';
+ t.style.top=Math.max(8,rect.bottom+t.offsetHeight+10<=window.innerHeight?rect.bottom+8:rect.top-t.offsetHeight-8)+'px';
+}
+document.addEventListener('pointerover',function(e){var el=e.target.closest?.('.word-lookup');if(el&&e.pointerType==='mouse'&&!wordTooltipPinned)showWordTooltip(el,false)});
+document.addEventListener('pointerout',function(e){var el=e.target.closest?.('.word-lookup');if(el&&el===activeWordTooltip&&!wordTooltipPinned&&!el.contains(e.relatedTarget)&&document.activeElement!==el)hideWordTooltip()});
+document.addEventListener('focusin',function(e){var el=e.target.closest?.('.word-lookup');if(el)showWordTooltip(el,false)});
+document.addEventListener('focusout',function(e){if(e.target===activeWordTooltip&&!wordTooltipPinned)hideWordTooltip()});
+document.addEventListener('click',function(e){var el=e.target.closest?.('.word-lookup');if(el){if(el===activeWordTooltip&&wordTooltipPinned)hideWordTooltip();else showWordTooltip(el,true);}else if(activeWordTooltip)hideWordTooltip()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&activeWordTooltip)hideWordTooltip()});
+window.addEventListener('scroll',hideWordTooltip,{passive:true});
+window.addEventListener('resize',hideWordTooltip);
 document.addEventListener('click',function(e){var b=e.target.closest('[data-action],[data-t]');if(!b||b.disabled)return;if(b.dataset.action)handleAction(b.dataset.action,b);else handleAction(b.dataset.t,b)});
 document.addEventListener('change',function(e){var el=e.target,action=el.dataset.trainingPref;if(!action)return;changePreference(action,el.value);var next=document.querySelector('[data-training-pref="'+action+'"]');if(next)next.focus({preventScroll:true})});
 document.addEventListener('input',function(e){if(e.target.classList.contains('audio-rate-input')){setSpeed(e.target.value);return}if(e.target.id==='expression-input'){if(ses){itemState().draft=e.target.value;checkpoint()}if(ws)ws.draft=e.target.value}if(e.target.id==='bank-search'){var input=e.target,pos=input.selectionStart;bankSearch=input.value;bankPage=0;bank();var next=document.getElementById('bank-search');next.focus();next.setSelectionRange(pos,pos)}if(e.target.id==='replay-limit'){D.learn.replayLimit=Math.max(0,Math.min(100,Number(e.target.value)||0));save()}});
