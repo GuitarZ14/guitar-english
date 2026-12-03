@@ -2300,7 +2300,7 @@ function syncAccount(){
  if(!DB||!UID)return;var id=UID,owner=activeOwner;syncMsg('正在同步学习记录…');
  return DB.collection(SAVE_COL).doc(id).get().then(function(res){
   if(UID!==id||activeOwner!==owner)return;
-  var row=rowOf(res);if(row&&row.nick)NICK=row.nick;
+  var row=rowOf(checkedCloud(res));if(row&&row.nick)NICK=row.nick;
   if(row&&row.json){var n=typeof row.json==='string'?JSON.parse(row.json):row.json;D=mergeData(D,n)}
   save();acct();if(!ses&&!ws)render();push();
  }).catch(function(e){syncMsg('读取云端记录失败，本机记录已保留：'+errText(e),true)})
@@ -2374,24 +2374,64 @@ function push(){
  if(!DB||!UID||activeOwner!=='account:'+UID)return;
  clearTimeout(pt);if(syncing){syncAgain=true;return}pt=setTimeout(flushSync,1200)
 }
+// The Web SDK cannot start database transactions. Use a version-checked
+// single-document write; a losing device rereads and merges, never blind-overwrites.
+function checkedCloud(result){
+ if(!result||result.code||result.error)throw (result&&(result.error||result))||new Error('云端没有返回结果');
+ return result;
+}
+async function mergeAndSaveCloud(id,owner,nick,snapshot){
+ var coll=DB.collection(SAVE_COL),doc=coll.doc(id);
+ function ensureOwner(){if(UID!==id||activeOwner!==owner)throw new Error('账户已切换，同步已停止')}
+ for(var attempt=0;attempt<4;attempt++){
+  ensureOwner();
+  var row=rowOf(checkedCloud(await doc.get()));
+  ensureOwner();
+  var remote=row&&row.json;
+  if(typeof remote==='string')remote=JSON.parse(remote);
+  if(row&&(!remote||typeof remote!=='object'||Array.isArray(remote)))throw new Error('云端记录格式异常，已停止写入以保护原记录');
+  if(row&&((row._id!=null&&row._id!==id)||(row.uid!=null&&row.uid!==id)))throw new Error('云端记录账户不匹配，已停止写入');
+  var merged=row?mergeData(snapshot,remote):snapshot;
+  var prior=row&&Number(row.ts)||0;
+  var data={json:JSON.stringify(merged),ts:Math.max(Date.now(),prior+1),uid:id,nick:nick};
+  if(!row){
+   // SDK 2.28.6 DocumentReference.create sends addDocument with this explicit _id.
+   // Unlike doc.set(), it fails rather than replacing a concurrently created row.
+   if(typeof doc.create!=='function')throw new Error('当前网页组件不支持安全创建同步记录');
+   try{
+    var created=checkedCloud(await doc.create(data));
+    if((created.id||created._id)!==id)throw new Error('云端未确认同步记录的编号');
+    return merged;
+   }catch(e){
+    if(!/duplicate|already.exists|E11000|重复|已存在/i.test((e&&e.code||'')+' '+errText(e)))throw e;
+   }
+   continue;
+  }
+  var condition={_id:id,ts:Object.prototype.hasOwnProperty.call(row,'ts')?row.ts:DB.command.exists(false)};
+  if(row.uid!=null)condition.uid=id;
+  var written=checkedCloud(await coll.where(condition).update(data));
+  if(written.updated===1)return merged;
+  if(written.updated!==0)throw new Error('云端未确认学习记录已保存');
+ }
+ throw new Error('另一台设备正在同时保存，请稍后重试');
+}
 function flushSync(){
  if(!DB||!UID||activeOwner!=='account:'+UID)return Promise.resolve();
  if(syncing){syncAgain=true;return Promise.resolve()}
- var id=UID,owner=activeOwner,nick=NICK,snapshot=clone(D),merged;syncing=true;
- return DB.runTransaction(function(transaction){
-  var doc=transaction.collection(SAVE_COL).doc(id);
-  return doc.get().then(function(res){
-   if(activeOwner!==owner||UID!==id)throw new Error('账户已切换，同步已停止');
-   var row=rowOf(res),remote=row&&row.json;
-   merged=remote?mergeData(snapshot,typeof remote==='string'?JSON.parse(remote):remote):snapshot;
-   return doc.set({json:JSON.stringify(merged),ts:Date.now(),uid:id,nick:nick})
-  })
- }).then(function(){
+ var id=UID,owner=activeOwner,nick=NICK,snapshot=clone(D);syncing=true;
+ return mergeAndSaveCloud(id,owner,nick,snapshot).then(function(merged){
   if(activeOwner!==owner||UID!==id)return;
   D=mergeData(D,merged);writeLocal(KEY+':'+owner,D);writeLocal(KEY,D);
   var rank=summary();rank.uid=id;rank.nick=nick;
-  return DB.collection(RANK_COL).doc(id).set(rank).then(function(){if(activeOwner===owner)syncMsg('同步完成')})
- }).catch(function(e){if(activeOwner===owner)syncMsg('云端同步失败，本机记录已保留：'+errText(e),true)}).finally(function(){syncing=false;if(syncAgain){syncAgain=false;push()}})
+  return Promise.resolve().then(function(){
+   if(activeOwner!==owner||UID!==id)return;
+   return DB.collection(RANK_COL).doc(id).set(rank).then(checkedCloud);
+  }).then(function(){
+   if(activeOwner===owner&&UID===id)syncMsg('同步完成');
+  },function(){
+   if(activeOwner===owner&&UID===id)syncMsg('学习记录已同步，好友榜暂未更新。',true);
+  });
+ }).catch(function(e){if(activeOwner===owner&&UID===id)syncMsg('云端同步失败，本机记录已保留：'+errText(e),true)}).finally(function(){syncing=false;if(syncAgain){syncAgain=false;push()}});
 }
 function friends(){
   if(typeof cloudbase==="undefined"||!DB){$('<div class="card"><h2>好友进度榜</h2><p>云服务未连接。</p></div>');return}

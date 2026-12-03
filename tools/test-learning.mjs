@@ -96,9 +96,59 @@ test('all original vocabulary arrays and complete protected sentence objects unc
  const sentences=h=>{const a=h.indexOf('var S=['),b=h.indexOf('\n];',a);return JSON.parse(JSON.stringify(vm.runInNewContext(h.slice(a,b+3)+';S')))};
  assert.deepEqual(sentences(html),sentences(original));
 });
-// Test actual async transaction wiring using an in-memory remote adapter; no production I/O.
-reset();run('activeOwner="account:test";UID="test";var cloudDocument=null;var transactionWrites=0;DB={runTransaction:function(callback){return callback({collection:function(){return {doc:function(){return {get:function(){return Promise.resolve({data:cloudDocument?[cloudDocument]:[]})},set:function(value){cloudDocument=value;transactionWrites++;return Promise.resolve()}}}}}})},collection:function(){return {doc:function(){return {set:function(){return Promise.resolve()}}}}}};eventOnce({id:"local-event",type:"foundation",sid:2})');
-await run('flushSync()');assert.equal(run('transactionWrites'),1);assert.equal(run('JSON.parse(cloudDocument.json).learn.events["local-event"].type'),'foundation');
-run('var remote=JSON.parse(cloudDocument.json);remote.learn.events["other-device"]={id:"other-device",type:"foundation",sid:3,at:Date.now()};cloudDocument.json=JSON.stringify(remote)');
-await run('flushSync()');assert.equal(run('Object.keys(D.learn.events).length'),2);count++;console.log('PASS atomic sync wiring merges remote and local events without whole-document overwrite');
+// Auth and writes here use an in-memory adapter, never a real CloudBase account.
+function checkCloudFixture(setup){
+ reset();run(`UID="test";activeOwner="account:test";NICK="Testing";
+ var cloudDocument=null,writes=0,createCalls=0,rankWrites=0,conflict=null,forceRace=false,rankError=false,readError=false,switchDuringRead=false,queries=[];
+ function fixtureRow(){return {data:cloudDocument?[Object.assign({},cloudDocument)]:[]}}
+ DB={command:{exists:function(flag){return {exists:flag}}},collection:function(name){return {
+  doc:function(id){if(id!=="test")throw Error("Cross-account query");return {
+   get:async function(){if(switchDuringRead)activeOwner="guest";return readError?{code:"PERMISSION_DENIED",message:"Denied"}:fixtureRow()},
+   create:async function(data){createCalls++;if(conflict&&forceRace&&!cloudDocument){cloudDocument=conflict;return {code:"DATABASE_DUPLICATE_KEY",message:"already exists"}}
+     if(cloudDocument)throw Error("Duplicate key");cloudDocument=Object.assign({_id:id},data);writes++;return {id:id}},
+   set:async function(){if(name!=="en_progress")throw Error("Unsafe full document write");rankWrites++;return rankError?{code:"INVALID_ACTION"}:{}}
+  }},
+  where:function(condition){queries.push(condition);return {update:async function(data){
+   if(conflict&&!forceRace){cloudDocument=conflict;conflict=null;return {updated:0}}
+   if(condition._id!==cloudDocument._id||("uid" in condition&&condition.uid!==cloudDocument.uid))return {updated:0};
+   if(typeof condition.ts==="object"?("ts" in cloudDocument):condition.ts!==cloudDocument.ts)return {updated:0};
+   writes++;cloudDocument=Object.assign({},cloudDocument,data);return {updated:1}
+  }}}
+ }}};
+ function makeRow(event, ts){var d=ensureData(initialData());d.learn.events[event]={id:event,type:"foundation",sid:3,at:1};var row={_id:"test",uid:"test",json:JSON.stringify(d)};if(ts!==undefined)row.ts=ts;return row}
+ eventOnce({id:"local",type:"foundation",sid:2});`+setup)
+}
+async function checkAsync(name,setup,assertions){
+ checkCloudFixture(setup);await run('flushSync()');assertions();count++;console.log('PASS',name);
+}
+await checkAsync('new account creates one document at its fixed ID without a browser transaction','',()=>{
+ assert.equal(run('createCalls'),1);assert.equal(run('writes'),1);assert.equal(run('cloudDocument._id'),'test');
+ assert.equal(run('JSON.parse(cloudDocument.json).learn.events.local.type'),'foundation');
+});
+await checkAsync('version conflict retries and merges learning records from both devices','cloudDocument=makeRow("older",1);conflict=makeRow("concurrent",2);',()=>{
+ assert.equal(run('queries.length'),2);assert.equal(run('queries[1].ts'),2);assert.equal(run('queries[1].uid'),'test');assert.equal(run('writes'),1);
+ assert.equal(run('JSON.parse(cloudDocument.json).learn.events.concurrent.type'),'foundation');
+ assert.equal(run('JSON.parse(cloudDocument.json).learn.events.local.type'),'foundation');
+});
+await checkAsync('concurrent first save merges after create-only conflict','conflict=makeRow("first-on-other-device",5);forceRace=true;',()=>{
+ assert.equal(run('createCalls'),1);assert.equal(run('queries.length'),1);
+ assert.equal(run('JSON.parse(cloudDocument.json).learn.events["first-on-other-device"].type'),'foundation');
+ assert.equal(run('JSON.parse(cloudDocument.json).learn.events.local.type'),'foundation');
+});
+await checkAsync('legacy documents without a timestamp are updated with an absent-field condition','cloudDocument=makeRow("legacy");',()=>{
+ assert.equal(run('queries[0].ts.exists'),false);assert.equal(run('writes'),1);
+ assert.equal(run('JSON.parse(cloudDocument.json).learn.events.legacy.type'),'foundation');
+});
+await checkAsync('leaderboard failure never reports progress sync as failed','rankError=true;',()=>{
+ assert.equal(run('writes'),1);assert.equal(run('rankWrites'),1);assert.match(elements.get('syncmsg').textContent,/学习记录已同步，好友榜暂未更新/);
+});
+await checkAsync('permission errors do not trigger a create or erase local records','readError=true;',()=>{
+ assert.equal(run('createCalls'),0);assert.equal(run('writes'),0);assert.ok(run('D.learn.events.local'));assert.match(elements.get('syncmsg').textContent,/本机记录已保留/);
+});
+await checkAsync('switching accounts during an in-flight read stops cloud writes','switchDuringRead=true;',()=>{
+ assert.equal(run('createCalls'),0);assert.equal(run('writes'),0);assert.equal(run('rankWrites'),0);
+});
+await checkAsync('malformed existing data cannot be overwritten','cloudDocument=makeRow("legacy",1);cloudDocument.json="{";',()=>{
+ assert.equal(run('writes'),0);assert.equal(run('cloudDocument.json'),'{');assert.ok(run('D.learn.events.local'));
+});
 console.log(`${count} learning tests passed`);
