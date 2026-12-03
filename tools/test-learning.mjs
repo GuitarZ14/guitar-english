@@ -6,7 +6,7 @@ import {execFileSync} from 'node:child_process';
 const html=fs.readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const js=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 const elements=new Map(),storage=new Map();
-function element(){return {innerHTML:'',textContent:'',hidden:false,value:'',dataset:{},classList:{toggle(){},add(){}},querySelector(){return element()},querySelectorAll(){return []},setAttribute(){},insertAdjacentHTML(){},focus(){}}}
+function element(){return {innerHTML:'',textContent:'',hidden:false,value:'',dataset:{},classList:{toggle(){},add(){}},querySelector(){return element()},querySelectorAll(){return []},setAttribute(){},insertAdjacentHTML(){},focus(){},close(){}}}
 const document={getElementById(id){if(!elements.has(id))elements.set(id,element());return elements.get(id)},querySelector(){return element()},querySelectorAll(){return []},addEventListener(){},body:element()};
 const context={document,console,Date,Math,JSON,Set,Object,Array,Number,String,Intl,crypto:{randomUUID:()=>Math.random().toString(36).slice(2)},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},setTimeout:()=>0,clearTimeout(){},window:{addEventListener(){},scrollTo(){},speechSynthesis:{cancel(){}}},speechSynthesis:{getVoices(){return []},cancel(){}}};
 context.addEventListener=function(){};context.scrollTo=function(){};context.window=context;
@@ -54,6 +54,21 @@ test('checkpoint restores round, hints, submitted answers and cursor',()=>{reset
 test('keyword and standalone word learning share original key and do not overwrite existing due',()=>{reset();run('beginSession([2],"test");var key=keywords(S[2])[0][0];D.W[key]={s:5,t:123456};addWordFromSentence(0,"unknown",true)');assert.equal(run('D.W[key].t'),123456);assert.equal(run('Object.keys(D.W).length'),1)});
 test('word scheduling preserves legacy intervals and deduplicates event',()=>{reset();run('var x=ALL()[0];scheduleWord(x,"unknown","word1")');assert.equal(run('D.W.note.s'),0);assert.ok(run('D.W.note.t>Date.now()'));run('scheduleWord(x,"known","word1")');assert.equal(run('D.W.note.s'),0);assert.equal(run('D.wh[td()].n'),1)});
 test('account isolation guest/A/B survives switches and reload without automatic guest import',()=>{reset();storage.clear();run('D.W.note={s:2,t:123};save();switchOwner("account:A");D.W.chord={s:3,t:456};save();switchOwner("account:B")');assert.equal(run('Object.keys(D.W).length'),0);run('switchOwner("guest")');assert.equal(run('D.W.note.t'),123);assert.equal(run('D.W.chord'),undefined);run('switchOwner("account:A")');assert.equal(run('D.W.chord.t'),456);run('load()');assert.equal(run('activeOwner'),'guest');assert.equal(run('D.W.note.t'),123)});
+test('header and profile share the personal nickname, never the login email',()=>{
+ reset();run('cloudbase={};CB={};UID="sample-id";activeOwner="account:sample-id";NICK="test@example.com";acct();profile()');
+ assert.match(elements.get('acct').innerHTML,/Guitar English 学员/);
+ assert.doesNotMatch(elements.get('acct').innerHTML,/@example/);
+ run('document.getElementById("profile-name").value="RainyZ"');
+ run('handleAction("profile-save")');
+ assert.match(elements.get('acct').innerHTML,/RainyZ/);
+ assert.match(elements.get('view').innerHTML,/RainyZ/);
+ run('NICK="注册昵称";D.learn.profileName="";acct()');
+ assert.match(elements.get('acct').innerHTML,/注册昵称/);
+ run('UID=null;switchOwner("guest");acct()');
+ assert.match(elements.get('acct').innerHTML,/未登录/);
+ assert.doesNotMatch(elements.get('acct').innerHTML,/RainyZ|注册昵称/);
+ run('CB=null;cloudbase=undefined');
+});
 test('sync merges events once; preserves due dates, word keys, baseline history and completed-session tombstone',()=>{reset();run('D.hist["2026-01-01"]={n:10,ok:7};D.learn.legacyHist=clone(D.hist);var a=clone(D),b=clone(D);a.learn.events.x={id:"x",type:"answer",first:true,round:"r",sid:2,day:td(),correct:true,at:1};b.learn.events.x=clone(a.learn.events.x);b.learn.events.y={id:"y",type:"answer",first:true,round:"r2",sid:3,day:td(),correct:false,at:2};a.W.note={s:2,t:111,updatedAt:1};b.W.note={s:3,t:222,updatedAt:2};a.learn.session={ids:[2],i:0};a.learn.sessionAt=1;b.learn.session=null;b.learn.sessionAt=2;D=mergeData(a,b)');assert.equal(run('D.hist[td()].n'),2);assert.equal(run('D.hist["2026-01-01"].n'),10);assert.equal(run('D.W.note.t'),222);assert.equal(run('D.learn.session'),null);run('D=mergeData(D,b)');assert.equal(run('D.hist[td()].n'),2)});
 test('two consecutive errors lower ability and prefer foundation without granting manual easy credit',()=>{
  reset();run('eventOnce({id:"f",type:"foundation",sid:2});eventOnce({id:"s",type:"answer",sid:2,round:"r",first:true,mode:"subtitle",correct:true,listening:true});eventOnce({id:"w1",type:"answer",sid:2,round:"r1",first:true,mode:"blind",correct:false});eventOnce({id:"w2",type:"answer",sid:2,round:"r2",first:true,mode:"blind",correct:false});beginSession([2],"test")');

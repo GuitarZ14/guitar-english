@@ -40,6 +40,16 @@ try{
   await b.call('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});
   await run(reset+'clearWordPause();home()');
  });
+ await check('renaming in My profile updates the login strip immediately without showing an email',async()=>{
+  await run(reset+'cloudbase={};CB={};UID="fixture";activeOwner="account:fixture";NICK="fixture@example.invalid";acct();go("profile")');
+  assert.match(await run('document.getElementById("acct").innerText'),/Guitar English 学员/);
+  await click('edit-profile');
+  await run('document.querySelector("#profile-name").value="RainyZ"');
+  await click('profile-save');
+  assert.match(await run('document.getElementById("acct").innerText'),/RainyZ/);
+  assert.doesNotMatch(await run('document.getElementById("acct").innerText'),/fixture@example/);
+  await run('UID=null;switchOwner("guest");acct();CB=null;delete window.cloudbase');
+ });
  await check('desktop click starts beginner with keywords; keyword/chunk controls are wired',async()=>{await run(reset+'home()');const bounds=await run('(()=>{let r=document.querySelector("[data-action=start]").getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()');await b.call('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...bounds});await b.call('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...bounds});assert.equal(await run('ses.stage'),'keywords');await run(reset+'beginSession([2],"浏览器验收")');await click('next');assert.equal(await run('ses.stage'),'chunks');await run('handleAction("subtitles",{dataset:{value:"none"}})');assert.equal(await run('document.querySelector("#view").innerText.includes(S[2].e)'),false);await click('next');assert.equal(await run('ses.mode'),'subtitle')});
  await check('514 lessons surface in the main sentence bank; screenshot sentence has three chunks',async()=>{
   await run(reset+'go("bank");var x=document.getElementById("bank-search");x.value="The solo is played over";x.dispatchEvent(new Event("input",{bubbles:true}));');
