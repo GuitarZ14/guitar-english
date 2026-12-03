@@ -2120,7 +2120,16 @@ function progress(){var ev=Object.values(D.learn.events),a=ev.filter(function(e)
  $('<div class="progress-page">'+heading('学习进度','了解真实的学习结果与下一步。')+'<div class="grid g3">'+metric('calendar',streak(),'连续天数')+metric('book',Object.values(D.hist).reduce(function(n,h){return n+h.n},0),'累计句子','blue')+metric('layers',known,'已掌握单词','gold')+'</div><div class="split mt">'+card('<h2>近 7 天学习记录</h2><div class="history-chart" role="list" aria-label="近七天学习句数">'+history.map(function(h){return '<div role="listitem" aria-label="'+h.day+'，'+h.n+'句"><b>'+h.n+'</b><i style="height:'+Math.round(h.n/max*120)+'px"></i><time datetime="'+h.day+'">'+h.day.slice(5)+'</time></div>'}).join('')+'</div><p class="tiny mt">单位：句；来自已有学习记录。</p>')+card('<h2>理解与听力验收</h2>'+groups.map(function(g){return '<div class="ability-row"><div class="row between"><span>'+g[0]+'</span><b>'+percentage(g[1])+'</b></div>'+(g[1].length?bar(g[1].filter(function(e){return e.correct}).length/g[1].length*100):'')+'</div>'}).join('')+'<details class="mt"><summary>查看练习记录明细</summary><p class="mt">提示使用 '+ev.filter(function(e){return e.type==='hint'}).length+' 次 · 今日复习 '+a.filter(function(e){return e.review&&e.day===td()}).length+' 句</p><p>主动表达练习 '+expression.length+' 次 · 独立表达人工自评通过 '+expression.filter(function(e){return e.accepted}).length+' 次</p><p class="tiny">语音识别不是口语能力自动评分。</p></details>')+'</div><div class="mt">'+card('<div class="row"><span class="iconbox gold">'+icon('target')+'</span><div class="grow"><h2>推荐下一步</h2><p>'+(weakIds().length?'有 '+weakIds().length+' 句需要巩固，建议回到关键词和意群学习。':'先学习基础词汇和课堂指令，再进行字幕辅助听力。')+'</p></div></div><div class="actions">'+button('薄弱专项','weak','primary')+button('12 周计划','plan')+'</div>')+'</div><div class="mt">'+card('<details><summary>句子掌握程度</summary>'+counts.map(function(n,i){return '<div class="listrow"><span class="grow">L'+i+' · '+['完全陌生','有些印象','基本理解','独立听懂','主动表达'][i]+'</span><b>'+n+' 句</b></div>'}).join('')+'</details>')+'</div></div>')}
 
 function plan(){var weeks=Math.max(1,Math.min(12,Math.floor(dayDiff(D.start,td())/7)+1));var l1=0,l2=0,l4=0;S.forEach(function(s,i){var l=mastery(i).level;if(l>=1)l1++;if(l>=2)l2++;if(l>=4)l4++});$('<div class="plan-page">'+heading('12 周学习计划','日期安排与能力进度分别展示。')+card('<div class="row"><div class="grow"><h2>当前日期：第 '+weeks+' 周</h2><p>开始日期 '+D.start+'。周数变化不会自动提升掌握等级。</p></div>'+pill(weeks+' / 12 周')+'</div>'+weekStrip())+'<div class="col mt">'+[['第 1–4 周 · 基础表达','吉他词汇、常用课堂指令、基础表达及短句听力。',l1,'完成基础学习'],['第 5–8 周 · 连续表达','长句拆解、描述演奏问题、课堂问答及连续表达。',l2,'字幕辅助理解'],['第 9–12 周 · 实战交流','真实课堂交流、教学视频精听及情景应用。',l4,'独立主动表达']].map(function(x,i){return card('<div class="row plan-stage"><span class="iconbox '+['gold','blue',''][i]+'">'+icon('target')+'</span><div class="grow"><h2>'+x[0]+'</h2><p>'+x[1]+'</p></div>'+pill(x[2]===S.length?'已完成':x[2]?'学习中':'尚未练习',x[2]?'green':'')+'</div><p class="mt">能力证据：'+x[3]+' '+x[2]+' / '+S.length+' 句</p>'+bar(x[2]/S.length*100)+'<div class="actions">'+button('继续学习','setup',i===0?'primary':'ghost')+(i===2?button('预设课堂情景','scenarios'):'')+'</div>')}).join('')+card('<details class="plan-reset"><summary>重新开始计划</summary><p>只调整计划开始日期，所有句子、单词、历史成绩均保留。</p>'+button('重新开始 12 周计划','restart-plan','ghost')+'</details>')+'</div></div>')}
-function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+card('<div class="row"><span class="iconbox blue">'+icon('user')+'</span><div class="grow"><h2>'+esc(D.learn.profileName||NICK||'Guitar English 学员')+'</h2><p>'+ (activeOwner==='guest'?'本机学习账户':'已登录学习账户')+'</p></div>'+button('编辑资料','edit-profile')+'</div>')+'<div class="col mt">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','登录、注册与退出账户','account','gold')+linkCard('user','好友榜','查看好友学习进度','friends','green')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
+function profileDisplayName(){
+ var isOwnAccount=UID&&activeOwner==='account:'+UID;
+ var names=[D.learn.profileName,isOwnAccount?NICK:''];
+ for(var i=0;i<names.length;i++){
+  var n=typeof names[i]==='string'?names[i].trim():'';
+  if(n&&!/[^\s@]+@[^\s@]+\.[^\s@]+/.test(n))return n;
+ }
+ return 'Guitar English 学员';
+}
+function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+card('<div class="row"><span class="iconbox blue">'+icon('user')+'</span><div class="grow"><h2>'+esc(profileDisplayName())+'</h2><p>'+ (activeOwner==='guest'?'本机学习账户':'已登录学习账户')+'</p></div>'+button('编辑资料','edit-profile')+'</div>')+'<div class="col mt">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','登录、注册与退出账户','account','gold')+linkCard('user','好友榜','查看好友学习进度','friends','green')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
 function settings(){$('<div class="settings-page">'+heading('学习设置','训练偏好自动保存，随时可以调整。')+'<div class="split">'+card('<h2>训练偏好</h2>'+fields()+field('默认语速','rate',[[0.7,'0.7×'],[0.8,'0.8×'],[1,'1.0×']],D.rate)+field('每日新词','goal',[[10,10],[20,20],[30,30]],D.goal)+'<div class="line"></div><h3>语音选择</h3><label for="vc">浏览器英语声音</label><select id="vc"></select>'+audioUI({id:'voice-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'声音试听',proof:false})+'<p class="tiny mt">系统没有可用英语声音时，请在系统中下载英语语音后刷新。</p>')+card('<h2>辅助功能与数据</h2><div class="listrow"><span class="grow">自动保存训练</span>'+pill('已启用','green')+'</div><div class="listrow"><span class="grow">逐级提示</span>'+pill('按顺序展开','blue')+'</div><div class="listrow"><span class="grow">切换页面</span>'+pill('停止播放')+'</div><h3 class="mt">实战重播上限</h3><label>0 表示不限次数 <input id="replay-limit" type="number" min="0" max="100" value="'+(D.learn.replayLimit||0)+'"></label><h3 class="mt">计划管理</h3><div class="actions">'+button('重新开始计划','restart-plan')+button('数据备份与同步','data')+'</div>')+'</div></div>');fillVoices()}
 function dataPage(){$(heading('数据与同步','保留原有学习记录，分账户保存。')+card('<h2>'+ (UID?'已登录账户':'本地模式')+'</h2><p>本地账户与登录账户分别保存；登录不会自动把访客记录上传到新账户。</p><p class="mt">登录后会同步当前账户的学习记录、收藏和设置。同一次答题不会重复累计。</p><div class="actions">'+button('导出当前账户备份','export-data','primary')+button('导出升级前备份','export-legacy')+(UID?button('合并本机访客进度','import-guest')+button('立即同步','sync-now'):'')+'</div><p class="tiny mt">切换设备前请确认同步完成。你可以随时导出备份；访客记录不会自动加入登录账户。</p>'))}
 function about(){$(heading('关于与反馈','Guitar English · 学习系统 2.0')+card('<h2>让英语成为你的音乐语言</h2><p>词库 '+ALL().length+' 条 · 句库 '+S.length+' 句。保留原有经典内容。</p><p class="mt">音频由浏览器语音合成提供；语音识别仅提供文字反馈。课堂情景是结构化预设练习。</p><div class="actions"><a class="button" href="https://github.com/GuitarZ14/guitar-english/issues" target="_blank" rel="noopener">提交反馈</a><a class="button" href="./v2/">原有 v2 Beta 入口</a></div>'))}
@@ -2197,7 +2206,7 @@ function handleAction(action,b){
  case 'restart-plan':confirmDialog('重新开始学习计划？','只重置日期进度，历史句子、单词及所有学习记录均保留。',function(){D.start=td();save();render()});break;
  case 'account':go('profile');document.getElementById('acct').scrollIntoView({block:'center'});break;
  case 'edit-profile':showDialog('编辑本机显示名','<label for="profile-name">个人显示名（不更改好友榜昵称）</label><input id="profile-name" maxlength="24" value="'+esc(D.learn.profileName||'')+'">'+button('保存','profile-save','primary'));break;
- case 'profile-save':D.learn.profileName=document.getElementById('profile-name').value.trim();save();document.getElementById('app-dialog').close();profile();break;
+ case 'profile-save':D.learn.profileName=document.getElementById('profile-name').value.trim();save();acct();document.getElementById('app-dialog').close();profile();break;
  case 'export-data':download('guitar-english-backup-'+td()+'.json',D);break;case 'export-legacy':var backup=stored(KEY+':backup-before-v2');if(backup)download('guitar-english-before-v2.json',backup);else notice('没有升级前数据。');break;
  case 'import-guest':confirmDialog('合并访客学习记录？','这会将本机访客进度合并到当前登录账户并参与云同步，原访客备份仍保留。',function(){var guest=stored(KEY+':guest');if(guest){D=mergeData(D,guest);save();render()}});break;
  case 'sync-now':syncAccount();break;
@@ -2241,7 +2250,7 @@ function acct(){
     if(r)r.onclick=function(){openAuth("sign")};
     return
   }
-  acctMsg('<span class="acctmsg"><b>已登录</b>：'+esc(NICK||"你")+'，学习进度按账户保存。</span><span class="acts"><button id="btnOut">退出</button></span>');
+  acctMsg('<span class="acctmsg"><b>已登录</b>：'+esc(profileDisplayName())+'，学习进度按账户保存。</span><span class="acts"><button id="btnOut">退出</button></span>');
   var o=document.getElementById("btnOut");
   if(o)o.onclick=function(){AUTH.signOut().then(function(){UID=null;NICK="";pendingNick="";switchOwner("guest");acct()}).catch(function(e){alert("退出失败："+(e&&e.message||e))})}
 }
@@ -2291,9 +2300,9 @@ function syncAccount(){
  if(!DB||!UID)return;var id=UID,owner=activeOwner;syncMsg('正在同步学习记录…');
  return DB.collection(SAVE_COL).doc(id).get().then(function(res){
   if(UID!==id||activeOwner!==owner)return;
-  var row=rowOf(res);if(row&&row.nick){NICK=row.nick;acct()}
+  var row=rowOf(res);if(row&&row.nick)NICK=row.nick;
   if(row&&row.json){var n=typeof row.json==='string'?JSON.parse(row.json):row.json;D=mergeData(D,n)}
-  save();if(!ses&&!ws)render();push();
+  save();acct();if(!ses&&!ws)render();push();
  }).catch(function(e){syncMsg('读取云端记录失败，本机记录已保留：'+errText(e),true)})
 }
 function takeLoginResult(r){
