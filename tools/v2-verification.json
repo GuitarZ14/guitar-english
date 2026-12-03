@@ -1,0 +1,1838 @@
+{
+  "date": "2026-12-03",
+  "baseline": "93ac489",
+  "sourceSha256": "db04a75a4591f7833f77628ce62b110950f89f79801f25d49f9f4ac76d71a8f3",
+  "learningTests": [
+    "syntax, protected source cardinality and safe new defaults",
+    "legacy data preserved; no inferred independent ability",
+    "all sentences have Chinese questions, three distinct options, natural chunks reconstruct originals",
+    "beginner new sentence starts with keywords, then chunks, never forced blind",
+    "audio completion required for assisted listening evidence",
+    "unique events and retry do not inflate first-attempt history",
+    "subtitle and keyword count one learned sentence in a round",
+    "wrong answer schedules exactly tomorrow without rewriting unrelated dates",
+    "review includes due items outside current topic",
+    "hint or source exposure disqualifies independent blind score",
+    "two distinct independent rounds promote L2 to L3; same-round retry does not",
+    "L4 requires explicit no-reference self-assessment after L3",
+    "relearning resets capability, simple preference never grants ability",
+    "checkpoint restores round, hints, submitted answers and cursor",
+    "keyword and standalone word learning share original key and do not overwrite existing due",
+    "word scheduling preserves legacy intervals and deduplicates event",
+    "account isolation guest/A/B survives switches and reload without automatic guest import",
+    "sync merges events once; preserves due dates, word keys, baseline history and completed-session tombstone",
+    "two consecutive errors lower ability and prefer foundation without granting manual easy credit",
+    "reference exposure followed by expression mode cannot become independent speaking",
+    "history rebuild is idempotent across repeated sync and two listening modes",
+    "completed session cannot be resurrected by a newer stale checkpoint from another device",
+    "per-setting timestamps survive a more recent unrelated study event",
+    "additional counts written by an older client are preserved during merge",
+    "all original vocabulary arrays and complete protected sentence objects unchanged from main",
+    "atomic sync wiring merges remote and local events without whole-document overwrite"
+  ],
+  "browserFlows": [
+    {
+      "name": "real Chrome loads root, brand and all navigation",
+      "result": "passed"
+    },
+    {
+      "name": "desktop click starts beginner with keywords; keyword/chunk controls are wired",
+      "result": "passed"
+    },
+    {
+      "name": "four sequential hints, wrong answer, retry and refresh preserve first submission",
+      "result": "passed"
+    },
+    {
+      "name": "same session progresses through keyword listening to manual speaking and report",
+      "result": "passed"
+    },
+    {
+      "name": "search, favorites, global due review, vocabulary modes, import and settings",
+      "result": "passed"
+    },
+    {
+      "name": "audio failure is visible; no microphone and text fallback do not grant automatic ability",
+      "result": "passed"
+    },
+    {
+      "name": "synthetic audio lifecycle: normal/slow/loop/sequential/stop and route cancellation",
+      "result": "passed"
+    },
+    {
+      "name": "in-session difficulty, manual relearning and scenario text practice",
+      "result": "passed"
+    },
+    {
+      "name": "mobile touch starts training and hides bottom navigation",
+      "result": "passed"
+    }
+  ],
+  "responsiveLayouts": [
+    {
+      "id": "01-home",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "02-study-center",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "03-training-setup",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "04-keyword-preview",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "05-phrase-chunks",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "06-subtitle-listening",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "07-keyword-hints",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "08-blind-listening",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "09-comprehension-correct",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "10-comprehension-retry",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "11-speaking",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "12-training-report",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "13-vocabulary-modes",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "14-vocabulary-card",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "15-review-center",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "16-mistakes",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "17-sentence-library",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "18-favorites",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "19-study-plan",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "20-learning-progress",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "21-classroom-dialogue",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "22-profile",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "23-settings",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "24-review-empty",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "25-active-recall",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "26-vocabulary-listening",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "27-vocabulary-context",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "28-sentence-review",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "29-word-review",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "30-active-expression",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "31-pause-session",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "32-audio-unavailable",
+      "width": 320,
+      "overflow": false,
+      "scrollWidth": 320,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "01-home",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "02-study-center",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "03-training-setup",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "04-keyword-preview",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "05-phrase-chunks",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "06-subtitle-listening",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "07-keyword-hints",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "08-blind-listening",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "09-comprehension-correct",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "10-comprehension-retry",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "11-speaking",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "12-training-report",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "13-vocabulary-modes",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "14-vocabulary-card",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "15-review-center",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "16-mistakes",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "17-sentence-library",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "18-favorites",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "19-study-plan",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "20-learning-progress",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "21-classroom-dialogue",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "22-profile",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "23-settings",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "24-review-empty",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "25-active-recall",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "26-vocabulary-listening",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "27-vocabulary-context",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "28-sentence-review",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "29-word-review",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "30-active-expression",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "31-pause-session",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "32-audio-unavailable",
+      "width": 375,
+      "overflow": false,
+      "scrollWidth": 375,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "01-home",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "02-study-center",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "03-training-setup",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "04-keyword-preview",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "05-phrase-chunks",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "06-subtitle-listening",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "07-keyword-hints",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "08-blind-listening",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "09-comprehension-correct",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "10-comprehension-retry",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "11-speaking",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "12-training-report",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "13-vocabulary-modes",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "14-vocabulary-card",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "15-review-center",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "16-mistakes",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "17-sentence-library",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "18-favorites",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "19-study-plan",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "20-learning-progress",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "21-classroom-dialogue",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "22-profile",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "23-settings",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "24-review-empty",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": true
+    },
+    {
+      "id": "25-active-recall",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "26-vocabulary-listening",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "27-vocabulary-context",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "28-sentence-review",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "29-word-review",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "30-active-expression",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "31-pause-session",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "32-audio-unavailable",
+      "width": 390,
+      "overflow": false,
+      "scrollWidth": 390,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "01-home",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "02-study-center",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "03-training-setup",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "04-keyword-preview",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "05-phrase-chunks",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "06-subtitle-listening",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "07-keyword-hints",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "08-blind-listening",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "09-comprehension-correct",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "10-comprehension-retry",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "11-speaking",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "12-training-report",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "13-vocabulary-modes",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "14-vocabulary-card",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "15-review-center",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "16-mistakes",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "17-sentence-library",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "18-favorites",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "19-study-plan",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "20-learning-progress",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "21-classroom-dialogue",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "22-profile",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "23-settings",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "24-review-empty",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "25-active-recall",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "26-vocabulary-listening",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "27-vocabulary-context",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "28-sentence-review",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "29-word-review",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "30-active-expression",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "31-pause-session",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "32-audio-unavailable",
+      "width": 768,
+      "overflow": false,
+      "scrollWidth": 768,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "01-home",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "02-study-center",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "03-training-setup",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "04-keyword-preview",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "05-phrase-chunks",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "06-subtitle-listening",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "07-keyword-hints",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "08-blind-listening",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "09-comprehension-correct",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "10-comprehension-retry",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "11-speaking",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "12-training-report",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "13-vocabulary-modes",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "14-vocabulary-card",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "15-review-center",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "16-mistakes",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "17-sentence-library",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "18-favorites",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "19-study-plan",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "20-learning-progress",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "21-classroom-dialogue",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "22-profile",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "23-settings",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "24-review-empty",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "25-active-recall",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "26-vocabulary-listening",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "27-vocabulary-context",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "28-sentence-review",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "29-word-review",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "30-active-expression",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "31-pause-session",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "32-audio-unavailable",
+      "width": 1024,
+      "overflow": false,
+      "scrollWidth": 1024,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "01-home",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "02-study-center",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "03-training-setup",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "04-keyword-preview",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "05-phrase-chunks",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "06-subtitle-listening",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "07-keyword-hints",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "08-blind-listening",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "09-comprehension-correct",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "10-comprehension-retry",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "11-speaking",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "12-training-report",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "13-vocabulary-modes",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "14-vocabulary-card",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "15-review-center",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "16-mistakes",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "17-sentence-library",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "18-favorites",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "19-study-plan",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "20-learning-progress",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "21-classroom-dialogue",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "22-profile",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "23-settings",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "24-review-empty",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": false,
+      "navVisible": false
+    },
+    {
+      "id": "25-active-recall",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "26-vocabulary-listening",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "27-vocabulary-context",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "28-sentence-review",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "29-word-review",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "30-active-expression",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "31-pause-session",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    },
+    {
+      "id": "32-audio-unavailable",
+      "width": 1440,
+      "overflow": false,
+      "scrollWidth": 1440,
+      "smallTargets": [],
+      "focus": true,
+      "navVisible": false
+    }
+  ],
+  "consoleErrors": [],
+  "nativePlaybackWithRealMouseGesture": {
+    "state": "播放完成",
+    "heard": true,
+    "error": null,
+    "voices": [
+      "Tessa",
+      "Google UK English Female",
+      "Google UK English Male"
+    ],
+    "consoleErrors": []
+  },
+  "build": {
+    "build": "/tmp/guitar-english-site",
+    "files": 22,
+    "bytes": 820042,
+    "mainBytes": 453566,
+    "designIncluded": false,
+    "inlineSyntax": "passed"
+  },
+  "content": {
+    "protectedSentences": 514,
+    "originalVocabulary": 1769,
+    "newOriginalSentences": 0,
+    "newOriginalWords": 0,
+    "chineseQuestions": 514,
+    "structuredChunks": 40,
+    "explicitWholeSentenceFallback": 474
+  },
+  "limitations": [
+    "CloudBase management credentials invalid; real account permission and multi-device sync untested",
+    "Physical mobile devices untested",
+    "Speaker listening quality and real microphone recognition untested",
+    "Teacher classroom validation untested",
+    "Production not deployed"
+  ],
+  "evidenceDirectory": "/Users/guitarzry/Documents/Codex/2026-12-03/guitar-english-v2"
+}
