@@ -50,6 +50,48 @@ try{
   assert.doesNotMatch(await run('document.getElementById("acct").innerText'),/fixture@example/);
   await run('UID=null;switchOwner("guest");acct();CB=null;delete window.cloudbase');
  });
+ await check('homepage gives words and sentences equal size and keyboard order on desktop and mobile',async()=>{
+  for(const width of [1440,1024,390,320]){
+   await b.call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<=390});
+   await run(reset+'clearWordPause();home()');
+   const info=await run(`Array.from(document.querySelectorAll('.training-tile')).map(el=>{const box=el.getBoundingClientRect(),primary=el.querySelector('.primary'),labels=[...el.querySelectorAll('select')].map(x=>x.getAttribute('aria-label'));return {x:box.x,y:box.y,w:box.width,h:box.height,title:el.querySelector('h2').textContent,primary:primary.getBoundingClientRect().width,labels}})`);
+   assert.deepEqual(info.map(x=>x.title),['单词训练','句子训练']);
+   assert.equal(info[0].w,info[1].w);assert.equal(info[0].h,info[1].h);assert.equal(info[0].primary,info[1].primary);
+   assert.deepEqual(info[0].labels,['单词主题','单词难度','单词数量']);assert.deepEqual(info[1].labels,['句子主题','句子难度','句子数量']);
+   assert.ok(width>820?info[0].x<info[1].x&&info[0].y===info[1].y:info[0].y<info[1].y&&info[0].x===info[1].x);
+   await run('beginSession([2,3],"首页断点");go("today")');
+   assert.equal(await run('document.querySelector("[data-action=resume]").textContent'),'继续句子训练');
+   assert.ok(await run('(()=>{const [w,s]=document.querySelectorAll(".training-tile");return w.offsetHeight===s.offsetHeight})()'));
+  }
+  await b.call('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});
+ });
+ await check('separate homepage settings persist and govern actual word and sentence practice',async()=>{
+  const pick=(key,value)=>run(`(()=>{const s=document.querySelector('[data-training-pref="${key}"]');s.value='${value}';s.dispatchEvent(new Event('change',{bubbles:true}));})()`);
+  await run(reset+'clearWordPause();home()');
+  for(const [k,v] of Object.entries({'word-topic':'d','word-difficulty':'practice','word-count':'10',topic:'g',difficulty:'intermediate',count:'12'}))await pick(k,v);
+  assert.equal(await run('document.activeElement.dataset.trainingPref'),'count');
+  assert.deepEqual(await run('[D.wtopic,D.wdifficulty,D.wcount,D.stopic,D.difficulty,D.scount,D.goal]'),['d','practice',10,'g','intermediate',12,30]);
+  await b.open(base);
+  assert.deepEqual(await run('Array.from(document.querySelectorAll(".training-tile select")).map(x=>x.value)'),['d','practice','10','g','intermediate','12']);
+  await click('word-train');
+  assert.equal(await run('ws.ids.length'),10);assert.equal(await run('ws.mode'),'memory');
+  assert.ok(await run('ws.ids.every(k=>{const w=ALL().find(x=>kk(x)===k);return (wordTrainingTopic(w)&2)&&wordTrainingDifficulty(w)==="practice"})'));
+  const id=await run('ws.id');await click('return-home');await click('resume-words');assert.equal(await run('ws.id'),id);await click('return-home');
+  await click('start');assert.equal(await run('ses.ids.length'),12);assert.equal(await run('ses.difficulty'),'intermediate');assert.ok(await run('ses.ids.every(i=>S[i].t==="g")'));
+  await run(reset+'clearWordPause();home()');
+ });
+ await check('word filters preserve four modes, daily new-word goals and unfiltered review',async()=>{
+  await run(reset+'clearWordPause();D.wtopic="d";D.wdifficulty="beginner";D.wcount=10;D.goal=10;go("words")');
+  for(const a of ['word-memory','word-recall','word-listening','word-context'])assert.equal(await run(`document.querySelectorAll('[data-t="${a}"]').length`),1);
+  const themeCounts=await run('["g","d","mix"].map(t=>["beginner","intermediate","practice"].map(level=>{D.wtopic=t;D.wdifficulty=level;return trainingWordQueue("memory").length}))');
+  assert.ok(themeCounts.flat().every(n=>n===10),JSON.stringify(themeCounts));
+  assert.equal(await run('D.goal=30;D.wcount=20;trainingWordQueue("memory").length'),20);
+  await run('D.goal=10;D.wtopic="d";D.wdifficulty="practice";D.W.note={s:1,t:1};wh().n=9');
+  assert.equal(await run('trainingWordQueue("memory").length'),1);
+  assert.ok(await run('!trainingWordQueue("memory").some(x=>kk(x)==="note")'));
+  await run('startWords("memory",true)');assert.deepEqual(await run('ws.ids'),['note']);
+  await run(reset+'clearWordPause();home()');
+ });
  await check('desktop click starts beginner with keywords; keyword/chunk controls are wired',async()=>{await run(reset+'home()');const bounds=await run('(()=>{let r=document.querySelector("[data-action=start]").getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()');await b.call('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...bounds});await b.call('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...bounds});assert.equal(await run('ses.stage'),'keywords');await run(reset+'beginSession([2],"浏览器验收")');await click('next');assert.equal(await run('ses.stage'),'chunks');await run('handleAction("subtitles",{dataset:{value:"none"}})');assert.equal(await run('document.querySelector("#view").innerText.includes(S[2].e)'),false);await click('next');assert.equal(await run('ses.mode'),'subtitle')});
  await check('514 lessons surface in the main sentence bank; screenshot sentence has three chunks',async()=>{
   await run(reset+'go("bank");var x=document.getElementById("bank-search");x.value="The solo is played over";x.dispatchEvent(new Event("input",{bubbles:true}));');
