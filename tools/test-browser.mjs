@@ -14,10 +14,46 @@ try{
  await b.open(base);
  await check('real Chrome loads root, brand and all navigation',async()=>{assert.equal(await run('S.length'),514);assert.equal(await run('document.querySelectorAll("#tabs button").length'),6);assert.equal(await run('getComputedStyle(document.body).backgroundColor'),'rgb(247, 242, 232)')});
  await check('desktop click starts beginner with keywords; keyword/chunk controls are wired',async()=>{await run(reset+'home()');const bounds=await run('(()=>{let r=document.querySelector("[data-action=start]").getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()');await b.call('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...bounds});await b.call('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...bounds});assert.equal(await run('ses.stage'),'keywords');await run(reset+'beginSession([2],"浏览器验收")');await click('next');assert.equal(await run('ses.stage'),'chunks');await run('handleAction("subtitles",{dataset:{value:"none"}})');assert.equal(await run('document.querySelector("#view").innerText.includes(S[2].e)'),false);await click('next');assert.equal(await run('ses.mode'),'subtitle')});
+ await check('514 lessons surface in the main sentence bank; screenshot sentence has three chunks',async()=>{
+  await run(reset+'go("bank");var x=document.getElementById("bank-search");x.value="The solo is played over";x.dispatchEvent(new Event("input",{bubbles:true}));');
+  const details='[data-bank-lesson="39"]';
+  assert.equal(await run('document.querySelectorAll('+JSON.stringify(details)+').length'),1);
+  await run('document.querySelector('+JSON.stringify(details+' summary')+').click()');
+  assert.ok(await run('document.querySelector('+JSON.stringify(details)+').innerText.includes("举一反三")'));
+  await click('single');await click('next');
+  assert.equal(await run('document.querySelectorAll("[data-chunk-row]").length'),3);
+  assert.ok(await run('!document.getElementById("view").innerText.includes("待补充")'));
+  await click('next');
+ });
+ await check('listening modes are visible above the player and test button below hints at desktop and mobile widths',async()=>{
+  for(const width of [1440,390,320]){
+   await b.call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<=390});
+   await run(reset+'beginSession([39],"试听");nextStage();nextStage()');
+   for(const mode of ['subtitle','keyword','blind']){
+    await run('document.querySelector("[data-action=mode][data-value='+mode+']").click()');
+    const state=await run(`(()=>{const m=document.querySelector('.listening-selector'),p=document.querySelector('[data-audio-id=sentence]'),btn=document.querySelector('.listening-next button'),h=document.querySelector(ses.mode==='blind'?'.listening-help':'.listening-support>.card'),buttons=[...m.querySelectorAll('button')];return {count:buttons.length,visible:buttons.every(x=>x.checkVisibility()&&x.offsetHeight>=44&&x.offsetWidth>=44),active:buttons.find(x=>x.getAttribute('aria-pressed')==='true').dataset.value,above:m.getBoundingClientRect().bottom<=p.getBoundingClientRect().top,below:btn.getBoundingClientRect().top>=h.getBoundingClientRect().bottom,width:btn.offsetWidth,duplicate:document.querySelectorAll('[data-action=test]').length}})()`);
+    assert.equal(state.count,3);assert.equal(state.active,mode);assert.ok(state.visible&&state.above&&state.below,JSON.stringify(state));
+    assert.equal(state.duplicate,1);assert.ok(state.width<=180);
+   }
+   await click('test');assert.equal(await run('ses.stage'),'test');
+  }
+  await b.call('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});
+  await run(reset+'beginSession([2],"恢复测试入口");nextStage();nextStage()');
+ });
  await check('four sequential hints, wrong answer, retry and refresh preserve first submission',async()=>{for(let i=0;i<4;i++)await click('hint');assert.equal(await run('itemState().hint'),4);await click('test');await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>+x.dataset.value===1).click()');assert.equal(await run('D.hist[td()].n'),1);assert.equal(await run('Object.values(D.learn.events).find(e=>e.type==="answer").independent'),false);await click('retry');await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>+x.dataset.value===0).click()');assert.equal(await run('D.hist[td()].n'),1);const round=await run('ses.id');await b.open(base);await click('resume');assert.equal(await run('ses.id'),round);assert.equal(await run('itemState().hint'),4);assert.equal(await run('D.hist[td()].n'),1);assert.equal(await run('itemState().results.subtitle.correct'),false);assert.equal(await run('D.box[2].due'),await run('tomorrow(1)'))});
  await check('same session progresses through keyword listening to manual speaking and report',async()=>{await click('to-speaking');assert.equal(await run('ses.mode'),'keyword');await click('test');await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>+x.dataset.value===0).click()');await click('to-speaking');assert.equal(await run('ses.stage'),'speaking');await click('speaking-manual');assert.equal(await run('D.learn.session'),null);assert.equal(await run('D.hist[td()].n'),1);assert.ok((await run('document.querySelector("#view").innerText')).includes('训练已完成'))});
  await check('search, favorites, global due review, vocabulary modes, import and settings',async()=>{await run('go("bank");var input=document.getElementById("bank-search");input.value="慢慢弹这个和弦";input.dispatchEvent(new Event("input",{bubbles:true}))');assert.equal(await run('document.querySelectorAll("[data-action=single]").length'),1);await click('favorite');await run('go("favorites")');assert.ok((await run('document.querySelector("#view").innerText')).includes('Play the chord slowly'));await run('D.stopic="d";D.box[2].due=td();go("review")');await run('document.querySelector("[data-t=review-sentences]").click()');assert.equal(await run('ses.ids[0]'),2);await run('go("words");document.getElementById("word-import").value="test phrase,测试词组\\nnote,重复词";handleAction("word-import")');assert.ok(await run('D.custom.some(x=>x.w==="test phrase")'));assert.equal(await run('ALL().filter(x=>kk(x)==="note").length'),1);for(const mode of ['memory','recall','listening','context']){await run(`ses=null;ws=null;startWords('${mode}',false,[ALL()[0]])`);assert.equal(await run('ws.mode'),mode);await click('word-reveal');await run('document.querySelector("[data-action=word-rate][data-value=known]").click()')}await run('go("settings");handleAction("difficulty",{dataset:{value:"intermediate"}})');assert.equal(await run('D.difficulty'),'intermediate')});
  await check('audio failure is visible; no microphone and text fallback do not grant automatic ability',async()=>{await run(reset+'beginSession([2],"音频异常");ses.stage="speaking";step();audioFailure()');assert.equal(await run('document.querySelector(".audio-error").hidden'),false);await run('window.SpeechRecognition=undefined;window.webkitSpeechRecognition=undefined;recognize()');assert.equal(await run('document.getElementById("recognition-feedback").hidden'),false);await click('speaking-manual');assert.equal(await run('Object.values(D.learn.events).find(e=>e.type==="expression").automatic'),false)});
+ await check('mock recognition flags the two uncertain words without issuing a pronunciation score',async()=>{
+  await run(reset+`beginSession([39],"跟读核对");ses.stage="speaking";step();
+   window.SpeechRecognition=function(){this.start=()=>{this.onresult({results:[[{transcript:'the solo is played over the same cold progressions as the verse'}]]});this.onend()};this.abort=()=>{}};`);
+  await click('recognize');
+  const text=await run('document.getElementById("recognition-feedback").textContent');
+  assert.match(text,/「chord」被识别为「cold」/);assert.match(text,/「progression」被识别为「progressions」/);
+  assert.match(text,/不是发音评分/);
+  assert.equal(await run('Object.values(D.learn.events).filter(e=>e.type==="expression").length'),0);
+  await run('delete window.SpeechRecognition');
+ });
  // Detailed play/pause/loop/rate/native checks live in test-audio-player.mjs.
  await check('shared player route cancellation preserves the learning flow',async()=>{await run(reset+'beginSession([2],"audio");nextStage();nextStage()');assert.equal(await run('document.querySelectorAll(".audio-player").length'),1);await run('go("today")');assert.equal(await run('audio.source'),null);assert.equal(await run('audio.state'),'已停止')});
  await check('in-session difficulty, manual relearning and scenario text practice',async()=>{
