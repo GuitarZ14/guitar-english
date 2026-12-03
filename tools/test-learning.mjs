@@ -16,7 +16,30 @@ function test(name,fn){fn();count++;console.log('PASS',name)}
 function reset(){run('ses=null;ws=null;D=ensureData(initialData());activeOwner="guest";UID=null;DB=null;')}
 test('syntax, protected source cardinality and safe new defaults',()=>{assert.equal(run('S.length'),514);assert.equal(run('ALL().length'),1769);assert.equal(run('D.difficulty'),'beginner');assert.equal(run('D.rate'),.8)});
 test('legacy data preserved; no inferred independent ability',()=>{run('D=ensureData({start:"2026-01-01",box:{2:{b:5,due:"2026-12-04"}},hist:{"2026-12-01":{n:9,ok:8}},W:{chord:{s:7,t:12345}},wh:{},custom:[],goal:30,rate:.9})');assert.equal(run('D.box[2].due'),'2026-12-04');assert.equal(run('mastery(2).level'),0);assert.equal(run('D.W.chord.t'),12345);assert.equal(run('D.hist["2026-12-01"].n'),9)});
-test('all sentences have Chinese questions, three distinct options, natural chunks reconstruct originals',()=>{assert.equal(run('Object.keys(COMPREHENSION).length'),514);run('Object.keys(COMPREHENSION).forEach(function(id){var q=COMPREHENSION[id];if(q.length!==4||new Set(q.slice(1)).size!==3||!/[\u4e00-\u9fff]/.test(q[0]))throw Error("Bad question "+id)})');run('Object.keys(CHUNK_DATA).forEach(function(id){if(CHUNK_DATA[id].map(function(x){return x[0]}).join(" ")!==S[id].e)throw Error("Bad chunk "+id)})')});
+test('all 514 lessons reconstruct spoken English and contain translated chunks and an answer',()=>{
+ assert.equal(run('TEACHING_BANK.length'),514);
+ assert.equal(run('Object.keys(COMPREHENSION).length'),514);
+ run(`TEACHING_BANK.forEach(function(d,id){
+   if(!d.c.length || d.c.map(x=>x[0]).join(" ")!==d.spoken || d.spoken!==(d.role?S[id].e.slice(d.role.length+1).trim():S[id].e))throw Error("Bad chunk "+id);
+   if(!d.c.every(x=>x[1]) || !d.v.length || !d.p.length || d.examples.length!==2 || !d.note)throw Error("Bad lesson "+id);
+   if(d.q.length!==5 || new Set(d.q.slice(1,4)).size!==3 || !/[\\u4e00-\\u9fff]/.test(d.q[0]))throw Error("Bad question "+id);
+ })`);
+});
+test('new sessions use the teaching-bank question, older checkpoints retain their original question',()=>{
+ reset();run('beginSession([39],"test");');assert.equal(run('comprehension(39).q'),run('TEACHING_BANK[39].q[0]'));
+ run('delete ses.teachingBankVersion;checkpoint();ses=null;resume()');assert.equal(run('comprehension(39).q'),run('COMPREHENSION[39][0]'));
+ run('itemState().questionLanguage="en"');assert.equal(run('comprehension(39).q'),run('S[39].q'));
+});
+
+test('shadowing compares transcript locally and never grades pronunciation',()=>{
+ const text='the solo is played over the same cold progressions as the verse';
+ const diffs=JSON.stringify(run('shadowCheck(TEACHING_BANK[39].spoken,'+JSON.stringify(text)+')'));
+ assert.equal(diffs,'[["chord","cold"],["progression","progressions"]]');
+ assert.match(run('shadowFeedback("Play a chord.","PLAY A CHORD!")'),/识别文字与原句一致/);
+ assert.match(run('shadowFeedback("Play a chord.","Play chord")'),/未识别到「a」/);
+ assert.match(run('shadowFeedback("Play a chord.","Play a good chord")'),/多识别出「good」/);
+ assert.match(run('shadowFeedback("Play a chord.","play the chord")'),/不是发音评分/);
+});
 test('beginner new sentence starts with keywords, then chunks, never forced blind',()=>{reset();run('beginSession([2],"test");nextStage();nextStage()');assert.equal(run('ses.stage'),'listening');assert.equal(run('ses.mode'),'subtitle');assert.equal(run('mastery(2).level'),1)});
 test('audio completion required for assisted listening evidence',()=>{run('ses.stage="test";submitAnswer(0)');assert.equal(run('mastery(2).level'),1);assert.equal(run('D.hist[td()].n'),1)});
 test('unique events and retry do not inflate first-attempt history',()=>{const n=run('Object.keys(D.learn.events).length');run('submitAnswer(0)');assert.equal(run('Object.keys(D.learn.events).length'),n);run('itemState().retrying=true;submitAnswer(0)');assert.equal(run('D.hist[td()].n'),1);assert.equal(run('Object.values(D.learn.events).filter(e=>e.type==="answer"&&e.first).length'),1)});
