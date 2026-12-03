@@ -1,0 +1,93 @@
+{
+  "status": "complete",
+  "model": "DeepSeek Harness headless",
+  "ids": [
+    5,
+    11,
+    17,
+    22,
+    26,
+    29,
+    37,
+    41,
+    44,
+    199,
+    205,
+    309,
+    450,
+    501
+  ],
+  "checks": [
+    {
+      "sentenceId": 5,
+      "verdict": "pass",
+      "note": "downbeat 译“强拍”、放松扫弦手并跟拍均准确，三个选项中只有“保持放松并跟着强拍”正确。"
+    },
+    {
+      "sentenceId": 11,
+      "verdict": "pass",
+      "note": "二品变调夹相对不夹时升高调，译文与“用更高的调弹”选项一致。"
+    },
+    {
+      "sentenceId": 17,
+      "verdict": "pass",
+      "note": "已明确“同调”指所弹和弦与歌曲同调，不误作重新调弦，选项唯一。"
+    },
+    {
+      "sentenceId": 22,
+      "verdict": "pass",
+      "note": "原句概括已注明无统计依据，并限定为考原句，选项唯一。"
+    },
+    {
+      "sentenceId": 26,
+      "verdict": "polish",
+      "note": "主音/根音的纠偏正确；解释末句“两只和弦”是笔误，建议改“两个和弦”。"
+    },
+    {
+      "sentenceId": 29,
+      "verdict": "polish",
+      "note": "变调夹对比基准已正确限定；译文可改“弹这首歌时，变调夹夹在第四品”，避免歌作施动者。"
+    },
+    {
+      "sentenceId": 37,
+      "verdict": "pass",
+      "note": "flat 为偏低，推弦至目标音高，未误导为用推弦替代调音，选项唯一。"
+    },
+    {
+      "sentenceId": 41,
+      "verdict": "pass",
+      "note": "often 为“常用”而非“多数”，拇指加三指与五指对比清楚，选项唯一。"
+    },
+    {
+      "sentenceId": 44,
+      "verdict": "pass",
+      "note": "四音不等于四弦的限定正确，题目已限定为该指型四弦，选项唯一。"
+    },
+    {
+      "sentenceId": 199,
+      "verdict": "pass",
+      "note": "12品泛音高一个八度，5品、7品例子也正确，选项唯一。"
+    },
+    {
+      "sentenceId": 205,
+      "verdict": "pass",
+      "note": "ten times 计十次，来回切换与选项一致，无多解。"
+    },
+    {
+      "sentenceId": 309,
+      "verdict": "pass",
+      "note": "食指侧转并按在品丝后方，技术表述与选项唯一正确。"
+    },
+    {
+      "sentenceId": 450,
+      "verdict": "pass",
+      "note": "频率、原因和选项均准确，英语自然。"
+    },
+    {
+      "sentenceId": 501,
+      "verdict": "pass",
+      "note": "cable 与 hassle 语义准确，forgot to bring 与选项一致。"
+    }
+  ],
+  "completedAt": "2026-12-03T09:27:35.457946+00:00"
+}

@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-03",
+  "baseCommit": "4d52f2a",
+  "sourceSha256": "3aee7f1fa72a7605d7d159c360a9c0e8e6196c2f5a5a637f002229736284fb73",
+  "audio": {
+    "checks": [
+      {
+        "name": "same component on all audio surfaces; old scattered transports removed",
+        "result": "passed"
+      },
+      {
+        "name": "synthetic: play/pause/resume icon, active-only status and state animation",
+        "result": "passed"
+      },
+      {
+        "name": "synthetic: replacing paused word cancels source, unpauses engine and rejects stale completion",
+        "result": "passed"
+      },
+      {
+        "name": "synthetic: loop is an independent highlighted toggle, repeats, disables and ends",
+        "result": "passed"
+      },
+      {
+        "name": "synthetic: speed panel persists global rate, restarts current segment and preserves paused state",
+        "result": "passed"
+      },
+      {
+        "name": "synthetic: phrase sequence highlights each real segment; full sentence alone supplies listening evidence",
+        "result": "passed"
+      },
+      {
+        "name": "synthetic: navigation, next word and pagehide clean audio and loops",
+        "result": "passed"
+      },
+      {
+        "name": "synthetic: failure/retry and speaking references preserve learning/voice records",
+        "result": "passed"
+      },
+      {
+        "name": "synthetic: practice replay cap does not count pause/resume or rate adjustment as another round",
+        "result": "passed"
+      },
+      {
+        "name": "mobile touch: play, loop, speed panel, pause/resume and route cleanup",
+        "result": "passed"
+      }
+    ],
+    "layouts": [
+      {
+        "surface": "keywords",
+        "width": 320,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "chunks",
+        "width": 320,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "sentence",
+        "width": 320,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "word",
+        "width": 320,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "library",
+        "width": 320,
+        "overflow": false,
+        "small": [],
+        "players": 20
+      },
+      {
+        "surface": "shadow",
+        "width": 320,
+        "overflow": false,
+        "small": [],
+        "players": 4
+      },
+      {
+        "surface": "scenarios",
+        "width": 320,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "voices",
+        "width": 320,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "keywords",
+        "width": 375,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "chunks",
+        "width": 375,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "sentence",
+        "width": 375,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "word",
+        "width": 375,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "library",
+        "width": 375,
+        "overflow": false,
+        "small": [],
+        "players": 20
+      },
+      {
+        "surface": "shadow",
+        "width": 375,
+        "overflow": false,
+        "small": [],
+        "players": 4
+      },
+      {
+        "surface": "scenarios",
+        "width": 375,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "voices",
+        "width": 375,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "keywords",
+        "width": 390,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "chunks",
+        "width": 390,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "sentence",
+        "width": 390,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "word",
+        "width": 390,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "library",
+        "width": 390,
+        "overflow": false,
+        "small": [],
+        "players": 20
+      },
+      {
+        "surface": "shadow",
+        "width": 390,
+        "overflow": false,
+        "small": [],
+        "players": 4
+      },
+      {
+        "surface": "scenarios",
+        "width": 390,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "voices",
+        "width": 390,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "keywords",
+        "width": 768,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "chunks",
+        "width": 768,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "sentence",
+        "width": 768,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "word",
+        "width": 768,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "library",
+        "width": 768,
+        "overflow": false,
+        "small": [],
+        "players": 20
+      },
+      {
+        "surface": "shadow",
+        "width": 768,
+        "overflow": false,
+        "small": [],
+        "players": 4
+      },
+      {
+        "surface": "scenarios",
+        "width": 768,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "voices",
+        "width": 768,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "keywords",
+        "width": 1024,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "chunks",
+        "width": 1024,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "sentence",
+        "width": 1024,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "word",
+        "width": 1024,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "library",
+        "width": 1024,
+        "overflow": false,
+        "small": [],
+        "players": 20
+      },
+      {
+        "surface": "shadow",
+        "width": 1024,
+        "overflow": false,
+        "small": [],
+        "players": 4
+      },
+      {
+        "surface": "scenarios",
+        "width": 1024,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "voices",
+        "width": 1024,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "keywords",
+        "width": 1440,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "chunks",
+        "width": 1440,
+        "overflow": false,
+        "small": [],
+        "players": 5
+      },
+      {
+        "surface": "sentence",
+        "width": 1440,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "word",
+        "width": 1440,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "library",
+        "width": 1440,
+        "overflow": false,
+        "small": [],
+        "players": 20
+      },
+      {
+        "surface": "shadow",
+        "width": 1440,
+        "overflow": false,
+        "small": [],
+        "players": 4
+      },
+      {
+        "surface": "scenarios",
+        "width": 1440,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      },
+      {
+        "surface": "voices",
+        "width": 1440,
+        "overflow": false,
+        "small": [],
+        "players": 1
+      }
+    ],
+    "native": [
+      {
+        "check": "native mouse play/pause",
+        "phase": "paused",
+        "enginePaused": false,
+        "mode": "cancel-and-restart-current-segment"
+      },
+      {
+        "check": "native resume/completion",
+        "started": 2,
+        "ended": 1,
+        "pauseEvents": 0,
+        "resumeEvents": 0
+      },
+      {
+        "check": "native repeat/disable loop",
+        "starts": 2
+      },
+      {
+        "check": "native speed switch",
+        "rate": 1.2000000476837158
+      },
+      {
+        "check": "native source replacement/navigation cancellation",
+        "speaking": false,
+        "pending": false
+      }
+    ],
+    "consoleErrors": [],
+    "limits": "Real Chrome desktop engine and mobile-size layout checks; physical phone and speaker listening quality untested."
+  },
+  "regression": {
+    "flows": [
+      {
+        "name": "real Chrome loads root, brand and all navigation",
+        "result": "passed"
+      },
+      {
+        "name": "desktop click starts beginner with keywords; keyword/chunk controls are wired",
+        "result": "passed"
+      },
+      {
+        "name": "four sequential hints, wrong answer, retry and refresh preserve first submission",
+        "result": "passed"
+      },
+      {
+        "name": "same session progresses through keyword listening to manual speaking and report",
+        "result": "passed"
+      },
+      {
+        "name": "search, favorites, global due review, vocabulary modes, import and settings",
+        "result": "passed"
+      },
+      {
+        "name": "audio failure is visible; no microphone and text fallback do not grant automatic ability",
+        "result": "passed"
+      },
+      {
+        "name": "shared player route cancellation preserves the learning flow",
+        "result": "passed"
+      },
+      {
+        "name": "in-session difficulty, manual relearning and scenario text practice",
+        "result": "passed"
+      },
+      {
+        "name": "mobile touch starts training and hides bottom navigation",
+        "result": "passed"
+      }
+    ],
+    "layoutCount": 192,
+    "consoleErrors": []
+  },
+  "protectedSentences": 514,
+  "originalWords": 1769,
+  "cloudCodeUnchanged": true,
+  "storageScoringAndSchedulingUnchanged": [
+    "load",
+    "save",
+    "ensureData",
+    "mergeData",
+    "submitAnswer",
+    "scheduleWord"
+  ],
+  "preview": "http://127.0.0.1:8766/",
+  "nativePauseLimitation": "The tested Chrome speech engine does not acknowledge native pause. The player cancels speech and explicitly offers restart from the current segment; synthetic tests also cover native pause/resume events."
+}

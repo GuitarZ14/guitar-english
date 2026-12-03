@@ -1,0 +1,85 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {browser} from './browser-harness.mjs';
+const output=process.env.GE_EVIDENCE_DIR||'/tmp/guitar-english-acceptance';fs.mkdirSync(output,{recursive:true});
+const base=process.env.GE_TEST_URL||'http://127.0.0.1:8765/';
+const b=await browser(),checks=[],layouts=[];
+const run=b.evaluate;
+const click=action=>run(`document.querySelector('[data-action="${action}"]').click()`);
+const reset='ses=null;ws=null;UID=null;DB=null;D=ensureData(initialData());tab="today";';
+async function check(name,fn){await fn();checks.push({name,result:'passed'});console.log('PASS',name)}
+try{
+ await b.call('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});await b.call('Network.enable');await b.call('Network.setBlockedURLs',{urls:['*static.cloudbase.net*']});
+ await b.open(base);
+ await check('real Chrome loads root, brand and all navigation',async()=>{assert.equal(await run('S.length'),514);assert.equal(await run('document.querySelectorAll("#tabs button").length'),6);assert.equal(await run('getComputedStyle(document.body).backgroundColor'),'rgb(247, 242, 232)')});
+ await check('desktop click starts beginner with keywords; keyword/chunk controls are wired',async()=>{await run(reset+'home()');const bounds=await run('(()=>{let r=document.querySelector("[data-action=start]").getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()');await b.call('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...bounds});await b.call('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...bounds});assert.equal(await run('ses.stage'),'keywords');await run(reset+'beginSession([2],"浏览器验收")');await click('next');assert.equal(await run('ses.stage'),'chunks');await run('handleAction("subtitles",{dataset:{value:"none"}})');assert.equal(await run('document.querySelector("#view").innerText.includes(S[2].e)'),false);await click('next');assert.equal(await run('ses.mode'),'subtitle')});
+ await check('four sequential hints, wrong answer, retry and refresh preserve first submission',async()=>{for(let i=0;i<4;i++)await click('hint');assert.equal(await run('itemState().hint'),4);await click('test');await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>+x.dataset.value===1).click()');assert.equal(await run('D.hist[td()].n'),1);assert.equal(await run('Object.values(D.learn.events).find(e=>e.type==="answer").independent'),false);await click('retry');await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>+x.dataset.value===0).click()');assert.equal(await run('D.hist[td()].n'),1);const round=await run('ses.id');await b.open(base);await click('resume');assert.equal(await run('ses.id'),round);assert.equal(await run('itemState().hint'),4);assert.equal(await run('D.hist[td()].n'),1);assert.equal(await run('itemState().results.subtitle.correct'),false);assert.equal(await run('D.box[2].due'),await run('tomorrow(1)'))});
+ await check('same session progresses through keyword listening to manual speaking and report',async()=>{await click('to-speaking');assert.equal(await run('ses.mode'),'keyword');await click('test');await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>+x.dataset.value===0).click()');await click('to-speaking');assert.equal(await run('ses.stage'),'speaking');await click('speaking-manual');assert.equal(await run('D.learn.session'),null);assert.equal(await run('D.hist[td()].n'),1);assert.ok((await run('document.querySelector("#view").innerText')).includes('训练已完成'))});
+ await check('search, favorites, global due review, vocabulary modes, import and settings',async()=>{await run('go("bank");var input=document.getElementById("bank-search");input.value="慢慢弹这个和弦";input.dispatchEvent(new Event("input",{bubbles:true}))');assert.equal(await run('document.querySelectorAll("[data-action=single]").length'),1);await click('favorite');await run('go("favorites")');assert.ok((await run('document.querySelector("#view").innerText')).includes('Play the chord slowly'));await run('D.stopic="d";D.box[2].due=td();go("review")');await run('document.querySelector("[data-t=review-sentences]").click()');assert.equal(await run('ses.ids[0]'),2);await run('go("words");document.getElementById("word-import").value="test phrase,测试词组\\nnote,重复词";handleAction("word-import")');assert.ok(await run('D.custom.some(x=>x.w==="test phrase")'));assert.equal(await run('ALL().filter(x=>kk(x)==="note").length'),1);for(const mode of ['memory','recall','listening','context']){await run(`ses=null;ws=null;startWords('${mode}',false,[ALL()[0]])`);assert.equal(await run('ws.mode'),mode);await click('word-reveal');await run('document.querySelector("[data-action=word-rate][data-value=known]").click()')}await run('go("settings");handleAction("difficulty",{dataset:{value:"intermediate"}})');assert.equal(await run('D.difficulty'),'intermediate')});
+ await check('audio failure is visible; no microphone and text fallback do not grant automatic ability',async()=>{await run(reset+'beginSession([2],"音频异常");ses.stage="speaking";step();audioFailure()');assert.equal(await run('document.querySelector(".audio-error").hidden'),false);await run('window.SpeechRecognition=undefined;window.webkitSpeechRecognition=undefined;recognize()');assert.equal(await run('document.getElementById("recognition-feedback").hidden'),false);await click('speaking-manual');assert.equal(await run('Object.values(D.learn.events).find(e=>e.type==="expression").automatic'),false)});
+ // Detailed play/pause/loop/rate/native checks live in test-audio-player.mjs.
+ await check('shared player route cancellation preserves the learning flow',async()=>{await run(reset+'beginSession([2],"audio");nextStage();nextStage()');assert.equal(await run('document.querySelectorAll(".audio-player").length'),1);await run('go("today")');assert.equal(await run('audio.source'),null);assert.equal(await run('audio.state'),'已停止')});
+ await check('in-session difficulty, manual relearning and scenario text practice',async()=>{
+  await run(reset+'beginSession([2],"调节难度");document.querySelector("#view details").open=true;');
+  await run('handleAction("difficulty",{dataset:{value:"intermediate"}})');assert.equal(await run('ses.difficulty'),'intermediate');
+  await click('difficulty-hard');assert.equal(await run('ses.stage'),'keywords');assert.equal(await run('mastery(2).level'),0);
+  await run('go("scenarios");document.getElementById("scenario-input").value="Could you slow down, please?";handleAction("scenario-finish")');assert.equal(await run('Object.values(D.learn.events).filter(x=>x.type==="scenario").length'),1);await click('dialog-close');
+ });
+ await check('mobile touch starts training and hides bottom navigation',async()=>{
+  await b.call('Emulation.setDeviceMetricsOverride',{width:375,height:812,deviceScaleFactor:1,mobile:true});await b.call('Emulation.setTouchEmulationEnabled',{enabled:true});await run(reset+'home();document.querySelector("[data-action=start]").scrollIntoView({block:"center"})');
+  const point=await run('(()=>{const r=document.querySelector("[data-action=start]").getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()');
+  await b.call('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[point]});await b.call('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await b.sleep(100);assert.equal(await run('ses.stage'),'keywords');assert.equal(await run('getComputedStyle(document.querySelector(".foot")).display'),'none');
+ });
+ await check('reopening an answered listening question restores feedback without duplicate scoring',async()=>{
+  for(const mode of ['keyword','blind']){
+   await run(reset+`beginSession([2],"已答听力回归");ses.mode="${mode}";ses.stage="listening";step()`);
+   await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>Number(x.dataset.value)===1).click()');
+   assert.equal(await run('ses.stage'),'test');
+   const first=await run('JSON.stringify(itemState().results[ses.mode])');
+   const history=await run('JSON.stringify(D.hist)');
+   for(const viaMode of [false,true]){
+    if(viaMode)await run(`handleAction("mode",{dataset:{value:"${mode}"}})`);else await click('back');
+    assert.equal(await run('ses.stage'),'listening');
+    await run('Array.from(document.querySelectorAll("[data-action=answer]")).find(x=>Number(x.dataset.value)===0).click()');
+    assert.equal(await run('ses.stage'),'test');
+    assert.equal(await run('document.querySelectorAll("[data-action=answer]:disabled").length'),3);
+    assert.equal(await run('JSON.stringify(itemState().results[ses.mode])'),first);
+    assert.equal(await run('JSON.stringify(D.hist)'),history);
+    assert.equal(await run('Object.values(D.learn.events).filter(e=>e.type==="answer").length'),1);
+   }
+  }
+ });
+ const states=[
+ ['01-home','home()'],['02-study-center','go("study")'],['03-training-setup','beginSession([2,3],"断点示例");go("setup")'],
+ ['04-keyword-preview','beginSession([2,3],"布局验收")'],['05-phrase-chunks','beginSession([2],"布局验收");nextStage()'],['06-subtitle-listening','beginSession([2],"布局验收");nextStage();nextStage()'],
+ ['07-keyword-hints','beginSession([2],"布局验收");ses.stage="listening";ses.mode="keyword";itemState().hint=2;step()'],['08-blind-listening','beginSession([2],"布局验收","blind")'],
+ ['09-comprehension-correct','beginSession([2],"布局验收");ses.stage="test";submitAnswer(0)'],['10-comprehension-retry','beginSession([2],"布局验收");ses.stage="test";submitAnswer(1)'],
+ ['11-speaking','beginSession([2],"布局验收");ses.stage="speaking";step()'],['12-training-report','beginSession([2],"布局验收");ses.stage="test";submitAnswer(0);done()'],
+ ['13-vocabulary-modes','words()'],['14-vocabulary-card','startWords("memory",false,[ALL()[0]]);ws.revealed=true;wordStep()'],
+ ['15-review-center','D.box[2]={b:0,due:td()};D.W.note={s:0,t:1};go("review")'],['16-mistakes','eventOnce({id:"fixture",type:"answer",sid:2,first:true,correct:false,round:"fixture",mode:"subtitle"});go("mistakes")'],
+ ['17-sentence-library','bankSearch="";bankPage=0;go("bank")'],['18-favorites','D.learn.favorites["s:2"]={value:true,at:1};go("favorites")'],['19-study-plan','go("plan")'],['20-learning-progress','go("progress")'],['21-classroom-dialogue','go("scenarios")'],['22-profile','go("profile")'],['23-settings','go("settings")'],['24-review-empty','go("review")'],
+ ['25-active-recall','startWords("recall",false,[ALL()[0]])'],['26-vocabulary-listening','startWords("listening",false,[ALL()[0]])'],['27-vocabulary-context','startWords("context",false,[ALL()[0]])'],
+ ['28-sentence-review','D.box[2]={b:0,due:td()};beginSession(due(),"到期句子复习");nextStage();nextStage()'],['29-word-review','D.W.note={s:0,t:1};startWords("memory",true)'],['30-active-expression','beginSession([2],"表达","expression")'],['31-pause-session','beginSession([2],"暂停");pause()'],['32-audio-unavailable','beginSession([2],"设备异常");ses.stage="listening";step();audioFailure()']
+ ];
+ for(const width of (process.env.GE_ONLY_FLOWS?[]:[320,375,390,768,1024,1440])){
+  await b.call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<701});
+  for(const [id,setup]of states){
+   await run(`document.getElementById('app-dialog').close();${reset}${setup}`);
+   const metrics=await run(`({overflow:document.documentElement.scrollWidth>innerWidth,scrollWidth:document.documentElement.scrollWidth,width:innerWidth,smallTargets:[...document.querySelectorAll('button,input,select')].filter(e=>e.checkVisibility()&&e.getBoundingClientRect().width>0&&e.getBoundingClientRect().height>0&&getComputedStyle(e).visibility!=='hidden'&&(e.getBoundingClientRect().width<43.9||e.getBoundingClientRect().height<43.9)).map(e=>({text:e.innerText.slice(0,30),w:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height})),focus:document.body.classList.contains('training'),navVisible:getComputedStyle(document.querySelector('.foot')).display!=='none'})`);
+   if(width<=390){
+    await run('window.scrollTo(0,document.documentElement.scrollHeight)');
+    const bottom=await run(`(()=>{const controls=[...document.querySelectorAll('#view button')].filter(e=>e.checkVisibility()&&e.getBoundingClientRect().height>0);const last=controls[controls.length-1];const overlay=document.querySelector(document.body.classList.contains('training')?'#speedbar':'.foot');return {last:last?last.getBoundingClientRect().bottom:0,overlay:overlay&&getComputedStyle(overlay).display!=='none'?overlay.getBoundingClientRect().top:innerHeight}})()`);
+    assert.ok(bottom.last<=bottom.overlay+1, id+' bottom control overlaps fixed navigation at '+width+': '+JSON.stringify(bottom));await run('window.scrollTo(0,0)');
+   }
+   layouts.push({id,width,...metrics});
+   if(width===390||width===1440)await b.screenshot(path.join(output,`${width}-${id}.png`));
+  }
+  console.log('LAYOUT',width,'32 states checked');
+ }
+ fs.writeFileSync(path.join(output,'browser-results.json'),JSON.stringify({checks,layouts,exceptions:b.errors,fixture:'Isolated temporary Chrome profile; synthetic learning/audio fixtures only. No cloud writes; no physical mobile/audio acceptance.'},null,2));
+ assert.equal(layouts.filter(x=>x.overflow).length,0,JSON.stringify(layouts.filter(x=>x.overflow)));
+ assert.equal(layouts.filter(x=>x.width<=390&&x.smallTargets.length).length,0,JSON.stringify(layouts.filter(x=>x.width<=390&&x.smallTargets.length)));
+ assert.equal(b.errors.length,0,JSON.stringify(b.errors));
+ console.log(`${checks.length} browser flows; ${layouts.length} responsive states; no overflow, no runtime exceptions; screenshots: ${output}`);
+}finally{await b.close()}

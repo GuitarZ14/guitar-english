@@ -2,6 +2,8 @@
 
 给吉他老师用的英语训练站。
 
+> 查看本分支的[最终成果、截图与离线句库](docs/final-results.md)。当前仅供评审，未发布。
+
 - 经典版：<https://guitarz14.github.io/guitar-english/>
 - 新体系 v2 Beta：<https://guitarz14.github.io/guitar-english/v2/>
 
