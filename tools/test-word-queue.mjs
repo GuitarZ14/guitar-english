@@ -37,8 +37,28 @@ try{
  assert.ok(queued.review.includes('and'));assert.ok(queued.review.length>=10);
  assert.equal(queued.queue.length,10);
  assert.ok(queued.queue.filter(x=>!x[1]).length>=7);
- const cap=await run(reset+`D.wtopic='d';D.wcount=10;D.goal=10;D.wh[td()]={n:9,r:0};D.W.and={s:1,t:1};D.W.but={s:1,t:2};trainingWordQueue('memory').map(kk)`);
- assert.equal(cap.length,3);assert.ok(cap.includes('and')&&cap.includes('but'));
+ const goalMatrix=await run(reset+`[0,9,10,32].flatMap(n=>[10,20,30].map(size=>{
+   D.wtopic='d';D.wcount=size;D.goal=10;D.wh[td()]={n,r:0};
+   D.W.and={s:1,t:1};D.W.but={s:1,t:2};
+   const ids=trainingWordQueue('memory').map(kk);
+   return [n,size,ids.length,new Set(ids).size,ids.includes('and'),ids.includes('but'),D.goal];
+ }))`);
+ for(const [n,size,len,unique,and,or,goal] of goalMatrix){assert.equal(len,size,'count at '+n);assert.equal(unique,size);assert.ok(and&&or);assert.equal(goal,10);}
+ const more=await run(reset+`UID='fixture';activeOwner='account:fixture';authGateMode='active';showStudyApp(true);clearWordPause();
+    D.wtopic='d';D.wdifficulty='practice';D.wcount=30;D.goal=10;D.wh[td()]={n:10,r:0};
+    go('today');const goalButton=document.querySelector('.home-page [data-action="word-train"]');
+    const goalButtonText=goalButton.textContent;goalButton.click();({length:ws.ids.length,text:goalButtonText,target:D.goal,dialogOpen:document.getElementById('app-dialog').open})`);
+ assert.deepEqual(more,{length:29,text:'继续学单词',target:10,dialogOpen:false}); // daily/practice pool has 29 fitting words in the empty fixture
+ const ph=await run(reset+`D.goal=10;D.wh[td()]={n:30,r:0};D.wdifficulty='practice';D.wcount=20;D.wtopic='mix';wordKind='phrase';
+    trainingWordQueue('memory').map(v=>wordEntryKind(v))`);
+ assert.equal(ph.length,16);assert.ok(ph.every(k=>k==='phrase'));
+ const progress=await run(reset+`D.goal=10;D.learn.legacyWh[td()]={n:10,r:0};
+    rebuildHistory(D);const goalTestWord=wnew()[0];scheduleWord(goalTestWord,'known','goal-soft-test');
+    rebuildHistory(D);({n:wh().n,goal:D.goal})`);
+ assert.deepEqual(progress,{n:11,goal:10});
+ const empty=await run(reset+`const known=ALL().filter(x=>wordTrainingDifficulty(x)==='beginner'&&wordEntryKind(x)==='word');
+   known.forEach(x=>D.W[kk(x)]={s:9,t:null});D.goal=10;D.wh[td()]={n:40,r:0};D.wcount=30;trainingWordQueue('memory').length`);
+ assert.equal(empty,0);
  await run(reset+`UID='fixture';activeOwner='account:fixture';authGateMode='active';showStudyApp(true);clearWordPause();D.wcount=10;go('today');document.querySelector('.home-page [data-action="word-train"]').click()`);
  const first=await run('ws.ids.slice()');assert.equal(first.length,10);
  for(const width of [1440,390,320]){
@@ -47,5 +67,5 @@ try{
  }
  await run('go("today");document.querySelector(".home-page [data-action=resume-words]").click()');
  assert.deepEqual(await run('ws.ids'),first);
- console.log('PASS: nine study filters and listening mode; varied order, beginner mix, due words, quota, resume and layouts',JSON.stringify(counts));
+ console.log('PASS: nine study filters and listening mode; varied order, beginner mix, due words, goal-independent rounds, resume and layouts',JSON.stringify(counts));
 }finally{await b.close()}
