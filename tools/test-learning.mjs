@@ -126,20 +126,20 @@ test('all original vocabulary arrays and complete protected sentence objects unc
 // Auth and writes here use an in-memory adapter, never a real CloudBase account.
 function checkCloudFixture(setup){
  reset();run(`UID="test";activeOwner="account:test";NICK="Testing";
- var cloudDocument=null,writes=0,createCalls=0,rankWrites=0,conflict=null,forceRace=false,rankError=false,readError=false,switchDuringRead=false,queries=[],scopedReads=[],directReads=0,directDenied=false;
+ var cloudDocument=null,writes=0,createCalls=0,rankWrites=0,conflict=null,forceRace=false,rankError=false,readError=false,switchDuringRead=false,queries=[],scopedReads=[],directReads=0,directDenied=false,oldSaves=[],skipCreateAck=false,phantomCreate=false;
  function fixtureRow(){return {data:cloudDocument?[Object.assign({},cloudDocument)]:[]}}
  DB={command:{exists:function(flag){return {exists:flag}}},collection:function(name){return {
   doc:function(id){if(id!=="test")throw Error("Cross-account query");return {
    get:async function(){directReads++;return directDenied?{code:"DATABASE_PERMISSION_DENIED",message:"Permission denied"}:fixtureRow()},
-   create:async function(data){createCalls++;if(conflict&&forceRace&&!cloudDocument){cloudDocument=conflict;return {code:"DATABASE_DUPLICATE_KEY",message:"already exists"}}
-     if(cloudDocument)throw Error("Duplicate key");cloudDocument=Object.assign({_id:id},data);writes++;return {id:id}},
+   create:async function(data){createCalls++;if(data._id!==id)throw Error("Explicit record ID missing from JSON");if(phantomCreate)return {};if(conflict&&forceRace&&!cloudDocument){cloudDocument=conflict;return {code:"DATABASE_DUPLICATE_KEY",message:"already exists"}}
+     if(cloudDocument)throw Error("Duplicate key");cloudDocument=Object.assign({_id:id},data);writes++;return skipCreateAck?{}:{id:id}},
    set:async function(){if(name!=="en_progress")throw Error("Unsafe full document write");rankWrites++;return rankError?{code:"INVALID_ACTION"}:{}}
   }},
-  where:function(condition){return {get:async function(){
+  where:function(condition){return {limit:function(n){if(n!==21)throw Error("Unexpected data scope");return this},get:async function(){
    scopedReads.push(condition);if(switchDuringRead)activeOwner="guest";
    if(readError)return {code:"DATABASE_PERMISSION_DENIED",message:"Permission denied"};
-   if(condition._id!=="test"||condition.uid!=="test")throw Error("Owner condition missing");
-   return cloudDocument&&cloudDocument.uid==="test"?fixtureRow():{data:[]};
+   if(Object.keys(condition).length!==1||condition.uid!=="test")throw Error("Owner condition missing or stripped");
+   return {data:oldSaves.concat(cloudDocument&&cloudDocument.uid==="test"?[Object.assign({},cloudDocument)]:[])};
   },update:async function(data){queries.push(condition);
    if(conflict&&!forceRace){cloudDocument=conflict;conflict=null;return {updated:0}}
    if(condition._id!==cloudDocument._id||("uid" in condition&&condition.uid!==cloudDocument.uid))return {updated:0};
@@ -193,4 +193,14 @@ await checkAsync('an occupied legacy ID cannot be overwritten when direct read i
 });
 checkCloudFixture('cloudDocument=makeRow("remote",2);directDenied=true;');await run('syncAccount()');
 assert.equal(run('directReads'),0);assert.ok(run('D.learn.events.remote'));count++;console.log('PASS login reads with current account scope before attempting writes');
+await checkAsync('reconcile a same-owner automatic-ID save into the fixed ID without deleting it','var old=makeRow("old-auto",3);old._id="auto-id";oldSaves=[old];skipCreateAck=true;',()=>{
+ assert.equal(run('writes'),1);assert.equal(run('directReads'),0);assert.equal(run('oldSaves[0]._id'),'auto-id');
+ assert.ok(run('JSON.parse(cloudDocument.json).learn.events["old-auto"]'));assert.match(elements.get('syncmsg').textContent,/同步完成/);
+});
+await checkAsync('missing save receipt is not success without a matching read-back','phantomCreate=true;',()=>{
+ assert.equal(run('writes'),0);assert.equal(run('createCalls'),1);assert.match(elements.get('syncmsg').textContent,/云端未确认/);
+});
+await checkAsync('never reads or merges a record returned for another uid','var old=makeRow("foreign",2);old.uid="other";oldSaves=[old];',()=>{
+ assert.equal(run('writes'),0);assert.equal(run('createCalls'),0);assert.ok(!run('D.learn.events.foreign'));
+});
 console.log(`${count} learning tests passed`);

@@ -2640,23 +2640,26 @@ function afterLogin(user){
 async function readOwnedCloudSave(coll,id,owner){
  function current(){if(UID!==id||activeOwner!==owner)throw new Error('账户已切换，同步已停止')}
  current();
- // Rules bind doc.uid to auth.uid. A document ID alone is not an ownership filter.
- var row=rowOf(checkedCloud(await coll.where({_id:id,uid:id}).get()));
+ // SDK 2.28.6 drops every other condition when a read includes _id and routes to
+ // GET /documents/<id>. Query the signed-in uid only, then locate the fixed ID.
+ var response=checkedCloud(await coll.where({uid:id}).limit(21).get());
  current();
- if(!row){
-  // A legacy record may have no uid. Use the existing server check, never a broad query.
-  // If that fallback is denied, a later create-only request cannot replace an existing ID.
+ if(!Array.isArray(response.data)||response.data.some(function(r){return !r||r.uid!==id||typeof r._id!=='string'}))throw new Error('云端记录账户不匹配，已停止同步');
+ var records=response.data,row=records.find(function(r){return r._id===id})||null;
+ if(!row&&records.length>=21)throw new Error('旧版存档过多，已停止写入以保护原记录');
+ if(!row&&!records.length){
   try{row=rowOf(checkedCloud(await coll.doc(id).get()))}
   catch(e){if(!/DATABASE_PERMISSION_DENIED|PERMISSION_DENIED|permission.denied/i.test(String(e&&e.code||'')+' '+errText(e)))throw e}
   current();
  }
  if(row&&((row._id!=null&&row._id!==id)||(row.uid!=null&&row.uid!==id)))throw new Error('云端记录账户不匹配，已停止同步');
- return row;
+ return {row:row,recovery:row?[]:records};
 }
 function syncAccount(){
  if(!DB||!UID)return;var id=UID,owner=activeOwner;syncMsg('正在同步学习记录…');
- return readOwnedCloudSave(DB.collection(SAVE_COL),id,owner).then(function(row){
+ return readOwnedCloudSave(DB.collection(SAVE_COL),id,owner).then(function(owned){
   if(UID!==id||activeOwner!==owner)return;
+  var row=owned.row;
   if(row&&row.nick)NICK=row.nick;
   if(row&&row.json){var n=typeof row.json==='string'?JSON.parse(row.json):row.json;D=mergeData(D,n)}
   save();acct();if(!ses&&!ws)render();push();
@@ -2742,13 +2745,18 @@ async function mergeAndSaveCloud(id,owner,nick,snapshot){
  function ensureOwner(){if(UID!==id||activeOwner!==owner)throw new Error('账户已切换，同步已停止')}
  for(var attempt=0;attempt<4;attempt++){
   ensureOwner();
-  var row=await readOwnedCloudSave(coll,id,owner);
+  var owned=await readOwnedCloudSave(coll,id,owner),row=owned.row;
   ensureOwner();
   var remote=row&&row.json;
   if(typeof remote==='string')remote=JSON.parse(remote);
   if(row&&(!remote||typeof remote!=='object'||Array.isArray(remote)))throw new Error('云端记录格式异常，已停止写入以保护原记录');
   if(row&&((row._id!=null&&row._id!==id)||(row.uid!=null&&row.uid!==id)))throw new Error('云端记录账户不匹配，已停止写入');
   var merged=row?mergeData(snapshot,remote):snapshot;
+  if(!row)owned.recovery.forEach(function(old){
+   var oldData=typeof old.json==='string'?JSON.parse(old.json):old.json;
+   if(!oldData||typeof oldData!=='object'||Array.isArray(oldData))throw new Error('旧版存档格式异常，已停止写入以保护原记录');
+   merged=mergeData(merged,oldData);
+  });
   var prior=row&&Number(row.ts)||0;
   var data={json:JSON.stringify(merged),ts:Math.max(Date.now(),prior+1),uid:id,nick:nick};
   if(!row){
@@ -2756,9 +2764,14 @@ async function mergeAndSaveCloud(id,owner,nick,snapshot){
    // Unlike doc.set(), it fails rather than replacing a concurrently created row.
    if(typeof doc.create!=='function')throw new Error('当前网页组件不支持安全创建同步记录');
    try{
-    var created=checkedCloud(await doc.create(data));
-    if((created.id||created._id)!==id)throw new Error('云端未确认同步记录的编号');
-    return merged;
+    var created=checkedCloud(await doc.create(Object.assign({_id:id},data)));
+    ensureOwner();
+    if((created.id||created._id)===id)return merged;
+    // Some server responses omit the ID. Verify the stored account and exact
+    // payload before reporting success; never replace an unexpected document.
+    var verified=(await readOwnedCloudSave(coll,id,owner)).row;
+    if(verified&&verified._id===id&&verified.uid===id&&verified.ts===data.ts&&verified.json===data.json)return merged;
+    throw new Error('云端未确认同步记录的编号');
    }catch(e){
     if(!/duplicate|already.exists|E11000|重复|已存在/i.test((e&&e.code||'')+' '+errText(e)))throw e;
    }
