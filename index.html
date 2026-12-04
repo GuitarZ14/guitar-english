@@ -192,6 +192,7 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 </div>
 </div>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;typeof window.acct==='function'&&window.acct()"></script>
+<script src="./audio/heart-v1/map.js"></script>
 <script>
 var S=[
 {e:"Intervals can express the pitch distance between two notes.",z:"音程可以表示两个音之间的音高距离。",k:["音程","音高","距离"],q:"What do intervals describe?",o:["The pitch distance between notes","The speed of picking","The thickness of strings"],w:["intervals","pitch","distance"]},
@@ -1779,7 +1780,7 @@ var LEARNING_RULES={independentRounds:2,advancedHint:3,wrongStreak:2,reviewDays:
 var DIFFICULTIES={beginner:{name:'初级',rate:0.8},intermediate:{name:'进阶',rate:0.9},practice:{name:'实战',rate:1}};
 var KEY='gtrEnglishV1',OWNER_KEY=KEY+':owner',activeOwner='guest',D;
 var V=document.getElementById('view'),tab='today',ses=null,ws=null,recognizer=null,pausedWordsByOwner={};
-var audio={token:0,phase:'idle',state:'准备播放',timer:null,transitionTimer:null,current:-1,source:null,utterance:null,index:0,needsRestart:false},storageProblem='';
+var audio={token:0,phase:'idle',state:'准备播放',timer:null,transitionTimer:null,current:-1,source:null,utterance:null,index:0,needsRestart:false,media:null,usingMedia:false},storageProblem='';
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function td(){return dateKey(new Date())}
 function dateKey(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
@@ -1888,8 +1889,14 @@ function audioElementSource(el){
  }
  return source;
 }
+function detachTrainingMedia(){
+ if(!audio.usingMedia||!audio.media)return;
+ var m=audio.media;audio.usingMedia=false;
+ m.onplaying=m.onended=m.onerror=null;
+ try{m.pause();m.removeAttribute('src');m.load()}catch(e){}
+}
 function stopAudio(){
- audio.token++;clearTimeout(audio.timer);clearTimeout(audio.transitionTimer);audio.phase='idle';audio.state='已停止';audio.current=-1;audio.source=null;audio.utterance=null;audio.needsRestart=false;
+ audio.token++;detachTrainingMedia();clearTimeout(audio.timer);clearTimeout(audio.transitionTimer);audio.phase='idle';audio.state='已停止';audio.current=-1;audio.source=null;audio.utterance=null;audio.needsRestart=false;
  try{if(window.speechSynthesis){speechSynthesis.cancel();if(speechSynthesis.paused)speechSynthesis.resume()}}catch(e){}
  audioStatus();
 }
@@ -1906,7 +1913,7 @@ function audioStatus(){
  document.querySelectorAll('[data-chunk-row]').forEach(function(el){el.classList.toggle('playing',+el.dataset.chunkRow===audio.current)});
 }
 function audioFailure(message){
- clearTimeout(audio.timer);clearTimeout(audio.transitionTimer);audio.token++;
+ clearTimeout(audio.timer);clearTimeout(audio.transitionTimer);audio.token++;detachTrainingMedia();
  try{if(window.speechSynthesis){speechSynthesis.cancel();if(speechSynthesis.paused)speechSynthesis.resume()}}catch(e){}
  audio.phase='error';audio.current=-1;audio.state=message||'播放失败，请重试';audio.utterance=null;
  if(!audio.source){var el=document.querySelector('.audio-player');if(el&&el.dataset&&el.dataset.audioId)audio.source={id:el.dataset.audioId,loop:false}}
@@ -1918,27 +1925,53 @@ function startAudio(source,index){
 function playAudioPart(){
  var source=audio.source;if(!source)return;
  if(audio.index===0&&!source.iterationStarted){if(source.beforePlay&&!source.beforePlay()){audio.phase='ended';audio.state='已达到重播上限';audioStatus();return}source.iterationStarted=true}
+ var spoken=source.segments[audio.index].replace(/^(?:Teacher|Student):\s*/i,'').trim(),map=window.HEART_AUDIO_V1,clip=map&&Object.prototype.hasOwnProperty.call(map,spoken)?map[spoken]:null;
+ if(clip&&source.id!=='voice-preview'&&typeof Audio==='function'&&!(source.skippedClips&&source.skippedClips[audio.index])){playHeartClip(source,clip);return}
+ playSystemSpeech(source);
+}
+function finishAudioPart(source,token){
+ if(token!==audio.token)return;clearTimeout(audio.timer);clearTimeout(audio.transitionTimer);
+ if(audio.index+1<source.segments.length){audio.index++;playAudioPart();return}
+ if(!source.notified){source.notified=true;if(source.onComplete)source.onComplete()}
+ if(source.loop){source.iterationStarted=false;audio.index=0;playAudioPart();return}
+ audio.phase='ended';audio.state='播放完成';audio.current=-1;audio.utterance=null;audioStatus();
+}
+function playHeartClip(source,clip){
+ var m=audio.media||(audio.media=new Audio()),token=++audio.token;
+ audio.usingMedia=true;audio.phase='loading';audio.state='正在准备美式 Heart…';
+ audio.current=source.chunkIndexes?source.chunkIndexes[audio.index]:-1;audioStatus();
+ function fallback(){
+  if(token!==audio.token)return;
+  clearTimeout(audio.timer);detachTrainingMedia();(source.skippedClips||(source.skippedClips={}))[audio.index]=true;playSystemSpeech(source,true);
+ }
+ m.preload='auto';m.src='./audio/heart-v1/'+clip+'.mp3';m.playbackRate=D.rate/0.8;
+ m.preservesPitch=true;m.webkitPreservesPitch=true;
+ m.onplaying=function(){if(token!==audio.token)return;clearTimeout(audio.timer);audio.phase='playing';audio.state='正在播放 · 美式 Heart'+(source.segments.length>1?' · 第 '+(audio.index+1)+' / '+source.segments.length+' 段':'');audioStatus()};
+ m.onended=function(){finishAudioPart(source,token)};
+ m.onerror=fallback;audio.timer=setTimeout(fallback,12000);
+ try{var p=m.play();if(p&&p.catch)p.catch(fallback)}catch(e){fallback()}
+}
+function playSystemSpeech(source,fallback){
+ detachTrainingMedia();
  if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){audioFailure('当前浏览器无法播放语音');return}
  var token=++audio.token,u=new SpeechSynthesisUtterance(source.segments[audio.index]),voice=pickVoice();
- audio.utterance=u;audio.phase='loading';audio.current=source.chunkIndexes?source.chunkIndexes[audio.index]:-1;audio.state='正在准备声音…';
+ audio.utterance=u;audio.phase='loading';audio.current=source.chunkIndexes?source.chunkIndexes[audio.index]:-1;audio.state=fallback?'美式音频暂不可用，正在准备系统朗读…':'正在准备声音…';
  if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='en-US';u.rate=D.rate;audioStatus();
  audio.timer=setTimeout(function(){if(token===audio.token)audioFailure('准备声音超时，请重试')},12000);
- u.onstart=function(){if(token!==audio.token)return;clearTimeout(audio.timer);audio.phase='playing';audio.state='正在播放'+(source.segments.length>1?' · 第 '+(audio.index+1)+' / '+source.segments.length+' 段':'');audioStatus()};
+ u.onstart=function(){if(token!==audio.token)return;clearTimeout(audio.timer);audio.phase='playing';audio.state=(fallback?'正在播放 · 系统朗读':'正在播放')+(source.segments.length>1?' · 第 '+(audio.index+1)+' / '+source.segments.length+' 段':'');audioStatus()};
  u.onpause=function(){if(token!==audio.token)return;clearTimeout(audio.transitionTimer);audio.phase='paused';audio.state='已暂停';audioStatus()};
  u.onresume=function(){if(token!==audio.token)return;clearTimeout(audio.transitionTimer);audio.phase='playing';audio.state='正在播放';audioStatus()};
- u.onend=function(){
-  if(token!==audio.token)return;clearTimeout(audio.timer);clearTimeout(audio.transitionTimer);
-  if(audio.index+1<source.segments.length){audio.index++;playAudioPart();return}
-  if(!source.notified){source.notified=true;if(source.onComplete)source.onComplete()}
-  if(source.loop){source.iterationStarted=false;audio.index=0;playAudioPart();return}
-  audio.phase='ended';audio.state='播放完成';audio.current=-1;audio.utterance=null;audioStatus();
- };
+ u.onend=function(){finishAudioPart(source,token)};
  u.onerror=function(e){if(token===audio.token&&e.error!=='canceled'&&e.error!=='interrupted')audioFailure('播放失败，请重试')};
  try{speechSynthesis.speak(u)}catch(e){audioFailure('播放失败，请重试')}
 }
 function pauseAudio(){
  if(!audio.source)return;
  clearTimeout(audio.timer);var token=audio.token;
+ if(audio.usingMedia){
+  if(audio.phase==='loading'){audio.token++;detachTrainingMedia();audio.needsRestart=true;audio.phase='paused';audio.state='已暂停 · 从本段开头继续';audioStatus();return}
+  audio.media.pause();audio.phase='paused';audio.state='已暂停';audioStatus();return;
+ }
  if(audio.phase==='loading'){audio.token++;speechSynthesis.cancel();audio.phase='paused';audio.needsRestart=true;audio.state='已暂停 · 从本段开头继续';audioStatus();return}
  try{speechSynthesis.pause()}catch(e){audioFailure('暂时无法暂停，请重试');return}
  if(speechSynthesis.paused){audio.phase='paused';audio.state='已暂停';audioStatus()}else{audio.state='正在暂停…';audioStatus()}
@@ -1948,6 +1981,7 @@ function pauseAudio(){
 function resumeAudio(){
  if(!audio.source)return;
  if(audio.needsRestart){startAudio(audio.source,audio.index);return}
+ if(audio.usingMedia){try{var token=audio.token,p=audio.media.play();if(p&&p.catch)p.catch(function(){if(token===audio.token)audioFailure('暂时无法继续播放，请重试')})}catch(e){audioFailure('暂时无法继续播放，请重试')}return}
  try{speechSynthesis.resume();if(!speechSynthesis.paused){audio.phase='playing';audio.state='正在播放';audioStatus()}}catch(e){audioFailure('暂时无法继续播放，请重试')}
 }
 function toggleAudio(el){
@@ -1960,6 +1994,7 @@ function toggleAudio(el){
 function setSpeed(value){
  var rate=Math.max(0.5,Math.min(1.5,Math.round(Number(value)*100)/100));rememberPreference('rate',rate);save();
  if(audio.source&&(audio.phase==='playing'||audio.phase==='loading'))startAudio(audio.source,audio.index);
+ else if(audio.source&&audio.phase==='paused'&&audio.usingMedia){audio.media.playbackRate=D.rate/0.8}
  else if(audio.source&&audio.phase==='paused'){audio.token++;speechSynthesis.cancel();if(speechSynthesis.paused)speechSynthesis.resume();audio.needsRestart=true;audio.state='已暂停 · 新倍速从本段开头生效'}
  audioStatus();
 }
@@ -2304,7 +2339,7 @@ function profileDisplayName(){
  return 'Guitar English 学员';
 }
 function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+card('<div class="row"><span class="iconbox blue">'+icon('user')+'</span><div class="grow"><h2>'+esc(profileDisplayName())+'</h2><p>'+ (activeOwner==='guest'?'本机学习账户':'已登录学习账户')+'</p></div>'+button('编辑资料','edit-profile')+'</div>')+'<div class="col mt">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','登录、注册与退出账户','account','gold')+linkCard('user','好友榜','查看好友学习进度','friends','green')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
-function settings(){$('<div class="settings-page">'+heading('学习设置','训练偏好自动保存，随时可以调整。')+'<div class="split">'+card('<h2>训练偏好</h2>'+fields()+field('默认语速','rate',[[0.7,'0.7×'],[0.8,'0.8×'],[1,'1.0×']],D.rate)+field('每日新词','goal',[[10,10],[20,20],[30,30]],D.goal)+'<div class="line"></div><h3>语音选择</h3><label for="vc">浏览器英语声音</label><select id="vc"></select>'+audioUI({id:'voice-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'声音试听',proof:false})+'<p class="tiny mt">系统没有可用英语声音时，请在系统中下载英语语音后刷新。</p>')+card('<h2>辅助功能与数据</h2><div class="listrow"><span class="grow">自动保存训练</span>'+pill('已启用','green')+'</div><div class="listrow"><span class="grow">逐级提示</span>'+pill('按顺序展开','blue')+'</div><div class="listrow"><span class="grow">切换页面</span>'+pill('停止播放')+'</div><h3 class="mt">实战重播上限</h3><label>0 表示不限次数 <input id="replay-limit" type="number" min="0" max="100" value="'+(D.learn.replayLimit||0)+'"></label><h3 class="mt">计划管理</h3><div class="actions">'+button('重新开始计划','restart-plan')+button('数据备份与同步','data')+'</div>')+'</div></div>');fillVoices()}
+function settings(){$('<div class="settings-page">'+heading('学习设置','训练偏好自动保存，随时可以调整。')+'<div class="split">'+card('<h2>训练偏好</h2>'+fields()+field('默认语速','rate',[[0.7,'0.7×'],[0.8,'0.8×'],[1,'1.0×']],D.rate)+field('每日新词','goal',[[10,10],[20,20],[30,30]],D.goal)+'<div class="line"></div><h3>课程音源</h3><p class="tiny">句子和意群优先用美式 Heart，默认 0.8×。</p>'+audioUI({id:'heart-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'美式 Heart 试听',proof:false})+'<h3 class="mt">其他内容的发音</h3><label for="vc">浏览器英语声音</label><select id="vc"></select>'+audioUI({id:'voice-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'系统语音试听',proof:false})+'<p class="tiny mt">未预录的单词和例句，或课程音频暂时不可用时，使用此处的系统声音。</p>')+card('<h2>辅助功能与数据</h2><div class="listrow"><span class="grow">自动保存训练</span>'+pill('已启用','green')+'</div><div class="listrow"><span class="grow">逐级提示</span>'+pill('按顺序展开','blue')+'</div><div class="listrow"><span class="grow">切换页面</span>'+pill('停止播放')+'</div><h3 class="mt">实战重播上限</h3><label>0 表示不限次数 <input id="replay-limit" type="number" min="0" max="100" value="'+(D.learn.replayLimit||0)+'"></label><h3 class="mt">计划管理</h3><div class="actions">'+button('重新开始计划','restart-plan')+button('数据备份与同步','data')+'</div>')+'</div></div>');fillVoices()}
 function dataPage(){$(heading('数据与同步','保留原有学习记录，分账户保存。')+card('<h2>'+ (UID?'已登录账户':'本地模式')+'</h2><p>本地账户与登录账户分别保存；登录不会自动把访客记录上传到新账户。</p><p class="mt">登录后会同步当前账户的学习记录、收藏和设置。同一次答题不会重复累计。</p><div class="actions">'+button('导出当前账户备份','export-data','primary')+button('导出升级前备份','export-legacy')+(UID?button('合并本机访客进度','import-guest')+button('立即同步','sync-now'):'')+'</div><p class="tiny mt">切换设备前请确认同步完成。你可以随时导出备份；访客记录不会自动加入登录账户。</p>'))}
 function about(){$(heading('关于与反馈','Guitar English · 学习系统 2.0')+card('<h2>让英语成为你的音乐语言</h2><p>词库 '+ALL().length+' 条 · 句库 '+S.length+' 句。保留原有经典内容。</p><p class="mt">音频由浏览器语音合成提供；语音识别仅提供文字反馈。课堂情景是结构化预设练习。</p><div class="actions"><a class="button" href="https://github.com/GuitarZ14/guitar-english/issues" target="_blank" rel="noopener">提交反馈</a><a class="button" href="./v2/">原有 v2 Beta 入口</a></div>'))}
 function special(){$(heading('专项训练','针对薄弱点练习，不用等到下一阶段。')+'<div class="grid g2">'+linkCard('headphones','独立盲听验收','另开一轮，无字幕无提示才算独立','independent')+linkCard('alert','薄弱句子','回到低难度巩固','weak','gold')+linkCard('mic','中文转英文','独立表达与明确人工自评','expression','blue')+linkCard('chat','吉他课堂情景','预设课堂提问与回答','scenarios','green')+'</div>')}
