@@ -170,10 +170,10 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 .word-tooltip{position:fixed;z-index:15;max-width:min(260px,calc(100vw - 16px));padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--ink);color:var(--card);box-shadow:0 3px 12px #0003;font-size:14px;line-height:1.45;overflow-wrap:anywhere;pointer-events:none}
 .word-tooltip b{display:block;color:#f3d29f}
 
-.example-audio-line{display:flex;align-items:flex-start;gap:.5rem}
-.example-audio-line>b{flex:1;min-width:0;overflow-wrap:anywhere}
-.audio-player.example-audio{display:inline-flex;position:relative;flex:0 0 auto;padding:0;min-height:0;min-width:0;border:0;background:none;box-shadow:none;margin:0}
-.example-audio .audio-toggle{width:44px;height:44px;min-height:44px;margin:0}
+.example-audio-line{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:start;gap:.5rem}
+.example-audio-line>b{min-width:0;overflow-wrap:anywhere}
+.audio-player.example-audio{display:inline-flex;position:relative;flex:0 0 auto;padding:0;min-height:0;min-width:0;width:44px;border:0;background:none;box-shadow:none;margin:0}
+.audio-player.example-audio .audio-toggle{width:44px;height:44px;min-height:44px;margin:0}
 .example-audio-state{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 .pron-panel{margin-top:18px;padding:16px;border:1px solid var(--line,#ddd2bf);border-radius:16px;text-align:center}
