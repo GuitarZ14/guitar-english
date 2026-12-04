@@ -1,0 +1,72 @@
+import assert from 'node:assert/strict';
+import {browser} from './browser-harness.mjs';
+const browserPage=await browser(), run=browserPage.evaluate;
+const base=process.env.GE_TEST_URL||'http://127.0.0.1:8796/';
+const click=s=>run('document.querySelector('+JSON.stringify(s)+').click()');
+const fill=s=>run('document.getElementById("scenario-input").value='+JSON.stringify(s));
+const waitFor=async q=>{for(let i=0;i<30;i++){if(await run(q))return;await browserPage.sleep(100)}throw Error('Timeout: '+q)};
+try {
+ await browserPage.call('Network.enable');
+ await browserPage.call('Network.setBlockedURLs',{urls:['*static.cloudbase.net*']});
+ await browserPage.open(base);
+ await run("D=ensureData(initialData());UID='fixture';activeOwner='account:fixture';authGateMode='active';showStudyApp(true);go('today');Object.defineProperty(window,'LanguageModel',{value:undefined,writable:true,configurable:true});void 0");
+ for(const t of ['today','study','review','bank','progress','profile']){
+   await run("go("+JSON.stringify(t)+")");
+   assert.equal(await run("!!document.querySelector('.return-home-bar')"),false);
+ }
+ await run("go('today');go('plan')");
+ assert.ok(await run("!!document.querySelector('.return-home-bar')"));
+ await run("go('progress');go('plan')");
+ assert.equal(await run("!!document.querySelector('.return-home-bar')"),false);
+ await run("go('today');beginSession([0,1])");
+ assert.ok(await run("!!document.querySelector('.return-home-bar')"));
+ await run("go('study');beginSession([0,1],'独立盲听验收','blind')");
+ assert.equal(await run("!!document.querySelector('.return-home-bar')"),false);
+ await run("go('study');go('scenarios')");
+ assert.equal(await run("!!document.querySelector('.return-home-bar')"),false);
+ assert.equal(await run("!!document.querySelector('[data-action=scenario-ai]')"),false);
+ for(const width of [1440,768,390,320]){
+   await browserPage.call('Emulation.setDeviceMetricsOverride',{width,height:820,deviceScaleFactor:1,mobile:width<=390});
+   assert.ok(await run("(()=>{const r=document.getElementById('scenario-next').getBoundingClientRect();return r.top>=0&&r.bottom<innerHeight&&r.right<=innerWidth&&document.documentElement.scrollWidth<=innerWidth})()"));
+ }
+ await click('#scenario-next');
+ assert.equal(await run("scenarioIndex"),1);
+ await fill('Could you slow it down?');
+ await click('#scenario-next');
+ assert.ok(await run("document.getElementById('app-dialog').open"));
+ await click('[data-action=dialog-close]');
+ assert.equal(await run("document.getElementById('scenario-input').value"),'Could you slow it down?');
+ await click('[data-action=scenario-finish]');
+ assert.equal(await run("document.activeElement.id"),'scenario-next');
+ assert.ok(await run("Object.values(D.learn.events).some(x=>x.type==='scenario'&&x.transcript==='Could you slow it down?')"));
+ await click('#scenario-next');
+ assert.equal(await run("scenarioIndex"),2);
+ await run("scenarioChange(SCENARIOS.length-1)");
+ await click('#scenario-next');
+ assert.ok(await run("document.querySelector('main h1').textContent==='自主训练'"));
+ await run("go('scenarios');window.LanguageModel={availability:async()=> 'unavailable'};scenarios()");
+ await click('[data-action=scenario-ai]');
+ await waitFor("document.getElementById('scenario-status').textContent.includes('尚不能运行')");
+ assert.ok(await run("!!document.querySelector('[data-action=scenario-finish]')"));
+ await run("window.fakeCalls=[];window.failNext=true;window.modelDestroyed=false;window.LanguageModel={availability:async()=> 'available',create:async()=>({destroy(){modelDestroyed=true},prompt:async(q,o)=>{fakeCalls.push([q,o.responseConstraint]);if(failNext){failNext=false;return '{}'}if(o.responseConstraint.required.includes('next'))return JSON.stringify({next:'What kind of guitar music do you usually play?'});return JSON.stringify({strength:'You shared your experience.',improve:'Use have been playing.',rewrite:'I have been playing guitar for ten years.'})}})};scenarios()");
+ await click('[data-action=scenario-ai]');
+ await waitFor('!!scenarioPractice.model');
+ await fill('I play guitar for 10 years');
+ await click('[data-action=scenario-send]');
+ await waitFor("document.getElementById('scenario-status').textContent.includes('没有生成有效')");
+ assert.equal(await run("document.getElementById('scenario-input').value"),'I play guitar for 10 years');
+ await click('[data-action=scenario-send]');
+ await waitFor("!!document.getElementById('scenario-follow-up')");
+ assert.ok(await run("document.getElementById('scenario-follow-up').textContent.includes('What kind of guitar music')&&fakeCalls[1][0].includes('I play guitar for 10 years')"));
+ assert.equal(await run("document.querySelector('#scenario-follow-up [data-audio-text]').dataset.audioText"),'What kind of guitar music do you usually play?');
+ await click('[data-action=scenario-feedback]');
+ await waitFor("!!document.querySelector('#scenario-feedback')");
+ assert.ok(await run("document.querySelector('#scenario-feedback').textContent.includes('I have been playing guitar for ten years.')"));
+ assert.deepEqual(await run("Object.values(D.learn.events).filter(x=>x.method==='local-ai-practice').map(x=>[x.type,Object.hasOwn(x,'transcript')])"),[['scenario',false]]);
+ await click('#scenario-next');
+ await waitFor("!!scenarioPractice.model");
+ assert.ok(await run("modelDestroyed&&scenarioIndex===1&&scenarioPractice.entries.length===0"));
+ await click("[data-action=scenario-preset]");
+ assert.ok(await run("!scenarioPractice.model&&!!document.querySelector('[data-action=scenario-finish]')"));
+ console.log('PASS: primary next/last scene, draft preservation, completion, local AI fallback/grounding/feedback/privacy, and homepage-only return');
+}finally{await browserPage.close()}
