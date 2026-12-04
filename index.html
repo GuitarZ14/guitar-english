@@ -145,6 +145,13 @@ dialog:has(.pause-summary){width:700px;max-width:calc(100vw - 32px)}
 .training-tile .tile-status{font-size:13px;line-height:1.4;color:var(--muted)}
 .tile-buttons{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px;margin-top:auto}
 .tile-buttons>button{min-width:0;padding:7px 5px;font-size:14px}
+.home-rate-button-wide{grid-column:1/-1}
+.home-rate-panel{grid-column:1/-1;padding:12px;border:1px solid var(--line);border-radius:12px}
+.home-rate-panel .audio-presets{grid-template-columns:repeat(auto-fit,minmax(44px,1fr))}
+.home-rate-panel .audio-presets button[aria-pressed=true]{color:var(--ink);border-color:var(--ink);font-weight:750}
+.home-rate-panel label{display:block;font-size:13px}
+.home-rate-panel output{float:right;font-weight:750}
+.home-rate-panel[hidden]{display:none}
 .home-review{margin-top:16px}
 @media(max-width:820px){.training-pair{grid-template-columns:minmax(0,1fr)}.training-tile{padding:14px;gap:10px}.training-tile .tile-head h2{font-size:19px}.training-tile .tile-progress b{font-size:16px}}
 /* Vocabulary answers show meanings and examples together, below the recall prompt. */
@@ -195,7 +202,14 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 .pron-word-score{background:#f2ede2;border:1px solid #e5dccb;padding:6px 8px;border-radius:8px;max-width:100%;overflow-wrap:anywhere}
 .shadow-next{justify-content:flex-end}
 @media(max-width:540px){.pron-coaching{grid-template-columns:1fr}}
-.pron-metric small{display:block;margin-top:4px;color:#4e5860;font-size:.73rem;line-height:1.3}.pron-note{margin:6px 0 0;font-size:.82rem;line-height:1.5;color:#4e5860}.pron-next-drill button+button{margin-left:8px}.pron-next-drill button{margin-top:4px}</style>
+.pron-metric small{display:block;margin-top:4px;color:#4e5860;font-size:.73rem;line-height:1.3}.pron-note{margin:6px 0 0;font-size:.82rem;line-height:1.5;color:#4e5860}.pron-next-drill button+button{margin-left:8px}.pron-next-drill button{margin-top:4px}
+.training .training-actions.listening-back{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.training .training-actions.listening-back>button{min-height:44px}
+.pron-controls{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.pron-controls [data-pron-next]{min-width:148px;min-height:48px;font-weight:750}
+.pron-controls [data-pron-next]::after{content:' →';margin-left:.4em}
+@media(max-width:420px){.pron-controls [data-pron-next]{min-width:124px}.pron-controls{gap:8px}}
+</style>
 </head>
 <body>
 <header class="top"><div class="brand"><svg class="brand-symbol" viewBox="65 15 230 210" role="img" aria-label="Guitar English"><image href="./logo.svg" width="1280" height="250"/></svg><span class="brand-label">GUITAR ENGLISH</span><b></b></div><div class="topright"><button data-t="settings" aria-label="学习设置"><span class="settings-label">设置</span></button><button data-t="profile" aria-label="个人中心"><span class="profile-label">我的</span></button><button id="pause-top" data-action="pause" hidden>暂停 / 退出</button></div></header>
@@ -226,8 +240,8 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 </div>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;typeof window.acct==='function'&&window.acct()"></script>
 <script src="./audio/heart-v1/map.js"></script>
-<script src="./audio/heart-vocab-v1/map.js"></script>
-<script src="./pronunciation/ui.js?v=clarity1" defer></script>
+<script src="./audio/heart-vocab-v1/map.js?v=isolated1"></script>
+<script src="./pronunciation/ui.js?v=flow1" defer></script>
 <script>
 var S=[
 {e:"Intervals can express the pitch distance between two notes.",z:"音程可以表示两个音之间的音高距离。",k:["音程","音高","距离"],q:"What do intervals describe?",o:["The pitch distance between notes","The speed of picking","The thickness of strings"],w:["intervals","pitch","distance"]},
@@ -2039,12 +2053,12 @@ function setSpeed(value){
  if(audio.source&&(audio.phase==='playing'||audio.phase==='loading'))startAudio(audio.source,audio.index);
  else if(audio.source&&audio.phase==='paused'&&audio.usingMedia){audio.media.playbackRate=D.rate/0.8}
  else if(audio.source&&audio.phase==='paused'){audio.token++;speechSynthesis.cancel();if(speechSynthesis.paused)speechSynthesis.resume();audio.needsRestart=true;audio.state='已暂停 · 新倍速从本段开头生效'}
- audioStatus();
+ audioStatus();syncHomeRate();
 }
 // Voice selection uses the same player/controller, preserving the existing preview behavior.
 function previewVoice(){var el=document.querySelector('[data-audio-id="voice-preview"]');if(el)startAudio(audioElementSource(el))}
 
-function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=(tab==='today'&&!ses&&!ws?'':'<div class="return-home-bar">'+button(icon('home')+'返回首页','return-home','return-home')+'</div>')+(ws&&ws.recentOnly?card('<b>今天学过的词 · 即时巩固</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav()}
+function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=(tab==='today'&&!ses&&!ws?'':'<div class="return-home-bar">'+button(icon('home')+'返回首页','return-home','return-home')+'</div>')+(ws&&ws.recentOnly?card('<b>今天学过的词 · 即时巩固</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav()}
 function syncNav(){document.querySelectorAll('[data-t]').forEach(function(b){var t=b.dataset.t,group={setup:'study',words:'study',scenarios:'study',special:'study',mistakes:'review',favorites:'review',bank:'bank',plan:'progress',settings:'profile',friends:'profile',about:'profile',data:'profile'}[tab]||tab;b.setAttribute('aria-selected',String(t===group));b.classList.toggle('active',t===group)});document.getElementById('pause-top').hidden=!(ses||ws&&!ws.recentOnly)}
 function wordPauseKey(){return KEY+':paused-words:'+activeOwner}
 function rememberWords(){
@@ -2098,6 +2112,17 @@ function trainingSettingsGrid(wordsTraining){
  var counts=(wordsTraining?[10,20,30]:[8,12,16,20]).map(function(n){return [n,n+(wordsTraining?(phrase?' 组':' 词'):' 句')]});
  return '<div class="training-settings-grid">'+trainingPicker(wordsTraining?(phrase?'词组主题':'单词主题'):'句子主题',wordsTraining?'word-topic':'topic',TRAINING_TOPICS,wordsTraining?D.wtopic:D.stopic)+trainingPicker(wordsTraining?(phrase?'词组难度':'单词难度'):'句子难度',wordsTraining?'word-difficulty':'difficulty',WORD_LEVELS,wordsTraining?D.wdifficulty:D.difficulty)+trainingPicker(wordsTraining?(phrase?'词组数量':'单词数量'):'句子数量',wordsTraining?'word-count':'count',counts,wordsTraining?D.wcount:D.scount)+'</div>';
 }
+function homeRatePanel(){
+ return '<div class="home-rate-panel" id="home-rate-panel" hidden><label for="home-rate-input">播放倍速 <output for="home-rate-input">'+formatRate(D.rate)+'×</output></label><input id="home-rate-input" class="audio-rate-input" type="range" min="0.5" max="1.5" step="0.1" value="'+D.rate+'" aria-valuetext="'+formatRate(D.rate)+' 倍"><div class="audio-presets" role="group" aria-label="常用倍速">'+[0.5,0.7,0.8,1,1.2,1.5].map(function(rate){return button(formatRate(rate)+'×','home-set-rate','','data-value="'+rate+'" aria-pressed="'+(D.rate===rate)+'"')}).join('')+'</div><p class="tiny">自动保存，也适用于继续练习。</p></div>';
+}
+function syncHomeRate(){
+ var panel=document.getElementById('home-rate-panel');if(!panel)return;
+ var speed=formatRate(D.rate),input=panel.querySelector('input');
+ document.getElementById('home-rate-button').textContent='语速设置 '+speed+'×';
+ panel.querySelector('output').textContent=speed+'×';
+ input.value=D.rate;input.setAttribute('aria-valuetext',speed+' 倍');
+ panel.querySelectorAll('[data-action="home-set-rate"]').forEach(function(b){b.setAttribute('aria-pressed',String(Number(b.dataset.value)===D.rate))});
+}
 function homeTrainingTile(wordsTraining,h,w){
  var p=wordsTraining?pendingWords():null,s=wordsTraining?null:D.learn.session;
  var hasPause=wordsTraining?!!p:!!(s&&s.i<s.ids.length),round=p?p.round:s;
@@ -2105,8 +2130,9 @@ function homeTrainingTile(wordsTraining,h,w){
  var status=hasPause?'上次练到第 '+(round.i+1)+' / '+round.ids.length+' '+(wordsTraining?(round.kind==='phrase'?'组':'项'):unit)+'，可以接着练。':wordsTraining?(wordKind==='phrase'?'练固定搭配、短语动词和吉他术语。':'先认词，再放进句子里练。'):'把单词放进听力和表达里练。';
  var begin=wordsTraining?'word-train':'start';
  var primary=hasPause?button(wordsTraining?(round.kind==='phrase'?'继续词组练习':'继续上次练习'):'继续句子训练',wordsTraining?'resume-words':'resume','primary'):button(wordsTraining?(wordKind==='phrase'?'开始固定词组训练':'开始单词训练'):'开始句子训练',begin,'primary');
- var secondary=hasPause?'按新设置开始':wordsTraining?'更多练法':'语速设置';
- return card('<div class="tile-head"><span class="iconbox '+(wordsTraining?'gold':'blue')+'">'+icon(wordsTraining?'layers':'headphones')+'</span><div><span class="tile-step">第 '+(wordsTraining?'1':'2')+' 步</span><h2>'+title+'</h2></div><span class="tile-progress" aria-label="今日进度 '+progress+'">今日 <b>'+progress+'</b></span></div>'+(wordsTraining?wordKindTabs():'')+trainingSettingsGrid(wordsTraining)+'<p class="tile-status">'+status+'</p><div class="tile-buttons">'+primary+button(secondary,hasPause?begin:wordsTraining?'words':'setup','ghost')+'</div>','training-tile');
+ var secondary=hasPause?button('按新设置开始',begin,'ghost'):wordsTraining?button('更多练法','words','ghost'):'';
+ var rateControls=wordsTraining?'':button('语速设置 '+formatRate(D.rate)+'×','home-toggle-rate','ghost'+(hasPause?' home-rate-button-wide':''),'id="home-rate-button" aria-expanded="false" aria-controls="home-rate-panel"')+homeRatePanel();
+ return card('<div class="tile-head"><span class="iconbox '+(wordsTraining?'gold':'blue')+'">'+icon(wordsTraining?'layers':'headphones')+'</span><div><span class="tile-step">第 '+(wordsTraining?'1':'2')+' 步</span><h2>'+title+'</h2></div><span class="tile-progress" aria-label="今日进度 '+progress+'">今日 <b>'+progress+'</b></span></div>'+(wordsTraining?wordKindTabs():'')+trainingSettingsGrid(wordsTraining)+'<p class="tile-status">'+status+'</p><div class="tile-buttons">'+primary+secondary+rateControls+'</div>','training-tile');
 }
 function home(){var h=D.hist[td()]||{n:0},w=wh(),week=Math.max(1,Math.min(12,Math.floor(dayDiff(D.start,td())/7)+1));
  $('<div class="home-page">'+heading('今天的学习','先学单词或固定词组，再拿句子练听力和表达。',brandArt())+'<div class="training-pair" aria-label="每日训练">'+homeTrainingTile(true,h,w)+homeTrainingTile(false,h,w)+'</div><div class="grid g2 home-review">'+linkCard('refresh','复习巩固',due().length+' 句 · '+wdue().length+' 词到期','review','blue')+metric('calendar',streak(),'连续天数')+'</div><div class="mt">'+card('<button class="plan-link" data-t="plan"><span class="iconbox">'+icon('calendar')+'</span><span class="grow"><strong>12 周学习计划</strong><span class="smalltext">日期进度与能力进度分别记录</span></span>'+pill('第 '+week+' 周 / 12 周')+'</button>'+weekStrip(),'home-plan')+'</div></div>');}
@@ -2134,7 +2160,7 @@ function step(){
  var body=ses.stage==='keywords'?keywordsUI(s):ses.stage==='chunks'?chunksUI(s):ses.stage==='listening'?listeningUI(s):ses.stage==='test'?testUI(s):speakingUI(s);
  var description=ses.stage==='keywords'?'先认识重点词汇，让后面的听力更轻松。':ses.stage==='chunks'?'把长句拆成有意义的短片段。':ses.stage==='listening'?({subtitle:'看英文、听声音，逐渐建立联系。',keyword:'听不懂时，逐步获取帮助。',blind:'仅用于已熟悉的句子或主动选择的实战训练。'}[ses.mode]):ses.stage==='test'?'理解主要意思比逐字翻译更重要。':ses.stage==='speaking'?'先模仿声音，再尝试自己表达。':'按自己的节奏学习，可随时重播与返回。';
  if(ses.label.indexOf('复习')>=0){title='句子复习';description='按到期安排逐句巩固，结果按实际练习记录。'}else if(ses.stage==='speaking'&&r.speakingMode==='expression'){title='主动表达';description='根据中文意思，试着用自己的英文表达。'}
- var primary=ses.stage==='keywords'?button('进入意群学习','next','primary'):ses.stage==='chunks'?button('进入辅助听力','next','primary'):'';
+ var primary=ses.stage==='keywords'?button('进入意群学习','next','primary'):ses.stage==='chunks'?button('进入辅助听力','next','primary'):ses.stage==='listening'?button(r.completed.test?'下一步：跟读':'下一步：理解测试',r.completed.test?'to-speaking':'test','primary'):'';
  $(heading(title,description,pill(DIFFICULTIES[ses.difficulty].name,'blue'))+stepsUI()+body+'<div class="actions training-actions'+(ses.stage==='listening'?' listening-back':'')+'">'+button('上一步','back','ghost')+primary+'</div>'+card('<details><summary>本句难度与复习安排</summary>'+field('训练难度','difficulty',Object.keys(DIFFICULTIES).map(function(k){return [k,DIFFICULTIES[k].name]}),ses.difficulty)+'<div class="actions">'+button('这句太简单','difficulty-easy')+button('这句有点难','difficulty-hard')+button('重新学习','difficulty-relearn')+button('稍后复习','difficulty-later')+'</div><p class="tiny mt">调整练习难度不会直接提升掌握等级。</p></details>'));audio.state='准备播放';audioStatus();var position=ses.id+':'+ses.i+':'+ses.stage+':'+ses.mode;if(step.position!==position)window.scrollTo(0,0);step.position=position;
 }
 var lessonKeywordFix={
@@ -2190,13 +2216,11 @@ function hintUI(s){var r=itemState(),k=keywords(s),c=chunkData(ses.ids[ses.i]);r
 function questionLanguageUI(r){
  return '<div class="question-language mt">'+field('题目语言','question-language',[['zh','中文理解'],['en','英文问答']],r.questionLanguage||'zh')+'<p class="tiny question-language-note">同一句听力，两种问法；切换后可能不是同一道题。</p></div>';
 }
-function listeningQuestionUI(s){var r=itemState(),q=comprehension(ses.ids[ses.i]);if(!r.order)r.order=shuffle([0,1,2]);return questionLanguageUI(r)+'<h2 class="mt">'+esc(q.q)+'</h2>'+r.order.map(function(v,i){return '<button class="choice full" data-action="answer" data-value="'+v+'"><span class="letter">'+String.fromCharCode(65+i)+'.</span><span class="grow">'+esc(q.options[v])+'</span></button>'}).join('')+'<p class="tiny mt">选择答案后按原有规则即时判定；首次结果只记录一次。</p>'}
 function listeningUI(s){var r=itemState(),blind=ses.mode==='blind';
  var help=ses.mode==='subtitle'&&!r.hint?card('<h2>听懂了吗？</h2><p class="mb">先尝试听出句子的主要意思。</p>'+button(icon('bulb')+'听不懂，给我提示','hint','full')+'<div class="line"></div><h3>推荐操作</h3><p>不限次数重播，必要时降低语速。</p>'):hintUI(s);
  var selector='<div class="listening-selector">'+field('听力方式','mode',[['subtitle','英文字幕'],['keyword','关键词辅助'],['blind','完整盲听']],ses.mode)+(blind&&r.exposed?'<p class="tiny">本轮看过原文或提示，只算辅助练习。</p>':'')+'</div>';
- var advance='<div class="listening-next mt">'+button('进入理解测试','test','primary')+'</div>';
- var player=card(selector+(blind?'<div class="center blind-intro"><div class="iconbox blue">'+icon('headphones')+'</div><h2 class="mt">听一听，不看字幕</h2><p>试着捕捉主要意思，不需要逐字翻译。</p></div>':'')+audioUI()+(ses.mode==='subtitle'?'<div class="mt">'+sentenceBlock(s,r.translation)+'</div>':ses.mode==='keyword'?'<h3 class="mt">关键词提示</h3><div class="tagrow mt">'+keywords(s).map(function(x){return pill(esc(x[0]),'blue')}).join('')+'</div>':'')+(ses.mode==='keyword'?'<div class="line"></div>'+listeningQuestionUI(s):'')+'<div class="actions">'+(ses.mode==='subtitle'?button('查看中文','translation','ghost'):'')+button(blind?'听不懂，返回意群':'返回意群','to-chunks','ghost')+'</div>');
- return blind?player+'<div class="mt">'+card(listeningQuestionUI(s),'listening-question')+'</div><details class="mt listening-help"><summary>听不懂？逐级提示</summary>'+help+'</details>'+advance:'<div class="split wideleft listening-layout">'+player+'<div class="listening-support">'+help+advance+'</div></div>';
+ var player=card(selector+(blind?'<div class="center blind-intro"><div class="iconbox blue">'+icon('headphones')+'</div><h2 class="mt">听一听，不看字幕</h2><p>试着捕捉主要意思，不需要逐字翻译。</p></div>':'')+audioUI()+(ses.mode==='subtitle'?'<div class="mt">'+sentenceBlock(s,r.translation)+'</div>':ses.mode==='keyword'?'<h3 class="mt">关键词提示</h3><div class="tagrow mt">'+keywords(s).map(function(x){return pill(esc(x[0]),'blue')}).join('')+'</div>':'')+'<div class="actions">'+(ses.mode==='subtitle'?button('查看中文','translation','ghost'):'')+button(blind?'听不懂，返回意群':'返回意群','to-chunks','ghost')+'</div>');
+ return blind?player+'<details class="mt listening-help"><summary>听不懂？逐级提示</summary>'+help+'</details>':'<div class="split wideleft listening-layout">'+player+'<div class="listening-support">'+help+'</div></div>';
 }
 
 function comprehension(id){var s=S[id],curated=COMPREHENSION[id],d=lessonData(id);if(ses&&itemState().questionLanguage==='en')return {q:s.q,options:s.o,reviewed:true};if(d&&(!ses||ses.teachingBankVersion===1))return {q:d.q[0],options:d.q.slice(1,4),explanation:d.q[4],reviewed:true};if(curated)return {q:curated[0],options:[curated[1],curated[2],curated[3]],reviewed:true};return {q:s.q,options:s.o,reviewed:false}}
@@ -2204,7 +2228,7 @@ function testUI(s){var r=itemState(),q=comprehension(ses.ids[ses.i]);if(!r.order
  var options=r.order.map(function(v,i){return '<button class="choice full '+(current&&v===0?'ok':current&&current.pick===v?'bad':'')+'" data-action="answer" data-value="'+v+'" '+(current?'disabled':'')+'><span class="letter">'+String.fromCharCode(65+i)+'.</span><span class="grow">'+esc(q.options[v])+'</span>'+(current&&(v===0||current.pick===v)?icon(v===0?'check':'alert'):'')+'</button>'}).join('');
  var answer=(current||r.explanation)?'<div class="feedback mt '+(current&&!current.correct?'warn':'')+'" data-answer-explanation aria-live="polite">'+(current?'<b>'+(current.first?'首次作答：':'重试结果：')+(current.correct?'回答正确':'还需要再学习')+'</b>':'<b>答案解析</b>')+'<p><b>正确答案：</b>'+esc(q.options[0])+'</p><p><b>原句意思：</b>'+esc(s.z)+'</p>'+(q.explanation?'<p>'+esc(q.explanation)+'</p>':'')+'</div>':'';
  var help='<details class="mt quiz-help" '+((!current&&r.hint)?'open':'')+'><summary>需要帮助？</summary><div class="actions">'+button('返回意群学习','to-chunks','ghost')+(current?button('重新测试','retry','ghost'):'')+(!answer?button('查看答案解析','explanation','ghost'):'')+(!q.reviewed&&!answer?button('查看中文并自评','self-reference','ghost'):'')+'</div>'+(!current?hintUI(s):'')+(answer?lessonNotes(ses.ids[ses.i]):'')+'</details>';
- var next=current?'<div class="actions quiz-next mt">'+button(needsKeywordListening(r)?'下一步：关键词听力':'下一步：跟读','to-speaking','primary')+'</div>':'';
+ var next=current?'<div class="actions quiz-next mt">'+button('下一步：跟读','to-speaking','primary')+'</div>':'';
  return card(audioUI()+questionLanguageUI(r)+'<div class="line"></div><h2>'+esc(q.q)+'</h2>'+(!q.reviewed?'<p class="tiny">此句沿用原有英文理解题。查看中文或提示后不计入独立盲听。</p>':'')+options+answer+next+help,'quiz-card')}
 
 function submitAnswer(pick){
@@ -2216,16 +2240,15 @@ function submitAnswer(pick){
  eventOnce(e);checkpoint();step();
 }
 function pronunciationPanel(id){
- return '<section class="pron-panel" aria-label="本地发音评分" data-pronunciation="'+id+'" data-phase="initial">'+
-  button('加载本地评分','pron-score','primary')+'<p class="tiny" role="status" aria-live="polite">第一次需下载约 75 MB。只在这台设备评分，不上传录音。</p>'+
+ return '<section class="pron-panel" aria-label="本地发音评分" data-pronunciation="'+id+'" data-final-lesson="'+(ses.i+1===ses.ids.length)+'" data-phase="initial">'+
+  '<div class="pron-controls">'+button('加载本地评分','pron-score','primary')+'</div><p class="tiny" role="status" aria-live="polite">第一次需下载约 75 MB。只在这台设备评分，不上传录音。</p>'+
   '<div class="pron-result" data-pron-result hidden></div></section>';
 }
-function speakingUI(s){var r=itemState(),expression=r.speakingMode==='expression';return card(field('表达方式','speaking-mode',[['shadow','模仿跟读'],['expression','中文转英文'],['keywords','关键词表达']],r.speakingMode)+(expression?'<div class="wordcard"><h2>'+esc(s.z)+'</h2><p>不用逐字翻译，先表达核心意思。</p></div>':r.speakingMode==='keywords'?'<div class="wordcard"><h2>'+keywords(s).map(function(x){return esc(x[0])}).join(' · ')+'</h2><p>尝试用关键词组织表达。</p></div>':sentenceBlock(s,true))+(r.reference&&r.speakingMode!=='shadow'?'<div class="feedback">参考表达：'+esc(s.e)+'</div>':'')+(r.expressionHint?'<p>'+keywords(s).map(function(x){return esc(x[0])+'：'+esc(x[1])}).join(' · ')+'</p>':'')+'<div class="mt">'+audioUI()+'</div>'+(r.speakingMode==='shadow'&&chunkData(ses.ids[ses.i])?'<details class="mt" data-pron-chunks><summary>分段示范</summary>'+chunkData(ses.ids[ses.i]).map(function(x,i){return audioUI({id:'shadow-chunk:'+i,text:x[0],label:'分段示范 '+(i+1),proof:false,compact:true})}).join('')+'</details>':'')+(r.speakingMode==='shadow'?pronunciationPanel(ses.ids[ses.i]):'<div class="center mt">'+button(icon('mic'),'recognize','primary mic','aria-label="开始朗读识别"')+'<b>'+(expression?'点击开始表达':'点击开始朗读')+'</b><p class="tiny mt">语音识别只转录文字，不作为发音评分。</p></div><div id="recognition-feedback" class="feedback" hidden></div>')+(r.speakingMode==='shadow'?'<div class="actions shadow-next">'+button('跳过评分，下一句','speaking-manual','ghost','data-pron-next aria-label="跳过评分，进入下一句"')+'</div>':'<details class="mt" '+(expression?'open':'')+'><summary>手动输入英文表达</summary><textarea id="expression-input" aria-label="我的英文表达" placeholder="也可以手动输入英文表达">'+esc(r.draft||'')+'</textarea></details><div class="actions">'+button('关键词提示','expression-hint')+button('查看参考表达','expression-reference')+button('手动完成练习','speaking-manual',expression?'':'primary')+(expression?button('自评：独立表达达意','speaking-accept','primary'):'')+'</div><p class="tiny mt">独立表达自评：未看原文、未看关键词，确认自己的表达与中文含义相符。看参考后只记为练习。</p>'),expression?'expression-card':'')}
+function speakingUI(s){var r=itemState(),expression=r.speakingMode==='expression';return card(field('表达方式','speaking-mode',[['shadow','模仿跟读'],['expression','中文转英文'],['keywords','关键词表达']],r.speakingMode)+(expression?'<div class="wordcard"><h2>'+esc(s.z)+'</h2><p>不用逐字翻译，先表达核心意思。</p></div>':r.speakingMode==='keywords'?'<div class="wordcard"><h2>'+keywords(s).map(function(x){return esc(x[0])}).join(' · ')+'</h2><p>尝试用关键词组织表达。</p></div>':sentenceBlock(s,true))+(r.reference&&r.speakingMode!=='shadow'?'<div class="feedback">参考表达：'+esc(s.e)+'</div>':'')+(r.expressionHint?'<p>'+keywords(s).map(function(x){return esc(x[0])+'：'+esc(x[1])}).join(' · ')+'</p>':'')+'<div class="mt">'+audioUI()+'</div>'+(r.speakingMode==='shadow'&&chunkData(ses.ids[ses.i])?'<details class="mt" data-pron-chunks><summary>分段示范</summary>'+chunkData(ses.ids[ses.i]).map(function(x,i){return audioUI({id:'shadow-chunk:'+i,text:x[0],label:'分段示范 '+(i+1),proof:false,compact:true})}).join('')+'</details>':'')+(r.speakingMode==='shadow'?pronunciationPanel(ses.ids[ses.i]):'<div class="center mt">'+button(icon('mic'),'recognize','primary mic','aria-label="开始朗读识别"')+'<b>'+(expression?'点击开始表达':'点击开始朗读')+'</b><p class="tiny mt">语音识别只转录文字，不作为发音评分。</p></div><div id="recognition-feedback" class="feedback" hidden></div>')+(r.speakingMode==='shadow'?'<div class="actions shadow-next">'+button(ses.i+1===ses.ids.length?'跳过评分，查看总结':'跳过评分，下一句','speaking-manual','ghost','data-pron-next')+'</div>':'<details class="mt" '+(expression?'open':'')+'><summary>手动输入英文表达</summary><textarea id="expression-input" aria-label="我的英文表达" placeholder="也可以手动输入英文表达">'+esc(r.draft||'')+'</textarea></details><div class="actions">'+button('关键词提示','expression-hint')+button('查看参考表达','expression-reference')+button('手动完成练习','speaking-manual',expression?'':'primary')+(expression?button('自评：独立表达达意','speaking-accept','primary'):'')+'</div><p class="tiny mt">独立表达自评：未看原文、未看关键词，确认自己的表达与中文含义相符。看参考后只记为练习。</p>'),expression?'expression-card':'')}
 function completeSpeaking(accepted){var r=itemState(),id=ses.ids[ses.i],noReference=r.speakingMode==='expression'&&!r.reference&&!r.expressionHint&&!r.expressionAudio&&!r.exposed;eventOnce({id:ses.id+':'+id+':expression',type:'expression',sid:id,round:ses.id,accepted:accepted&&noReference,noReference:noReference,method:accepted?'manual-self-assessment':'manual-practice',automatic:false,transcript:r.draft||''});nextSentence()}
 function nextSentence(){itemState().completed.speaking=true;ses.i++;if(ses.i>=ses.ids.length){done();return}enterItem();checkpoint();step()}
 function nextStage(){var r=itemState();r.completed[ses.stage]=true;if(ses.stage==='keywords')ses.stage='chunks';else if(ses.stage==='chunks'){eventOnce({id:ses.id+':'+ses.ids[ses.i]+':foundation',type:'foundation',sid:ses.ids[ses.i],round:ses.id});ses.stage='listening';ses.mode='subtitle'}checkpoint();step()}
-function needsKeywordListening(r){return ses.mode==='subtitle'&&ses.difficulty==='beginner'&&!r.results.keyword}
-function nextSpeaking(){var r=itemState();r.completed.test=true;if(needsKeywordListening(r)){ses.mode='keyword';ses.stage='listening'}else ses.stage='speaking';checkpoint();step()}
+function nextSpeaking(){var r=itemState();r.completed.test=true;ses.stage='speaking';checkpoint();step()}
 function done(){var round=ses.id,count=ses.ids.length;D.learn.completedSessions[round]=Date.now();D.learn.lastReport={round:round,count:count,at:Date.now()};D.learn.session=null;D.learn.sessionAt=Date.now();ses=null;save();report(round,count)}
 function report(round,count){var ev=Object.values(D.learn.events).filter(function(e){return e.round===round}),answers=ev.filter(function(e){return e.type==='answer'&&e.first});$(heading('训练完成','每一次练习，都在积累真实的听力能力。')+'<div class="split">'+card('<div class="center report-hero"><span class="iconbox gold">'+icon('trophy')+'</span><h2 class="mt">本次训练已完成</h2><p>完成 '+count+' 句学习</p></div><div class="actions">'+button('查看薄弱句子','weak')+button('继续单词学习','words','primary')+'</div>')+card('<h2>本次学习结果</h2><div class="listrow"><span class="grow">学习句数</span><b>'+count+'</b></div>'+statsRows(answers)+'<div class="listrow"><span class="grow">使用提示次数</span><b>'+ev.filter(function(e){return e.type==='hint'}).length+'</b></div><div class="listrow"><span class="grow">主动表达练习</span><b>'+ev.filter(function(e){return e.type==='expression'}).length+'</b></div><p class="tiny mt">答错后安排明天复习；重试不会改变首次成绩。</p>'))}
 function percentage(a){return a.length?Math.round(a.filter(function(e){return e.correct}).length/a.length*100)+'%（'+a.length+' 次）':'尚未测试'}
@@ -2579,6 +2602,8 @@ function handleAction(action,b){
  }
  if(['topic','count','difficulty','rate','goal'].indexOf(action)>=0){changePreference(action,value);return}
  switch(action){
+ case 'home-toggle-rate':var homePanel=document.getElementById('home-rate-panel');if(homePanel){homePanel.hidden=!homePanel.hidden;b.setAttribute('aria-expanded',String(!homePanel.hidden))}break;
+ case 'home-set-rate':setSpeed(value);break;
  case 'return-home':returnHome();break;case 'resume-words':resumeWords();break;
  case 'start':start();break;case 'resume':resume();break;case 'next':nextStage();break;
  case 'pause':pause();break;case 'pause-home':document.getElementById('app-dialog').close();returnHome();break;
