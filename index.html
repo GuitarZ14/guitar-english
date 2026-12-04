@@ -209,36 +209,54 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 .pron-controls [data-pron-next]{min-width:148px;min-height:48px;font-weight:750}
 .pron-controls [data-pron-next]::after{content:' →';margin-left:.4em}
 @media(max-width:420px){.pron-controls [data-pron-next]{min-width:124px}.pron-controls{gap:8px}}
+/* Sign-in is a standalone screen; the study app starts hidden in the HTML. */
+#authmask{position:static;display:grid;place-items:center;min-height:100vh;min-height:100dvh;padding:24px 16px;background:radial-gradient(ellipse at 50% 0%,#f1e1d0 0,transparent 65%),#f7f2e8}
+#authmask .authcard{width:min(100%,440px);max-width:none;max-height:none;overflow:visible;border-radius:20px;padding:clamp(20px,5vw,36px);box-shadow:0 12px 38px #68452914}
+.auth-brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:15px;font-weight:800;letter-spacing:.07em;margin:0 0 22px}
+.auth-brand .brand-symbol{width:38px;height:38px}
+#authtitle{font-size:clamp(25px,6vw,33px);line-height:1.2}
+#authmask .auth-intro{color:var(--muted);margin:8px 0 14px}
+#authmask .auterr:empty{display:none}
+#authmask label{font-size:14px;font-weight:650;margin-bottom:5px}
+#authmask button{min-height:44px}
+#authmask .switch{text-decoration:underline;text-underline-offset:.18em}
+#authmask .auth-foot{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.5}
 </style>
 </head>
 <body>
+<div id="study-app" hidden inert>
 <header class="top"><div class="brand"><svg class="brand-symbol" viewBox="65 15 230 210" role="img" aria-label="Guitar English"><image href="./logo.svg" width="1280" height="250"/></svg><span class="brand-label">GUITAR ENGLISH</span><b></b></div><div class="topright"><button data-t="settings" aria-label="学习设置"><span class="settings-label">设置</span></button><button data-t="profile" aria-label="个人中心"><span class="profile-label">我的</span></button><button id="pause-top" data-action="pause" hidden>暂停 / 退出</button></div></header>
 <div id="acct" class="account-strip">正在检查账号…</div><div id="syncmsg" class="syncmsg" role="status" aria-live="polite" hidden></div><div id="storage-status" class="feedback warn" role="alert" hidden></div>
 <div class="shell"><div class="sidebar"><nav id="tabs" aria-label="主要导航"><button class="nav" data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button class="nav" data-t="study" aria-selected="false"><span data-icon="book"></span>学习中心</button><button class="nav" data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习中心</button><button class="nav" data-t="bank" aria-selected="false"><span data-icon="layers"></span>句库</button><button class="nav" data-t="progress" aria-selected="false"><span data-icon="chart"></span>学习进度</button><button class="nav" data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></nav><div class="geo"><i></i></div></div><main id="view" class="main"></main></div><footer class="foot" aria-label="移动端导航"><button data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button data-t="study" aria-selected="false"><span data-icon="book"></span>学习</button><button data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习</button><button data-t="progress" aria-selected="false"><span data-icon="chart"></span>进度</button><button data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></footer><dialog id="app-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><div id="dialog-body"></div></dialog>
-<div id="authmask" class="authmask" hidden>
+</div>
+<main id="authmask" class="authmask" aria-labelledby="authtitle">
 <div class="authcard">
-<h2 id="authtitle">登录</h2>
-<div id="auterr" class="auterr"></div>
-<form id="loginform">
-<label for="lg-u">邮箱</label><input id="lg-u" type="email" autocomplete="email">
-<label for="lg-p">密码</label><input id="lg-p" type="password" autocomplete="current-password">
+<div class="auth-brand"><svg class="brand-symbol" viewBox="65 15 230 210" aria-hidden="true"><image href="./logo.svg" width="1280" height="250"/></svg><span>GUITAR ENGLISH</span></div>
+<h1 id="authtitle" tabindex="-1">登录 Guitar English</h1>
+<p class="auth-intro">用吉他学英语。登录后继续你的学习进度。</p>
+<div id="auterr" class="auterr istip" role="status" aria-live="polite">正在检查登录状态…</div>
+<noscript><p>请启用 JavaScript 后重新打开页面。</p></noscript>
+<form id="loginform" hidden>
+<label for="lg-u">邮箱</label><input id="lg-u" type="email" autocomplete="username" required>
+<label for="lg-p">密码</label><input id="lg-p" type="password" autocomplete="current-password" required>
 <button class="btn" type="submit">登录</button>
 </form>
 <form id="signform" hidden>
-<label for="sg-u">昵称（好友榜显示，可用中文/大写）</label><input id="sg-u" autocomplete="nickname" placeholder="例如：RainyZ 或 张老师" title="好友榜显示的名字，可用中文、大写字母，1-24 字">
-<label for="sg-e">邮箱（接收验证码）</label><input id="sg-e" type="email" autocomplete="email">
-<label for="sg-p">密码</label><input id="sg-p" type="password" autocomplete="new-password">
+<label for="sg-u">昵称（好友榜显示，可用中文/大写）</label><input id="sg-u" autocomplete="nickname" maxlength="24" required title="好友榜显示的名字，可用中文、大写字母，1-24 字">
+<label for="sg-e">邮箱（接收验证码）</label><input id="sg-e" type="email" autocomplete="email" required>
+<label for="sg-p">密码</label><input id="sg-p" type="password" autocomplete="new-password" required>
 <button class="btn" id="sg-send" type="submit">发送验证码</button>
 <div id="otpbox" hidden>
-<label for="sg-c">邮箱验证码</label><input id="sg-c" inputmode="numeric" maxlength="6">
+<label for="sg-c">邮箱验证码</label><input id="sg-c" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
 <button class="btn" id="sg-ok" type="button">完成注册</button>
 </div>
 </form>
-<button id="authswitch" class="switch" type="button">没有账号？去注册</button>
-<button id="authclose" class="switch" type="button">关闭</button>
+<button id="authswitch" class="switch" type="button" hidden>没有账号？去注册</button>
+<button id="authretry" class="btn" type="button" hidden>重新连接</button>
+<p id="auth-import-note" class="auth-foot" hidden>以前在这台设备上学过？登录后可到「我的 → 数据与同步」合并本机访客进度。</p>
 </div>
-</div>
-<script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;typeof window.acct==='function'&&window.acct()"></script>
+</main>
+<script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;window.authConnectionFailed&&window.authConnectionFailed()"></script>
 <script src="./audio/heart-v1/map.js"></script>
 <script src="./audio/heart-vocab-v1/map.js?v=isolated1"></script>
 <script src="./pronunciation/ui.js?v=flow1" defer></script>
@@ -2699,7 +2717,7 @@ window.addEventListener('pagehide',function(){if(ses)checkpoint();rememberWords(
 window.addEventListener('storage',function(e){if(e.key===KEY+':'+activeOwner&&e.newValue){var incoming=JSON.parse(e.newValue);D=mergeData(D,incoming);if(!ses&&!ws)render()}});
 document.querySelectorAll('[data-icon]').forEach(function(e){e.innerHTML=icon(e.dataset.icon)});
 document.querySelector('.topright [data-t="settings"]').insertAdjacentHTML('afterbegin',icon('settings'));document.querySelector('.topright [data-t="profile"]').insertAdjacentHTML('afterbegin',icon('user'));
-load();render();
+load();
 /* ===== CloudBase 账号层：复用已有云环境，集合与 GuitarBuddy 隔离 ===== */
 var ENV_ID="cloud1-d8g72uobwdbbdb2eb",SAVE_COL="en_saves",RANK_COL="en_progress";
 /* 云开发控制台 → API Key 配置 → 客户端 Publishable Key。可公开写在前端。 */
@@ -2707,34 +2725,69 @@ var PUB_KEY="eyJhbGciOiJSUzI1NiIsImtpZCI6IjlkMWRjMzFlLWI0ZDAtNDQ4Yi1hNzZmLWIwY2M
 var CB=null,AUTH=null,DB=null,UID=null,NICK="",pt=null,pendingVerify=null,pendingNick="";
 function rowOf(res){var d=res&&res.data;return Array.isArray(d)?(d[0]||null):(d||null)}
 function acctMsg(h){var e=document.getElementById("acct");if(e)e.innerHTML=h}
+var authGateMode="loading",authEpoch=0,authBootTimer=null;
+function showStudyApp(show){
+ var app=document.getElementById("study-app"),mask=document.getElementById("authmask");
+ var changed=app.hidden===show;
+ if(!show){
+   var dialog=document.getElementById("app-dialog");if(dialog.open)dialog.close();
+   pendingConfirmation=null;hideWordTooltip();app.inert=true;app.hidden=true;mask.hidden=false;
+ }else{
+   mask.hidden=true;app.hidden=false;app.inert=false;
+ }
+ return changed;
+}
+function authConnectionFailed(){
+ if(UID)return;
+ authGateMode="error";clearTimeout(authBootTimer);showStudyApp(false);
+ ["loginform","signform","authswitch"].forEach(function(id){document.getElementById(id).hidden=true});
+ document.getElementById("authretry").hidden=false;
+ document.getElementById("authtitle").textContent="登录 Guitar English";
+ authErr("暂时连不上账号服务。请检查网络后重试，已有学习记录不会被清除。");
+}
+window.authConnectionFailed=authConnectionFailed;
+document.getElementById("authretry").onclick=function(){location.reload()};
+var oldGuest=stored(KEY+":guest")||D;
+document.getElementById("auth-import-note").hidden=!(Object.keys(oldGuest.W||{}).length||Object.keys(oldGuest.hist||{}).length||Object.keys(oldGuest.wh||{}).length||Object.keys(oldGuest.box||{}).length||(oldGuest.custom||[]).length);
 function acct(){
-  if(typeof cloudbase==="undefined"||!CB){acctMsg("<b>本地模式</b>：云服务未连接，进度只保存在这个浏览器。");return}
-  if(!UID){
-    acctMsg('<span class="acctmsg"><b>未登录</b>：进度只保存在本机。</span><span class="acts"><button id="btnLogin">登录</button><button id="btnReg">注册</button></span>');
-    var l=document.getElementById("btnLogin"),r=document.getElementById("btnReg");
-    if(l)l.onclick=function(){openAuth("login")};
-    if(r)r.onclick=function(){openAuth("sign")};
-    return
-  }
+  if(!UID)return;
   acctMsg('<span class="acctmsg"><b>已登录</b>：'+esc(profileDisplayName())+'，学习进度按账户保存。</span><span class="acts"><button id="btnOut">退出</button></span>');
   var o=document.getElementById("btnOut");
-  if(o)o.onclick=function(){AUTH.signOut().then(function(){UID=null;NICK="";pendingNick="";switchOwner("guest");acct()}).catch(function(e){alert("退出失败："+(e&&e.message||e))})}
+  if(o)o.onclick=function(){
+    o.disabled=true;
+    AUTH.signOut().then(function(r){if(r&&r.error)throw r.error;if(UID)returnToAuth()}).catch(function(e){o.disabled=false;syncMsg("退出失败："+errText(e),true)})
+  };
 }
-function openAuth(mode){
-  if(typeof cloudbase==="undefined"||!CB){alert("云服务未连接，请检查网络后刷新。");return}
-  var m=document.getElementById("authmask");if(!m)return;
-  var isLogin=mode!=="sign";
-  m.hidden=false;
-  document.getElementById("authtitle").textContent=isLogin?"登录":"注册";
+function openAuth(mode,focus){
+  if(UID||!AUTH)return;
+  clearTimeout(authBootTimer);showStudyApp(false);
+  var isLogin=mode!=="sign";authGateMode=isLogin?"login":"sign";
+  var title=document.getElementById("authtitle");
+  title.textContent=isLogin?"登录 Guitar English":"创建账号";
   document.getElementById("loginform").hidden=!isLogin;
   document.getElementById("signform").hidden=isLogin;
+  document.getElementById("authretry").hidden=true;
   document.getElementById("otpbox").hidden=true;
-  document.getElementById("auterr").textContent=PUB_KEY?"":"管理员还未配置 API Key，暂时无法注册或登录。";
+  pendingVerify=null;pendingNick="";
+  document.getElementById("sg-c").value="";
+  document.getElementById("sg-p").value="";
+  authTip(PUB_KEY?"":"管理员还未配置 API Key，暂时无法注册或登录。");
+  setBusy(document.querySelector('#loginform button'),false,"登录");
   setBusy(document.getElementById("sg-send"),false,"发送验证码");
   setBusy(document.getElementById("sg-ok"),false,"完成注册");
-  var sw=document.getElementById("authswitch");
+  var sw=document.getElementById("authswitch");sw.hidden=false;sw.disabled=false;
   sw.textContent=isLogin?"没有账号？去注册":"已有账号？去登录";
-  sw.onclick=function(){openAuth(isLogin?"sign":"login")}
+  sw.onclick=function(){document.getElementById("lg-p").value="";openAuth(isLogin?"sign":"login",true)};
+  if(focus)title.focus();
+}
+function returnToAuth(){
+ authEpoch++;
+ var changed=showStudyApp(false);
+ UID=null;NICK="";pendingNick="";pendingVerify=null;
+ if(activeOwner!=="guest")switchOwner("guest");
+ document.getElementById("view").replaceChildren();
+ document.getElementById("lg-p").value="";
+ if(changed||authGateMode==="loading"||authGateMode==="error")openAuth("login",changed);
 }
 function errText(e){
   if(typeof e==="string")return e;
@@ -2756,11 +2809,17 @@ function isAnonUser(u){
     (u.user_type==="anonymous")||/publishablekey/i.test(String(u.meta&&u.meta.platform||""));
 }
 function afterLogin(user){
- if(isAnonUser(user)){UID=null;NICK="";acct();return}
- var id=user&&(user.uid||user.id);if(!id){authErr(new Error("没有拿到用户 ID"));return}
+ var id=user&&(user.uid||user.id);if(!id||isAnonUser(user))return false;
+ if(UID===id&&activeOwner==='account:'+id&&!document.getElementById("study-app").hidden)return true;
+ var focus=authGateMode==="login"||authGateMode==="sign";
+ clearTimeout(authBootTimer);authEpoch++;
  if(UID!==id||activeOwner!=='account:'+id)switchOwner('account:'+id);
  UID=id;NICK=pendingNick||user.name||user.username||user.email||"";
- document.getElementById('authmask').hidden=true;acct();syncAccount();
+ pendingVerify=null;pendingNick="";authGateMode="active";
+ ["lg-p","sg-p","sg-c"].forEach(function(id){document.getElementById(id).value=""});
+ render();acct();showStudyApp(true);
+ if(focus){var heading=document.querySelector("#view h1");if(heading){heading.tabIndex=-1;heading.focus()}}
+ syncAccount();return true;
 }
 async function readOwnedCloudSave(coll,id,owner){
  function current(){if(UID!==id||activeOwner!==owner)throw new Error('账户已切换，同步已停止')}
@@ -2791,24 +2850,32 @@ function syncAccount(){
  }).catch(function(e){if(UID===id&&activeOwner===owner)syncMsg('读取云端记录失败，本机记录已保留：'+errText(e),true)})
 }
 function takeLoginResult(r){
-  if(r&&r.error){authErr(r.error);return}
-  AUTH.getSession().then(function(x){var session=x&&x.data&&x.data.session;if(x&&x.error)throw x.error;if(session&&session.user)afterLogin(session.user);else authErr(new Error('登录状态未建立，请重新登录'))}).catch(authErr)
+  if(r&&r.error)return Promise.reject(r.error);
+  if(UID)return Promise.resolve();
+  var epoch=authEpoch;
+  return AUTH.getSession().then(function(x){
+    if(epoch!==authEpoch)return;
+    if(x&&x.error)throw x.error;
+    var session=x&&x.data&&x.data.session;
+    if(!session||!afterLogin(session.user))throw new Error("登录状态未建立，请重新登录")
+  })
 }
 function initCloud(){
-  if(typeof cloudbase==="undefined"){acct();return}
+  if(typeof cloudbase==="undefined"){authConnectionFailed();return}
   try{
     CB=cloudbase.init({env:ENV_ID,region:"ap-shanghai",accessKey:PUB_KEY});
     AUTH=CB.auth({persistence:"local"});
     DB=CB.database()
-  }catch(e){CB=null;acct();return}
-  document.getElementById("authclose").onclick=function(){document.getElementById("authmask").hidden=true};
+  }catch(e){CB=null;AUTH=null;authConnectionFailed();return}
   document.getElementById("loginform").onsubmit=function(ev){
     ev.preventDefault();
     var u=document.getElementById("lg-u").value.trim(),p=document.getElementById("lg-p").value;
     if(!PUB_KEY){authErr(new Error("管理员还未配置 API Key"));return}
     if(!u||!p){authErr(new Error("请填写邮箱和密码"));return}
-    var btn=this.querySelector('button[type="submit"]');setBusy(btn,true,"");authTip("正在登录…");
-    AUTH.signInWithPassword({email:u,password:p}).then(function(r){setBusy(btn,false,"登录");takeLoginResult(r)}).catch(function(e){setBusy(btn,false,"登录");authErr(e)})
+    var btn=this.querySelector('button[type="submit"]'),sw=document.getElementById("authswitch");
+    if(btn.disabled)return;
+    authEpoch++;sw.disabled=true;setBusy(btn,true,"");authTip("正在登录…");
+    AUTH.signInWithPassword({email:u,password:p}).then(takeLoginResult).catch(authErr).finally(function(){setBusy(btn,false,"登录");sw.disabled=false})
   };
   document.getElementById("signform").onsubmit=function(ev){
     ev.preventDefault();
@@ -2818,14 +2885,17 @@ function initCloud(){
     if(!validUsername(u)){document.getElementById("auterr").textContent="";document.getElementById("sg-u").classList.add("bad");document.getElementById("sg-u").focus();return}
     pendingNick=u;
     var btn=document.getElementById("sg-send"),done=false;
-    setBusy(btn,true,"");authTip("正在发送验证码，请稍候…");
-    function fail(x){if(done)return;done=true;setBusy(btn,false,"重新发送验证码");authErr(x)}
+    var sw=document.getElementById("authswitch");
+    if(btn.disabled)return;
+    authEpoch++;pendingVerify=null;document.getElementById("otpbox").hidden=true;
+    sw.disabled=true;setBusy(btn,true,"");authTip("正在发送验证码，请稍候…");
+    function fail(x){if(done)return;done=true;sw.disabled=false;setBusy(btn,false,"重新发送验证码");authErr(x)}
     AUTH.signUp({email:e,password:p}).then(function(r){
-      if(done)return;done=true;setBusy(btn,false,"重新发送验证码");
+      if(done)return;done=true;sw.disabled=false;setBusy(btn,false,"重新发送验证码");
       if(r&&r.error){authErr(r.error);return}
       pendingVerify=r.data;
       if(!pendingVerify||typeof pendingVerify.verifyOtp!=="function"){authErr(new Error("云服务未返回验证码校验入口，请刷新重试"));return}
-      document.getElementById("otpbox").hidden=false;
+      document.getElementById("otpbox").hidden=false;document.getElementById("sg-c").focus();
       authTip("验证码已发到邮箱，请输入后点“完成注册”。")
     }).catch(fail);
     setTimeout(function(){if(!done)fail(new Error("发送超时，请检查网络或 API Key 配置"))},15000)
@@ -2838,15 +2908,28 @@ function initCloud(){
     if(!pendingVerify){authErr(new Error("请先发送验证码"));return}
     var code=document.getElementById("sg-c").value.trim();
     if(!code){authErr(new Error("请填写验证码"));return}
-    var btn=this;setBusy(btn,true,"");authTip("正在验证…");
-    pendingVerify.verifyOtp({token:code}).then(function(r){setBusy(btn,false,"完成注册");takeLoginResult(r)}).catch(function(e){setBusy(btn,false,"完成注册");authErr(e)})
+    var btn=this,send=document.getElementById("sg-send"),sw=document.getElementById("authswitch");
+    if(btn.disabled||send.disabled)return;
+    send.disabled=true;sw.disabled=true;setBusy(btn,true,"");authTip("正在验证…");
+    pendingVerify.verifyOtp({token:code}).then(takeLoginResult).catch(authErr).finally(function(){setBusy(btn,false,"完成注册");send.disabled=false;sw.disabled=false})
   };
-  acct();
   AUTH.onAuthStateChange(function(event,session){
-    if(event==='SIGNED_OUT'){UID=null;NICK='';pendingNick='';if(activeOwner!=='guest')switchOwner('guest');acct()}
-    if(event==='SIGNED_IN'&&session&&session.user)Promise.resolve().then(function(){afterLogin(session.user)})
+    if(event==='SIGNED_OUT'){returnToAuth();return}
+    if(event==='SIGNED_IN'&&session&&session.user){
+      var current=authEpoch;Promise.resolve().then(function(){if(current===authEpoch)afterLogin(session.user)})
+    }
   });
-  AUTH.getSession().then(function(r){var session=r&&r.data&&r.data.session;if(r&&r.error)throw r.error;if(session&&session.user)afterLogin(session.user);else acct()}).catch(function(){acct();syncMsg('暂时无法读取登录状态，可继续本机学习或重新登录。',true)})
+  var bootEpoch=authEpoch;
+  AUTH.getSession().then(function(r){
+    if(bootEpoch!==authEpoch||UID||authGateMode==="sign")return;
+    if(r&&r.error)throw r.error;
+    var session=r&&r.data&&r.data.session;
+    if(session&&afterLogin(session.user))return;
+    if(authGateMode!=="login")openAuth("login");
+  }).catch(function(){
+    if(bootEpoch!==authEpoch||UID||authGateMode!=="loading")return;
+    openAuth("login");authTip("暂时无法恢复登录状态。你可以重新登录。")
+  })
 }
 function syncMsg(txt,isErr){
   var e=document.getElementById("syncmsg");if(!e)return;
@@ -2957,7 +3040,14 @@ function friends(){
     }).join("")
   }).catch(function(e){clearTimeout(t);if(fm)fm.textContent="读取失败："+((e&&e.message)||"请刷新重试")})
 }
-var cloudStarted=false;window.startCloudWhenReady=function(){if(cloudStarted||typeof cloudbase==='undefined')return;cloudStarted=true;initCloud()};acct();startCloudWhenReady();
+var cloudStarted=false;
+window.startCloudWhenReady=function(){if(cloudStarted||typeof cloudbase==='undefined')return;cloudStarted=true;initCloud()};
+authBootTimer=setTimeout(function(){
+ if(UID||authGateMode!=="loading")return;
+ if(AUTH){openAuth("login");authTip("登录状态检查超时，你可以重新登录。")}else authConnectionFailed();
+},10000);
+if(window.cloudScriptFailed)authConnectionFailed();
+startCloudWhenReady();
 </script>
 </body>
 </html>
