@@ -50,6 +50,7 @@ self.onmessage=async ({data})=>{
     if(completeness===0)throw new Error('没听清原句中的词。请靠近麦克风再读一遍。');
     const words=raw.words.map(w=>({
       text:String(w.text), omitted:w.omitted===true, prob:w.prob,
+      start:Number.isFinite(w.start)?w.start:null,end:Number.isFinite(w.end)?w.end:null,
       phones:Array.isArray(w.phones)?w.phones.filter(p=>Number.isFinite(p.prob)&&p.prob<.55).sort((a,b)=>a.prob-b.prob).slice(0,2).map(p=>String(p.ipa||'')):[]
     }));
     self.postMessage({id,ok:true,result:{accuracy,fluency,completeness,words}});
