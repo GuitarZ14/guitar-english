@@ -2,7 +2,7 @@
 (()=>{
   const workerURL=new URL('worker.js?v=clarity1',document.currentScript.src);
   const durationMax=30000;
-  let worker=null, readiness=null, next=0, epoch=0, recording=null;
+  let worker=null, readiness=null, engineReady=false, cacheProbe=null, next=0, epoch=0, recording=null;
   const pending=new Map();
   const panel=()=>document.querySelector('[data-pronunciation]');
   const node=(tag,text,cls)=>{
@@ -17,15 +17,16 @@
     c.stream?.getTracks().forEach(t=>t.stop());
   }
   function failWorker(err){
-    worker?.terminate();worker=null;readiness=null;
+    worker?.terminate();worker=null;readiness=null;engineReady=false;
     for(const p of pending.values()){clearTimeout(p.timer);p.reject(err);}
     pending.clear();
   }
   function engineCall(action,body={},transfer=[]){
     if(!worker){
-      worker=new Worker(workerURL);
-      worker.onerror=()=>failWorker(new Error('本地评分引擎未能启动，请重试。'));
-      worker.onmessage=({data})=>{
+      const current=worker=new Worker(workerURL);
+      current.onerror=()=>{if(worker===current)failWorker(new Error('本地评分引擎未能启动，请重试。'));};
+      current.onmessage=({data})=>{
+        if(worker!==current)return;
         const op=pending.get(data.id);if(!op)return;
         clearTimeout(op.timer);pending.delete(data.id);
         data.ok?op.resolve(data.result):op.reject(new Error(data.message));
@@ -34,14 +35,65 @@
     return new Promise((resolve,reject)=>{
       const id=++next,timer=setTimeout(()=>failWorker(new Error('评分等待超时，请检查网络或重试。')),action==='ready'?180000:45000);
       pending.set(id,{resolve,reject,timer});
-      worker.postMessage({id,action,...body},transfer);
+      try{worker.postMessage({id,action,...body},transfer);}catch(err){failWorker(err);}
     });
   }
   function show(p,text,label,phase,disabled=false){
     p.dataset.phase=phase;
     const b=p.querySelector('button');
     b.textContent=label;b.disabled=disabled;
+    b.classList.toggle('primary',phase!=='result');
+    b.classList.toggle('ghost',phase==='result');
+    const next=p.querySelector('[data-pron-next]');
+    if(next)next.hidden=phase!=='result';
     p.querySelector('[role=status]').textContent=text;
+  }
+  const supported=()=>window.isSecureContext&&navigator.mediaDevices?.getUserMedia&&window.MediaRecorder&&window.Worker;
+  function readyPanel(p){
+    show(p,'已就绪。听完示范后，点一下开始录音。','开始跟读评分','ready');
+  }
+  function initEngine(){
+    if(readiness)return readiness;
+    const task=Promise.resolve().then(()=>engineCall('ready')).then(
+      result=>{if(readiness===task)engineReady=true;return result;},
+      err=>{if(readiness===task)failWorker(err);throw err;}
+    );
+    return readiness=task;
+  }
+  async function cachedEngine(){
+    if(!window.caches)return false;
+    cacheProbe ||= (async()=>{
+      try{
+        if(!await caches.has('ge-pronunciada-en-v1'))return false;
+        const cache=await caches.open('ge-pronunciada-en-v1');
+        const hits=await Promise.all(['model.onnx','pronunciada-en.bin'].map(name=>cache.match(new URL(name,workerURL))));
+        return hits.every(r=>r?.ok);
+      }catch(_){return false;}
+    })();
+    const probe=cacheProbe;
+    try{return await probe;}finally{if(cacheProbe===probe)cacheProbe=null;}
+  }
+  async function loadPanel(p,fromCache=false){
+    if(engineReady){readyPanel(p);return;}
+    const token=epoch;
+    const alive=()=>epoch===token&&p.isConnected&&p.dataset.phase==='loading';
+    show(p,fromCache?'正在复用已下载的本地评分模型。录音不会上传。':'首次下载本地评分模型，约 75 MB。录音不会上传。','正在加载…','loading',true);
+    try{
+      await initEngine();
+      if(alive())readyPanel(p);
+    }catch(_){
+      if(alive())show(p,'本地模型没能加载。检查网络后重试，也可以先跳过评分。','重试加载','download-error');
+    }
+  }
+  async function syncPanel(p=panel()){
+    if(!p?.isConnected||!['initial','loading'].includes(p.dataset.phase)||!supported())return;
+    if(engineReady){readyPanel(p);return;}
+    if(readiness)return loadPanel(p,true);
+    if(p.dataset.phase==='loading')show(p,'可加载本地评分模型。录音不会上传。','加载本地评分','initial');
+    const token=epoch, cached=await cachedEngine();
+    if(epoch!==token||!p.isConnected||p.dataset.phase!=='initial')return;
+    if(engineReady)readyPanel(p);
+    else if(readiness||cached)return loadPanel(p,true);
   }
   const soundPractice={
     'aɪ':'先把 /aɪ/ 单独读一遍，从较开的口形滑向 /ɪ/，再放回单词里。',
@@ -165,7 +217,12 @@
     }
     out.hidden=false;
     const next=p.parentElement.querySelector('[data-pron-next]');
-    if(next){next.textContent='下一句';next.setAttribute('aria-label','下一句');}
+    if(next){
+      const label=p.dataset.finalLesson==='true'?'查看练习总结':'下一句';
+      next.textContent=label;next.setAttribute('aria-label',label);
+      next.classList.remove('ghost');next.classList.add('primary');
+      p.querySelector('.pron-controls')?.append(next);
+    }
   }
   function detach(){
     epoch++;
@@ -197,22 +254,10 @@
     const phase=p.dataset.phase,token=epoch,alive=()=>epoch===token&&p.isConnected;
     if(phase==='recording'){stop(recording);return;}
     if(phase==='loading'||phase==='scoring'||phase==='permission')return;
-    if(!window.isSecureContext||!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder||!window.Worker){
+    if(!supported()){
       show(p,'这个浏览器不支持本地录音评分。请用最新版 Chrome 或 Safari，或跳过评分进入下一句。','本地评分不可用','unavailable',true);return;
     }
-    if(phase==='initial'||phase==='download-error'){
-      show(p,'首次下载本地评分模型，约 75 MB。录音不会上传。','正在加载…','loading',true);
-      try{
-        readiness ||= engineCall('ready');
-        await readiness;
-        if(alive())show(p,'已就绪。听完示范后，点一下开始录音。','开始跟读评分','ready');
-      }catch(_){
-        if(worker)failWorker(new Error('本地模型初始化失败。'));
-        if(alive())show(p,'本地模型没能加载。检查网络后重试，也可以先跳过评分。','重试加载','download-error');
-      }
-      return;
-    }
-    if(!readiness){show(p,'评分引擎需要重新加载。','加载本地评分','initial');return;}
+    if(phase==='initial'||phase==='download-error'||!engineReady)return loadPanel(p);
     p.querySelector('[data-pron-result]').hidden=true;
     show(p,'等待浏览器麦克风授权…','等待麦克风…','permission',true);
     let stream;
@@ -251,6 +296,9 @@
       if(alive())show(p,'麦克风未开启。请允许访问后重试，或跳过评分。','重试录音','ready');
     }
   }
-  window.GEPronunciation={click,detach};
+  window.GEPronunciation={click,detach,syncPanel};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>syncPanel(),{once:true});
+  else syncPanel();
+  window.addEventListener('pageshow',()=>syncPanel());
   window.addEventListener('pagehide',detach);
 })();
