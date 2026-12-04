@@ -2400,11 +2400,14 @@ var LOOKUP_CORE=Object.assign(Object.create(null),{
  'fretboard':'吉他的指板。','strumming':'扫弦。','voicing':'和弦各音的排列或配置。','backing track':'伴奏音轨。',
  'steady':'稳定的、持续平稳的。','groove':'律动；听起来想跟着动的节奏感。'
 });
+var LOOKUP_EXAMPLE_HELP=[["Save a copy now; otherwise, the next edit may overwrite your only version.",{"save a copy":"另存一份副本；先保存一份备份。","edit":"（名词）一次编辑、一次修改；the next edit 是「下一次修改」。","overwrite":"覆盖；新内容会写到原来的文件或版本上，把旧内容替换掉。","version":"版本；your only version 是「你唯一保留的那个版本」。"}],["Please confirm the room number; otherwise, we may wait at different doors.",{"confirm":"确认；核实某件事是否正确或确定。这里是「确认房间号」。","room number":"房间号；用来辨认具体房间的编号。","different doors":"不同的门口；这里指两个人各自在不同的门口等。"}],["One chord was late in an otherwise steady performance.",{"chord was late":"这个和弦进晚了；比该落的拍点晚。","steady performance":"节奏稳定的演奏。steady 是「平稳的」，performance 是「演奏」。"}],["The cover was torn, but the book was otherwise in good condition.",{"cover":"（书的）封面。","torn":"撕破了的；是 tear（撕裂）的过去分词。","in good condition":"状况良好；这里指书的其他部分保存得不错。condition 是「状况」。"}],["I thought the take was complete, but the waveform showed otherwise.",{"take":"（录音或拍摄中的）一遍；这里指这一遍录音，不是动词「拿」。","complete":"完整的；这里指这一遍没有漏录。","waveform":"波形；录音软件里显示声音变化的图形。","showed otherwise":"显示并非如此；波形和原先以为的情况不一样。"}],["We will use the small room unless the organiser tells us otherwise.",{"unless":"除非；unless 后面接例外情况。","organiser":"组织者、负责人。organiser 是英式拼法，美式写作 organizer。","tells us otherwise":"给我们不同的通知；这里是「另有安排会告诉我们」。"}]];
+var LOOKUP_EXTRA={"edit":"编辑；修改。也可指一次修改。","overwrite":"覆盖：用新内容替换原有内容。","version":"版本；同一个文件、录音或内容的不同版本。","confirm":"确认；核实。","condition":"状况；也可指条件，要结合上下文。","complete":"完整的；作动词时指完成。","waveform":"波形：用图形表示声音随时间的变化。","organiser":"组织者；美式拼作 organizer。","organizer":"组织者；英式拼作 organiser。","torn":"撕破的，tear 的过去分词。","save a copy":"保存一份副本。","room number":"房间号。","in good condition":"状况良好；保存得不错。","reference":"参考；练音准时也可指用来对照的参考音。","compare":"比较；对照。","adjust":"调整；微调。","suitable":"合适的；适用的。","gradual":"逐渐的；循序渐进的。","gradually":"渐渐地；逐步地。","accurate":"准确的。","accuracy":"准确性；练琴时指弹得准、弹得对。","precise":"精确的；明确的。","reliable":"可靠的。","sustain":"延续、维持；声音语境里也可指延音。","clearance":"空隙；间距。","simultaneous":"同时发生的。","alternating":"交替的。","consistent":"一致的；稳定的。","consistency":"一致性；持续性，要看上下文。","sequence":"先后顺序；乐理里也可指模进。","recording":"录音；录音的过程或录音文件。","edit history":"编辑历史。","inversion":"（和弦的）转位。","subdivision":"拍的细分；把一拍分成更小的时值。","upstroke":"向上拨／扫。","downstroke":"向下拨／扫。","sounding pitch":"实音；实际听到的音高。","full step":"全音，等于两个半音。","half step":"半音。","slightly":"稍微；一点点。","released":"松开、放开；也可指发布了，取决于语境。","isolated":"单独的；与其他部分分开的。","deliberate":"有意识的；特意的。","purpose":"目的、用途。","roughly":"大约；有时意为粗略地。","instead":"改为；作为替代。","meanwhile":"与此同时。","throughout":"贯穿整个……期间或范围。","provided that":"前提是；只要满足这个条件。","even if":"即使；就算。","rather than":"而不是。","in case":"以防；万一。","offbeat":"弱拍或拍间的位置；具体看节奏语境。","target pitch":"目标音高：要达到的那个音。","intended notes":"打算弹响的那些音。","touch up":"稍微修整；少量修改。","go sharp":"音高变偏高。","go flat":"音高变偏低。","back up":"备份；在其他语境也可指支持或后退。"};
 var LOOKUP_IGNORE=new Set('actually always about after again also answer before begin beginning best better both bring call come comes could day does doing down every find first from give goes good great have here into just keep know last later like little look make mean more most move much need next nice only open over part play plays please quite really right said same show some take tell than that them then they thing think this time today together turn under used very want week well went were what when where which will work would year your'.split(' '));
-var lookupLexicon=null,lookupContexts=null;
+var lookupLexicon=null,lookupContexts=null,lookupExampleContexts=null;
 function prepareLookup(){
  if(lookupLexicon)return;
- lookupLexicon=Object.create(null);lookupContexts=Object.create(null);
+ lookupLexicon=Object.create(null);lookupContexts=Object.create(null);lookupExampleContexts=Object.create(null);
+ LOOKUP_EXAMPLE_HELP.forEach(function(pair){lookupExampleContexts[wordTokens(pair[0]).join(' ')]=pair[1]});
  var customTerms=new Set(D.custom);ALL().filter(function(x){return !customTerms.has(x)}).forEach(function(x){var key=wordTokens(x.w).join(' ');if(key&&!lookupLexicon[key]&&x.z)lookupLexicon[key]=x.z});
  Object.keys(WORD_SENSES).forEach(function(k){lookupLexicon[k]=WORD_SENSES[k].senses.slice(0,3).map(function(v){return v.zh}).join('；')});
  TEACHING_BANK.forEach(function(row){
@@ -2415,22 +2418,35 @@ function prepareLookup(){
 function lookupText(text,headword){
  prepareLookup();
  var words=Array.from(text.matchAll(/[a-z0-9]+(?:['’][a-z0-9]+)*/gi)),tokens=words.map(function(m){return m[0].toLowerCase().replace(/’/g,"'")}),head=wordTokens(headword).join(' '),context=lookupContexts[tokens.join(' ')]||Object.create(null),reserved=new Set(),matches=[];
+ var curated=(lookupExampleContexts[tokens.join(' ')]||Object.create(null));
  if(head){for(var h=0;h<tokens.length;h++)for(var n=1;n<=tokens.length-h&&n<=head.split(' ').length;n++)if(tokens.slice(h,h+n).join(' ')===head)for(var z=0;z<n;z++)reserved.add(h+z)}
  for(var i=0;i<words.length;i++){
   for(var len=Math.min(tokens.length-i,4);len>=1;len--){
-   if(tokens.slice(i,i+len).some(function(_,j){return reserved.has(i+j)}))continue;
-   var term=tokens.slice(i,i+len).join(' '),meaning=LOOKUP_CORE[term]||context[term]||lookupLexicon[term],priority=LOOKUP_CORE[term]?30:context[term]?20:len>1?10:0;
-   if(!meaning&&len===1&&term.length>=6&&term.endsWith('s')){
-    var singular=term.replace(/ies$/,'y');if(singular===term)singular=term.slice(0,-1);
-    if(!LOOKUP_IGNORE.has(singular))meaning=LOOKUP_CORE[singular]||context[singular]||lookupLexicon[singular];
+   var term=tokens.slice(i,i+len).join(' ');
+   if(!curated[term]&&tokens.slice(i,i+len).some(function(_,j){return reserved.has(i+j)}))continue;
+   var specific=curated[term]||context[term],known=LOOKUP_CORE[term]||LOOKUP_EXTRA[term];
+   var meaning=specific||known||lookupLexicon[term],priority=curated[term]?65:context[term]?50:known?35:len>1?14:0;
+   if(len>1&&!curated[term]&&/[;:,.?!]/.test(text.slice(words[i].index,words[i+len-1].index)))continue;
+   if(!meaning&&len===1&&term.length>=5){
+    var forms=[];
+    if(/ies$/.test(term))forms.push(term.replace(/ies$/,'y'));
+    if(/(?:ches|shes|xes|oes|sses)$/.test(term))forms.push(term.slice(0,-2));
+    if(/[^s]s$/.test(term))forms.push(term.slice(0,-1));
+    if(/ied$/.test(term))forms.push(term.replace(/ied$/,'y'));
+    if(/[^e]ed$/.test(term))forms.push(term.slice(0,-2),term.slice(0,-1));
+    if(/ing$/.test(term))forms.push(term.slice(0,-3),term.slice(0,-3)+'e');
+    for(var j=0;j<forms.length&&!meaning;j++){
+     var stem=forms[j],gloss=Object.prototype.hasOwnProperty.call(LOOKUP_EXTRA,stem)?LOOKUP_EXTRA[stem]:(LOOKUP_CORE[stem]||lookupLexicon[stem]);
+     if(stem.length>=4&&!LOOKUP_IGNORE.has(stem)&&gloss){meaning=gloss;priority=5}
+    }
    }
-   if(!meaning||(len===1&&!LOOKUP_CORE[term]&&(term.length<5||LOOKUP_IGNORE.has(term))))continue;
-   matches.push({first:i,last:i+len-1,priority:priority+len,meaning:meaning});break;
+   if(!meaning||(len===1&&!specific&&!known&&(term.length<5||LOOKUP_IGNORE.has(term))))continue;
+   matches.push({first:i,last:i+len-1,priority:priority+len,meaning:meaning});
   }
  }
  var selected=[],used=new Set();
  matches.sort(function(a,b){return b.priority-a.priority||a.first-b.first}).forEach(function(m){
-  if(selected.length>=5||tokens.slice(m.first,m.last+1).some(function(_,i){return used.has(m.first+i)}))return;
+  if(selected.length>=8||tokens.slice(m.first,m.last+1).some(function(_,i){return used.has(m.first+i)}))return;
   for(var i=m.first;i<=m.last;i++)used.add(i);selected.push(m);
  });
  var out='',cursor=0;
@@ -2442,7 +2458,7 @@ function lookupText(text,headword){
 }
 function wordSenseGuide(x){
  var entry=wordSenses(x),hasExamples=entry.senses.some(function(sense){return sense.examples.length});
- return '<section class="word-sense-guide" aria-label="释义与例句">'+entry.senses.map(function(sense,i){
+ return '<section class="word-sense-guide" aria-label="释义与例句">'+(hasExamples?'<p class="tiny word-lookup-guide">带下划线的词和短语可以悬停或点开，查看它在这句里的意思。</p>':'')+entry.senses.map(function(sense,i){
   return '<article class="sense-block"><div class="sense-summary"><h3>'+esc(sense.label)+'</h3><p>'+esc(sense.zh)+'</p></div>'+
     (sense.examples.length?'<ol class="sense-examples">'+sense.examples.map(function(ex){return '<li><b lang="en">'+lookupText(ex[0],x.w)+'</b><p>'+esc(ex[1])+'</p></li>'}).join('')+'</ol>':'')+'</article>';
  }).join('')+(entry.note?'<p class="sense-note">'+esc(entry.note)+'</p>':'')+(hasExamples?'':'<p class="tiny">这条还没有核对过的例句。</p>')+'</section>';
