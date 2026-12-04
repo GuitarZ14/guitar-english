@@ -195,11 +195,11 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 .pron-word-score{background:#f2ede2;border:1px solid #e5dccb;padding:6px 8px;border-radius:8px;max-width:100%;overflow-wrap:anywhere}
 .shadow-next{justify-content:flex-end}
 @media(max-width:540px){.pron-coaching{grid-template-columns:1fr}}
-</style>
+.pron-metric small{display:block;margin-top:4px;color:#4e5860;font-size:.73rem;line-height:1.3}.pron-note{margin:6px 0 0;font-size:.82rem;line-height:1.5;color:#4e5860}.pron-next-drill button+button{margin-left:8px}.pron-next-drill button{margin-top:4px}</style>
 </head>
 <body>
 <header class="top"><div class="brand"><svg class="brand-symbol" viewBox="65 15 230 210" role="img" aria-label="Guitar English"><image href="./logo.svg" width="1280" height="250"/></svg><span class="brand-label">GUITAR ENGLISH</span><b></b></div><div class="topright"><button data-t="settings" aria-label="学习设置"><span class="settings-label">设置</span></button><button data-t="profile" aria-label="个人中心"><span class="profile-label">我的</span></button><button id="pause-top" data-action="pause" hidden>暂停 / 退出</button></div></header>
-<div id="acct" class="account-strip">正在检查账号…</div><div id="syncmsg" class="syncmsg" hidden></div><div id="storage-status" class="feedback warn" role="alert" hidden></div>
+<div id="acct" class="account-strip">正在检查账号…</div><div id="syncmsg" class="syncmsg" role="status" aria-live="polite" hidden></div><div id="storage-status" class="feedback warn" role="alert" hidden></div>
 <div class="shell"><div class="sidebar"><nav id="tabs" aria-label="主要导航"><button class="nav" data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button class="nav" data-t="study" aria-selected="false"><span data-icon="book"></span>学习中心</button><button class="nav" data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习中心</button><button class="nav" data-t="bank" aria-selected="false"><span data-icon="layers"></span>句库</button><button class="nav" data-t="progress" aria-selected="false"><span data-icon="chart"></span>学习进度</button><button class="nav" data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></nav><div class="geo"><i></i></div></div><main id="view" class="main"></main></div><footer class="foot" aria-label="移动端导航"><button data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button data-t="study" aria-selected="false"><span data-icon="book"></span>学习</button><button data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习</button><button data-t="progress" aria-selected="false"><span data-icon="chart"></span>进度</button><button data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></footer><dialog id="app-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><div id="dialog-body"></div></dialog>
 <div id="authmask" class="authmask" hidden>
 <div class="authcard">
@@ -227,7 +227,7 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;typeof window.acct==='function'&&window.acct()"></script>
 <script src="./audio/heart-v1/map.js"></script>
 <script src="./audio/heart-vocab-v1/map.js"></script>
-<script src="./pronunciation/ui.js?v=coach1" defer></script>
+<script src="./pronunciation/ui.js?v=clarity1" defer></script>
 <script>
 var S=[
 {e:"Intervals can express the pitch distance between two notes.",z:"音程可以表示两个音之间的音高距离。",k:["音程","音高","距离"],q:"What do intervals describe?",o:["The pitch distance between notes","The speed of picking","The thickness of strings"],w:["intervals","pitch","distance"]},
@@ -2827,9 +2827,14 @@ function syncMsg(txt,isErr){
   var e=document.getElementById("syncmsg");if(!e)return;
   e.textContent=txt;e.className=isErr?"syncmsg bad":"syncmsg";
   e.hidden=false;
-  clearTimeout(e._t);e._t=setTimeout(function(){if(isErr)e.hidden=true},12000)
+  clearTimeout(e._t);e._t=setTimeout(function(){e.hidden=true},isErr?12000:3000)
 }
-var syncing=false,syncAgain=false;
+var syncing=false,syncAgain=false,rankNoticeOwner=null;
+function showRankNotice(){
+ var e=document.getElementById('rank-notice');if(!e)return;
+ var visible=tab==='friends'&&!!UID&&rankNoticeOwner===activeOwner;
+ e.hidden=!visible;e.textContent=visible?'你的学习记录已同步，好友榜上的个人进度暂未更新。':'';
+}
 function push(){
  if(!DB||!UID||activeOwner!=='account:'+UID)return;
  clearTimeout(pt);if(syncing){syncAgain=true;return}pt=setTimeout(flushSync,1200)
@@ -2897,9 +2902,9 @@ function flushSync(){
    if(activeOwner!==owner||UID!==id)return;
    return DB.collection(RANK_COL).doc(id).set(rank).then(checkedCloud);
   }).then(function(){
-   if(activeOwner===owner&&UID===id)syncMsg('同步完成');
+   if(activeOwner===owner&&UID===id){rankNoticeOwner=null;showRankNotice();syncMsg('学习记录已同步。')}
   },function(){
-   if(activeOwner===owner&&UID===id)syncMsg('学习记录已同步，好友榜暂未更新。',true);
+   if(activeOwner===owner&&UID===id){rankNoticeOwner=owner;showRankNotice();syncMsg('学习记录已同步。')}
   });
  }).catch(function(e){if(activeOwner===owner&&UID===id)syncMsg('云端同步失败，本机记录已保留：'+errText(e),true)}).finally(function(){syncing=false;if(syncAgain){syncAgain=false;push()}});
 }
@@ -2911,7 +2916,8 @@ function friends(){
     if(b)b.onclick=function(){openAuth("login")};
     return
   }
-  $('<div class="card"><h2>好友进度榜</h2><p class="sub" id="fm">加载中…</p><div id="fl"></div></div>');
+  $('<div class="card"><h2>好友进度榜</h2><p class="tiny" id="rank-notice" role="status" hidden></p><p class="sub" id="fm">加载中…</p><div id="fl"></div></div>');
+  showRankNotice();
   var fm=document.getElementById("fm"),t=setTimeout(function(){if(fm)fm.textContent="加载超时，请刷新重试。"},10000);
   DB.collection(RANK_COL).limit(100).get().then(function(res){
     clearTimeout(t);
