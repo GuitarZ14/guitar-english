@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
-  const workerURL=new URL('worker.js',document.currentScript.src);
+  const workerURL=new URL('worker.js?v=clarity1',document.currentScript.src);
   const durationMax=30000;
   let worker=null, readiness=null, next=0, epoch=0, recording=null;
   const pending=new Map();
@@ -64,13 +64,29 @@
     const target=found||p.parentElement.querySelector('[data-audio-id="sentence"]');
     return {target,found};
   }
+  function sequence(p,words){
+    const chunks=chunkPlayers(p),groups=chunks.map(c=>tokens(c.dataset.audioText));
+    if(!groups.length||groups.flat().join(' ')!==words.flatMap(w=>tokens(w.text)).join(' '))return null;
+    const which=groups.flatMap((g,i)=>g.map(()=>i));
+    if(which.length!==words.length)return null;
+    let longest=null;
+    for(let i=1;i<words.length;i++){
+      if(which[i]!==which[i-1])continue; // A short break at an intended boundary is normal.
+      const left=words[i-1],right=words[i];
+      if(left.omitted||right.omitted||!(left.prob>=.75&&right.prob>=.75))continue;
+      if(![left.start,left.end,right.start,right.end].every(Number.isFinite)||left.end-left.start<.07||right.end-right.start<.07)continue;
+      const gap=right.start-left.end;
+      if(gap>=.3&&gap<=3&&(!longest||gap>longest.gap))longest={left,right,gap,chunk:chunks[which[i]]};
+    }
+    return longest;
+  }
   function showResult(p,r){
     const out=p.querySelector('[data-pron-result]');
     const pct=x=>Math.round(x*100);
     const dl=node('div',null,'pron-metrics');
-    for(const [label,value] of [['发音准确度',r.accuracy],['流利度',r.fluency],['完整度',r.completeness]]){
+    for(const [label,value,note] of [['整句发音',r.accuracy,'不是逐词平均'],['流利度',r.fluency,'语速、停顿和衔接'],['完整度',r.completeness,'有没有漏读']]){
       const m=node('div',null,'pron-metric');
-      m.append(node('span',label),node('strong',pct(value)+' / 100'));dl.append(m);
+      m.append(node('span',label),node('strong',pct(value)+' / 100'),node('small',note));dl.append(m);
     }
     out.replaceChildren(dl);
     const words=r.words.filter(w=>w.text&&(w.omitted||Number.isFinite(w.prob)));
@@ -78,16 +94,19 @@
     const missing=words.filter(w=>w.omitted);
     const weak=words.filter(w=>!w.omitted&&w.prob<.65).sort((a,b)=>a.prob-b.prob);
     const first=missing[0]||weak[0]||null;
+    const chunks=chunkPlayers(p),allClear=words.length>0&&words.every(w=>!w.omitted&&w.prob>=.85);
+    if(allClear)out.append(node('p','逐词都没有检出明显错音，不等于整句满分。整句发音和流利度是另外评估的。','pron-note'));
     const coach=node('div',null,'pron-coaching');
     const card=(title,value,cls)=>{
       const el=node('section',null,'pron-coach-card '+cls);
       el.append(node('b',title),node('p',value));return el;
     };
     const keep=[r.completeness>=.999?'这句读完整了，没有检出漏词。':''];
-    if(stable.length)keep.push(stable.map(w=>w.text).join('、')+' 这几个词读得比较稳。');
-    if(!keep.some(Boolean))keep.push(r.completeness>0?'大部分词已有对应录音；先把漏读或不稳的部分补齐。':'这次没找到能可靠点评的强项，换个安静环境再试。');
+    if(allClear)keep.push('各词都没检出明显错音，不用拆开重练每个词。');
+    else if(stable.length)keep.push(stable.map(w=>w.text).join('、')+' 这些词没有检出明显错音。');
+    if(!keep.some(Boolean))keep.push(r.completeness>0?'有些词已经读出；先把漏读或不稳的部分补齐。':'这次没找到能可靠点评的强项，换个安静环境再试。');
     coach.append(card('读得好的地方',keep.filter(Boolean).join(''),'keep'));
-    let focus, drill;
+    let focus, drill, timed=null;
     if(first?.omitted){
       focus='可能漏读：'+missing.slice(0,3).map(w=>w.text).join('、')+'。先补上 '+first.text+'。';
       drill='先听包含 '+first.text+' 的示范，跟读这小段两遍，再把它放回整句。';
@@ -96,8 +115,20 @@
       focus=first.text+' 的发音相对不稳，建议先练这个词。';
       drill=hint+(phone?' 然后跟着示范读一小段。':'');
     }else if(r.fluency<.9){
-      focus='没有定位到明确的错音；下一遍优先练节奏和停顿。';
-      drill='跟着分段示范，各意群先读顺，再连起来。意群之间短停一下，组内尽量别逐词断。';
+      timed=sequence(p,words);
+      if(timed){
+        focus='对齐结果估计在 '+timed.left.text+' 和 '+timed.right.text+' 中间停了约 '+timed.gap.toFixed(1)+' 秒；这两个词在同一意群里。';
+        drill='跟着示范把 '+timed.left.text+' '+timed.right.text+' 连读两遍，然后读整段。';
+      }else{
+        focus='未可靠定位某个错音或异常停顿；下一遍先练整句衔接。';
+        if(chunks.length>=2){
+          const quote=x=>'“'+x.dataset.audioText.trim().replace(/[,:;.?!]+$/,'')+'”';
+          const boundary=chunks[0].dataset.audioText.trim().replace(/[,:;.?!]+$/,'').split(/\s+/).pop();
+          drill='先把'+quote(chunks[0])+'连着读到 '+boundary+'，短停一下，再接'+quote(chunks[1])+'。两段读顺后，再按整句示范读一遍。';
+        }else if(chunks.length===1){
+          drill='听一遍'+('“'+chunks[0].dataset.audioText.trim()+'”')+'，按示范一口气读完，不必提速。';
+        }else drill='先听整句，模仿示范停顿的位置，再跟读一遍。不必为了分数刻意加快。';
+      }
     }else if(r.accuracy<.9){
       focus='暂时没定位具体错音。先对照示范，不必猜哪个音读错了。';
       drill='慢听一段，注意重读的词和词尾，然后原速跟读一遍。';
@@ -108,7 +139,7 @@
     coach.append(card('这次优先改',focus,'focus'));
     const drillCard=node('section',null,'pron-next-drill');
     drillCard.append(node('b','下一遍怎么练'),node('p',drill));
-    const {target,found}=practiceClip(p,first?.text);
+    const {target,found}=timed?{target:timed.chunk,found:timed.chunk}:practiceClip(p,first?.text);
     if(target){
       const btn=node('button',found?'听这一段示范':'听整句示范','ghost');btn.type='button';
       btn.addEventListener('click',()=>{
@@ -116,13 +147,18 @@
         target.querySelector('.audio-toggle')?.click();
       });
       drillCard.append(btn);
+      if(!first&&!timed&&chunks.length>=2){
+        const second=node('button','听下一段示范','ghost');second.type='button';
+        second.addEventListener('click',()=>{const c=chunks[1],d=c.closest('details');if(d)d.open=true;c.querySelector('.audio-toggle')?.click();});
+        drillCard.append(second);
+      }
     }
     out.append(coach,drillCard);
     if(words.length){
       const details=node('details',null,'pron-word-details'),grid=node('div',null,'pron-word-grid');
       details.append(node('summary','查看逐词点评'));
       for(const w of words){
-        const label=w.omitted?'可能漏读':w.prob>=.85?'读得稳':w.prob<.65?'建议重练':'可对照示范';
+        const label=w.omitted?'可能漏读':w.prob>=.85?'未检出明显错音':w.prob<.65?'建议重练':'可对照示范';
         grid.append(node('span',w.text+' · '+label,'pron-word-score'));
       }
       details.append(grid);out.append(details);

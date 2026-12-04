@@ -171,8 +171,24 @@ await checkAsync('legacy documents without a timestamp are updated with an absen
  assert.equal(run('queries[0].ts.exists'),false);assert.equal(run('writes'),1);
  assert.equal(run('JSON.parse(cloudDocument.json).learn.events.legacy.type'),'foundation');
 });
-await checkAsync('leaderboard failure never reports progress sync as failed','rankError=true;',()=>{
- assert.equal(run('writes'),1);assert.equal(run('rankWrites'),1);assert.match(elements.get('syncmsg').textContent,/学习记录已同步，好友榜暂未更新/);
+await checkAsync('leaderboard status stays inside friends; ordinary sync confirmation expires','rankError=true;tab="today";',()=>{
+ assert.equal(run('writes'),1);assert.equal(run('rankWrites'),1);
+ assert.equal(elements.get('syncmsg').textContent,'学习记录已同步。');
+ assert.equal(elements.get('rank-notice').hidden,true);
+ run('tab="friends";showRankNotice()');
+ assert.match(elements.get('rank-notice').textContent,/好友榜上的个人进度暂未更新/);
+ assert.equal(elements.get('rank-notice').hidden,false);
+ run('UID="other";activeOwner="account:other";showRankNotice()');
+ assert.equal(elements.get('rank-notice').hidden,true);
+ run('UID="test";activeOwner="account:test";tab="today";');
+ const original=context.setTimeout;
+ try {
+  let close,delay;
+  context.setTimeout=(cb,ms)=>{close=cb;delay=ms;return 7;};
+  run('syncMsg("学习记录已同步。")');
+  assert.equal(delay,3000);
+  close();assert.equal(elements.get('syncmsg').hidden,true);
+ }finally{context.setTimeout=original;}
 });
 await checkAsync('permission errors do not trigger a create or erase local records','readError=true;',()=>{
  assert.equal(run('createCalls'),0);assert.equal(run('writes'),0);assert.ok(run('D.learn.events.local'));assert.match(elements.get('syncmsg').textContent,/本机记录已保留/);
@@ -195,7 +211,7 @@ checkCloudFixture('cloudDocument=makeRow("remote",2);directDenied=true;');await 
 assert.equal(run('directReads'),0);assert.ok(run('D.learn.events.remote'));count++;console.log('PASS login reads with current account scope before attempting writes');
 await checkAsync('reconcile a same-owner automatic-ID save into the fixed ID without deleting it','var old=makeRow("old-auto",3);old._id="auto-id";oldSaves=[old];skipCreateAck=true;',()=>{
  assert.equal(run('writes'),1);assert.equal(run('directReads'),0);assert.equal(run('oldSaves[0]._id'),'auto-id');
- assert.ok(run('JSON.parse(cloudDocument.json).learn.events["old-auto"]'));assert.match(elements.get('syncmsg').textContent,/同步完成/);
+ assert.ok(run('JSON.parse(cloudDocument.json).learn.events["old-auto"]'));assert.match(elements.get('syncmsg').textContent,/学习记录已同步/);
 });
 await checkAsync('missing save receipt is not success without a matching read-back','phantomCreate=true;',()=>{
  assert.equal(run('writes'),0);assert.equal(run('createCalls'),1);assert.match(elements.get('syncmsg').textContent,/云端未确认/);
