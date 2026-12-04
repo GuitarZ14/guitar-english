@@ -181,6 +181,20 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 .pron-metric strong{margin-top:4px;font-size:1.08rem;white-space:nowrap}
 .pron-tips{padding-left:20px;margin:7px 0}
 @media(max-width:420px){.pron-panel{padding:10px}.pron-metric{font-size:.82rem}.pron-metric strong{font-size:1rem}}
+
+.pron-coaching{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.pron-coach-card{padding:12px 13px;border:1px solid #e5dccb;border-radius:12px;min-width:0}
+.pron-coach-card p{margin:5px 0 0;overflow-wrap:anywhere}
+.pron-coach-card.keep{background:#f0f5ed}
+.pron-coach-card.focus{background:#faf2e6}
+.pron-next-drill{padding:12px 13px;border-radius:12px;background:#eef3f7;margin-bottom:10px}
+.pron-next-drill p{margin:5px 0 8px}
+.pron-next-drill button,.shadow-next button{min-height:44px}
+.pron-word-details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;width:max-content;max-width:100%}
+.pron-word-grid{display:flex;flex-wrap:wrap;gap:7px;padding:2px 0 9px}
+.pron-word-score{background:#f2ede2;border:1px solid #e5dccb;padding:6px 8px;border-radius:8px;max-width:100%;overflow-wrap:anywhere}
+.shadow-next{justify-content:flex-end}
+@media(max-width:540px){.pron-coaching{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -213,7 +227,7 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;typeof window.acct==='function'&&window.acct()"></script>
 <script src="./audio/heart-v1/map.js"></script>
 <script src="./audio/heart-vocab-v1/map.js"></script>
-<script src="./pronunciation/ui.js" defer></script>
+<script src="./pronunciation/ui.js?v=coach1" defer></script>
 <script>
 var S=[
 {e:"Intervals can express the pitch distance between two notes.",z:"音程可以表示两个音之间的音高距离。",k:["音程","音高","距离"],q:"What do intervals describe?",o:["The pitch distance between notes","The speed of picking","The thickness of strings"],w:["intervals","pitch","distance"]},
@@ -2206,7 +2220,7 @@ function pronunciationPanel(id){
   button('加载本地评分','pron-score','primary')+'<p class="tiny" role="status" aria-live="polite">第一次需下载约 75 MB。只在这台设备评分，不上传录音。</p>'+
   '<div class="pron-result" data-pron-result hidden></div></section>';
 }
-function speakingUI(s){var r=itemState(),expression=r.speakingMode==='expression';return card(field('表达方式','speaking-mode',[['shadow','模仿跟读'],['expression','中文转英文'],['keywords','关键词表达']],r.speakingMode)+(expression?'<div class="wordcard"><h2>'+esc(s.z)+'</h2><p>不用逐字翻译，先表达核心意思。</p></div>':r.speakingMode==='keywords'?'<div class="wordcard"><h2>'+keywords(s).map(function(x){return esc(x[0])}).join(' · ')+'</h2><p>尝试用关键词组织表达。</p></div>':sentenceBlock(s,true))+(r.reference&&r.speakingMode!=='shadow'?'<div class="feedback">参考表达：'+esc(s.e)+'</div>':'')+(r.expressionHint?'<p>'+keywords(s).map(function(x){return esc(x[0])+'：'+esc(x[1])}).join(' · ')+'</p>':'')+'<div class="mt">'+audioUI()+'</div>'+(r.speakingMode==='shadow'&&chunkData(ses.ids[ses.i])?'<details class="mt"><summary>分段示范</summary>'+chunkData(ses.ids[ses.i]).map(function(x,i){return audioUI({id:'shadow-chunk:'+i,text:x[0],label:'分段示范 '+(i+1),proof:false,compact:true})}).join('')+'</details>':'')+(r.speakingMode==='shadow'?pronunciationPanel(ses.ids[ses.i]):'<div class="center mt">'+button(icon('mic'),'recognize','primary mic','aria-label="开始朗读识别"')+'<b>'+(expression?'点击开始表达':'点击开始朗读')+'</b><p class="tiny mt">语音识别只转录文字，不作为发音评分。</p></div><div id="recognition-feedback" class="feedback" hidden></div>')+'<details class="mt" '+(expression?'open':'')+'><summary>手动输入英文表达</summary><textarea id="expression-input" aria-label="我的英文表达" placeholder="也可以手动输入英文表达">'+esc(r.draft||'')+'</textarea></details><div class="actions">'+button('关键词提示','expression-hint')+button('查看参考表达','expression-reference')+button('手动完成练习','speaking-manual',expression?'':'primary')+(expression?button('自评：独立表达达意','speaking-accept','primary'):'')+'</div><p class="tiny mt">独立表达自评：未看原文、未看关键词，确认自己的表达与中文含义相符。跟读或看参考后只记为练习。</p>',expression?'expression-card':'')}
+function speakingUI(s){var r=itemState(),expression=r.speakingMode==='expression';return card(field('表达方式','speaking-mode',[['shadow','模仿跟读'],['expression','中文转英文'],['keywords','关键词表达']],r.speakingMode)+(expression?'<div class="wordcard"><h2>'+esc(s.z)+'</h2><p>不用逐字翻译，先表达核心意思。</p></div>':r.speakingMode==='keywords'?'<div class="wordcard"><h2>'+keywords(s).map(function(x){return esc(x[0])}).join(' · ')+'</h2><p>尝试用关键词组织表达。</p></div>':sentenceBlock(s,true))+(r.reference&&r.speakingMode!=='shadow'?'<div class="feedback">参考表达：'+esc(s.e)+'</div>':'')+(r.expressionHint?'<p>'+keywords(s).map(function(x){return esc(x[0])+'：'+esc(x[1])}).join(' · ')+'</p>':'')+'<div class="mt">'+audioUI()+'</div>'+(r.speakingMode==='shadow'&&chunkData(ses.ids[ses.i])?'<details class="mt" data-pron-chunks><summary>分段示范</summary>'+chunkData(ses.ids[ses.i]).map(function(x,i){return audioUI({id:'shadow-chunk:'+i,text:x[0],label:'分段示范 '+(i+1),proof:false,compact:true})}).join('')+'</details>':'')+(r.speakingMode==='shadow'?pronunciationPanel(ses.ids[ses.i]):'<div class="center mt">'+button(icon('mic'),'recognize','primary mic','aria-label="开始朗读识别"')+'<b>'+(expression?'点击开始表达':'点击开始朗读')+'</b><p class="tiny mt">语音识别只转录文字，不作为发音评分。</p></div><div id="recognition-feedback" class="feedback" hidden></div>')+(r.speakingMode==='shadow'?'<div class="actions shadow-next">'+button('跳过评分，下一句','speaking-manual','ghost','data-pron-next aria-label="跳过评分，进入下一句"')+'</div>':'<details class="mt" '+(expression?'open':'')+'><summary>手动输入英文表达</summary><textarea id="expression-input" aria-label="我的英文表达" placeholder="也可以手动输入英文表达">'+esc(r.draft||'')+'</textarea></details><div class="actions">'+button('关键词提示','expression-hint')+button('查看参考表达','expression-reference')+button('手动完成练习','speaking-manual',expression?'':'primary')+(expression?button('自评：独立表达达意','speaking-accept','primary'):'')+'</div><p class="tiny mt">独立表达自评：未看原文、未看关键词，确认自己的表达与中文含义相符。看参考后只记为练习。</p>'),expression?'expression-card':'')}
 function completeSpeaking(accepted){var r=itemState(),id=ses.ids[ses.i],noReference=r.speakingMode==='expression'&&!r.reference&&!r.expressionHint&&!r.expressionAudio&&!r.exposed;eventOnce({id:ses.id+':'+id+':expression',type:'expression',sid:id,round:ses.id,accepted:accepted&&noReference,noReference:noReference,method:accepted?'manual-self-assessment':'manual-practice',automatic:false,transcript:r.draft||''});nextSentence()}
 function nextSentence(){itemState().completed.speaking=true;ses.i++;if(ses.i>=ses.ids.length){done();return}enterItem();checkpoint();step()}
 function nextStage(){var r=itemState();r.completed[ses.stage]=true;if(ses.stage==='keywords')ses.stage='chunks';else if(ses.stage==='chunks'){eventOnce({id:ses.id+':'+ses.ids[ses.i]+':foundation',type:'foundation',sid:ses.ids[ses.i],round:ses.id});ses.stage='listening';ses.mode='subtitle'}checkpoint();step()}
