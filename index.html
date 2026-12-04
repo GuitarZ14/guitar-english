@@ -2145,7 +2145,7 @@ function homeTrainingTile(wordsTraining,h,w){
  var status=hasPause?'上次练到第 '+(round.i+1)+' / '+round.ids.length+' '+(wordsTraining?(round.kind==='phrase'?'组':'项'):unit)+'，可以接着练。':wordsTraining?(goalReached?'今日目标已达成，还可以接着学。':'本轮包含新学和到期复习。'):'把单词放进听力和表达里练。';
  var begin=wordsTraining?'word-train':'start';
  var primary=hasPause?button(wordsTraining?(round.kind==='phrase'?'继续词组练习':'继续上次练习'):'继续句子训练',wordsTraining?'resume-words':'resume','primary'):button(wordsTraining?(goalReached?(wordKind==='phrase'?'继续学固定词组':'继续学单词'):(wordKind==='phrase'?'开始固定词组训练':'开始单词训练')):'开始句子训练',begin,'primary');
- var secondary=hasPause?button('按新设置开始',begin,'ghost'):wordsTraining?button('更多练法','words','ghost'):'';
+ var secondary=hasPause?button('开始新一轮',begin,'ghost'):wordsTraining?button('更多练法','words','ghost'):'';
  var rateControls=wordsTraining?'':button('语速设置 '+formatRate(D.rate)+'×','home-toggle-rate','ghost'+(hasPause?' home-rate-button-wide':''),'id="home-rate-button" aria-expanded="false" aria-controls="home-rate-panel"')+homeRatePanel();
  return card('<div class="tile-head"><span class="iconbox '+(wordsTraining?'gold':'blue')+'">'+icon(wordsTraining?'layers':'headphones')+'</span><div><span class="tile-step">第 '+(wordsTraining?'1':'2')+' 步</span><h2>'+title+'</h2></div><span class="tile-progress" aria-label="今日进度 '+progress+'">'+(wordsTraining?'今日新学':'今日')+' <b>'+progress+'</b></span></div>'+(wordsTraining?wordKindTabs():'')+trainingSettingsGrid(wordsTraining)+'<p class="tile-status">'+status+'</p><div class="tile-buttons">'+primary+secondary+rateControls+'</div>','training-tile');
 }
