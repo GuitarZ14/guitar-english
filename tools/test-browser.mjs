@@ -140,6 +140,21 @@ try{
   await b.call('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});
   await run(reset+'home()');
  });
+ await check('vocabulary example audio leaves room for readable text at desktop and phone widths',async()=>{
+  for(const width of [1440,390,320]){
+   await b.call('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<=390});
+   await run(reset+'startWords("memory",false,[ALL().find(x=>kk(x)==="otherwise")])');await click('word-reveal');
+   const rows=await run(`[...document.querySelectorAll('.example-audio-line')].map(row=>{
+    const [text,player]=row.children,t=text.getBoundingClientRect(),p=player.getBoundingClientRect(),r=row.getBoundingClientRect(),button=player.querySelector('button').getBoundingClientRect();
+    return {fits: t.width>=r.width-54&&t.height<180&&t.right<=p.left&&button.right<=r.right+.5,buttonWidth:button.width,text:text.textContent};
+   })`);
+   assert.equal(rows.length,6);assert.match(rows[0].text,/Save a copy now/);
+   for(const row of rows){assert.ok(row.fits,width+'px: '+row.text);assert.equal(row.buttonWidth,44)}
+   assert.ok(await run('document.documentElement.scrollWidth<=innerWidth'));
+  }
+  await b.call('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});
+  await run(reset+'home()');
+ });
  await check('audio failure is visible; no microphone and text fallback do not grant automatic ability',async()=>{await run(reset+'beginSession([2],"音频异常");ses.stage="speaking";step();audioFailure()');assert.equal(await run('document.querySelector(".audio-error").hidden'),false);await run('window.SpeechRecognition=undefined;window.webkitSpeechRecognition=undefined;recognize()');assert.equal(await run('document.getElementById("recognition-feedback").hidden'),false);await click('speaking-manual');assert.equal(await run('Object.values(D.learn.events).find(e=>e.type==="expression").automatic'),false)});
  await check('mock recognition flags the two uncertain words without issuing a pronunciation score',async()=>{
   await run(reset+`beginSession([39],"跟读核对");ses.stage="speaking";step();
