@@ -220,7 +220,6 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 #authmask label{font-size:14px;font-weight:650;margin-bottom:5px}
 #authmask button{min-height:44px}
 #authmask .switch{text-decoration:underline;text-underline-offset:.18em}
-#authmask .auth-foot{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -253,7 +252,6 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 </form>
 <button id="authswitch" class="switch" type="button" hidden>没有账号？去注册</button>
 <button id="authretry" class="btn" type="button" hidden>重新连接</button>
-<p id="auth-import-note" class="auth-foot" hidden>以前在这台设备上学过？登录后可到「我的 → 数据与同步」合并本机访客进度。</p>
 </div>
 </main>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;window.authConnectionFailed&&window.authConnectionFailed()"></script>
@@ -2747,8 +2745,6 @@ function authConnectionFailed(){
 }
 window.authConnectionFailed=authConnectionFailed;
 document.getElementById("authretry").onclick=function(){location.reload()};
-var oldGuest=stored(KEY+":guest")||D;
-document.getElementById("auth-import-note").hidden=!(Object.keys(oldGuest.W||{}).length||Object.keys(oldGuest.hist||{}).length||Object.keys(oldGuest.wh||{}).length||Object.keys(oldGuest.box||{}).length||(oldGuest.custom||[]).length);
 function acct(){
   if(!UID)return;
   acctMsg('<span class="acctmsg"><b>已登录</b>：'+esc(profileDisplayName())+'，学习进度按账户保存。</span><span class="acts"><button id="btnOut">退出</button></span>');

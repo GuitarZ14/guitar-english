@@ -51,7 +51,7 @@ const closed=async(page)=>{
      const p=await ctx.newPage(),errors=[];
      p.on('pageerror',e=>errors.push(e.message));
      await p.goto(base);await ready(p,'#loginform');await closed(p);
-     assert.ok(await p.locator('#auth-import-note').isVisible());
+     assert.equal(await p.getByText('以前在这台设备上学过？',{exact:false}).count(),0);
      assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
      assert.equal(await p.getByRole('button',{name:'首页',exact:true}).count(),0);
      await p.keyboard.press('Escape');await closed(p);
