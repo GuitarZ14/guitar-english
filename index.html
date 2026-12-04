@@ -162,6 +162,12 @@ button.word-lookup{display:inline-block;min-height:24px;min-width:24px;max-width
 button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue);filter:none}
 .word-tooltip{position:fixed;z-index:15;max-width:min(260px,calc(100vw - 16px));padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--ink);color:var(--card);box-shadow:0 3px 12px #0003;font-size:14px;line-height:1.45;overflow-wrap:anywhere;pointer-events:none}
 .word-tooltip b{display:block;color:#f3d29f}
+
+.example-audio-line{display:flex;align-items:flex-start;gap:.5rem}
+.example-audio-line>b{flex:1;min-width:0;overflow-wrap:anywhere}
+.audio-player.example-audio{display:inline-flex;position:relative;flex:0 0 auto;padding:0;min-height:0;min-width:0;border:0;background:none;box-shadow:none;margin:0}
+.example-audio .audio-toggle{width:44px;height:44px;min-height:44px;margin:0}
+.example-audio-state{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -193,6 +199,7 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 </div>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;typeof window.acct==='function'&&window.acct()"></script>
 <script src="./audio/heart-v1/map.js"></script>
+<script src="./audio/heart-vocab-v1/map.js"></script>
 <script>
 var S=[
 {e:"Intervals can express the pitch distance between two notes.",z:"音程可以表示两个音之间的音高距离。",k:["音程","音高","距离"],q:"What do intervals describe?",o:["The pitch distance between notes","The speed of picking","The thickness of strings"],w:["intervals","pitch","distance"]},
@@ -1863,6 +1870,11 @@ function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(M
 function streak(){var n=0,d=new Date();for(var i=0;i<10000;i++){var k=dateKey(d);if((D.hist[k]&&D.hist[k].n>0)||(D.wh[k]&&(D.wh[k].n+D.wh[k].r)>0))n++;else if(i>0)break;d.setDate(d.getDate()-1)}return n}
 function stopRecognition(){if(recognizer){recognizer.onresult=recognizer.onerror=recognizer.onend=null;try{recognizer.abort()}catch(e){}recognizer=null}}
 // One controller owns browser speech; every visible control uses audioUI().
+function wordExampleAudio(text,key,sense,example){
+ var id='word-example:'+key+':'+sense+':'+example,label='例句 '+(example+1)+' 发音';
+ return '<span class="audio-player example-audio" data-audio-id="'+esc(id)+'" data-audio-text="'+esc(text)+'" data-audio-label="'+esc(label)+'" data-audio-proof="none" data-loop="false" data-phase="idle">'+
+   '<button type="button" class="audio-toggle" data-action="audio-toggle" aria-label="播放'+esc(label)+'" aria-pressed="false">'+icon('play')+'</button><span class="example-audio-state" role="status" aria-live="polite"></span></span>';
+}
 function audioUI(options){
  var o=options||{},s=ses&&S[ses.ids[ses.i]];
  var id=o.id||'sentence',text=o.text==null?(s?s.e:''):o.text,label=o.label||'整句示范';
@@ -1905,6 +1917,7 @@ function audioStatus(){
   var active=audio.source&&audio.source.id===el.dataset.audioId,phase=active?audio.phase:'idle',running=phase==='playing'||phase==='loading',status=active?audio.state:'准备播放';
   el.dataset.phase=phase;
   var toggle=el.querySelector('.audio-toggle');toggle.innerHTML=icon(running?'pause':'play');toggle.setAttribute('aria-label',(running?'暂停':phase==='paused'?'继续':'播放')+el.dataset.audioLabel);toggle.setAttribute('aria-pressed',String(running));
+  if(el.classList.contains('example-audio')){var live=el.querySelector('.example-audio-state'),line=active?status:'';if(live.textContent!==line)live.textContent=line;return}
   var text=el.querySelector('.audio-status-text');if(text.textContent!==status)text.textContent=status;
   var looping=active?audio.source.loop:el.dataset.loop==='true';el.querySelector('.audio-loop').setAttribute('aria-pressed',String(looping));
   var rate=el.querySelector('.audio-rate');rate.innerHTML=esc(formatRate(D.rate))+'×'+icon('chevron');rate.setAttribute('aria-label','调整播放倍速，当前 '+formatRate(D.rate)+' 倍');el.querySelector('output').textContent=formatRate(D.rate)+'×';el.querySelector('.audio-rate-input').value=D.rate;
@@ -1925,8 +1938,10 @@ function startAudio(source,index){
 function playAudioPart(){
  var source=audio.source;if(!source)return;
  if(audio.index===0&&!source.iterationStarted){if(source.beforePlay&&!source.beforePlay()){audio.phase='ended';audio.state='已达到重播上限';audioStatus();return}source.iterationStarted=true}
- var spoken=source.segments[audio.index].replace(/^(?:Teacher|Student):\s*/i,'').trim(),map=window.HEART_AUDIO_V1,clip=map&&Object.prototype.hasOwnProperty.call(map,spoken)?map[spoken]:null;
- if(clip&&source.id!=='voice-preview'&&typeof Audio==='function'&&!(source.skippedClips&&source.skippedClips[audio.index])){playHeartClip(source,clip);return}
+ var spoken=source.segments[audio.index].replace(/^(?:Teacher|Student):\s*/i,'').trim(),course=window.HEART_AUDIO_V1,words=window.HEART_VOCAB_V1;
+ var vocab=/^(?:word-|keyword:|bank-expression:)/.test(source.id),directory='heart-v1',clip=course&&Object.prototype.hasOwnProperty.call(course,spoken)?course[spoken]:null;
+ if(vocab&&words&&Object.prototype.hasOwnProperty.call(words,spoken)){directory='heart-vocab-v1';clip=words[spoken]}
+ if(clip&&source.id!=='voice-preview'&&typeof Audio==='function'&&!(source.skippedClips&&source.skippedClips[audio.index])){playHeartClip(source,clip,directory);return}
  playSystemSpeech(source);
 }
 function finishAudioPart(source,token){
@@ -1936,7 +1951,7 @@ function finishAudioPart(source,token){
  if(source.loop){source.iterationStarted=false;audio.index=0;playAudioPart();return}
  audio.phase='ended';audio.state='播放完成';audio.current=-1;audio.utterance=null;audioStatus();
 }
-function playHeartClip(source,clip){
+function playHeartClip(source,clip,directory){
  var m=audio.media||(audio.media=new Audio()),token=++audio.token;
  audio.usingMedia=true;audio.phase='loading';audio.state='正在准备美式 Heart…';
  audio.current=source.chunkIndexes?source.chunkIndexes[audio.index]:-1;audioStatus();
@@ -1944,7 +1959,7 @@ function playHeartClip(source,clip){
   if(token!==audio.token)return;
   clearTimeout(audio.timer);detachTrainingMedia();(source.skippedClips||(source.skippedClips={}))[audio.index]=true;playSystemSpeech(source,true);
  }
- m.preload='auto';m.src='./audio/heart-v1/'+clip+'.mp3';m.playbackRate=D.rate/0.8;
+ m.preload='auto';m.src='./audio/'+directory+'/'+clip+'.mp3';m.playbackRate=D.rate/0.8;
  m.preservesPitch=true;m.webkitPreservesPitch=true;
  m.onplaying=function(){if(token!==audio.token)return;clearTimeout(audio.timer);audio.phase='playing';audio.state='正在播放 · 美式 Heart'+(source.segments.length>1?' · 第 '+(audio.index+1)+' / '+source.segments.length+' 段':'');audioStatus()};
  m.onended=function(){finishAudioPart(source,token)};
@@ -2339,7 +2354,7 @@ function profileDisplayName(){
  return 'Guitar English 学员';
 }
 function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+card('<div class="row"><span class="iconbox blue">'+icon('user')+'</span><div class="grow"><h2>'+esc(profileDisplayName())+'</h2><p>'+ (activeOwner==='guest'?'本机学习账户':'已登录学习账户')+'</p></div>'+button('编辑资料','edit-profile')+'</div>')+'<div class="col mt">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','登录、注册与退出账户','account','gold')+linkCard('user','好友榜','查看好友学习进度','friends','green')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
-function settings(){$('<div class="settings-page">'+heading('学习设置','训练偏好自动保存，随时可以调整。')+'<div class="split">'+card('<h2>训练偏好</h2>'+fields()+field('默认语速','rate',[[0.7,'0.7×'],[0.8,'0.8×'],[1,'1.0×']],D.rate)+field('每日新词','goal',[[10,10],[20,20],[30,30]],D.goal)+'<div class="line"></div><h3>课程音源</h3><p class="tiny">句子和意群优先用美式 Heart，默认 0.8×。</p>'+audioUI({id:'heart-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'美式 Heart 试听',proof:false})+'<h3 class="mt">其他内容的发音</h3><label for="vc">浏览器英语声音</label><select id="vc"></select>'+audioUI({id:'voice-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'系统语音试听',proof:false})+'<p class="tiny mt">未预录的单词和例句，或课程音频暂时不可用时，使用此处的系统声音。</p>')+card('<h2>辅助功能与数据</h2><div class="listrow"><span class="grow">自动保存训练</span>'+pill('已启用','green')+'</div><div class="listrow"><span class="grow">逐级提示</span>'+pill('按顺序展开','blue')+'</div><div class="listrow"><span class="grow">切换页面</span>'+pill('停止播放')+'</div><h3 class="mt">实战重播上限</h3><label>0 表示不限次数 <input id="replay-limit" type="number" min="0" max="100" value="'+(D.learn.replayLimit||0)+'"></label><h3 class="mt">计划管理</h3><div class="actions">'+button('重新开始计划','restart-plan')+button('数据备份与同步','data')+'</div>')+'</div></div>');fillVoices()}
+function settings(){$('<div class="settings-page">'+heading('学习设置','训练偏好自动保存，随时可以调整。')+'<div class="split">'+card('<h2>训练偏好</h2>'+fields()+field('默认语速','rate',[[0.7,'0.7×'],[0.8,'0.8×'],[1,'1.0×']],D.rate)+field('每日新词','goal',[[10,10],[20,20],[30,30]],D.goal)+'<div class="line"></div><h3>课程音源</h3><p class="tiny">句子、意群、单词、固定词组和例句优先用美式 Heart，默认 0.8×。</p>'+audioUI({id:'heart-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'美式 Heart 试听',proof:false})+'<h3 class="mt">其他内容的发音</h3><label for="vc">浏览器英语声音</label><select id="vc"></select>'+audioUI({id:'voice-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'系统语音试听',proof:false})+'<p class="tiny mt">未预录的单词和例句，或课程音频暂时不可用时，使用此处的系统声音。</p>')+card('<h2>辅助功能与数据</h2><div class="listrow"><span class="grow">自动保存训练</span>'+pill('已启用','green')+'</div><div class="listrow"><span class="grow">逐级提示</span>'+pill('按顺序展开','blue')+'</div><div class="listrow"><span class="grow">切换页面</span>'+pill('停止播放')+'</div><h3 class="mt">实战重播上限</h3><label>0 表示不限次数 <input id="replay-limit" type="number" min="0" max="100" value="'+(D.learn.replayLimit||0)+'"></label><h3 class="mt">计划管理</h3><div class="actions">'+button('重新开始计划','restart-plan')+button('数据备份与同步','data')+'</div>')+'</div></div>');fillVoices()}
 function dataPage(){$(heading('数据与同步','保留原有学习记录，分账户保存。')+card('<h2>'+ (UID?'已登录账户':'本地模式')+'</h2><p>本地账户与登录账户分别保存；登录不会自动把访客记录上传到新账户。</p><p class="mt">登录后会同步当前账户的学习记录、收藏和设置。同一次答题不会重复累计。</p><div class="actions">'+button('导出当前账户备份','export-data','primary')+button('导出升级前备份','export-legacy')+(UID?button('合并本机访客进度','import-guest')+button('立即同步','sync-now'):'')+'</div><p class="tiny mt">切换设备前请确认同步完成。你可以随时导出备份；访客记录不会自动加入登录账户。</p>'))}
 function about(){$(heading('关于与反馈','Guitar English · 学习系统 2.0')+card('<h2>让英语成为你的音乐语言</h2><p>词库 '+ALL().length+' 条 · 句库 '+S.length+' 句。保留原有经典内容。</p><p class="mt">音频由浏览器语音合成提供；语音识别仅提供文字反馈。课堂情景是结构化预设练习。</p><div class="actions"><a class="button" href="https://github.com/GuitarZ14/guitar-english/issues" target="_blank" rel="noopener">提交反馈</a><a class="button" href="./v2/">原有 v2 Beta 入口</a></div>'))}
 function special(){$(heading('专项训练','针对薄弱点练习，不用等到下一阶段。')+'<div class="grid g2">'+linkCard('headphones','独立盲听验收','另开一轮，无字幕无提示才算独立','independent')+linkCard('alert','薄弱句子','回到低难度巩固','weak','gold')+linkCard('mic','中文转英文','独立表达与明确人工自评','expression','blue')+linkCard('chat','吉他课堂情景','预设课堂提问与回答','scenarios','green')+'</div>')}
@@ -2495,7 +2510,7 @@ function wordSenseGuide(x){
  var entry=wordSenses(x),hasExamples=entry.senses.some(function(sense){return sense.examples.length});
  return '<section class="word-sense-guide" aria-label="释义与例句">'+(hasExamples?'<p class="tiny word-lookup-guide">带下划线的词和短语可以悬停或点开，查看它在这句里的意思。</p>':'')+entry.senses.map(function(sense,i){
   return '<article class="sense-block"><div class="sense-summary"><h3>'+esc(sense.label)+'</h3><p>'+esc(sense.zh)+'</p></div>'+
-    (sense.examples.length?'<ol class="sense-examples">'+sense.examples.map(function(ex){return '<li><b lang="en">'+lookupText(ex[0],x.w)+'</b><p>'+esc(ex[1])+'</p></li>'}).join('')+'</ol>':'')+'</article>';
+    (sense.examples.length?'<ol class="sense-examples">'+sense.examples.map(function(ex,j){return '<li><div class="example-audio-line"><b lang="en">'+lookupText(ex[0],x.w)+'</b>'+wordExampleAudio(ex[0],kk(x),i,j)+'</div><p>'+esc(ex[1])+'</p></li>'}).join('')+'</ol>':'')+'</article>';
  }).join('')+(entry.note?'<p class="sense-note">'+esc(entry.note)+'</p>':'')+(hasExamples?'':'<p class="tiny">这条还没有核对过的例句。</p>')+'</section>';
 }
 function wordChoices(x,gloss){
