@@ -2591,14 +2591,30 @@ function afterLogin(user){
  UID=id;NICK=pendingNick||user.name||user.username||user.email||"";
  document.getElementById('authmask').hidden=true;acct();syncAccount();
 }
+async function readOwnedCloudSave(coll,id,owner){
+ function current(){if(UID!==id||activeOwner!==owner)throw new Error('账户已切换，同步已停止')}
+ current();
+ // Rules bind doc.uid to auth.uid. A document ID alone is not an ownership filter.
+ var row=rowOf(checkedCloud(await coll.where({_id:id,uid:id}).get()));
+ current();
+ if(!row){
+  // A legacy record may have no uid. Use the existing server check, never a broad query.
+  // If that fallback is denied, a later create-only request cannot replace an existing ID.
+  try{row=rowOf(checkedCloud(await coll.doc(id).get()))}
+  catch(e){if(!/DATABASE_PERMISSION_DENIED|PERMISSION_DENIED|permission.denied/i.test(String(e&&e.code||'')+' '+errText(e)))throw e}
+  current();
+ }
+ if(row&&((row._id!=null&&row._id!==id)||(row.uid!=null&&row.uid!==id)))throw new Error('云端记录账户不匹配，已停止同步');
+ return row;
+}
 function syncAccount(){
  if(!DB||!UID)return;var id=UID,owner=activeOwner;syncMsg('正在同步学习记录…');
- return DB.collection(SAVE_COL).doc(id).get().then(function(res){
+ return readOwnedCloudSave(DB.collection(SAVE_COL),id,owner).then(function(row){
   if(UID!==id||activeOwner!==owner)return;
-  var row=rowOf(checkedCloud(res));if(row&&row.nick)NICK=row.nick;
+  if(row&&row.nick)NICK=row.nick;
   if(row&&row.json){var n=typeof row.json==='string'?JSON.parse(row.json):row.json;D=mergeData(D,n)}
   save();acct();if(!ses&&!ws)render();push();
- }).catch(function(e){syncMsg('读取云端记录失败，本机记录已保留：'+errText(e),true)})
+ }).catch(function(e){if(UID===id&&activeOwner===owner)syncMsg('读取云端记录失败，本机记录已保留：'+errText(e),true)})
 }
 function takeLoginResult(r){
   if(r&&r.error){authErr(r.error);return}
@@ -2680,7 +2696,7 @@ async function mergeAndSaveCloud(id,owner,nick,snapshot){
  function ensureOwner(){if(UID!==id||activeOwner!==owner)throw new Error('账户已切换，同步已停止')}
  for(var attempt=0;attempt<4;attempt++){
   ensureOwner();
-  var row=rowOf(checkedCloud(await doc.get()));
+  var row=await readOwnedCloudSave(coll,id,owner);
   ensureOwner();
   var remote=row&&row.json;
   if(typeof remote==='string')remote=JSON.parse(remote);

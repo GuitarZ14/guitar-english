@@ -126,16 +126,21 @@ test('all original vocabulary arrays and complete protected sentence objects unc
 // Auth and writes here use an in-memory adapter, never a real CloudBase account.
 function checkCloudFixture(setup){
  reset();run(`UID="test";activeOwner="account:test";NICK="Testing";
- var cloudDocument=null,writes=0,createCalls=0,rankWrites=0,conflict=null,forceRace=false,rankError=false,readError=false,switchDuringRead=false,queries=[];
+ var cloudDocument=null,writes=0,createCalls=0,rankWrites=0,conflict=null,forceRace=false,rankError=false,readError=false,switchDuringRead=false,queries=[],scopedReads=[],directReads=0,directDenied=false;
  function fixtureRow(){return {data:cloudDocument?[Object.assign({},cloudDocument)]:[]}}
  DB={command:{exists:function(flag){return {exists:flag}}},collection:function(name){return {
   doc:function(id){if(id!=="test")throw Error("Cross-account query");return {
-   get:async function(){if(switchDuringRead)activeOwner="guest";return readError?{code:"PERMISSION_DENIED",message:"Denied"}:fixtureRow()},
+   get:async function(){directReads++;return directDenied?{code:"DATABASE_PERMISSION_DENIED",message:"Permission denied"}:fixtureRow()},
    create:async function(data){createCalls++;if(conflict&&forceRace&&!cloudDocument){cloudDocument=conflict;return {code:"DATABASE_DUPLICATE_KEY",message:"already exists"}}
      if(cloudDocument)throw Error("Duplicate key");cloudDocument=Object.assign({_id:id},data);writes++;return {id:id}},
    set:async function(){if(name!=="en_progress")throw Error("Unsafe full document write");rankWrites++;return rankError?{code:"INVALID_ACTION"}:{}}
   }},
-  where:function(condition){queries.push(condition);return {update:async function(data){
+  where:function(condition){return {get:async function(){
+   scopedReads.push(condition);if(switchDuringRead)activeOwner="guest";
+   if(readError)return {code:"DATABASE_PERMISSION_DENIED",message:"Permission denied"};
+   if(condition._id!=="test"||condition.uid!=="test")throw Error("Owner condition missing");
+   return cloudDocument&&cloudDocument.uid==="test"?fixtureRow():{data:[]};
+  },update:async function(data){queries.push(condition);
    if(conflict&&!forceRace){cloudDocument=conflict;conflict=null;return {updated:0}}
    if(condition._id!==cloudDocument._id||("uid" in condition&&condition.uid!==cloudDocument.uid))return {updated:0};
    if(typeof condition.ts==="object"?("ts" in cloudDocument):condition.ts!==cloudDocument.ts)return {updated:0};
@@ -178,4 +183,14 @@ await checkAsync('switching accounts during an in-flight read stops cloud writes
 await checkAsync('malformed existing data cannot be overwritten','cloudDocument=makeRow("legacy",1);cloudDocument.json="{";',()=>{
  assert.equal(run('writes'),0);assert.equal(run('cloudDocument.json'),'{');assert.ok(run('D.learn.events.local'));
 });
+await checkAsync('modern progress uses only the signed-in account filter','cloudDocument=makeRow("remote",2);directDenied=true;',()=>{
+ assert.equal(run('directReads'),0);assert.equal(run('scopedReads[0].uid'),'test');assert.equal(run('writes'),1);
+ assert.ok(run('JSON.parse(cloudDocument.json).learn.events.remote'));
+});
+await checkAsync('an occupied legacy ID cannot be overwritten when direct read is denied','cloudDocument=makeRow("legacy-locked",2);delete cloudDocument.uid;directDenied=true;',()=>{
+ assert.equal(run('writes'),0);assert.ok(run('JSON.parse(cloudDocument.json).learn.events["legacy-locked"]'));
+ assert.ok(run('D.learn.events.local'));
+});
+checkCloudFixture('cloudDocument=makeRow("remote",2);directDenied=true;');await run('syncAccount()');
+assert.equal(run('directReads'),0);assert.ok(run('D.learn.events.remote'));count++;console.log('PASS login reads with current account scope before attempting writes');
 console.log(`${count} learning tests passed`);
