@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict');
 const { chromium }=require(process.env.PLAYWRIGHT_PATH||'playwright');
 const url=process.env.GE_TEST_URL||'http://127.0.0.1:8792/';
-const path='audio/heart-vocab-v1/ce27a65203e105ef.mp3';
+const path='audio/heart-vocab-v1/3ce3edf8e731ad2f.mp3';
 (async()=>{
 const b=await chromium.launch({executablePath:process.env.CHROME_PATH||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true});
 try{

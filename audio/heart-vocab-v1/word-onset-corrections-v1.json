@@ -1,0 +1,562 @@
+[
+  {
+    "word": "scale",
+    "old": "beb17b7a78fe6a99",
+    "new": "a4f2a92d39b8f36d",
+    "cutMs": 137,
+    "originalMs": 1109,
+    "newMs": 1007,
+    "checksum": "a4f2a92d39b8f36d58b9297064f83afc05bac0f6e75d0ac3f91d2576939f5bda",
+    "fricationMs": 90
+  },
+  {
+    "word": "semitone",
+    "old": "8b1e2b4d8c83b633",
+    "new": "43a5f18336ecc8f7",
+    "cutMs": 122,
+    "originalMs": 1237,
+    "newMs": 1150,
+    "checksum": "43a5f18336ecc8f742a44ff94d6b732173da71388a8f33a182a84ed7e231498f",
+    "fricationMs": 90
+  },
+  {
+    "word": "seventh",
+    "old": "e39c8b23cdc85b91",
+    "new": "8fdc09d673fbdecb",
+    "cutMs": 157,
+    "originalMs": 1067,
+    "newMs": 945,
+    "checksum": "8fdc09d673fbdecb2d043fb77a35006a0bfdc4426a987ab1c97e5a6a0440755c",
+    "fricationMs": 90
+  },
+  {
+    "word": "string",
+    "old": "8daeae604f6d9ab9",
+    "new": "8fce171591c52773",
+    "cutMs": 127,
+    "originalMs": 1152,
+    "newMs": 1060,
+    "checksum": "8fce171591c527739115ce5bfb63f4c246e4c5986d28e98c473c7c33e0b5075e",
+    "fricationMs": 85
+  },
+  {
+    "word": "strap",
+    "old": "bc4fd4b36c4510da",
+    "new": "253042ab99bdb010",
+    "cutMs": 122,
+    "originalMs": 1003,
+    "newMs": 916,
+    "checksum": "253042ab99bdb01094e166c8790c254737bd52362b3773fef6e6668ea69ce037",
+    "fricationMs": 80
+  },
+  {
+    "word": "strum",
+    "old": "a92c9f165029c500",
+    "new": "dc1093556a57d1bd",
+    "cutMs": 132,
+    "originalMs": 1067,
+    "newMs": 970,
+    "checksum": "dc1093556a57d1bdd3ce0b81cb9eb7107d7eb2592b5172ddaeaeebd3ea39adbb",
+    "fricationMs": 80
+  },
+  {
+    "word": "slide",
+    "old": "4e839f38e354be19",
+    "new": "70496b163ca42de4",
+    "cutMs": 117,
+    "originalMs": 1109,
+    "newMs": 1027,
+    "checksum": "70496b163ca42de4653e8b23ac47e07f40040dfa1a6c28a992ed95387046bda3",
+    "fricationMs": 90
+  },
+  {
+    "word": "solo",
+    "old": "757d91d26779c256",
+    "new": "d332e8842108f0d5",
+    "cutMs": 92,
+    "originalMs": 1088,
+    "newMs": 1031,
+    "checksum": "d332e8842108f0d5d5290cd0c38c4ed411865154edbea194d64a62c5c558d01f",
+    "fricationMs": 90
+  },
+  {
+    "word": "switch",
+    "old": "e327a9618c97a48b",
+    "new": "76cd0aeaac023b73",
+    "cutMs": 137,
+    "originalMs": 1003,
+    "newMs": 901,
+    "checksum": "76cd0aeaac023b73b797da13cd12102c31f0f8bd78ccc8c30d5e2d431a3d0f03",
+    "fricationMs": 90
+  },
+  {
+    "word": "stretch",
+    "old": "13c8735ef5c81b57",
+    "new": "3c7c7f3304680a84",
+    "cutMs": 137,
+    "originalMs": 1131,
+    "newMs": 1029,
+    "checksum": "3c7c7f3304680a8493a7f21372c366f357c59a4c18a376d184084dc95c0ff8aa",
+    "fricationMs": 85
+  },
+  {
+    "word": "suspended",
+    "old": "700969245885a222",
+    "new": "6171207f9c297311",
+    "cutMs": 122,
+    "originalMs": 1259,
+    "newMs": 1172,
+    "checksum": "6171207f9c297311399d16d92bf046e1dd3831ecce8704de29cfcf213d071c1f",
+    "fricationMs": 90
+  },
+  {
+    "word": "sequence",
+    "old": "9072a144fb1d8124",
+    "new": "7f711466b00cf9a4",
+    "cutMs": 172,
+    "originalMs": 1301,
+    "newMs": 1164,
+    "checksum": "7f711466b00cf9a4b08fc48dcee83932a4d7b4684d00438a178a5bf95aa1cde8",
+    "fricationMs": 80
+  },
+  {
+    "word": "staff",
+    "old": "0464290183314fdd",
+    "new": "baa22dbd17a741f0",
+    "cutMs": 152,
+    "originalMs": 1024,
+    "newMs": 907,
+    "checksum": "baa22dbd17a741f01772018522c95e3e4494a4eb4dd81dd4dad783c98531623a",
+    "fricationMs": 95
+  },
+  {
+    "word": "swing",
+    "old": "152b2bb57149c091",
+    "new": "a2986077a4f76d0e",
+    "cutMs": 117,
+    "originalMs": 1003,
+    "newMs": 921,
+    "checksum": "a2986077a4f76d0e43d2f0bcdef49537d8cdfd097832ae0e27600ddfc1a0d4eb",
+    "fricationMs": 90
+  },
+  {
+    "word": "staccato",
+    "old": "ce27a65203e105ef",
+    "new": "3ce3edf8e731ad2f",
+    "cutMs": 92,
+    "originalMs": 1301,
+    "newMs": 1244,
+    "checksum": "3ce3edf8e731ad2f8e2d6c3e17cde255358410c848223f5638a4eabd0ca01186",
+    "fricationMs": 90
+  },
+  {
+    "word": "sustain",
+    "old": "7024c8b8d0f78aca",
+    "new": "55c77bdad4f78bdc",
+    "cutMs": 132,
+    "originalMs": 1259,
+    "newMs": 1162,
+    "checksum": "55c77bdad4f78bdc3e777ddcff7a942cfe7a31852116dc270aef2cb53cca33a5",
+    "fricationMs": 80
+  },
+  {
+    "word": "slap",
+    "old": "a7a1a3f46e306ac4",
+    "new": "f0fdbc4623b317eb",
+    "cutMs": 137,
+    "originalMs": 981,
+    "newMs": 879,
+    "checksum": "f0fdbc4623b317eb1f3b44f57ad25c7fc782d6427f21b6608c11813f3f0a6b31",
+    "fricationMs": 95
+  },
+  {
+    "word": "setup",
+    "old": "6d197562727597f9",
+    "new": "54c39113a9cf9491",
+    "cutMs": 157,
+    "originalMs": 960,
+    "newMs": 838,
+    "checksum": "54c39113a9cf94916c8ae7135ecbfe2aaedd928ca5173040339650ad073994f2",
+    "fricationMs": 90
+  },
+  {
+    "word": "speaker",
+    "old": "615fcb2b10c45d86",
+    "new": "b64bfc7c370b0426",
+    "cutMs": 122,
+    "originalMs": 1195,
+    "newMs": 1108,
+    "checksum": "b64bfc7c370b0426510e4e0af71757061be0812baa49ba7a786d3ac220ac83b0",
+    "fricationMs": 85
+  },
+  {
+    "word": "stand",
+    "old": "33566cee0b2c7bd3",
+    "new": "18ba8e2b0af88fe4",
+    "cutMs": 112,
+    "originalMs": 1131,
+    "newMs": 1054,
+    "checksum": "18ba8e2b0af88fe45f92cc3a405d7f76e9a232c4b556ac00ceb1f33ded602a69",
+    "fricationMs": 90
+  },
+  {
+    "word": "softer",
+    "old": "5e5d8eaa8f65c090",
+    "new": "c03b37742fe3de3d",
+    "cutMs": 112,
+    "originalMs": 1152,
+    "newMs": 1075,
+    "checksum": "c03b37742fe3de3d716c8f1e56509e6ae47f32b91088e9ff2cb4ab78e4ca21c3",
+    "fricationMs": 80
+  },
+  {
+    "word": "sloppy",
+    "old": "c1bb8646bba14b99",
+    "new": "4a7a783279bdb11a",
+    "cutMs": 87,
+    "originalMs": 1131,
+    "newMs": 1079,
+    "checksum": "4a7a783279bdb11a87f010a5abda6ab7cfb198547da813a76cf158353c9a639c",
+    "fricationMs": 90
+  },
+  {
+    "word": "steady",
+    "old": "c05ce85ca569b1ab",
+    "new": "a183c96c3d61b250",
+    "cutMs": 112,
+    "originalMs": 981,
+    "newMs": 904,
+    "checksum": "a183c96c3d61b2505fcf4a28f3a140237af05b9167730cbe4ed1ab3e50076f3b",
+    "fricationMs": 90
+  },
+  {
+    "word": "smooth",
+    "old": "36a414a92f727233",
+    "new": "3097a7257af9ff32",
+    "cutMs": 122,
+    "originalMs": 875,
+    "newMs": 788,
+    "checksum": "3097a7257af9ff3268d5d2c0b78dde55bcc6fc00b12b3c38595f98529de778cb",
+    "fricationMs": 90
+  },
+  {
+    "word": "sight-read",
+    "old": "b9627d69b52a8def",
+    "new": "5684e5d75727507a",
+    "cutMs": 147,
+    "originalMs": 1152,
+    "newMs": 1040,
+    "checksum": "5684e5d75727507acb206e0cd47653904ee877a0cbec5aa15064ce37f71800e1",
+    "fricationMs": 85
+  },
+  {
+    "word": "so",
+    "old": "a08ad56f50ee440d",
+    "new": "93b4f9915751924d",
+    "cutMs": 117,
+    "originalMs": 896,
+    "newMs": 814,
+    "checksum": "93b4f9915751924d8b6b9de7cb79d097b871c1fe93fc10251e671b38c90d4f32",
+    "fricationMs": 80
+  },
+  {
+    "word": "since",
+    "old": "ca2ae42d19669c2e",
+    "new": "4c9fdf66741b149d",
+    "cutMs": 167,
+    "originalMs": 1024,
+    "newMs": 892,
+    "checksum": "4c9fdf66741b149d762c8d2e09f803a0ed98e7b551d5a8ecd35d869982a44010",
+    "fricationMs": 90
+  },
+  {
+    "word": "second",
+    "old": "d90e4bf72b466951",
+    "new": "10e77261297d0de0",
+    "cutMs": 147,
+    "originalMs": 981,
+    "newMs": 869,
+    "checksum": "10e77261297d0de02e9f1992efbb0bfe0114961f583a6b8998c02f5754f37596",
+    "fricationMs": 95
+  },
+  {
+    "word": "specifically",
+    "old": "4a42067148b9eff7",
+    "new": "589966ba750d2310",
+    "cutMs": 157,
+    "originalMs": 1344,
+    "newMs": 1222,
+    "checksum": "589966ba750d23103646e5d987b7556b9f6bb33d510c06afcbb3e74a8af3b982",
+    "fricationMs": 85
+  },
+  {
+    "word": "some",
+    "old": "16d13fb68ff1094d",
+    "new": "14a1d218c9af21b9",
+    "cutMs": 112,
+    "originalMs": 832,
+    "newMs": 755,
+    "checksum": "14a1d218c9af21b9c5ea52d24d876ed598665ef8117d0b8470ef8736a5aa7529",
+    "fricationMs": 90
+  },
+  {
+    "word": "several",
+    "old": "affcfd941b3e8690",
+    "new": "79bdee252bd5a6fc",
+    "cutMs": 97,
+    "originalMs": 1045,
+    "newMs": 983,
+    "checksum": "79bdee252bd5a6fc13e5cbe66ea37c584d4beb44276feef0627746b3f2fa1c90",
+    "fricationMs": 90
+  },
+  {
+    "word": "supertonic",
+    "old": "d4c6807b0eb09838",
+    "new": "9a3cd9d9074235cf",
+    "cutMs": 137,
+    "originalMs": 1365,
+    "newMs": 1263,
+    "checksum": "9a3cd9d9074235cfcb956e9bf4b9996e3ab3a1b8b8596898309686a0cab87e71",
+    "fricationMs": 90
+  },
+  {
+    "word": "subdominant",
+    "old": "28e331f952aa3fb2",
+    "new": "ba635d66ba6b489f",
+    "cutMs": 112,
+    "originalMs": 1173,
+    "newMs": 1096,
+    "checksum": "ba635d66ba6b489feb25dfe579527f17b1667166024077de12d65b1454366ffc",
+    "fricationMs": 95
+  },
+  {
+    "word": "submediant",
+    "old": "339cd6fc19e1513e",
+    "new": "be25dd30b2476153",
+    "cutMs": 117,
+    "originalMs": 1173,
+    "newMs": 1091,
+    "checksum": "be25dd30b247615327ea56cebb3c7c4d9a280414e1e6f61da940ca342bf24437",
+    "fricationMs": 90
+  },
+  {
+    "word": "sus2",
+    "old": "20a4baa1b05d7d8f",
+    "new": "e62bd4b62951e89f",
+    "cutMs": 117,
+    "originalMs": 1131,
+    "newMs": 1049,
+    "checksum": "e62bd4b62951e89fbf6bee062020c24d82a54d3f924cb7e2e5cc9f4841ab2942",
+    "fricationMs": 90
+  },
+  {
+    "word": "sus4",
+    "old": "0beca6a9ea940b0e",
+    "new": "cb1237ba0d0a0644",
+    "cutMs": 167,
+    "originalMs": 1237,
+    "newMs": 1105,
+    "checksum": "cb1237ba0d0a06448da60d22881de6bc3dd1db89b4a7308ac653a10a926b6915",
+    "fricationMs": 90
+  },
+  {
+    "word": "stepwise",
+    "old": "256b692be7fb46e5",
+    "new": "50d24a11f41311fc",
+    "cutMs": 132,
+    "originalMs": 1280,
+    "newMs": 1183,
+    "checksum": "50d24a11f41311fce5a04585f0b458070929e418e9457c2b3deb11f69832847c",
+    "fricationMs": 90
+  },
+  {
+    "word": "suspension",
+    "old": "de1b0fd2c1a07bcc",
+    "new": "b2e9eac2264e7af7",
+    "cutMs": 127,
+    "originalMs": 1365,
+    "newMs": 1273,
+    "checksum": "b2e9eac2264e7af77bba871fbd8ac5be8eeedfa35a65d9c1f9349b82726534cd",
+    "fricationMs": 90
+  },
+  {
+    "word": "solfege",
+    "old": "e99772a04e113fa2",
+    "new": "005f1bd080315cee",
+    "cutMs": 127,
+    "originalMs": 1195,
+    "newMs": 1103,
+    "checksum": "005f1bd080315cee38cddc3b59ffbb5784db1d7dd6f73713058a3effc33a4465",
+    "fricationMs": 85
+  },
+  {
+    "word": "sforzando",
+    "old": "73bd95d1941b84bc",
+    "new": "11ac3da8d2e4bdf6",
+    "cutMs": 247,
+    "originalMs": 1429,
+    "newMs": 1217,
+    "checksum": "11ac3da8d2e4bdf64e04063da35f0df384f0fc9b3bbc0c87c35d19af23d43bfb",
+    "fricationMs": 85
+  },
+  {
+    "word": "slur",
+    "old": "de0194f82c5c4091",
+    "new": "9c5aafb429e2a247",
+    "cutMs": 132,
+    "originalMs": 1045,
+    "newMs": 948,
+    "checksum": "9c5aafb429e2a247857d564365f8e56f2e066abdc3a01774620d096605565fa2",
+    "fricationMs": 85
+  },
+  {
+    "word": "simple",
+    "old": "54696bd809816c80",
+    "new": "c6c5f1e1d5c88223",
+    "cutMs": 97,
+    "originalMs": 939,
+    "newMs": 877,
+    "checksum": "c6c5f1e1d5c88223b4bfaa5f43ab95ab0d5ed8b888622ad759171061af17abcb",
+    "fricationMs": 100
+  },
+  {
+    "word": "cents",
+    "old": "873d1dec0e0c34e3",
+    "new": "a946141ed3a12221",
+    "cutMs": 162,
+    "originalMs": 1067,
+    "newMs": 940,
+    "checksum": "a946141ed3a122212021825fcf284b2537beaa4287064745b89d370352cc8ecf",
+    "fricationMs": 95
+  },
+  {
+    "word": "soul",
+    "old": "68d9b23b74377681",
+    "new": "a8da7a873bb55b99",
+    "cutMs": 127,
+    "originalMs": 960,
+    "newMs": 868,
+    "checksum": "a8da7a873bb55b99e9818e32a3258334f304acb9fb6096f89fedf07b7e8f3e4a",
+    "fricationMs": 95
+  },
+  {
+    "word": "stage",
+    "old": "903614318ee486dc",
+    "new": "814cc0fa8830ba4e",
+    "cutMs": 137,
+    "originalMs": 1131,
+    "newMs": 1029,
+    "checksum": "814cc0fa8830ba4e44ac1b69e682d8b73cbf47f437dbd17ab85d0dfa64973947",
+    "fricationMs": 90
+  },
+  {
+    "word": "saddle",
+    "old": "9be5744372d7f552",
+    "new": "eef540c89598917c",
+    "cutMs": 112,
+    "originalMs": 1045,
+    "newMs": 968,
+    "checksum": "eef540c89598917c8195c3b4cf3a5cd3c53d4545d94b6af5eef0d295d0d03395",
+    "fricationMs": 85
+  },
+  {
+    "word": "spruce",
+    "old": "a08b605f9a4d046c",
+    "new": "e596951321d906cf",
+    "cutMs": 137,
+    "originalMs": 1173,
+    "newMs": 1071,
+    "checksum": "e596951321d906cf145376bd12ae6f8905281c6c9490f4e4f515fc18455a820a",
+    "fricationMs": 90
+  },
+  {
+    "word": "satin",
+    "old": "a20cdb60aef8ed50",
+    "new": "f6730294b7a8caae",
+    "cutMs": 122,
+    "originalMs": 1088,
+    "newMs": 1001,
+    "checksum": "f6730294b7a8caaee096dd0842b7dc0c9ef594c7a65eeafcd2bd20f1b1ab9866",
+    "fricationMs": 80
+  },
+  {
+    "word": "strengthen",
+    "old": "df52c94737bd451c",
+    "new": "670d8409090fe3c0",
+    "cutMs": 112,
+    "originalMs": 1173,
+    "newMs": 1096,
+    "checksum": "670d8409090fe3c0680734bcd9b719bce923b202c91cbeb19a020f2039ca5f5b",
+    "fricationMs": 85
+  },
+  {
+    "word": "style",
+    "old": "80762bd7a16e72f2",
+    "new": "c502ad301b01471a",
+    "cutMs": 137,
+    "originalMs": 1152,
+    "newMs": 1050,
+    "checksum": "c502ad301b01471a75b5e787539eaae2dfddff8cfb2553b828f18c05e2b0e36c",
+    "fricationMs": 80
+  },
+  {
+    "word": "schedule",
+    "old": "db1cc25926fdb2ec",
+    "new": "44efe089326e8972",
+    "cutMs": 117,
+    "originalMs": 1152,
+    "newMs": 1070,
+    "checksum": "44efe089326e8972c54ef1ba9fbd8b801cbe8aa0bb4b70dff720b08b5ec5daef",
+    "fricationMs": 85
+  },
+  {
+    "word": "fundamentals",
+    "old": "722924c2f3de0b5a",
+    "new": "cc8f6a6954e7dc14",
+    "cutMs": 96,
+    "originalMs": 1152,
+    "newMs": 1091,
+    "checksum": "cc8f6a6954e7dc144f4c3b33adc84315d7c8709c6617b8efd34ae94759d1caa9",
+    "fricationMs": null
+  },
+  {
+    "word": "sound",
+    "old": "b61d2d8579b72625",
+    "new": "67340bc1d9749a1f",
+    "cutMs": 120,
+    "originalMs": 1045,
+    "newMs": 960,
+    "checksum": "67340bc1d9749a1fd2c9d69ce2c03865466ae904fa71ea5a050b004b8dce9425",
+    "fricationMs": 90
+  },
+  {
+    "word": "generally",
+    "old": "5bdd32ca9d62c3a0",
+    "new": "86e449b36ad241eb",
+    "cutMs": 136,
+    "originalMs": 1045,
+    "newMs": 944,
+    "checksum": "86e449b36ad241eb15758a7af11d9296b0a8a03bf6d540639476b88033f05df7",
+    "fricationMs": 80
+  },
+  {
+    "word": "play",
+    "old": "32aca5f184506443",
+    "new": "0c8df614e7b1ea8e",
+    "cutMs": 109,
+    "originalMs": 917,
+    "newMs": 843,
+    "checksum": "0c8df614e7b1ea8e963f117de90bba2667950f929f1b81e7e8e519f7abde770e",
+    "fricationMs": 85
+  },
+  {
+    "word": "fretboard",
+    "old": "e82a8f12583cef0a",
+    "new": "dd4b25ffe66be5e1",
+    "cutMs": 147,
+    "originalMs": 1216,
+    "newMs": 1104,
+    "checksum": "dd4b25ffe66be5e19a45058c20767acc9da268d1e94b9c92f4d9890272130092",
+    "fricationMs": 105
+  }
+]

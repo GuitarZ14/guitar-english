@@ -45,9 +45,18 @@ try {
  assert.deepEqual(await list(),await run(`(${JSON.stringify(combined)}).map(id=>{const x=ALL().find(y=>kk(y)===id);return[x.w,x.z]})`));
  assert.equal(await run('wh().r'),1);
  const twice=await snapshot();
- for(const width of [1440,390,320]){
+ for(const [width,columns] of [[1440,5],[1100,4],[800,3],[390,2],[320,2]]){
   await b.call('Emulation.setDeviceMetricsOverride',{width,height:830,deviceScaleFactor:1,mobile:width<=390});
-  assert.equal(await run('document.documentElement.scrollWidth<=innerWidth'),true,`horizontal overflow at ${width}`);
+  const layout=await run(`(()=>{
+   const cards=[...document.querySelectorAll('.word-today-list li')];
+   const firstRow=cards.filter(el=>el.offsetTop===cards[0].offsetTop);
+   const firstWord=cards[0].querySelector('strong'),oldText=firstWord.textContent;
+   firstWord.textContent='longword'.repeat(12);
+   const wraps=firstWord.scrollWidth<=firstWord.clientWidth&&firstWord.offsetHeight>parseFloat(getComputedStyle(firstWord).lineHeight);
+   firstWord.textContent=oldText;
+   return {columns:firstRow.length,wraps,overflow:document.documentElement.scrollWidth>innerWidth};
+  })()`);
+  assert.deepEqual(layout,{columns,wraps:true,overflow:false},`grid at ${width}px`);
  }
  await click('word-summary-back');
  await click('review-today-words','.vocabulary-page');
