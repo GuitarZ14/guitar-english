@@ -30,7 +30,7 @@ try {
  const full=fullRounds[0],a=full.filter(v=>v[1]==='adverb').length;
  const max=Math.ceil(a/(full.length-a+1));
  for(const round of fullRounds){
-  assert.equal(round.length,29,'all eligible cards remain available');
+  assert.equal(round.length,30,'expanded pool fills the requested round');
   const runs=round.map(v=>v[1]==='adverb'?'A':'N').join('').split(/N+/).map(v=>v.length);
   assert.ok(Math.max(...runs)<=max,`adverb runs ${runs}, theoretical bound ${max}`);
  }

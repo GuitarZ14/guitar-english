@@ -32,10 +32,10 @@ try{
   if(width===1440) await target.hover(); else await target.tap();
   const pop=p.getByRole('dialog',{name:'staccato'});
   assert.match(await pop.innerText(),/stəˈkɑtoʊ/);assert.match(await pop.innerText(),/断奏/);
-  assert.match(await pop.innerText(),/美式示范/);
+  assert.equal(await pop.locator('[lang=en-fonipa]').count(),2);
   await p.evaluate(()=>{window.countBefore=Object.keys(D.learn.events).length;});
   const res=p.waitForResponse(r=>r.url().includes(path)&&r.ok());
-  await pop.getByRole('button',{name:/播放.*staccato/}).click();
+  await pop.getByRole('button',{name:/播放美式.*staccato/}).click();
   assert.equal((await res).ok(),true);
   await p.waitForFunction(()=>audio.usingMedia&&['playing','ended'].includes(audio.phase));
   assert.equal(await p.evaluate(()=>audio.source.localVoiceOnly),true);
@@ -45,9 +45,8 @@ try{
   await p.getByRole('button',{name:'tuning check，查看释义'}).click();
   const phrase=p.getByRole('dialog',{name:'tuning check'});
   assert.match(await phrase.innerText(),/调音检查/);
-  assert.match(await phrase.innerText(),/设备朗读/);
-  assert.equal(await phrase.locator('.word-tip-ipa').count(),1);
-  await phrase.getByRole('button',{name:/播放.*tuning check/}).click();
+  assert.equal(await phrase.locator('[lang=en-fonipa]').count(),0);
+  await phrase.getByRole('button',{name:/播放美式.*tuning check/}).click();
   assert.deepEqual(await p.evaluate(()=>window.spoken.at(-1)),{text:'tuning check',rate:.8,local:true});
   assert.equal(await phrase.evaluate(el=>{const r=el.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight}),true);
   await phrase.getByRole('button',{name:'关闭释义'}).click();assert.equal(await phrase.isVisible(),false);

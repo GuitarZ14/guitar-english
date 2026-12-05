@@ -18,7 +18,7 @@ const cases={
    await p.goto(url);
    await p.evaluate(()=>afterLogin({uid:'mock-ipa-deck', name:'模拟学员'}));
    const deck=await p.evaluate(()=>ALL().filter(x=>['word','phrase'].includes(wordEntryKind(x))).map(x=>[x.w,wordIpa(x.w)]));
-   assert.equal(deck.length,1202);assert(deck.every(([,ipa])=>ipa.length&&ipa.every(x=>typeof x==='string'&&x.trim()&&!x.includes('/'))));
+   assert.equal(deck.length,3634);assert(deck.every(([,ipa])=>ipa.length&&ipa.every(x=>typeof x==='string'&&x.trim()&&!x.includes('/'))));
    assert.deepEqual(await p.evaluate(()=>wordIpa('bass')),['beɪs']);
    assert.deepEqual(await p.evaluate(()=>wordIpa('live')),['laɪv']);
    for(const [head,expected] of Object.entries(cases)){

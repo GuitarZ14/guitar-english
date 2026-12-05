@@ -9,7 +9,7 @@ try {
  await run(`D=ensureData(initialData());UID='fixture';activeOwner='account:fixture';authGateMode='active';showStudyApp(true);go('today')`);
  const click=selector=>run(`document.querySelector(${JSON.stringify(selector)}).click()`);
  await click('#tabs [data-t=study]');
- assert.deepEqual(await run(`[document.querySelector('main h1').textContent,[...document.querySelectorAll('.study-options strong')].map(x=>x.textContent)]`),['自主训练',['吉他课堂情景','专项训练']]);
+ assert.deepEqual(await run(`[document.querySelector('main h1').textContent,[...document.querySelectorAll('.study-options strong')].map(x=>x.textContent)]`),['自主训练',['吉他课堂情景','专项训练','收藏单词']]);
  await click('.study-options [data-t=scenarios]');
  assert.equal(await run("document.querySelector('main h1').textContent"),'模拟外教吉他课');
  await click('#tabs [data-t=study]');

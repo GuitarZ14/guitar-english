@@ -1,0 +1,94 @@
+passport|护照|May I see your passport?|我可以看一下你的护照吗？
+visa|签证|Do I need a visa for this trip?|这趟旅行需要办签证吗？
+gate|登机口；大门|Has the gate changed?|登机口换了吗？
+terminal|航站楼；终端|Which terminal does this flight leave from?|这趟航班从哪个航站楼出发？
+flight|航班；飞行|Is my flight on time?|我的航班准点吗？
+boarding|登机|What time does boarding start?|几点开始登机？
+departure|出发；航班起飞|Where is the departure hall?|出发大厅在哪里？
+arrival|抵达；到达|I'll meet you in the arrival hall.|我在到达大厅等你。
+aisle|过道|Could I have an aisle seat?|能给我一个靠过道的座位吗？
+luggage|行李（不可数）|Where can I pick up my luggage?|我在哪里取行李？
+baggage|行李（不可数）|My baggage hasn't arrived yet.|我的行李还没到。
+suitcase|手提箱；行李箱|This suitcase is too heavy to carry.|这个行李箱太重了，提不动。
+customs|海关|Do I need to declare this at customs?|我需要向海关申报这个吗？
+immigration|入境检查；移民|How long is the line at immigration?|入境检查要排多久？
+declare|申报；宣布|Do I have to declare these snacks?|这些零食需要申报吗？
+layover|中途转机停留|I have a three-hour layover in Seoul.|我在首尔转机，要等三个小时。
+connection|接驳；转乘；连接|Will I miss my connection?|我会赶不上转机吗？
+turbulence|气流颠簸；湍流|Please keep your seat belt fastened during turbulence.|飞机颠簸时请系好安全带。
+detour|绕行；绕行路线|There's a detour because the bridge is closed.|桥封了，得绕路。
+fare|车费；票价|How much is the bus fare?|公交车票多少钱？
+platform|站台；平台|Does the train leave from platform four?|这趟车从四号站台发车吗？
+transfer|换乘；转移|Where do I transfer to the blue line?|我在哪里换乘蓝线？
+shuttle|接驳车；往返穿梭|Is there a free shuttle to the hotel?|有去酒店的免费接驳车吗？
+subway|地铁（美式）；地下通道（英式）|Which subway line goes to the airport?|哪条地铁线去机场？
+timetable|时刻表；日程表|Could you show me the ferry timetable?|可以给我看一下轮渡时刻表吗？
+sidewalk|人行道（美式）|Please stay on the sidewalk.|请走在人行道上。
+receipt|收据；收到|Could I get a receipt, please?|麻烦给我一张收据。
+reservation|预订；保留意见|I have a reservation under Chen.|我用 Chen 这个姓订了房。
+vacancy|空房；职位空缺|Do you have a vacancy tonight?|你们今晚还有空房吗？
+checkout|退房；结账；收银处|What time is checkout?|几点退房？
+deposit|押金；存款；存入|When will the deposit be refunded?|押金什么时候退？
+complimentary|免费赠送的；赞美的|Is breakfast complimentary?|早餐是免费的吗？
+amenities|便利设施；配套服务|What amenities does the hotel have?|酒店有哪些配套设施？
+thermostat|恒温器；温控器|How do I adjust the thermostat?|这个温控器怎么调？
+towel|毛巾|Could you bring me another towel?|能再给我拿一条毛巾吗？
+menu|菜单；选单|Could we see the menu, please?|能给我们看一下菜单吗？
+starter|前菜（英式）；起动装置|I'll have the soup as a starter.|我想点汤做前菜。
+appetizer|开胃菜；前菜（美式）|Can we share an appetizer?|我们可以合点一份前菜吗？
+allergy|过敏；过敏症|I have a peanut allergy.|我对花生过敏。
+allergic|过敏的|I'm allergic to shellfish.|我对贝类和甲壳类海鲜过敏。
+ingredient|配料；成分|Is butter an ingredient in this dish?|这道菜里有黄油吗？
+refill|续杯；重新加满|Could I get a refill of water?|能再帮我加点水吗？
+portion|一份；部分|Is this portion enough for two people?|这一份够两个人吃吗？
+gratuity|小费|Is gratuity included in the bill?|账单已经包含小费了吗？
+takeout|外带餐（美式）|I'd like to order takeout, please.|我想点餐带走。
+dressing|沙拉酱；敷料|Could you put the dressing on the side?|沙拉酱可以另外放吗？
+sparkling|有气泡的；闪耀的|Is this sparkling water or still water?|这是气泡水还是无气水？
+currency|货币|Which currency should I choose on the card machine?|刷卡机上我该选哪种货币？
+refund|退款；退还|Can I get a refund for this ticket?|这张票可以退款吗？
+contactless|非接触式的|Can I pay with a contactless card?|我可以用感应式银行卡付款吗？
+withdrawal|取款；撤回|Is there a fee for this withdrawal?|这笔取款要收手续费吗？
+surcharge|附加费；额外收费|Is there a surcharge for paying by card?|刷卡要额外收费吗？
+exchange|兑换；交换；换货|Where can I exchange some cash?|我在哪里能换一些现金？
+defective|有缺陷的；有故障的|Can I return this if it's defective?|如果这个有问题，我可以退货吗？
+emergency|紧急情况；紧急的|Who should I call in an emergency?|遇到紧急情况该打给谁？
+ambulance|救护车|Please call an ambulance.|请叫救护车。
+pharmacy|药房；药剂学|Is there a pharmacy nearby?|附近有药店吗？
+prescription|处方|Do I need a prescription for this medicine?|这种药需要医生处方吗？
+dizzy|头晕的；眩晕的|I feel dizzy when I stand up.|我一站起来就头晕。
+dosage|用药剂量|Could you write down the dosage for me?|能帮我把用药剂量写下来吗？
+urgent|紧急的|I need an urgent appointment.|我需要尽快约到医生。
+interpreter|口译员；解释程序|Is an interpreter available?|有口译员可以帮忙吗？
+adapter|转换插头；适配器|Do I need an adapter for this outlet?|这个插座需要转换插头吗？
+roaming|漫游|How much does data roaming cost?|数据漫游怎么收费？
+hotspot|热点；热门地点|Can I use my phone as a hotspot?|我可以用手机开热点吗？
+prepaid|预付费的|Where can I buy a prepaid SIM card?|我在哪里可以买预付费 SIM 卡？
+admission|入场；门票费；承认|Is admission free on Sundays?|周日免费入场吗？
+trail|步道；踪迹|How long does it take to walk this trail?|走完这条步道要多久？
+exhibit|展品；展出|Can I take photos of this exhibit?|这件展品可以拍照吗？
+excursion|短途旅行|Is lunch included in the excursion?|这趟短途旅行包午饭吗？
+landmark|地标；里程碑|What's the nearest landmark to the entrance?|入口附近最近的地标是什么？
+still|（水）无气泡的；仍然；静止的|Could I have a bottle of still water?|能给我一瓶无气水吗？
+free|免费的；有空的；不受限制的|Is the shuttle free for hotel guests?|酒店住客坐接驳车免费吗？
+turn|转弯；轮到某人；转动|Turn left after the pharmacy.|过了药店之后左转。
+line|队伍（美式）；线路；线|Is this the line for tickets?|这是买票排的队吗？
+belt|腰带；传送带；安全带|Which belt has the luggage from our flight?|我们这班飞机的行李在哪条传送带上？
+change|零钱；找零；更换|Do you have change for a twenty?|你能帮我把这张二十元钞票换成零钱吗？
+cancel|取消|Can I cancel the booking without a fee?|我可以免费取消预订吗？
+rent|租用；租金|Where can I rent a bicycle?|哪里能租自行车？
+trolley|手推车；有轨电车|Could you help me find a luggage trolley?|能帮我找一辆行李手推车吗？
+tram|有轨电车（常用英式）|Does this tram stop at the museum?|这班有轨电车在博物馆停吗？
+occupancy|入住率；使用状况；可容纳人数|The maximum occupancy is four people.|最多可入住四人。
+coverage|（保险）保障范围；（网络）覆盖范围|Does my insurance include emergency coverage abroad?|我的保险在国外也保障紧急情况吗？
+reimbursement|报销；偿还|What do I need to claim reimbursement for the delay?|我需要准备什么才能报销延误产生的费用？
+overnight|过夜；一整夜；连夜的|Is there an overnight train to Vienna?|有去维也纳的夜间列车吗？
+underpass|地下通道；下穿通道|Take the underpass to get across the road.|走地下通道到马路对面。
+roundabout|环岛；迂回的|Take the second exit at the roundabout.|在环岛走第二个出口。
+refundable|可退款的；可退还的|Is the deposit refundable?|这笔押金可以退吗？
+nonrefundable|不可退款的|My ticket is nonrefundable.|我的票不能退款。
+oversized|超大的；超尺寸的|Where do I drop off oversized luggage?|超尺寸行李在哪里托运？
+unattended|无人看管的|Please don't leave your bag unattended.|请不要让包无人看管。
+waiver|豁免；放弃权利的声明|Can I request a waiver of the change fee?|我可以申请免除改签费吗？
+detergent|洗涤剂|Is laundry detergent provided?|这里提供洗衣液吗？
+tide|潮汐；潮流|What time is high tide?|什么时候涨潮？
