@@ -63,7 +63,7 @@ try {
  await waitFor("!!scenarioPractice.model");
  assert.ok(await run("document.getElementById('scenario-input').value==='Could you slow it down?'&&document.getElementById('scenario-setup-status').textContent.includes('已就绪')"));
  await run("go('study');scenarioIndex=0;go('scenarios')");
- await run("window.fakeCalls=[];window.failNext=true;window.modelDestroyed=false;window.LanguageModel={availability:async()=> 'available',create:async()=>({destroy(){modelDestroyed=true},prompt:async(q,o)=>{fakeCalls.push([q,o.responseConstraint]);if(failNext){failNext=false;return '{}'}if(o.responseConstraint.required.includes('next'))return JSON.stringify({next:'What kind of guitar music do you usually play?'});return JSON.stringify({strength:'You shared your experience.',improve:'Use have been playing.',rewrite:'I have been playing guitar for ten years.'})}})};scenarios()");
+ await run("window.fakeCalls=[];window.failNext=true;window.modelDestroyed=false;window.LanguageModel={availability:async()=> 'available',create:async()=>({destroy(){modelDestroyed=true},prompt:async(q,o)=>{fakeCalls.push([q,o.responseConstraint]);if(failNext){failNext=false;return '{}'}if(o.responseConstraint.required.includes('next'))return JSON.stringify({next:'What kind of guitar music do you usually play?'});return JSON.stringify({quote:'guitar for 10 years',strength:'The duration is clear.',improve:'Use have been playing.',rewrite:'I have been playing guitar for ten years.'})}})};scenarios()");
  await click('[data-action=scenario-ai]');
  await waitFor('!!scenarioPractice.model');
  await fill('I play guitar for 10 years');
@@ -78,9 +78,21 @@ try {
  await waitFor("!!document.querySelector('#scenario-feedback')");
  assert.ok(await run("document.querySelector('#scenario-feedback').textContent.includes('I have been playing guitar for ten years.')"));
  assert.deepEqual(await run("Object.values(D.learn.events).filter(x=>x.method==='local-ai-practice').map(x=>[x.type,Object.hasOwn(x,'transcript')])"),[['scenario',false]]);
+ assert.ok(await run("document.querySelector('#scenario-feedback').textContent.includes('你最后说：I play guitar for 10 years')"));
+ assert.ok(await run("fakeCalls.at(-1)[0].includes('I play guitar for 10 years')&&!fakeCalls.at(-1)[0].includes('What kind of guitar music')&&!fakeCalls.at(-1)[0].includes('teacher\"')"));
+
  await click('#scenario-next');
  await waitFor("!!scenarioPractice.model");
  assert.ok(await run("modelDestroyed&&scenarioIndex===1&&scenarioPractice.entries.length===0"));
+ await fill('I like soft music');
+ await click('[data-action=scenario-send]');
+ await waitFor("!!document.getElementById('scenario-follow-up')");
+ await fill('pop');
+ await click('[data-action=scenario-feedback]');
+ await waitFor("!!document.querySelector('#scenario-feedback')");
+ assert.ok(await run("document.querySelector('#scenario-feedback').textContent.includes('你最后说：pop')&&document.querySelector('#scenario-feedback').textContent.includes('I like pop music.')&&!document.querySelector('#scenario-feedback').textContent.includes('What kind of')"));
+ await click('#scenario-next');
+ await waitFor("!!scenarioPractice.model");
  await click("[data-action=scenario-preset]");
  assert.ok(await run("!scenarioPractice.model&&!!document.querySelector('[data-action=scenario-finish]')"));
  console.log('PASS: primary next/last scene, draft preservation, completion, local AI fallback/grounding/feedback/privacy, and homepage-only return');
