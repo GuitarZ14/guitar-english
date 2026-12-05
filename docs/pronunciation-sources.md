@@ -21,3 +21,11 @@ Especially: the default display shows both the initial short /ɪ/ and an
 unstressed /ə/ variant. See
 [Cambridge Dictionary](https://dictionary.cambridge.org/us/pronunciation/english/especially)
 for its /ɪ/ entry and example audio.
+
+Example gloss popovers use the same data sources and add a reference reading
+for the terms emitted by the bundled example and sentence banks. Playback
+reuses a matching Heart word clip where available; otherwise it uses an
+installed local English speech voice (it does not make an API request).
+For this UI, staccato is shown as the broad US phonemic /stəˈkɑtoʊ/; compare the
+[Cambridge example pronunciation](https://dictionary.cambridge.org/pronunciation/english/staccato),
+which also marks the surface flap in its US transcription.
