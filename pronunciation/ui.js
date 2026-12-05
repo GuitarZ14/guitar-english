@@ -44,8 +44,6 @@
     b.textContent=label;b.disabled=disabled;
     b.classList.toggle('primary',phase!=='result');
     b.classList.toggle('ghost',phase==='result');
-    const next=p.querySelector('[data-pron-next]');
-    if(next)next.hidden=phase!=='result';
     p.querySelector('[role=status]').textContent=text;
   }
   const supported=()=>window.isSecureContext&&navigator.mediaDevices?.getUserMedia&&window.MediaRecorder&&window.Worker;
@@ -221,7 +219,6 @@
       const label=p.dataset.finalLesson==='true'?'查看练习总结':'下一句';
       next.textContent=label;next.setAttribute('aria-label',label);
       next.classList.remove('ghost');next.classList.add('primary');
-      p.querySelector('.pron-controls')?.append(next);
     }
   }
   function detach(){
