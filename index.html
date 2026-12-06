@@ -222,7 +222,7 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 .pron-result[hidden]{display:none}
 .pron-controls{display:flex;justify-content:center;align-items:center;gap:.55rem;flex-wrap:wrap}.pron-controls>button{min-height:44px}.pron-controls .pron-replay{color:var(--ink);background:#eef2f3}.pron-controls .pron-replay[aria-pressed=true]{border-color:var(--ink)}.pron-panel .pron-replay-note{color:var(--muted,#566670);min-height:0}
 .pron-result{margin-top:16px;text-align:left}
-.pron-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.pron-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}.pron-metrics-free{grid-template-columns:repeat(2,minmax(0,1fr))}.pron-coach-card p{overflow-wrap:anywhere}
 .pron-metric{padding:10px 6px;border-radius:10px;background:#f2ede2;text-align:center}
 .pron-metric span,.pron-metric strong{display:block}
 .pron-metric strong{margin-top:4px;font-size:1.08rem;white-space:nowrap}
@@ -458,7 +458,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 <script src="./vocabulary/daily-v1.js"></script>
 <script src="./vocabulary/travel-v1.js"></script>
 <script src="./vocabulary/british-v1.js"></script>
-<script src="./pronunciation/ui.js?v=speech-evidence-v1" defer></script>
+<script src="./pronunciation/ui.js?v=mode-coaching-v1" defer></script>
 <script>
 var S=[
 {e:"Intervals can express the pitch distance between two notes.",z:"音程可以表示两个音之间的音高距离。",k:["音程","音高","距离"],q:"What do intervals describe?",o:["The pitch distance between notes","The speed of picking","The thickness of strings"],w:["intervals","pitch","distance"]},
@@ -2798,13 +2798,13 @@ function submitAnswer(pick){
  r.retrying=false;r.exposed=true;r.explanation=true;r.lastResult=e;if(!first)r.results[mode].retry=e;
  eventOnce(e);checkpoint();step();
 }
-function pronunciationPanel(id,mode='shadow',draft=''){
+function pronunciationPanel(id,mode='shadow',draft='',promptText='',cueWords=[]){
  var free=mode!=='shadow';
  var transcript=free?'<details class="mt pron-transcript-check"><summary>核对本次录音的识别文字</summary>'+
   '<label for="expression-input" class="sr-only">我实际说的英文</label>'+
   '<textarea id="expression-input" data-pron-transcript maxlength="600" lang="en" placeholder="如果转写有误，改成你实际说的话">'+esc(draft)+'</textarea>'+
   '<div class="actions">'+button('用本次录音评分','pron-confirm-text','primary','data-pron-submit hidden')+'</div></details>':'';
- return '<section class="pron-panel" aria-label="本地发音评分" data-pronunciation="'+id+'" data-pronunciation-mode="'+mode+'" data-final-lesson="'+(ses.i+1===ses.ids.length)+'" data-phase="initial">'+
+ return '<section class="pron-panel" aria-label="本地发音评分" data-pronunciation="'+id+'" data-pronunciation-mode="'+mode+'"'+(mode==='expression'?' data-pron-prompt="'+esc(promptText)+'"':mode==='keywords'?' data-pron-cues="'+esc(JSON.stringify(cueWords))+'"':'')+' data-final-lesson="'+(ses.i+1===ses.ids.length)+'" data-phase="initial">'+
   '<div class="pron-controls">'+button('加载本地评分','pron-score','primary')+'<button type="button" class="ghost pron-replay" data-pron-replay aria-pressed="false" hidden>回听我的录音</button></div><p class="tiny" role="status" aria-live="polite">第一次需下载约 75 MB。'+(free?'发音在本机评分，自动转写由浏览器提供。':'只在这台设备评分，不上传录音。')+'</p>'+
   '<p class="tiny pron-replay-note" data-pron-replay-note aria-live="polite" hidden></p>'+transcript+'<div class="pron-result" data-pron-result hidden></div></section>';
 }
@@ -2848,7 +2848,7 @@ function speakingUI(s){
   '<h2>'+(cues.length?cues.map(function(x){return esc(x[0])}).join(' · '):esc(s.z))+'</h2><p>用自己的话组织句子，完成后再对照参考。</p>';
  var hint=expression&&r.expressionHint&&cues.length?'<p>'+cues.map(function(x){return esc(x[0])+'：'+esc(x[1])}).join(' · ')+'</p>':'';
  return card(controls+'<div class="wordcard">'+prompt+'</div>'+hint+
-  pronunciationPanel(ses.ids[ses.i],mode,r.draft||'')+
+  pronunciationPanel(ses.ids[ses.i],mode,r.draft||'',s.z,cues.map(function(x){return x[0]}))+
   '<div class="actions">'+(expression&&cues.length&&!r.expressionHint?button('关键词提示','expression-hint','ghost'):'')+
   button(guided?(expression?'下一步：关键词表达':'完成练习，看本句小结'):'完成练习，查看参考','speaking-manual',canSelfCheck?'ghost':'primary','data-pron-next data-next-label="'+(guided?(expression?'下一步：关键词表达':'完成练习，看本句小结'):'完成练习，查看参考')+'"')+
   (canSelfCheck?button('自评：独立表达达意','speaking-accept','primary'):'')+'</div>',expression?'expression-card':'');
@@ -2893,7 +2893,7 @@ function showSentenceRecap(s,r){
  var terms=keywords(s).slice(0,3);
  function scoreLine(mode){
   var scores=samples[mode]?.scores;
-  return scores?'<div class="recap-scores">发音 '+scores.accuracy+' · 流利 '+scores.fluency+' · 完整 '+scores.completeness+'（满分 100）</div>':'';
+  return scores?'<div class="recap-scores">发音 '+scores.accuracy+' · 流利 '+scores.fluency+(mode==='shadow'?' · 完整 '+scores.completeness:'')+'（满分 100）</div>':'';
  }
  function oralStatus(mode){
   var state=oral?.[mode];

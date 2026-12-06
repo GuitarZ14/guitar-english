@@ -75,7 +75,7 @@ fs.writeFileSync(wav,raw);
   assert.equal(await drill.count(),0);
   const good=mock();good.fluency=.96;good.accuracy=.96;
   await attempt(good,6);
-  assert.match(await focus.innerText(),/可以继续下一句/);
+  assert.match(await focus.innerText(),/可以继续/);
   assert.equal(await drill.count(),0);
   assert.equal(await p.getByRole('button',{name:'回听我的录音'}).count(),1);
   assert.deepEqual(errors,[]);
