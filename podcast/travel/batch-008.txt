@@ -1,0 +1,215 @@
+# airport | Airports and flights | 机场与航班
+@ airport-cancelled-overnight-voucher | 航班取消，今晚住哪里？ | Using an Airline Hotel Voucher | 听清改签之后谁给住宿凭证、接驳车从哪里出发。
++ moved to tomorrow's flight | 改到明天的航班
++ a hotel voucher | 酒店住宿凭证
++ the shuttle pickup point | 接驳车上车点
++ get back for check-in | 赶回来办值机
+> My flight has been cancelled and I've been moved to tomorrow's flight. The app says there may be a hotel voucher. Is this the desk I should ask at?
+< Yes. We have a room for you at the Airport Inn. I'll print the voucher now. Show it at the hotel with your boarding pass.
+> Do I need to pay the hotel and ask for the money back later, or will this cover the room?
+< It covers the room. Meals aren't included, but there's a separate food voucher you can use here until midnight.
+> How do I get to the hotel? It's the first time I've been at this airport.
+< The shuttle pickup point is outside door five on the arrivals level. The van runs every half hour and has the hotel's name on it.
+> And when should I come back tomorrow? The new flight leaves at nine.
+< The hotel shuttle starts at six. Take the six-thirty van if you want to get back for check-in before seven.
+? What does the hotel voucher cover? | The room, but not meals.
+? Where is the shuttle pickup point? | Outside door five on the arrivals level.
+! Ask where to get a room voucher and whether the hotel will charge you first. | Where can I get a hotel voucher? Do I need to pay the hotel first?
+
+# hotel | Hotels and accommodation | 酒店与住宿
+@ hotel-receive-parcel-front-desk | 旅行时网上买东西，酒店能代收吗？ | Having a Package Delivered to a Hotel | 发货前确认收件人写法、酒店是否收费及最晚取件。
++ accept a delivery | 代收快递
++ put my name on it | 写上我的名字
++ hold it at the front desk | 放在前台代保管
++ before I check out | 在我退房前
+> I'm staying here until Saturday. Can the hotel accept a small delivery for me if it comes while I'm out?
+< Yes. Put your full name and “guest” on the label, followed by the hotel address. Don't use just your room number.
+> I'm ordering a phone cable, so the package will be small. Do you charge to hold it at the front desk?
+< We don't charge for small packages. If it arrives before six, we'll send a message to your room.
+> I might not get back until nine tonight. Can I pick it up then, or do I need to wait until the morning?
+< You can collect it any time before ten. Bring your room key and tell us the name on the delivery.
+> What if it arrives after I check out?
+< If it's running late, contact the seller and ask them to change the delivery or hold it at a pickup point.
+? What should go on the label besides the hotel address? | The guest's full name and the word “guest.”
+? How late can the guest collect the package that evening? | Before ten.
+! Ask a hotel whether they can accept a delivery in your name and tell you when it arrives. | Can you accept a small delivery in my name and let me know when it arrives?
+
+# transit | City transit | 城市交通
+@ transit-bike-share-return-locked | 共享单车停回车桩，怎么确认结束？ | Returning a Shared Bike to a Dock | 区分锁上、还车成功和计时继续，听懂要换哪个车桩。
++ push it all the way in | 把车完全推到底
++ the light turns green | 指示灯变绿
++ the ride is still running | 这趟骑行还没结束
++ a dock on the other side | 另一边的车桩
+> I put the bike in this dock, but the app says the ride is still running. How do I know if I've returned it properly?
+< Push it all the way in until you hear a click. The light should turn green and the app should show the end time.
+> I can hear the click, but the light stays red. Is the dock broken, or am I using the wrong side?
+< The red light can mean this dock isn't working. Pull the bike out while the app still shows it as yours. Try a dock on the other side.
+> Okay, I can move it. The app has a small wheel going around now. Should I close it and go?
+< Wait for the confirmation. There, it says returned at four twelve. You can leave the bike now.
+> Thanks. Does that mean the meter stopped at four twelve too?
+< Yes. The receipt in the app will show that time and the final price.
+? What color shows a successful return at the dock? | Green.
+? What time did the app confirm the return? | Four twelve.
+! Tell a staff member the bike is in the dock but the rental hasn't stopped. | The bike is in the dock, but the app says the ride is still running. Could you help me check it?
+
+# trains | Rail and long-distance travel | 铁路与长途
+@ trains-night-berth-luggage | 夜火车上铺，行李往哪放？ | Finding Your Bunk on a Night Train | 听懂床位编号、行李放置和到站前提醒。
++ an upper bunk | 上铺
++ the rack above the door | 门上方的行李架
++ keep the aisle clear | 保持过道畅通
++ wake you before your stop | 到站前叫醒你
+> I've got a bed in compartment nine, but my ticket just says B. Is that the lower bunk? I don't want to leave my things on someone else's bed.
+< B is the upper bunk in this compartment. Your blanket and pillow are on the bed. Put your small bag on the rack above the door.
+> I have this big case too. Will it fit under the lower bed, or is that space just for the person sleeping there?
+< You can use the left side under the bed. Please keep the aisle clear. The person in the lower bunk is getting on at the next station.
+> Thanks. I'm getting off at six in the morning. Are you able to wake me before my stop?
+< Yes. I'll knock on the door at five forty. You can set an alarm too, but please keep the sound low.
+> Is there a light I can use without turning on the main one?
+< There's a small reading light by your pillow.
+? Which bunk does the traveler have? | The upper bunk.
+? When will the attendant knock on the door? | At five forty.
+! Ask where to store a large case and whether someone can wake you before your stop. | Where can I put this case? Could someone wake me before my stop?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+@ food-service-charge-tip-screen | 账单有服务费，刷卡还要给小费吗？ | Checking a Service Charge Before Tipping | 区分账单里的服务费和刷卡机上的可选小费。
++ service is included | 已含服务费
++ an optional tip | 自愿给的小费
++ the total at the bottom | 底部的总金额
++ press skip | 按跳过
+> Could I check something on the bill before I pay? There's a line that says service, but the card machine is also asking if I'd like to add a tip.
+< Service is included in the total at the bottom. The screen is asking for an optional extra tip. You can press skip.
+> So if I press skip, I'll pay exactly the amount shown here, with the service charge already in it?
+< That's right. The amount will show on the next screen before you tap your card.
+> Thanks. I just wasn't sure if the service line was the same as the tax. Are both included in this total?
+< Yes, both are already included. If you want, I can print a receipt that shows them separately.
+> That would be helpful. Can I have the receipt after I pay, rather than this copy of the bill?
+< Of course. Tap your card when the total appears. I'll bring the paid receipt over.
+? What does pressing skip do? | It skips the optional extra tip without removing the included service charge.
+? What kind of receipt does the customer ask for? | The paid receipt showing the charges.
+! Ask a server if the bill already includes service before selecting a tip on the machine. | Does this bill already include service, or is the tip on the screen the only service payment?
+
+# shopping | Shopping and payments | 购物与付款
+@ shopping-walking-shoes-size-width | 走路脚挤，买鞋要加码还是加宽？ | Trying on Shoes for a Walking Trip | 学会把脚趾顶住和鞋面挤脚区分开，试穿时问宽版。
++ pinch at the sides | 两侧夹脚
++ a wider fit | 更宽的版型
++ go up half a size | 大半码
++ walk around the shop | 在店里走走试试
+> I need shoes for a lot of walking. These feel long enough, but they pinch at the sides. Should I go up half a size?
+< If your toes have room, try a wider fit first. We have the same length in a wider version, but only in black.
+> Black is fine. I usually wear thick socks when I walk. Can I try them on with the socks I brought?
+< Of course. I can bring you one of each size so you can compare. Try both shoes, not just the one on your right foot.
+> The wider pair feels much better. Am I allowed to walk around the shop for a minute before I decide?
+< Yes. Try the stairs by the mirror too. Make sure your heel stays in place when you step down.
+> It does. My toes aren't hitting the front now either. I'll take the wide pair.
+< Great. I'll check that both shoes in the box are the wide fit before you pay.
+? Why does the clerk suggest a wider shoe instead of a longer one? | The toes already have enough room, but the sides pinch.
+? What should the customer check on the stairs? | Whether the heel stays in place going down.
+! Ask for the same shoe length in a wider fit, and ask to walk in it before buying. | Do you have this size in a wider fit? Could I walk around in it before I decide?
+
+# attractions | Tickets and activities | 景区门票和活动
+@ attractions-museum-bag-cloakroom | 博物馆不让背包进，寄存要多久？ | Checking a Bag at a Museum Cloakroom | 分清能带进去的小包、寄存凭证和离馆前的取件时间。
++ check my backpack | 寄存我的背包
++ carry a small pouch | 带一个小袋
++ keep the claim tag | 留好取包牌
++ collect it before closing | 关门前取回
+> The guard told me I can't take this backpack into the gallery. Is there a place to leave it, or do I need to go back to my hotel?
+< You can check it here. A small pouch is allowed, so take out anything you'll need while you're in the gallery.
+> I've got a notebook and my glasses in the bag. Is it okay to carry those by hand?
+< Yes. You can take a pencil too. Please don't take a pen into the room with the old prints.
+> All right. Is it free to check the bag? I don't have many coins left.
+< It's free. Keep the claim tag, and collect it before the cloakroom closes at five thirty.
+> The exhibition closes at six, doesn't it? Could I take my bag and then go back in?
+< You can collect it early, but the same bag rule still applies. I'd come out by five twenty if you want time to collect it.
+? What should the visitor keep to collect the bag? | The claim tag.
+? Which closes first, the exhibition or the cloakroom? | The cloakroom.
+! Ask whether a bag can be stored and what time you need to pick it up. | Can I leave my backpack here? What time do I need to pick it up?
+
+# rental | Car rental | 租车自驾
+@ rental-electric-charge-at-return | 租到电车，还车时要充到多少？ | Asking About an Electric Rental's Return Charge | 问清还车电量要求和附近充电点，不按燃油车经验猜。
++ the battery level | 电池电量
++ at least eighty percent | 至少百分之八十
++ a rapid charger | 快速充电桩
++ the charging cable in the trunk | 后备箱里的充电线
+> I usually rent a petrol car, but this one is electric. Does the battery have to be full when I bring it back?
+< No. It has ninety percent now. The return rule on your agreement says at least eighty percent.
+> Is there a rapid charger near the return lot? I don't want to spend a long time looking for one on the way to my flight.
+< There's one in the supermarket car park about three kilometers away. The screen at the charger tells you which payment methods it takes.
+> Do I need the cable in the trunk there, or does that charger have a cable attached?
+< That rapid charger has its own cables. The one in the trunk is for some slower chargers that don't have a cable.
+> Thanks. So I should leave time to charge before coming here and check the level on the dashboard?
+< Right. You can check it on the dashboard before you pull into the return area.
+? How much charge does this agreement require at return? | At least eighty percent.
+? Where is the nearby rapid charger? | In the supermarket car park.
+! Ask a rental agent how much battery to leave and where to find a nearby charger. | What battery level do I need when I return the car? Is there a charger near the return lot?
+
+# devices | Internet and devices | 网络与设备
+@ devices-print-a-document-library | 手机里有文件，出门怎么打印？ | Printing a Document at a Public Library | 询问游客能否打印、上传方法和黑白价格。
++ print from my phone | 从手机打印
++ a guest code | 访客码
++ one black-and-white page | 一页黑白打印
++ pick it up at the desk | 到柜台取
+> Hi. I have a one-page document on my phone. Can a visitor print here, or do I need a library card?
+< Visitors can print. I'll give you a guest code. Open the address on this card and upload your PDF from your phone.
+> Can I choose black and white? I don't need the logo to be in color, and I'm only printing one page.
+< Yes. Select black and white before you send it. One page is twenty cents. Color is more expensive.
+> Do I pay on that page, or can I pay at the printer? My card sometimes doesn't work on local websites.
+< Pay here at the desk. Tell me your guest code, and the job will come out behind me after I release it.
+> I can see a preview. Should I press send now?
+< Yes. Tell me the guest code once it says the document is waiting, and I'll print it for you.
+? Does the visitor need a library card? | No, a guest code is enough.
+? Where does the visitor pay? | At the desk.
+! Ask whether you can print a PDF from your phone as a visitor, and ask about the price. | Can visitors print a PDF from their phone here? How much is one black-and-white page?
+
+# errands | Travel errands | 旅途办事
+@ errands-barber-keep-length | 旅行时剪头发，怎么说只修边？ | Asking a Barber Not to Take Too Much Off | 用手势和具体部位说清长度，避免把修短说成剪很多。
++ a small trim | 稍微修一下
++ keep the length on top | 保留头顶的长度
++ tidy up around the ears | 修整耳朵周围
++ show me before you cut | 下剪前给我看一下
+> Hi. Do you take walk-ins? I'd like a small trim, but I don't want a big change because I'm going to a wedding tomorrow.
+< I have time in ten minutes. Do you want to take the same amount off all around, or keep the length on top?
+> Keep the length on top, please. I only want you to tidy up around the ears and the back of my neck.
+< Sure. Do you want the sides clipped very short, or should I just clean up the edges with scissors?
+> Scissors, please. Could you show me how much you'd take off before you cut?
+< Yes, about this much around the edges. We'll leave the parts that fall over the top of your glasses as they are.
+> That looks right. Can I come back in ten minutes, or should I wait here?
+< You can come back. I'll put your name down, and we'll start as soon as this chair is free.
+? Which part does the customer want to keep the same length? | The hair on top.
+? What tool does the customer prefer for the edges? | Scissors.
+! Ask for only the ends to be trimmed and for the stylist to show you the amount first. | I'd like just the ends trimmed. Could you show me how much you'll take off first?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-join-table-quiet-breakfast | 早餐没空位，能和陌生人拼桌吗？ | Asking to Share a Table at Breakfast | 先确认座位是不是有人，再礼貌聊一句，不打扰对方。
++ is this seat taken | 这个位置有人吗
++ mind if I sit here | 介意我坐这儿吗
++ make room for your tray | 给你的托盘腾个地方
++ leave for the station | 出发去车站
+> Morning. Is this seat taken? The other tables are full. I can wait if you're saving it for someone.
+< No, go ahead. Let me move my map and make room for your tray. Is the coffee station open yet?
+> Yes, but they're out of cups on this side. There are some next to the toast. Are you here for the weekend?
+< Just one night. I have to leave for the station in about twenty minutes. I'm trying to work out which exit is closest to the tram.
+> I came in through the side door yesterday. There's a tram stop right outside it. The front door takes you onto a different street.
+< Thanks, that's useful. Does the side door open in the morning?
+> I saw someone use it a few minutes ago. It's next to the coat rack, past the tall plant.
+< Great. I'll take that way. Enjoy your breakfast.
+? Where can the guest find coffee cups? | Next to the toast.
+? Which hotel door opens nearest the tram stop? | The side door by the coat rack.
+! Ask whether you may share a table, while making it easy for the other person to say no. | Is this seat taken? I don't mind waiting if you're saving it for someone.
+
+# help | Help and communication | 求助与沟通
+@ help-wrong-size-luggage-tag | 两个箱子长得像，拿错后怎么还？ | Returning a Look-Alike Bag to the Owner | 先报告拿错，再用吊牌和外观请工作人员联系，不自己拆包。
++ picked up the wrong bag | 拿错了行李
++ the same color and size | 颜色和大小一样
++ the tag doesn't match | 吊牌对不上
++ leave it with the desk | 交给柜台保管
+> I think I picked up the wrong bag at the bus station. I noticed the tag doesn't match when I got to my hotel.
+< Thanks for bringing it back. Was it on the coach from Brighton this afternoon, or on one of the morning trips?
+> The coach from Brighton. Mine is the same color and size, but it has a yellow ribbon on the handle. This one doesn't.
+< I'll check whether anyone reported a missing bag. Is your name on the label, or just a number from the driver?
+> It's my surname and a phone number. Can I leave this one with the desk while you look? I haven't opened it.
+< Yes. I'll write a receipt saying you've handed it in. There is a case with a yellow ribbon in our office, but please check the tag before you take it.
+> That sounds like mine. Can you show me the tag before I sign?
+< Of course. Compare it with the slip you got when you boarded.
+? What makes the traveler's own bag easy to identify? | A yellow ribbon on the handle.
+? What should the traveler compare before signing for the bag? | The bag tag and the slip from boarding.
+! Tell a coach station you took a similar-looking bag by mistake and want to hand it back. | I picked up a similar-looking bag by mistake. Can I leave it with you while you check for mine?
