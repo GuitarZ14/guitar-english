@@ -1,0 +1,214 @@
+# airport | Airports and flights | 机场与航班
+@ airport-seat-family-swap | 我和孩子没有分到一起 | Asking to Sit Together on a Flight | 讲清现有座位，问能否相邻而非只说想换座。
++ sit next to each other | 挨着坐
++ across the aisle | 隔着过道
++ two seats together | 两个相邻的座位
++ reprint the boarding passes | 重新打印登机牌
+> Excuse me. My daughter and I checked in together, but we're in different rows. Could you help us sit next to each other?
+< I'll check. She's in twelve A, and you're in nineteen C. Is it all right if neither of you keeps a window seat?
+> Yes. We don't mind where we sit. She just hasn't flown before, and I'd like to be beside her.
+< I can offer twenty-two C and D, but those are across the aisle. Or I have twenty-seven B and C, which are together.
+> Let's take twenty-seven. We can still board in the same group, right?
+< Yes. I'll reprint both boarding passes, and the app may take a minute to show the new seats.
+> Should I keep the old passes in case they scan my phone before it updates?
+< Use these paper ones today. They show the correct seats and have the new barcodes.
+? Which two seats did the traveler accept? | Twenty-seven B and C.
+? Why should they use the paper passes? | They show the updated seats and have the new barcodes.
+! Ask for adjacent seats for two adults even if neither seat is by the window. | Do you have two seats together? We don't need a window seat.
+
+@ airport-security-tray-left | 过安检后发现手表没拿 | Leaving a Watch in a Security Tray | 用通道、时间和可辨认的细节帮助工作人员查找。
++ leave it in the tray | 落在安检托盘里
++ the security lane | 安检通道
++ describe the strap | 描述表带
++ come to the desk | 到柜台来
+> I think I left my watch in the tray at security. Can I go back and check? I came through about ten minutes ago.
+< Please stay on this side. We can call the security desk. Do you remember which lane you used?
+> The one nearest the coffee stand. I was behind a family with a red suitcase. My watch has a green cloth strap.
+< Does it have a round face or a square face? They're holding two watches that were found this morning.
+> Round, with a small scratch next to the number three. Can they send it here? My flight starts boarding in half an hour.
+< They've found one that matches. The lost property desk is on this level, across from gate six. They can bring it there.
+> Great. What do I need to bring so they know it's mine?
+< Bring your boarding pass and describe the strap and the scratch again.
+? What kind of strap does the watch have? | A green cloth strap.
+? Which desk can the traveler go to without going back through security? | The lost property desk across from gate six.
+! Tell staff where you left a pair of glasses and give one detail that helps identify them. | I left my glasses in a security tray. The case is blue with my initials on it.
+
+# hotel | Hotels and accommodation | 酒店与住宿
+@ hotel-late-checkout-call | 下午才走，能晚点退房吗？ | Asking for a Later Checkout | 说出确切时间，听懂免费延迟和按小时收费的区别。
++ a late checkout | 延迟退房
++ at no extra charge | 不额外收费
++ until half past twelve | 到十二点半
++ leave the key at reception | 把钥匙交回前台
+> Hello, I'm in room eight. Is a late checkout possible today? My friend's coming for me at two, and I'm still packing.
+< Normal checkout is eleven, but I can extend it until half past twelve at no extra charge. Would that help?
+> It would. How much would it cost if I kept the room until two instead?
+< It's fifteen euros to stay until two, and we need to know before eleven so we can change the cleaning schedule.
+> I don't need the room that long. I'll check out at twelve thirty. Can I stay in the lobby until my friend arrives?
+< Of course. There's a table with outlets by the entrance if you want to use your laptop.
+> Perfect. Do I check out on my phone, or should I bring the key down?
+< Leave the key at reception, please. I'll put the later time on your booking now.
+? Until what time is the free extension? | Half past twelve.
+? What does the traveler have to do with the key? | Leave it at reception.
+! Ask for an extra hour in the room and ask whether it costs anything. | Could I check out an hour later? Is there an extra charge?
+
+# transit | City transit | 城市交通
+@ transit-metro-replacement-bus | 地铁这段停运，接驳车哪站下？ | Taking a Replacement Bus | 确认接驳车从哪上、哪站接回地铁，以及票是否通用。
++ a replacement bus | 接驳公交
++ stops at every station | 每个站都停
++ pick up the metro again | 再换回地铁
++ use the same ticket | 用同一张票
+> Does this metro go to Garden Square today? The line on the map is broken between here and Central.
+< Trains stop here this weekend. A replacement bus runs from the street outside to Central, and the metro starts again there.
+> Is the bus the one with a big letter R on the front? I see another bus going to Central as well.
+< Take the one marked R. It stops at every closed metro station. The regular bus takes a longer route.
+> I bought a day pass this morning. Do I need a separate ticket for the replacement bus?
+< No, use the same pass. Just show it to the person by the front door.
+> When I get to Central, where do I pick up the metro again?
+< Get off by the shopping center and follow the green arrows down to platform two. Garden Square is two stops from there.
+? Which bus should the traveler take? | The replacement bus marked R.
+? Where should the traveler go to catch the metro again? | Follow the green arrows to platform two at Central.
+! Ask whether a rail ticket covers a replacement bus and where the bus stops. | Can I use my rail ticket on the replacement bus? Where does it stop?
+
+# trains | Rail and long-distance travel | 铁路与长途
+@ trains-carriage-split | 火车中途分成两列，我坐哪节？ | Getting on the Right Part of a Train | 听懂列车分离的通知，按车厢标号找对去向。
++ the front four carriages | 前四节车厢
++ this part splits off | 这一部分会分离
++ stay on the train | 不用下车
++ the letter by the door | 车门旁边的字母
+> Is this the train to the coast? The board says both Seaford and Elm Bay, but the sign on this door only says Elm Bay.
+< It's one train until Milltown. Then it splits in two. The front four carriages go to Seaford, and the back three go to Elm Bay.
+> I'm going to Seaford. I have a seat on my ticket, but I can't see where the carriage number is.
+< Your ticket says carriage C. Look for the letter by the door. We're at F now, so walk three carriages toward the front.
+> Do I have to get off at Milltown to move, or can I walk through the train before it splits?
+< You can walk through now, but it's easier with luggage to move along the platform before you board.
+> I'll do that. How long do I have?
+< Three minutes. Carriage C is just past the stairs.
+? Where does the train divide? | At Milltown.
+? What should the traveler look for on the outside of the carriage? | The letter C by the door.
+! You're going to the second destination on a shared train. Ask whether you need to sit at the front or the back. | I'm going to the second destination on the sign. Do I need to sit in the front or the back?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+@ food-bakery-choose-by-texture | 面包柜前，想挑不太甜的 | Choosing Something at a Bakery | 不认识品名时，用口感、馅料和甜度来问。
++ not too sweet | 不太甜
++ a crisp outside | 外面是脆的
++ sweet filling | 甜味馅料
++ take it with me | 我带走
+> I'd like something with my coffee, but I don't want anything too sweet. What's the difference between those two pastries?
+< The round one has a sweet almond filling. The long one has a crisp outside and a little cheese in the middle.
+> Is the long one soft inside, or is it quite hard all the way through? I'm looking for something easy to eat on the train.
+< It's soft in the middle. If you'd prefer bread, we also have a small olive roll. That one doesn't have any filling.
+> The cheese pastry sounds good. Could you warm it up a little, but not so much that it's too hot to carry?
+< Sure. I'll leave it in the oven for just a minute. Are you having coffee here as well?
+> I'll take everything with me. Could you put the pastry and a napkin in a separate bag?
+< Yes. Here is your coffee, and I'll bring the bag over when the pastry is ready.
+? What is in the round pastry? | Sweet almond filling.
+? What should go in the separate bag with the cheese pastry? | A napkin.
+! At a bakery, ask for something savory that doesn't have a hard crust. | Do you have something savory with a soft crust?
+
+# shopping | Shopping and payments | 购物与付款
+@ shopping-card-declined-no-charge | 刷卡失败，手机却提示扣款 | Checking a Declined Card Payment | 先区分付款失败和银行暂扣，再决定要不要重刷。
++ the payment didn't go through | 支付没有成功
++ the app shows a charge | 应用显示一笔扣款
++ a pending transaction | 一笔待处理的交易
++ try another card | 换一张卡试试
+> The machine says the payment didn't go through, but my phone shows a charge. Could you check before I tap again?
+< Yes. The till says declined, and there isn't a sale on our side. Does your app say completed or pending?
+> It says pending. It's for the same amount as this jacket. I just don't want to pay twice.
+< I understand. I can print a copy of the declined receipt. Keep it in case you need to ask your bank about the pending amount.
+> Thanks. Can I pay with another card and keep both receipts?
+< Yes. The declined one will say that at the bottom. I'll give you a separate receipt for the successful payment.
+> If my card app still shows both tomorrow, should I call the shop or the bank first?
+< Ask your bank about the pending one. If it becomes a completed charge, bring both receipts back and we'll check our records.
+? What word appears in the bank app? | Pending.
+? What should the traveler do if the first entry becomes a completed charge? | Bring both receipts back so the shop can check its records.
+! The terminal times out and your bank sends an alert. Ask for the shop's payment status before retrying. | My bank sent an alert when the terminal timed out. Can you check whether you received the payment before I try again?
+
+# attractions | Tickets and activities | 景区门票和活动
+@ attractions-theater-restricted-view | 剧场的遮挡座到底看不看得到？ | Buying a Theater Seat with a Restricted View | 听懂座位具体挡在哪里，以及差价换来了什么。
++ a restricted view | 视线有遮挡
++ the left edge of the stage | 舞台左边缘
++ seats further back | 靠后一些的座位
++ not worth the extra cost | 不值得多花这笔钱
+> The seat map shows two cheap seats in row D. It says “restricted view.” Is that because they're too close to the stage?
+< No, there's a pillar on the left. You can see the middle of the stage, but you won't see the left edge from either seat.
+> Is much of the play on that side? My friend doesn't mind sitting further back if the view is better.
+< The opening scene takes place there. I have two seats in row K with a clear view. They're eight pounds more each.
+> Are those seats in the middle, or right at the end of the row?
+< Near the middle. One is on the aisle, and the other is next to it.
+> Let's take those. The cheaper seats aren't worth it if we miss the beginning.
+< All right. I'll email your tickets. Doors open half an hour before the play.
+? What limits the view in row D? | A pillar blocks the left edge of the stage.
+? How much extra is each row K seat? | Eight pounds.
+! Ask whether a handrail blocks the whole stage or just part of it. | Does the handrail block the whole stage, or only part of it?
+
+# rental | Car rental | 租车自驾
+@ rental-city-meter-license | 停车表要输入哪一个车牌？ | Using a Street Parking Meter | 找到正确的计费区和车牌输入规则，别把停车票放错位置。
++ the plate number | 车牌号
++ the parking zone | 停车收费区
++ leave the ticket on the dash | 把停车票放在仪表台上
++ pay for another hour | 再付一小时
+> Is this meter for the whole street? I parked on the opposite side, and the machine is asking for a parking zone.
+< Use the zone on the sign next to your car. This side is zone seven, but the spaces across the road are in zone nine.
+> That's why the number didn't match. It asks for the plate number too. Do I include the spaces on the license plate?
+< No. Enter the letters and numbers without spaces. Check them on the screen before you pay.
+> Will it print a ticket, or do I need to leave something on the dash?
+< There isn't a paper ticket. The parking officer checks your plate number. Keep the email receipt if you enter your address.
+> Can I pay for another hour at this machine later?
+< Only if your stay remains under the two-hour limit on that sign.
+? Which zone applies to the traveler? | Zone nine, across the road.
+? Does the traveler need to leave a ticket on the dash? | No, officers check the plate number.
+! Ask which zone applies and whether a printed ticket is needed. | Which parking zone is this? Do I need to leave a printed ticket in the car?
+
+# devices | Internet and devices | 网络与设备
+@ devices-adapter-laptop-grounded | 国外插座不一样，电脑用什么转换头？ | Buying the Right Plug Adapter | 让店员看插头和电源标识，区别转换插头与转换电压。
++ a plug adapter | 插头转换器
++ a grounded plug | 带接地的插头
++ check the label | 看一下标识
++ change the voltage | 改变电压
+> I need to plug this laptop in at my hotel. I brought a travel adapter, but it only has two holes and my plug has three pins.
+< Let me see the plug. You'll need an adapter that takes a grounded plug. Which country will you use it in?
+> Here in the UK. Do I need something that changes the voltage as well?
+< Check the label on the laptop charger. This one says one hundred to two hundred and forty volts. You only need the plug adapter for it.
+> Good. I have a hair dryer too, but I didn't bring it with me. Can I use the same adapter for that?
+< Don't assume so. Check the dryer's label and the adapter's rating first. An adapter like this doesn't change the voltage.
+> Understood. I'll buy it for the laptop only. Can I return it if the plug doesn't fit?
+< Yes. Keep the packaging and your receipt.
+? Why doesn't the traveler need a voltage converter for the laptop charger in this scene? | The charger is rated for 100 to 240 volts.
+? What should the traveler keep in case they need to return the adapter? | The packaging and receipt.
+! Show a clerk your charger and ask if you need an adapter or a voltage converter. | Could you look at the label on my charger? Do I need a plug adapter or a voltage converter?
+
+# help | Help and communication | 求助与沟通
+@ help-umbrella-borrow-neighbor | 忽然下大雨，问旅店能不能借伞 | Borrowing an Umbrella at Reception | 礼貌问借用方式，听清归还时间和押金。
++ borrow an umbrella | 借一把伞
++ leave a deposit | 留一笔押金
++ bring it back dry | 晾干后再拿回来
++ hand it back in the morning | 早上还回来
+> It's pouring outside and I left my jacket in the car. Does the guesthouse have an umbrella I could borrow until tomorrow?
+< We lend out the blue ones by the door. If you take one, leave a five-euro deposit at reception.
+> That's fine. I'm meeting my sister for dinner, so I might not get back until after the desk closes.
+< Then hand it back in the morning. Please don't leave it on the street or with the restaurant.
+> Do you want me to bring it back dry? It's likely to be wet when I get in tonight.
+< No, put it in the stand by the stairs overnight. Tell me its number tomorrow and I'll give the deposit back.
+> This one has a number twelve on the handle. Should I write that down anywhere?
+< I'll put it on this slip with your room number. Take the slip with you.
+? How much is the deposit? | Five euros.
+? Where should the traveler leave a wet umbrella overnight? | In the stand by the stairs.
+! Ask to borrow an umbrella for the afternoon and find out when the desk closes. | Could I borrow an umbrella for the afternoon? What time does the desk close?
+
+# essentials | Travel problems | 旅行中的小麻烦
+@ essentials-public-toilet-coins | 公厕只收硬币，手上没有零钱 | Finding a Public Toilet Without Coins | 听懂付款限制，同时问清最近不用硬币的替代地点。
++ takes coins only | 只收硬币
++ no change given | 不找零
++ break a note | 把纸币换成零钱
++ past the market | 经过市场再往前
+> Do you know if these toilets take a card? I only have a ten-euro note, and the machine has a slot but no screen.
+< This one takes coins only. It costs fifty cents and doesn't give change. Do you have a one-euro coin at least?
+> No. Is there a place nearby where I could break this note? I don't need to buy anything.
+< The stall by the market sells water, but it may not make change without a purchase. There's a free toilet in the public library.
+> Is the library open today? It's Sunday, and a lot of things seem to be shut.
+< It opens at noon on Sundays. It's past the market, on the same side. You're about five minutes away.
+> Great, I'll go there. Do I need a library card to get in?
+< No. The toilets are in the entrance hall, before the library gates.
+? How much does the coin-operated toilet cost? | Fifty cents.
+? Can a visitor use the library toilets without a library card? | Yes, they are before the entrance gates.
+! Ask where there is a toilet that accepts a card or is free. | Is there a toilet nearby that takes a card, or one that's free to use?
