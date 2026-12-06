@@ -31,7 +31,7 @@ const url=process.env.GE_TEST_URL;
    await p.evaluate(([a,c])=>{go(a);go(c)},[from,dest]);assert.equal(await back.count(),1,dest);
    assert.equal((await back.innerText()).trim(),label,dest);await back.click();assert.equal(await p.evaluate(()=>tab),from,dest);
   }
-  for(const [from,label] of [['review','返回复习中心'],['bank','返回句库'],['mistakes','返回我的错题'],['favorites','返回我的收藏'],['special','返回专项训练']]){
+  for(const [from,label] of [['review','返回复习中心'],['bank','返回词句库'],['mistakes','返回我的错题'],['favorites','返回我的收藏'],['special','返回专项训练']]){
    await p.evaluate(x=>{go(x);beginSession([0],'单句学习')},from);
    assert.equal(await back.innerText(),label);
    await p.evaluate(()=>{go('today');resume()});assert.equal(await back.innerText(),label);
