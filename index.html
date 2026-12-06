@@ -67,11 +67,7 @@
 .plan-link strong{display:block;font-size:23px;line-height:1.35}
 
 .library-section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:clamp(12px,2.5vw,32px);margin:0 0 16px}
-.library-section button,.word-bank-controls button{min-height:44px}
-.word-bank-controls{display:flex;flex-wrap:wrap;align-items:end;gap:8px 16px;margin-bottom:12px}
-.word-bank-controls .segments{flex:0 1 16rem}
-.word-bank-controls label{display:grid;gap:4px;flex:0 1 13rem;font-size:var(--small,13px)}
-.word-bank-controls select{min-height:44px}
+.library-section button{min-height:44px}
 .word-bank-row{border-top:1px solid var(--line);padding:12px 0}
 .word-bank-line{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:.5rem}
 .word-bank-head{display:grid;gap:.28rem;min-width:0}
@@ -2926,16 +2922,15 @@ function renderWordBankResults(){
  button('下一页','word-bank-next','',wordBankPage+1>=pages?'disabled':'')+'</div>':'');
  audioStatus();
 }
-function wordBankContent(){
+function wordBankTopics(){
  var topics=[['mix','全部'],['g','吉他教学'],['d','日常交流']];
  if(wordBankKind==='word')topics.push(['t','旅行']);
- return card('<div class="word-bank-controls"><div class="segments" role="group" aria-label="词库分类">'+
- [['word','单词'],['phrase','固定词组']].map(function(x){
-  return button(x[1],'word-bank-kind',wordBankKind===x[0]?'selected':'','data-value="'+x[0]+'" aria-pressed="'+(wordBankKind===x[0])+'"');
- }).join('')+'</div><label>主题<select id="word-bank-topic" aria-label="词库主题">'+topics.map(function(x){
-  return '<option value="'+x[0]+'"'+(x[0]===wordBankTopic?' selected':'')+'>'+x[1]+'</option>';
- }).join('')+'</select></label></div>'+
+ return topics;
+}
+function wordBankContent(){
+ return card(field('词库分类','word-bank-kind',[['word','单词'],['phrase','固定词组']],wordBankKind)+
  '<label class="search">'+icon('search')+'<input type="search" id="word-bank-search" aria-label="搜索词库" placeholder="搜索英文或中文…" value="'+esc(wordBankQuery)+'"></label>'+
+ field('词库主题','word-bank-topic',wordBankTopics(),wordBankTopic)+
  '<div id="word-bank-results" class="mt"></div>');
 }
 function bank(){
@@ -3540,7 +3535,13 @@ function handleAction(action,b){
  case 'favorite':toggleFavorite(b.dataset.key,b.dataset.favoriteLookup);break;
  case 'sentence-star':toggleSentenceStar(b);break;
  case 'bank-section':if(value==='words'||value==='sentences'){bankSection=value;bank();V.querySelector('.library-section [aria-pressed=true]')?.focus({preventScroll:true})}break;
- case 'word-bank-kind':if(value==='word'||value==='phrase'){wordBankKind=value;if(value==='phrase'&&wordBankTopic==='t')wordBankTopic='mix';wordBankPage=0;bank();V.querySelector('.word-bank-controls [aria-pressed=true]')?.focus({preventScroll:true})}break;
+ case 'word-bank-kind':if(value==='word'||value==='phrase'){wordBankKind=value;if(value==='phrase'&&wordBankTopic==='t')wordBankTopic='mix';wordBankPage=0;bank();V.querySelector('[data-action=word-bank-kind][aria-pressed=true]')?.focus({preventScroll:true})}break;
+ case 'word-bank-topic':
+  if(!wordBankTopics().some(function(x){return x[0]===value}))break;
+  wordBankTopic=value;wordBankPage=0;stopAudio();hideWordTooltip();
+  V.querySelectorAll('[data-action=word-bank-topic]').forEach(function(btn){
+   var active=btn.dataset.value===value;btn.classList.toggle('selected',active);btn.setAttribute('aria-pressed',String(active));
+  });renderWordBankResults();break;
  case 'word-bank-prev':case 'word-bank-next':
   wordBankPage+=action==='word-bank-next'?1:-1;stopAudio();renderWordBankResults();V.querySelector('#word-bank-search')?.focus();V.querySelector('#word-bank-search')?.scrollIntoView({block:'center'});break;
  case 'word-bank-detail':var row=b.closest('[data-word-bank-key]'),detail=row?.querySelector('.word-bank-detail'),entry=row&&wordBankSource().find(function(x){return kk(x)===row.dataset.wordBankKey});
@@ -3699,7 +3700,6 @@ window.addEventListener('scroll',function(){if(wordTooltipPinned)placeWordToolti
 window.addEventListener('resize',placeWordTooltip);
 document.addEventListener('click',function(e){var b=e.target.closest('[data-action],[data-t]');if(!b||b.disabled)return;if(b.dataset.action)handleAction(b.dataset.action,b);else handleAction(b.dataset.t,b)});
 document.addEventListener('change',function(e){var el=e.target;if(el.id==='keyword-rate-input'){setSpeed(Math.round(Number(el.value)*10)/10);return}var action=el.dataset.trainingPref;if(!action)return;changePreference(action,el.value);var next=document.querySelector('[data-training-pref="'+action+'"]');if(next)next.focus({preventScroll:true})});
-document.addEventListener('change',function(e){if(e.target.id==='word-bank-topic'){wordBankTopic=e.target.value;wordBankPage=0;stopAudio();hideWordTooltip();renderWordBankResults()}});
 document.addEventListener('input',function(e){if(e.target.id==='keyword-rate-input'){syncKeywordRate(e.target.value);return}if(e.target.id==='favorite-search'){favoriteSearch[favoriteTab]=e.target.value;stopAudio();paintFavoriteResults();return}if(e.target.classList.contains('audio-rate-input')){setSpeed(e.target.value);return}if(e.target.id==='expression-input'){if(ses){itemState().draft=e.target.value;checkpoint()}if(ws)ws.draft=e.target.value}if(e.target.id==='word-bank-search'){wordBankQuery=e.target.value;wordBankPage=0;stopAudio();hideWordTooltip();renderWordBankResults();return}if(e.target.id==='bank-search'){var input=e.target,pos=input.selectionStart;bankSearch=input.value;bankPage=0;bank();var next=document.getElementById('bank-search');next.focus();next.setSelectionRange(pos,pos)}if(e.target.id==='replay-limit'){D.learn.replayLimit=Math.max(0,Math.min(100,Number(e.target.value)||0));save()}});
 window.addEventListener('focus',function(){if(UID)syncAccount()});
 window.addEventListener('pagehide',function(){resetStudyTimer();sentenceRecapLocal=null;if(ses)checkpoint();rememberWords();stopAudio();stopRecognition()});
