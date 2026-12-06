@@ -1,0 +1,142 @@
+# airport | At the airport | 机场与航班
+@ airport-carry-on-check | 登机口要求托运行李 | When a Carry-On Has to Be Checked | 听清为什么要托运、哪些东西先拿出来、到哪里取箱子。
++ check it at the gate | 在登机口办理托运
++ take the battery out first | 先把电池取出来
++ pick it up at baggage claim | 去行李提取处取
++ keep the tag until you get your bag | 拿到行李前留好行李牌
+> Hi. The agent at check-in said I could bring this suitcase on board. Has something changed?
+< It still meets the carry-on size limit. We're short on overhead space today, so we're asking some passengers to check their bags at the gate.
+> I have a power bank in the front pocket and my medication in a pouch. Can I take those out before you tag it?
+< Yes, please do. Put both in the small bag you'll keep with you. You can take a minute to move anything else you need during the flight.
+> When we land, will the suitcase be waiting by the plane door?
+< Not for this flight. Pick it up at baggage claim. The tag shows the destination, but you'll need to check the screens for the belt number.
+> Is there a fee for checking it here? I haven't paid for a checked bag.
+< There's no fee in this case. I'll attach a tag and give you the receipt. Keep it until you have your bag.
+? Why is the traveler being asked to check a bag that fits? | The plane is short on overhead space. The bag is not over the size limit.
+? Where should the traveler look for the suitcase after landing? | At baggage claim, after checking the screen for the belt number.
+! Tell the agent your passport is inside and ask for time to take it out. | My passport is still inside. Could I take it out before you tag the suitcase?
+
+@ airport-boarding-name | 机票姓名和护照对不上 | Checking a Name Before Boarding | 听懂名字是显示顺序不同，还是拼错了一个字母。
++ the letters are in a different order | 字母顺序不一样
++ the names are shown in reverse order | 姓和名的显示顺序反了
++ can you check the spelling | 能帮我核对拼写吗
++ print a new boarding pass | 重新打印登机牌
+> Excuse me. My boarding pass says Chen Min, but the app shows Min Chen. Will I have a problem at the gate?
+< Could I see the passport and the boarding pass? The screen and the app don't always show the family name first.
+> Here you go. I also noticed the app has Chen with the last two letters the other way around. Can you check the spelling in the booking?
+< Let me compare them. The order of the names is fine, but you're right about the spelling. I'll check whether our desk can correct that.
+> Do I need to cancel the whole ticket and book again?
+< Please don't cancel anything. For this booking I can fix the spelling here, but the correction has to go through before you go to security.
+> How will I know when it's been updated? The app still shows the old name.
+< I'll print a new boarding pass once it's saved. Check the spelling with me before you leave the desk.
+? What does the agent say is the actual issue? | The spelling of the surname is wrong. The order in which the names are shown is not the problem.
+? What should the traveler do before leaving the desk? | Check the spelling on the newly printed boarding pass.
+! Your first name has an extra letter on the boarding pass. Ask for help without assuming a new ticket is needed. | There's an extra letter in my first name on the boarding pass. Could you check if it can be corrected?
+
+# hotel | At the hotel | 酒店与住宿
+@ hotel-deposit-hold | 退房后押金还没退 | Asking About a Hotel Card Hold | 区分最终房费和信用卡上的暂扣，问何时解除。
++ a temporary hold | 暂扣额度
++ still showing as pending | 仍显示待处理
++ when will the hold be released | 暂扣什么时候解除
++ an itemized receipt | 列明各项费用的收据
+> I checked out this morning. My card app shows a payment for the room and another amount for two hundred dollars. Were both amounts charged?
+< Let me open the folio. The room payment has gone through. The other amount is the temporary hold we put on the card when you checked in.
+> It still shows as pending. Is that why it hasn't disappeared from the app?
+< Most likely. We released it from our system at checkout. Your card issuer may still show it for a few business days.
+> Is there anything I should keep in case I need to ask my bank about it later?
+< I can email you an itemized receipt. It shows the final amount charged for the room and breakfast. I'll also give you the release reference for the hold.
+> So the breakfast was part of the final payment, not taken out of that second amount?
+< Exactly. Breakfast is listed on the receipt. If the pending amount turns into a completed charge, contact us with the reference and we'll look into it.
+? Which amount is still pending? | The extra two hundred dollars. The actual room payment has gone through.
+? What two things can the hotel give the guest? | An itemized receipt and the reference for the release of the temporary hold.
+! Your card shows a separate pending amount after checkout. Ask whether it is an actual charge. | I see a separate amount marked pending. Is that a temporary hold, or was I charged for something else?
+
+# transit | Getting around | 城市交通
+@ transit-contactless-gate | 地铁出站刷错设备 | Tapping Out with the Same Device | 听懂为什么进站用手机，出站不能改刷实体卡。
++ tap out with the same device | 用同一台设备刷出站
++ the gate won't open | 闸机打不开
++ put some charge back in my phone | 给我的手机充一点电
++ ask at the staffed gate | 去有工作人员的闸机问
+> My phone died on the train. I tapped in with it, but I tried my bank card here and the gate won't open.
+< Was it the same bank account linked to your phone?
+> Yes. The physical card and the phone are both linked to the same account. I thought the reader would treat them as one card.
+< The reader sees them as different ways of paying. You normally need to tap out with the same device you tapped in with.
+> What should I do now? I have a charging cable in my bag, but no wall plug.
+< There's a charging point just inside the gate. If your phone starts up again, try tapping out with it. If not, ask at the staffed gate on the left.
+> Should I try the physical card again before I go over there?
+< No. Tell the attendant exactly where you tapped in and that it was your phone. They can check the trip and explain how to leave the station.
+? Why didn't the bank card open the gate? | The system sees the physical card and the phone as different payment devices, even if they share a bank account.
+? What does the employee suggest if the phone doesn't start? | Ask at the staffed gate on the left and explain where and how the trip began.
+! You used your watch to enter, but you are holding your phone at the gate. Ask whether you need to switch back. | I tapped in with my watch. Do I need to use the watch to tap out too?
+
+# trains | Trains and coaches | 铁路与长途
+@ trains-seat-reservation | 火车票有票但不一定有座 | Finding Out Whether Your Seat Is Reserved | 分清车票、座位预订、车厢号和可坐的区间。
++ a ticket is not a seat reservation | 车票不等于座位预约
++ is this seat taken | 这个座位有人吗
++ reserved from the next stop | 从下一站起有人预订
++ look for coach D | 找 D 号车厢
+> Hi. I'm on the ten thirty train. My ticket says coach D, but I can't find a seat number. Is a seat included?
+< Coach D is the part of the train your ticket is valid for. A ticket is not always a seat reservation. Let me see the second page.
+> The second page just has a barcode and my destination. Does that mean I have to stand the whole way?
+< Not necessarily. An empty seat is fine if it doesn't have a reservation for your part of the trip. Look at the little display above it.
+> This seat is empty, but the display says reserved from Westbridge. We haven't reached Westbridge yet.
+< You can sit there for now, but you'll need to move at Westbridge if the person with the reservation gets on. Are you going past that stop?
+> Yes, I'm going two stops farther. I'd prefer not to move halfway through.
+< Try the row behind you. Those two seats are free for the whole journey, according to the displays.
+? Why might the traveler have to move from the first empty seat? | Someone has it reserved from Westbridge, and the traveler is riding beyond that stop.
+? What helps the traveler find a seat for the whole trip? | The reservation display above each seat, not just whether the seat is empty now.
+! You have a valid ticket but aren't sure whose seat you're in. Ask the conductor to check. | I have a ticket, but I'm not sure I have a reserved seat. Could you check whether I can sit here?
+
+# food | Food and drink | 餐厅与咖啡店
+@ food-split-bill | 两个人结账，如何分开付 | Splitting a Restaurant Bill | 练习按各自点单结账，共享菜品平分。
++ could we pay separately | 我们能分开付款吗
++ split the starter between us | 前菜费用我们平分
++ put the drinks on my bill | 饮料都算我这单
++ the service charge is already included | 已经包含服务费
+> Could we pay separately, please? We shared a starter, but we ordered different main courses.
+< Sure. It's easiest if you tell me whose dishes are whose. Who had the fish?
+> That was mine. My friend had the burger. Could you split the starter between us and put both drinks on my bill?
+< No problem. I'll make two bills: you have the fish, both drinks, and half the starter. Your friend has the burger and the other half.
+> Thanks. I see a service charge at the bottom of this copy. Is that already included in what we'll pay?
+< Yes. I split it between the two bills in the same proportion as the food and drinks. There's no need to add it again.
+> Great. I'll pay by card. My friend only has cash. Is that okay?
+< That's fine. I'll take your card here, and then I can bring the change and a separate receipt for your friend.
+? Who pays for the two drinks? | The traveler who ordered the fish puts both drinks on their bill.
+? What already appears in the amount to pay? | The service charge is already included, so they don't need to add it again.
+! One person had the dessert, but you shared a pizza. Ask to separate the dessert and split the pizza. | Could you put the dessert on her bill and split the pizza between us?
+
+# attractions | Tickets and sights | 景区门票和活动
+@ attractions-timed-ticket | 博物馆预约快迟到了 | Arriving Late for a Timed Museum Ticket | 分辨预约入场时间、宽限和最后入场时间。
++ a timed entry ticket | 指定时间入场的票
++ is there a grace period | 是否有宽限时间
++ the next available slot | 下一个可预约时段
++ last entry is at four thirty | 最晚入场是四点半
+> Hello. I booked a ticket for two o'clock, but the bus got stuck in traffic. It's twenty past two now. Can I still go in?
+< Let me see the booking. This is for the regular museum, not the special exhibition. For regular entry today, there's a thirty-minute grace period.
+> So I have until half past two to scan in. Is the line outside the main doors the right one?
+< That's the line to buy tickets. Since you've already booked, use the entrance on the right and have the QR code ready.
+> My friend has the same time but won't get here until three. Can I scan both tickets now and let her join me inside?
+< No. She'll need to scan her own ticket at the entrance. If she misses the grace period, ask the ticket desk about the next available slot.
+> Is it worth her coming if the next slot is late in the day?
+< It depends how much time she wants inside. Last entry is at four thirty, and the galleries close at five.
+? Which entrance should the traveler use now? | The entrance on the right, for people who already booked.
+? Why can't the traveler scan the friend's ticket now? | The friend has to use her ticket herself when she arrives.
+! Your walking tour starts in ten minutes, but you are on the wrong street. Ask whether they can move your booking. | I'm running late for the tour. Is there room on the next tour, or do I need to keep this booking?
+
+# devices | Phones and useful services | 网络与设备
+@ devices-esim-data | eSIM 已安装却上不了网 | Getting Mobile Data to Work on a Travel eSIM | 分清装好 eSIM 与选对数据线路，听懂哪些设置不用删改。
++ which line is set for mobile data | 目前移动数据用的是哪条线路
++ switch mobile data to the travel line | 把移动数据切到旅行线路
++ turn off Wi-Fi for a moment | 暂时关掉 Wi‑Fi
++ you don't need to delete it | 不用删掉它
+> I installed a travel eSIM at the hotel. The name shows up on my phone, but I can't use maps away from Wi-Fi.
+< Can you open your mobile data settings? Which line is selected for data right now?
+> It says Primary. That's my regular number from home. I thought the new line would take over as soon as I installed it.
+< Installation adds the line, but it doesn't always make it the data line. Try selecting Travel for mobile data. Keep your regular number installed if you still need it.
+> I'll select Travel. Should I delete the old line so the phone doesn't switch back?
+< No, you don't need to delete it. Check whether your phone has automatic switching, and leave that off if you want to choose the data line yourself.
+> How do I tell if it's working here? The shop Wi-Fi is still connected.
+< Turn off Wi-Fi for a moment, then try loading a new place in the map. If it doesn't load, we can check the travel plan's instructions next.
+? What was the phone using for mobile data before the change? | The regular home line, labeled Primary.
+? How can the traveler test the eSIM without the shop Wi-Fi? | Turn Wi-Fi off briefly and try loading a new place in the map.
+! Your eSIM appears in settings, but the phone still uses your regular line. Ask somebody to point out the relevant setting. | The travel eSIM is installed, but I'm still using my regular line. Could you show me where to change the mobile data line?
