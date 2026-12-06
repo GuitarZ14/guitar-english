@@ -1,0 +1,60 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright');
+const url=process.env.GE_TEST_URL;
+(async()=>{
+ const b=await chromium.launch({executablePath:process.env.CHROME_PATH,args:['--no-sandbox','--disable-gpu']});
+ try{for(const width of [1440,1040,850,390,320]){
+  const p=await b.newPage({viewport:{width,height:920},serviceWorkers:'block',timezoneId:'Asia/Shanghai'}),errors=[];
+  p.on('pageerror',e=>errors.push(e.message));
+  await p.route('**/*',r=>r.request().url().startsWith(url)?r.continue():r.abort());
+  await p.clock.setFixedTime(new Date('2026-12-06T03:04:00Z'));
+  await p.goto(url);
+  const original=await p.evaluate(()=>{
+   afterLogin({uid:'home-progress-fixture',name:'模拟学员'});D=ensureData(initialData());D.start='2026-12-03';
+   D.hist={'2026-11-01':{n:5},'2026-11-30':{n:1},'2026-12-04':{n:12},'2026-12-06':{n:16},'2026-12-07':{n:999},'2026-11-31':{n:999}};
+   D.wh={'2026-12-05':{n:2,r:1},'2026-12-06':{n:30,r:0}};
+   const word=ALL().find(x=>wordEntryKind(x)==='word'),phrase=ALL().find(x=>wordEntryKind(x)==='phrase');
+   D.W[kk(word)]={s:9};D.W[kk(phrase)]={s:9};
+   D.learn.events.fixture={id:'fixture',type:'answer',sid:0,round:'prior',first:true,correct:true,mode:'subtitle',listening:true,at:123,day:'2026-12-06'};
+   go('today');return JSON.stringify(D);
+  });
+  const progress=p.locator('.home-progress');
+  assert.equal(await p.locator('[data-t=progress]').count(),0);
+  assert.deepEqual(await p.locator('.training-pair h2').allTextContents(),['单词训练','句子训练']);
+  assert.equal(await p.locator('.training-pair').evaluate(x=>x.nextElementSibling.classList.contains('home-progress')),true);
+  assert.deepEqual(await progress.locator('.home-progress-stat strong').allTextContents(),['5','34','1']);
+  assert.deepEqual(await progress.locator('.home-progress-day .home-progress-meter strong').allTextContents(),['1','0','0','0','12','0','16']);
+  assert.equal(await progress.locator('[aria-current=date][role=listitem] time').getAttribute('datetime'),'2026-12-06');
+  assert.equal(await progress.locator('.home-progress-meter i').last().evaluate(x=>getComputedStyle(x).height),'158px');
+  const cal=p.locator('#study-calendar-box');
+  assert.match(await cal.innerText(),/本月学习 3 天/);
+  await cal.locator('[data-day="2026-12-04"]').click();assert.match(await cal.locator('.study-cal-detail').innerText(),/句子答题 12/);
+  const details=progress.getByRole('button',{name:'练习明细'});
+  assert.equal(await details.getAttribute('aria-expanded'),'false');
+  assert.equal(await progress.getByRole('heading',{name:'理解与听力验收'}).count(),0);
+  await details.click();assert.equal(await details.getAttribute('aria-expanded'),'true');
+  assert.match(await progress.locator('#home-progress-details').innerText(),/首次答题\s*100%/);
+  await progress.locator('summary').getByText('句子掌握程度').click();
+  assert.ok(await progress.getByText('L2 · 基本理解', {exact:true}).isVisible());
+  await progress.getByRole('button',{name:'收起',exact:true}).click();
+  assert.equal(await details.getAttribute('aria-expanded'),'false');
+  assert.equal(await p.evaluate(()=>document.activeElement.id),'home-progress-toggle');
+  assert.equal(await p.evaluate(()=>JSON.stringify(D)),original);
+  await progress.getByRole('button',{name:/12 周学习计划/}).click();
+  assert.equal(await p.getByRole('heading',{name:'12 周学习计划',exact:true}).count(),1);
+  await p.getByRole('button',{name:'返回首页',exact:true}).click();
+  await p.evaluate(()=>go('progress'));
+  assert.equal(await p.evaluate(()=>tab),'today');
+  assert.equal(await p.evaluate(()=>document.activeElement.id),'home-progress-title');
+  const measures=await p.evaluate(()=>{
+   const chart=document.querySelector('.home-progress-history').getBoundingClientRect(),cal=document.querySelector('.home-progress-calendar').getBoundingClientRect();
+   const metrics=[...document.querySelectorAll('.home-progress-stat')].map(x=>x.getBoundingClientRect().width);
+   return {side:cal.left>=chart.right,stack:cal.top>=chart.bottom,metrics,overflow:document.documentElement.scrollWidth>innerWidth};
+  });
+  assert.equal(measures.side,width>960);assert.equal(measures.stack,width<=960);
+  assert.ok(Math.max(...measures.metrics)-Math.min(...measures.metrics)<1);assert.equal(measures.overflow,false);
+  assert.deepEqual(errors,[]);console.log(width+'px: live totals, 7-day history, calendar, detail disclosure, plan navigation and read-only record state passed');
+  await p.close();
+ }}finally{await b.close()}
+})().catch(e=>{console.error(e);process.exit(1)});

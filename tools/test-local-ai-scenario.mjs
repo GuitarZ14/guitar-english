@@ -10,14 +10,14 @@ try {
  await browserPage.call('Network.setBlockedURLs',{urls:['*static.cloudbase.net*']});
  await browserPage.open(base);
  await run("D=ensureData(initialData());UID='fixture';activeOwner='account:fixture';authGateMode='active';showStudyApp(true);go('today');Object.defineProperty(window,'LanguageModel',{value:undefined,writable:true,configurable:true});void 0");
- for(const t of ['today','study','review','bank','progress','profile']){
+ for(const t of ['today','study','review','bank','profile']){
    await run("go("+JSON.stringify(t)+")");
    assert.equal(await run("!!document.querySelector('.return-home-bar')"),false);
  }
  await run("go('today');go('plan')");
  assert.ok(await run("!!document.querySelector('.return-home-bar')"));
  await run("go('progress');go('plan')");
- assert.equal(await run("document.querySelector('.return-home-bar .return-home').textContent"),'返回学习进度');
+ assert.equal(await run("document.querySelector('.return-home-bar .return-home').textContent"),'返回首页');
  await run("go('today');beginSession([0,1])");
  assert.ok(await run("!!document.querySelector('.return-home-bar')"));
  await run("go('study');beginSession([0,1],'独立盲听验收','blind')");

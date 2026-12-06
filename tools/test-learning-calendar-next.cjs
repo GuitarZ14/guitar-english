@@ -22,7 +22,7 @@ const url=process.env.GE_TEST_URL||'http://127.0.0.1:8821/';
     D.wh={'2026-12-06':{n:2,r:1},'2026-12-05':{n:0,r:0}};
     go('today');
    });
-   assert.match(await p.locator('.study-totals').innerText(),/3\s*累计学习天数/);
+   assert.match(await p.locator('.home-progress-metrics').innerText(),/3\s*天\s*累计学习天数/);
    const cal=p.locator('#study-calendar-box');
    assert.match(await cal.innerText(),/本月学习 2 天/);
    assert.match(await cal.locator('.study-cal-detail').innerText(),/新学 2 · 复习 1 · 句子答题 1/);
@@ -39,7 +39,8 @@ const url=process.env.GE_TEST_URL||'http://127.0.0.1:8821/';
    await cal.getByRole('button',{name:'下个月'}).click();
    assert.equal(await p.evaluate(()=>JSON.stringify(D)),raw);
    await p.evaluate(()=>go('progress'));
-   assert.match(await p.locator('.progress-page').innerText(),/3\s*累计学习天数/);
+   assert.equal(await p.evaluate(()=>tab),'today');
+   assert.equal(await p.locator('#home-progress-title').count(),1);
    for(const mode of ['blind','keyword','subtitle']){
     await p.evaluate(mode=>{go('today');beginSession([0]);ses.stage='listening';ses.mode=mode;step();},mode);
     const next=p.getByRole('button',{name:'听懂了，进入理解测试'});

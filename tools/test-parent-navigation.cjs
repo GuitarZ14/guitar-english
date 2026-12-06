@@ -12,7 +12,7 @@ const url=process.env.GE_TEST_URL;
    afterLogin({uid:'parent-nav-fixture',name:'模拟学员'});D=ensureData(initialData());D.box[0]={b:1,due:td()};
   });
   const back=p.locator('#view .return-home-bar > button');
-  for(const root of ['today','study','review','bank','progress','profile']){
+  for(const root of ['today','study','review','bank','profile']){
    await p.evaluate(t=>go(t),root);assert.equal(await back.count(),0,root);
   }
   await p.evaluate(()=>go('review'));
@@ -23,7 +23,7 @@ const url=process.env.GE_TEST_URL;
   const edges=[
    ['review','favorites','返回复习中心'],['study','special','返回自主训练'],
    ['study','scenarios','返回自主训练'],['special','scenarios','返回专项训练'],
-   ['today','plan','返回首页'],['progress','plan','返回学习进度'],
+   ['today','plan','返回首页'],
    ['profile','settings','返回我的'],['profile','friends','返回我的'],['profile','about','返回我的'],['profile','data','返回我的'],
    ['review','words','返回复习中心'],['today','words','返回首页'],['today','setup','返回首页']
   ];
@@ -44,7 +44,7 @@ const url=process.env.GE_TEST_URL;
   assert.equal(await p.evaluate(()=>tab),'mistakes');
   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   assert.deepEqual(errors,[]);
-  console.log(width+'px: six roots unchanged, child exits, two removed panels, training resume and summaries passed');
+  console.log(width+'px: five roots, child exits, two removed panels, training resume and summaries passed');
   await p.close();
  }}finally{await b.close()}
 })().catch(e=>{console.error(e);process.exit(1)});

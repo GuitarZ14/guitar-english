@@ -348,12 +348,60 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
  .word-tooltip .word-tip-star[aria-pressed=true]{color:#312510;background:#f1d499}
 .word-ipa-answer{font-size:clamp(1.15rem,4vw,1.45rem);font-weight:700;margin-top:.55rem}
 </style>
+<style>
+.home-progress{margin-top:22px;padding:19px 22px;border-radius:16px}
+.home-progress-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.home-progress-heading h2{margin:0;font-size:22px}
+.home-progress-detail{font-size:13px;display:flex;align-items:center;gap:5px;min-height:40px}
+.home-progress-detail .icon{height:15px;width:15px}
+.home-progress-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#f5f0e6;border:1px solid #e8dfcf;border-radius:12px;padding:12px 0}
+.home-progress-stat{display:flex;gap:11px;align-items:center;padding:0 16px}
+.home-progress-stat+.home-progress-stat{border-left:1px solid #e6ddcc}
+.home-progress-stat .iconbox{width:40px;height:40px;border-radius:10px;flex:none}
+.home-progress-stat .iconbox.clay{background:#f2ded2;color:#a74432}
+.home-progress-stat strong{font-size:27px;line-height:1.1}
+.home-progress-unit{font-size:12px;margin-left:4px;color:var(--muted)}
+.home-progress-stat small{display:block;margin-top:2px;color:var(--muted);font-size:12px}
+.home-progress-panels{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:14px;margin:14px 0}
+.home-progress-history,.home-progress-calendar{min-width:0;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}
+.home-progress-sub{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.home-progress-sub h3{margin:0;font-size:16px}
+.home-progress-sub span{color:var(--muted);font-size:11px}
+.home-progress-chart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;margin-top:12px;align-content:center;min-height:202px}
+.home-progress-day{text-align:center;min-width:0}
+.home-progress-meter{height:186px;display:flex;align-items:center;justify-content:flex-end;flex-direction:column;border-bottom:1px solid var(--line)}
+.home-progress-meter strong{font-size:13px;margin-bottom:4px}
+.home-progress-meter i{height:var(--bar-size);flex:none;width:56%;max-width:54px;background:#d1b565;border-radius:6px 6px 0 0;display:block}
+.home-progress-today .home-progress-meter i{background:#b85a42}
+.home-progress-day time{display:block;color:var(--muted);font-size:11px;margin-top:7px}
+.home-progress-today time{color:#9f4433;font-weight:700}
+.home-progress-calendar #study-calendar-title{font-size:16px}
+#study-calendar-box.home-progress-calendar{padding:14px 16px}
+@media(min-width:701px){
+ .home-progress-calendar .study-cal-month button{width:32px;min-width:32px;height:32px;min-height:32px}
+ .home-progress-calendar .study-cal-date{height:32px;min-height:32px}
+ .home-progress-calendar .study-cal-number{width:26px}
+ .home-progress-calendar .study-cal-grid{margin:6px 0}
+ .home-progress-calendar .study-cal-foot{padding-top:6px}
+}
+.home-progress-plan{width:100%;display:grid;grid-template-columns:auto 1fr auto auto;gap:9px;align-items:center;text-align:left;padding:6px 10px;min-height:43px;}
+.home-progress-plan .iconbox{width:29px;height:29px;border-radius:7px}.home-progress-plan .icon{width:16px;height:16px}.home-progress-plan>span:nth-last-child(2){color:var(--muted);font-size:12px}
+@media(max-width:960px){.home-progress-panels{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.home-progress{padding:13px}.home-progress-stat{padding:0 8px;gap:5px}.home-progress-stat .iconbox{display:none}}
+#home-progress-details{margin-top:16px;padding-top:13px;border-top:1px solid var(--line)}
+#home-progress-details .home-progress-panels>.card{min-width:0}
+#home-progress-details[hidden]{display:none}
+#home-progress-details-title,.home-progress-heading h3{margin:0}
+#home-progress-title,#home-progress-details-title{scroll-margin:20px}
+.home-progress-records div{display:flex;justify-content:space-between;gap:10px;padding:6px 0}
+.home-progress-records dd{margin:0;font-weight:700;white-space:nowrap}
+</style>
 </head>
 <body>
 <div id="study-app" hidden inert>
 <header class="top"><div class="brand"><svg class="brand-symbol" viewBox="65 15 230 210" role="img" aria-label="Guitar English"><image href="./logo.svg" width="1280" height="250"/></svg><span class="brand-label">GUITAR ENGLISH</span><b></b></div><div class="topright"><button data-t="settings" aria-label="学习设置"><span class="settings-label">设置</span></button><button data-t="profile" aria-label="个人中心"><span class="profile-label">我的</span></button><button id="pause-top" data-action="pause" hidden>暂停 / 退出</button></div></header>
 <div id="acct" class="account-strip">正在检查账号…</div><div id="syncmsg" class="syncmsg" role="status" aria-live="polite" hidden></div><div id="storage-status" class="feedback warn" role="alert" hidden></div>
-<div class="shell"><div class="sidebar"><nav id="tabs" aria-label="主要导航"><button class="nav" data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button class="nav" data-t="study" aria-selected="false"><span data-icon="book"></span>自主训练</button><button class="nav" data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习中心</button><button class="nav" data-t="bank" aria-selected="false"><span data-icon="layers"></span>词句库</button><button class="nav" data-t="progress" aria-selected="false"><span data-icon="chart"></span>学习进度</button><button class="nav" data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></nav><div class="geo"><i></i></div></div><main id="view" class="main"></main></div><footer class="foot" aria-label="移动端导航"><button data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button data-t="study" aria-selected="false"><span data-icon="book"></span>自主训练</button><button data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习</button><button data-t="bank" aria-selected="false"><span data-icon="layers"></span>词句库</button><button data-t="progress" aria-selected="false"><span data-icon="chart"></span>进度</button><button data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></footer><dialog id="app-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><div id="dialog-body"></div></dialog>
+<div class="shell"><div class="sidebar"><nav id="tabs" aria-label="主要导航"><button class="nav" data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button class="nav" data-t="study" aria-selected="false"><span data-icon="book"></span>自主训练</button><button class="nav" data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习中心</button><button class="nav" data-t="bank" aria-selected="false"><span data-icon="layers"></span>词句库</button><button class="nav" data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></nav><div class="geo"><i></i></div></div><main id="view" class="main"></main></div><footer class="foot" aria-label="移动端导航"><button data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button data-t="study" aria-selected="false"><span data-icon="book"></span>自主训练</button><button data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习</button><button data-t="bank" aria-selected="false"><span data-icon="layers"></span>词句库</button><button data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></footer><dialog id="app-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><div id="dialog-body"></div></dialog>
 </div>
 <main id="authmask" class="authmask" aria-labelledby="authtitle">
 <div class="authcard">
@@ -2223,8 +2271,8 @@ function setSpeed(value){
 // Voice selection uses the same player/controller, preserving the existing preview behavior.
 function previewVoice(){var el=document.querySelector('[data-audio-id="voice-preview"]');if(el)startAudio(audioElementSource(el))}
 
-var planFromHome=false,finishedReturnTab=null,wordsFromReview=false,scenarioReturnTab='study';
-var RETURN_LABELS={today:'首页',review:'复习中心',study:'自主训练',bank:'词句库',profile:'我的',progress:'学习进度',words:'单词学习',special:'专项训练',mistakes:'我的错题',favorites:'我的收藏'};
+var finishedReturnTab=null,wordsFromReview=false,scenarioReturnTab='study';
+var RETURN_LABELS={today:'首页',review:'复习中心',study:'自主训练',bank:'词句库',profile:'我的',words:'单词学习',special:'专项训练',mistakes:'我的错题',favorites:'我的收藏'};
 var RETURN_PARENTS={setup:'today',mistakes:'review',favorites:'review',special:'study',settings:'profile',friends:'profile',data:'profile',about:'profile'};
 var SESSION_ORIGINS=['today','review','bank','special','mistakes','favorites'];
 function sentenceReturnTab(session){
@@ -2245,7 +2293,7 @@ function currentReturnTab(){
  if(ws)return wordReturnTab(ws);
  if(tab==='study')return ses?sentenceReturnTab(ses):finishedReturnTab;
  if(tab==='words')return wordsFromReview?'review':'today';
- if(tab==='plan')return planFromHome?'today':'progress';
+ if(tab==='plan')return 'today';
  if(tab==='scenarios')return scenarioReturnTab;
  if(tab==='word-today-summary')return wordSummaryReturnRoute;
  return Object.prototype.hasOwnProperty.call(RETURN_PARENTS,tab)?RETURN_PARENTS[tab]:null;
@@ -2268,7 +2316,7 @@ function viewToolbar(){
  return back||rate?'<div class="return-home-bar'+(rate?' keyword-rate-dock':'')+'">'+back+rate+'</div>':'';
 }
 function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=viewToolbar()+studyTimerMarkup()+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav();renderStudyTimer()}
-function syncNav(){var mapping={setup:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study',mistakes:'review',favorites:'review',plan:planFromHome?'today':'progress',settings:'profile',friends:'profile',about:'profile',data:'profile'};
+function syncNav(){var mapping={setup:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study',mistakes:'review',favorites:'review',plan:'today',settings:'profile',friends:'profile',about:'profile',data:'profile'};
  var parent=((tab==='study'||tab==='word-today-summary'||ws)?currentReturnTab():null),anchor=parent||tab;
  var group=mapping[anchor]||anchor;document.querySelectorAll('[data-t]').forEach(function(b){var t=b.dataset.t;b.setAttribute('aria-selected',String(t===group));b.classList.toggle('active',t===group)});document.getElementById('pause-top').hidden=!(ses||ws&&!ws.recentOnly)}
 function wordPauseKey(){return KEY+':paused-words:'+activeOwner}
@@ -2293,9 +2341,9 @@ function resumeWords(){
  if(ses)checkpoint();
  ses=null;ws=clone(p.round);wordsFromReview=tab==='review'||(tab==='words'&&wordsFromReview);tab=p.route==='review'?'review':'words';clearWordPause();wordStep();window.scrollTo(0,0);
 }
-function go(t){if(t==='study-favorite-words'||t==='study-favorite-sentences'){favoriteTab=t==='study-favorite-words'?'words':'sentences';t='favorites'}sentenceRecapLocal=null;if(t==='words'&&tab!=='words')wordsFromReview=tab==='review';if(t==='plan'&&tab!=='plan')planFromHome=tab==='today';if(t==='scenarios'&&tab!=='scenarios')scenarioReturnTab=tab==='special'?'special':'study';finishedReturnTab=null;if(tab==='scenarios'&&t!==tab){scenarioSetupCancel(true);clearScenarioPractice()}if(ses)checkpoint();rememberWords();ses=null;ws=null;tab=t;render();window.scrollTo(0,0)}
+function go(t){var progressShortcut=t==='progress';if(progressShortcut)t='today';if(t==='study-favorite-words'||t==='study-favorite-sentences'){favoriteTab=t==='study-favorite-words'?'words':'sentences';t='favorites'}sentenceRecapLocal=null;if(t==='words'&&tab!=='words')wordsFromReview=tab==='review';if(t==='scenarios'&&tab!=='scenarios')scenarioReturnTab=tab==='special'?'special':'study';finishedReturnTab=null;if(tab==='scenarios'&&t!==tab){scenarioSetupCancel(true);clearScenarioPractice()}if(ses)checkpoint();rememberWords();ses=null;ws=null;tab=t;render();if(progressShortcut){var h=document.getElementById('home-progress-title');h?.focus({preventScroll:true});h?.scrollIntoView({block:'start'});}else window.scrollTo(0,0)}
 function returnHome(){go('today');var title=V.querySelector('h1');if(title){title.setAttribute('tabindex','-1');title.focus({preventScroll:true})}}
-function render(){D=ensureData(D);var routes={today:home,study:studyCenter,setup:trainingSetup,words:words,'word-today-summary':wordTodaySummary,review:reviewCenter,mistakes:mistakeCollection,favorites:favoriteCollection,bank:bank,progress:progress,plan:plan,profile:profile,settings:settings,scenarios:scenarios,special:special,about:about,data:dataPage,friends:friends};(routes[tab]||home)()}
+function render(){D=ensureData(D);var routes={today:home,study:studyCenter,setup:trainingSetup,words:words,'word-today-summary':wordTodaySummary,review:reviewCenter,mistakes:mistakeCollection,favorites:favoriteCollection,bank:bank,plan:plan,profile:profile,settings:settings,scenarios:scenarios,special:special,about:about,data:dataPage,friends:friends};(routes[tab]||home)()}
 function button(text,action,classes,attrs){return '<button type="button" class="'+(classes||'')+'" data-action="'+action+'" '+(attrs||'')+'>'+text+'</button>'}
 function card(body,c){return '<section class="card '+(c||'')+'">'+body+'</section>'}
 // UI copy: use concrete labels and status. Omit motivational taglines.
@@ -2348,14 +2396,34 @@ function homeTrainingTile(wordsTraining,h,w){
  var rateControls=wordsTraining?'':button('语速设置 '+formatRate(D.rate)+'×','home-toggle-rate','ghost'+(hasPause?' home-rate-button-wide':''),'id="home-rate-button" aria-expanded="false" aria-controls="home-rate-panel"')+homeRatePanel();
  return card('<div class="tile-head"><span class="iconbox '+(wordsTraining?'gold':'blue')+'">'+icon(wordsTraining?'layers':'headphones')+'</span><div><span class="tile-step">第 '+(wordsTraining?'1':'2')+' 步</span><h2>'+title+'</h2></div><span class="tile-progress" aria-label="今日进度 '+progress+'">'+(wordsTraining?'今日新学':'今日')+' <b>'+progress+'</b></span></div>'+(wordsTraining?wordKindTabs():'')+trainingSettingsGrid(wordsTraining)+'<p class="tile-status">'+status+'</p><div class="tile-buttons">'+primary+secondary+rateControls+'</div>','training-tile');
 }
+function homeProgressOverview(){
+ var today=td(),days=GELearningCalendar.index(D,today),known=new Set();
+ ALL().forEach(function(x){if(D.W[kk(x)]?.s>=9&&wordEntryKind(x)==='word')known.add(kk(x))});
+ var sentenceCount=Array.from(days.values()).reduce(function(sum,x){return sum+x.sentences},0);
+ var history=Array.from({length:7},function(_,i){
+  var d=new Date(today+'T12:00:00');d.setDate(d.getDate()+i-6);var k=dateKey(d);
+  return {day:k,n:days.get(k)?.sentences||0};
+ });
+ var max=Math.max(1,...history.map(function(x){return x.n}));
+ var metrics=[['calendar',days.size,'天','累计学习天数','clay'],['book',sentenceCount,'句','累计句子','blue'],['layers',known.size,'词','已掌握单词','gold']];
+ var week=Math.max(1,Math.min(12,Math.floor(dayDiff(D.start,today)/7)+1));
+ return '<section class="card home-progress" aria-labelledby="home-progress-title">'+
+ '<div class="home-progress-heading"><h2 id="home-progress-title" tabindex="-1">学习进度</h2>'+
+ button('练习明细 '+icon('chevron'),'home-progress-details','home-progress-detail','id="home-progress-toggle" aria-expanded="false" aria-controls="home-progress-details"')+'</div>'+
+ '<div class="home-progress-metrics">'+metrics.map(function(m){return '<div class="home-progress-stat"><span class="iconbox '+m[4]+'" aria-hidden="true">'+icon(m[0])+'</span><div><strong>'+m[1]+'</strong><span class="home-progress-unit">'+m[2]+'</span><small>'+m[3]+'</small></div></div>'}).join('')+'</div>'+
+ '<div class="home-progress-panels"><div class="home-progress-history"><div class="home-progress-sub"><h3>近 7 天学习记录</h3><span>单位：句</span></div>'+
+ '<div class="home-progress-chart" role="list" aria-label="近 7 天学习句数">'+history.map(function(x,i){
+  return '<div class="home-progress-day'+(i===6?' home-progress-today':'')+'" role="listitem" aria-label="'+x.day+'，'+x.n+' 句"'+(i===6?' aria-current="date"':'')+'><div class="home-progress-meter" aria-hidden="true"><strong>'+x.n+'</strong><i style="--bar-size:'+Math.round(x.n/max*158)+'px"></i></div><time datetime="'+x.day+'" aria-hidden="true">'+x.day.slice(5)+'</time></div>';
+ }).join('')+'</div></div>'+
+ '<div class="home-progress-calendar" id="study-calendar-box" aria-labelledby="study-calendar-title">'+GELearningCalendar.render(D,activeOwner,today)+'</div></div>'+
+ '<button type="button" data-t="plan" class="home-progress-plan"><span class="iconbox gold" aria-hidden="true">'+icon('calendar')+'</span><strong>12 周学习计划</strong><span>第 '+week+' 周 / 12 周</span><span aria-hidden="true">›</span></button>'+
+ '<section id="home-progress-details" aria-labelledby="home-progress-details-title" hidden></section></section>';
+}
 function home(){
- var h=D.hist[td()]||{n:0},w=wh(),week=Math.max(1,Math.min(12,Math.floor(dayDiff(D.start,td())/7)+1));
- var planCard=card('<button class="plan-link" data-t="plan"><span class="iconbox">'+icon('calendar')+'</span><span class="grow"><strong>12 周学习计划</strong><span class="smalltext">日期进度与能力进度分别记录</span></span>'+pill('第 '+week+' 周 / 12 周')+'</button>'+weekStrip(),'home-plan');
- var totals=metric('calendar',GELearningCalendar.index(D,td()).size,'累计学习天数','', '<p class="study-calendar-rule">按有学习记录的日期累计，同一天只算一次。</p>');
- $('<div class="home-page">'+heading('今天的学习','先学单词或固定词组，再拿句子练听力和表达。',brandArt())+
+ var h=D.hist[td()]||{n:0},w=wh();
+ $('<div class="home-page">'+heading('今天的学习',null,brandArt())+
   '<div class="training-pair" aria-label="每日训练">'+homeTrainingTile(true,h,w)+homeTrainingTile(false,h,w)+'</div>'+
-  '<div class="learning-overview home-review"><div class="study-totals">'+totals+planCard+'</div>'+
-  '<section class="card" id="study-calendar-box" aria-labelledby="study-calendar-title">'+GELearningCalendar.render(D,activeOwner,td())+'</section></div></div>');
+  homeProgressOverview()+'</div>');
 }
 function lessonArt(){return "<div class=\"art lesson-illustration\" aria-hidden=\"true\"><svg viewBox=\"0 0 180 114\" focusable=\"false\" aria-hidden=\"true\"><ellipse cx=\"88\" cy=\"62\" rx=\"69\" ry=\"38\" transform=\"rotate(-9 88 62)\" fill=\"#f2e5d4\"/><path d=\"M27 87c20 17 65 18 107-2\" fill=\"none\" stroke=\"#d2af75\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"2 5\"/><circle cx=\"146\" cy=\"42\" r=\"12\" fill=\"#e3e9e8\"/><path d=\"M146 36v12m-6-6h12\" stroke=\"#577782\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"m29 40 5-4m-5 4-5-4m5 4v6\" fill=\"none\" stroke=\"#bc603f\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><g transform=\"translate(65 72) rotate(52) scale(.89)\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M0-21c-11-2-19 3-19 12 0 5 3 8 1 12-3 6-9 9-9 19 0 13 12 20 27 20s27-7 27-20c0-10-6-13-9-19-2-4 1-7 1-12 0-9-8-14-19-12Z\" fill=\"#c77954\" stroke=\"#2d424d\" stroke-width=\"1.8\"/> <path d=\"M0-18c-9-2-16 2-16 9 0 5 3 8 1 13-3 6-9 9-9 18 0 11 10 17 24 17s24-6 24-17c0-9-6-12-9-18-2-5 1-8 1-13 0-7-7-11-16-9Z\" fill=\"#edc68f\" stroke=\"#f8e4ba\" stroke-width=\"1.4\"/> <path d=\"M11 5c9 4 12 16 5 22-3 2-6 1-8-2 5-3 6-10 3-20Z\" fill=\"#ad5c42\" opacity=\".88\"/> <circle cx=\"0\" cy=\"8\" r=\"8.3\" fill=\"#a96547\" stroke=\"#f8e4ba\" stroke-width=\"1.2\"/><circle cx=\"0\" cy=\"8\" r=\"5.9\" fill=\"#2d424d\"/> <path d=\"M-4.1-52H4.1L5.7-1H-5.7Z\" fill=\"#516975\" stroke=\"#2d424d\" stroke-width=\"1.5\"/> <path d=\"M-4-44h8m-8.4 8h8.8m-9 7h9.2m-9.4 6.5h9.6m-10 5.8h10.4m-10.6 5.2h10.8m-11 4.5h11.2\" stroke=\"#dcc39b\" stroke-width=\".9\"/> <path d=\"M-4.1-52l-2-13 3-2.3h6.2l3 2.3L4.1-52Z\" fill=\"#b26349\" stroke=\"#2d424d\" stroke-width=\"1.5\"/> <path d=\"M-7-63h2m-2 4h2m-2 4h2m10-8h2m-2 4h2m-2 4h2\" stroke=\"#2d424d\" stroke-width=\"1.25\"/> <rect x=\"-9\" y=\"24\" width=\"18\" height=\"5.5\" rx=\"1.8\" fill=\"#36505b\"/> <path d=\"M-5 25.6H5M-2.6-60l-.8 85m2.3-87-.1 87m2.1-87 .3 87m1.4-85 1.1 85\" fill=\"none\" stroke=\"#f8e8c7\" stroke-width=\".63\"/></g></svg></div>"}
 function studyCenter(){var pending=resumeCard(true);$(heading('自主训练','选一个情景或专项，按自己的节奏练。',lessonArt())+'<div class="grid g2 study-options">'+linkCard('chat','吉他课堂情景','预设真实吉他课堂交流','scenarios','blue')+linkCard('target','专项训练','听力、跟读、主动表达','special','green')+'</div>'+(pending?'<div class="mt">'+pending+'</div>':''))}
@@ -3050,11 +3118,31 @@ function reviewCenter(){
  $('<div class="review-page">'+heading('复习中心')+primary+reviewTodayShortcut()+secondary+next+'</div>');
 }
 
-function progress(){var ev=Object.values(D.learn.events),a=ev.filter(function(e){return e.type==='answer'&&e.first}),counts=[0,0,0,0,0],expression=ev.filter(function(e){return e.type==='expression'});S.forEach(function(s,i){counts[mastery(i).level]++});var known=Object.values(D.W).filter(function(x){return x.s>=9}).length;
- var history=Array.from({length:7},function(_,i){var d=new Date();d.setDate(d.getDate()-(6-i));var k=dateKey(d),h=D.hist[k]||{n:0};return {day:k,n:Number(h.n)||0}}),max=Math.max.apply(null,history.map(function(h){return h.n}).concat([1]));
- var groups=[['首次答题',a],['英文字幕辅助',a.filter(function(e){return e.mode==='subtitle'&&e.listening})],['关键词辅助',a.filter(function(e){return e.mode==='keyword'&&e.listening})],['独立盲听',a.filter(function(e){return e.independent})]];
- $('<div class="progress-page">'+heading('学习进度','了解真实的学习结果与下一步。')+'<div class="grid g3">'+metric('calendar',GELearningCalendar.index(D,td()).size,'累计学习天数')+metric('book',Object.values(D.hist).reduce(function(n,h){return n+h.n},0),'累计句子','blue')+metric('layers',known,'已掌握单词','gold')+'</div><div class="split mt">'+card('<h2>近 7 天学习记录</h2><div class="history-chart" role="list" aria-label="近七天学习句数">'+history.map(function(h){return '<div role="listitem" aria-label="'+h.day+'，'+h.n+'句"><b>'+h.n+'</b><i style="height:'+Math.round(h.n/max*120)+'px"></i><time datetime="'+h.day+'">'+h.day.slice(5)+'</time></div>'}).join('')+'</div><p class="tiny mt">单位：句；来自已有学习记录。</p>')+card('<h2>理解与听力验收</h2>'+groups.map(function(g){return '<div class="ability-row"><div class="row between"><span>'+g[0]+'</span><b>'+percentage(g[1])+'</b></div>'+(g[1].length?bar(g[1].filter(function(e){return e.correct}).length/g[1].length*100):'')+'</div>'}).join('')+'<details class="mt"><summary>查看练习记录明细</summary><p class="mt">提示使用 '+ev.filter(function(e){return e.type==='hint'}).length+' 次 · 今日复习 '+a.filter(function(e){return e.review&&e.day===td()}).length+' 句</p><p>主动表达练习 '+expression.length+' 次 · 独立表达人工自评通过 '+expression.filter(function(e){return e.accepted}).length+' 次</p><p class="tiny">语音识别不是口语能力自动评分。</p></details>')+'</div><div class="mt">'+card('<div class="row"><span class="iconbox gold">'+icon('target')+'</span><div class="grow"><h2>推荐下一步</h2><p>'+(weakIds().length?'有 '+weakIds().length+' 句需要巩固，建议回到关键词和意群学习。':'先学习基础词汇和课堂指令，再进行字幕辅助听力。')+'</p></div></div><div class="actions">'+button('薄弱专项','weak','primary')+button('12 周计划','plan')+'</div>')+'</div><div class="mt">'+card('<details><summary>句子掌握程度</summary>'+counts.map(function(n,i){return '<div class="listrow"><span class="grow">L'+i+' · '+['完全陌生','有些印象','基本理解','独立听懂','主动表达'][i]+'</span><b>'+n+' 句</b></div>'}).join('')+'</details>')+'</div></div>')}
-
+function renderHomeProgressDetails(){
+ var ev=Object.values(D.learn.events),answers=ev.filter(function(e){return e.type==='answer'&&e.first}),
+ expression=ev.filter(function(e){return e.type==='expression'}),counts=[0,0,0,0,0],weak=weakIds().length;
+ S.forEach(function(s,i){counts[mastery(i).level]++});
+ var groups=[['首次答题',answers],['英文字幕辅助',answers.filter(function(e){return e.mode==='subtitle'&&e.listening})],
+ ['关键词辅助',answers.filter(function(e){return e.mode==='keyword'&&e.listening})],['独立盲听',answers.filter(function(e){return e.independent})]];
+ return '<div class="home-progress-heading"><h3 id="home-progress-details-title" tabindex="-1">练习明细</h3>'+button('收起','home-progress-details','ghost')+'</div>'+
+ '<div class="home-progress-panels">'+
+ card('<h3>理解与听力验收</h3>'+groups.map(function(g){return '<div class="ability-row"><div class="row between"><span>'+g[0]+'</span><b>'+percentage(g[1])+'</b></div>'+
+  (g[1].length?bar(g[1].filter(function(e){return e.correct}).length/g[1].length*100):'')+'</div>'}).join(''))+
+ card('<h3>练习记录</h3><dl class="home-progress-records"><div><dt>使用提示</dt><dd>'+ev.filter(function(e){return e.type==='hint'}).length+' 次</dd></div>'+
+ '<div><dt>今日复习句子</dt><dd>'+answers.filter(function(e){return e.review&&e.day===td()}).length+' 句</dd></div>'+
+ '<div><dt>主动表达练习</dt><dd>'+expression.length+' 次</dd></div><div><dt>独立表达自评通过</dt><dd>'+expression.filter(function(e){return e.accepted}).length+' 次</dd></div></dl>'+
+ (weak?'<div class="actions">'+button('薄弱专项 · '+weak+' 句','home-progress-weak','ghost')+'</div>':'')+
+ '<details class="mt"><summary>句子掌握程度</summary>'+counts.map(function(n,i){return '<div class="listrow"><span class="grow">L'+i+' · '+['完全陌生','有些印象','基本理解','独立听懂','主动表达'][i]+'</span><b>'+n+' 句</b></div>'}).join('')+'</details>')+'</div>';
+}
+function toggleHomeProgressDetails(){
+ var panel=document.getElementById('home-progress-details'),toggle=document.getElementById('home-progress-toggle');
+ if(!panel||!toggle)return;
+ var open=panel.hidden;
+ if(open)panel.innerHTML=renderHomeProgressDetails();
+ panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));
+ var target=open?panel.querySelector('h3'):toggle;
+ target?.focus({preventScroll:true});target?.scrollIntoView({block:'nearest'});
+}
 function plan(){var weeks=Math.max(1,Math.min(12,Math.floor(dayDiff(D.start,td())/7)+1));var l1=0,l2=0,l4=0;S.forEach(function(s,i){var l=mastery(i).level;if(l>=1)l1++;if(l>=2)l2++;if(l>=4)l4++});$('<div class="plan-page">'+heading('12 周学习计划','日期安排与能力进度分别展示。')+card('<div class="row"><div class="grow"><h2>当前日期：第 '+weeks+' 周</h2><p>开始日期 '+D.start+'。周数变化不会自动提升掌握等级。</p></div>'+pill(weeks+' / 12 周')+'</div>'+weekStrip())+'<div class="col mt">'+[['第 1–4 周 · 基础表达','吉他词汇、常用课堂指令、基础表达及短句听力。',l1,'完成基础学习'],['第 5–8 周 · 连续表达','长句拆解、描述演奏问题、课堂问答及连续表达。',l2,'字幕辅助理解'],['第 9–12 周 · 实战交流','真实课堂交流、教学视频精听及情景应用。',l4,'独立主动表达']].map(function(x,i){return card('<div class="row plan-stage"><span class="iconbox '+['gold','blue',''][i]+'">'+icon('target')+'</span><div class="grow"><h2>'+x[0]+'</h2><p>'+x[1]+'</p></div>'+pill(x[2]===S.length?'已完成':x[2]?'学习中':'尚未练习',x[2]?'green':'')+'</div><p class="mt">能力证据：'+x[3]+' '+x[2]+' / '+S.length+' 句</p>'+bar(x[2]/S.length*100)+'<div class="actions">'+button('继续学习','setup',i===0?'primary':'ghost')+(i===2?button('预设课堂情景','scenarios'):'')+'</div>')}).join('')+card('<details class="plan-reset"><summary>重新开始计划</summary><p>只调整计划开始日期，所有句子、单词、历史成绩均保留。</p>'+button('重新开始 12 周计划','restart-plan','ghost')+'</details>')+'</div></div>')}
 function profileDisplayName(){
  var isOwnAccount=UID&&activeOwner==='account:'+UID;
@@ -3553,6 +3641,8 @@ function handleAction(action,b){
  case 'single':start([index],'单句学习');break;
  case 'collection-tab':collectionTab=value;render();break;
  case 'collection-start':if(collectionTab==='sentences')start(weakIds(),'收藏 / 薄弱专项');else startWords('memory',false,ALL().filter(function(x){return D.learn.wordFlags[kk(x)]?.value==='unknown'}));break;
+ case 'home-progress-details':toggleHomeProgressDetails();break;
+ case 'home-progress-weak':if(weakIds().length)start(weakIds().slice(0,D.scount),'薄弱句子专项');break;
  case 'weak':start(weakIds().slice(0,D.scount),'薄弱句子专项');break;
  case 'independent':start(shuffle(S.map(function(x,i){return i}).filter(function(i){return mastery(i).level>=1})).slice(0,D.scount),'独立盲听验收','blind');break;
  case 'expression':start(shuffle(S.map(function(x,i){return i}).filter(function(i){return mastery(i).level>=1})).slice(0,D.scount),'主动表达专项','expression');break;
