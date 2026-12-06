@@ -3,7 +3,7 @@
   const workerURL=new URL('worker.js?v=free-expression-v1',document.currentScript.src);
   const durationMax=30000;
   let worker=null, readiness=null, engineReady=false, cacheProbe=null, next=0, epoch=0, recording=null, replay=null;
-  const pending=new Map(), summaryScores=new WeakMap(), freeRecordings=new WeakMap();
+  const pending=new Map(), summaryScores=new WeakMap(), freeRecordings=new WeakMap(), observedInputs=new WeakSet();
   const isFree=p=>['expression','keywords'].includes(p.dataset.pronunciationMode);
   const panel=()=>document.querySelector('[data-pronunciation]');
   const node=(tag,text,cls)=>{
@@ -293,36 +293,145 @@
   function stop(c){
     if(c&&c.rec.state!=='inactive'){try{c.rec.stop();}catch(_){closeMic(c);}}
   }
-  function startFreeSpeech(c){
-    const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-    if(!SR)return;
+  const speechClass=()=>window.SpeechRecognition||window.webkitSpeechRecognition;
+  const localSpeechOptions={langs:['en-US'],processLocally:true};
+  async function localSpeechState(SR){
+    if(typeof SR?.available!=='function'||typeof SR?.install!=='function')return 'unavailable';
+    let timer;
+    try{return await Promise.race([SR.available(localSpeechOptions),new Promise(resolve=>{timer=setTimeout(()=>resolve('unavailable'),600);})]);}
+    catch(_){return 'unavailable';}
+    finally{clearTimeout(timer);}
+  }
+  function startFreeSpeech(c,SR,useLocal){
+    if(!SR){c.speechError='unsupported';return;}
     try{
       const sr=new SR();
-      c.speech=sr;sr.lang='en-US';sr.interimResults=false;sr.continuous=true;
+      c.speech=sr;sr.lang='en-US';sr.interimResults=true;sr.continuous=true;
+      if(useLocal)sr.processLocally=true;
       c.transcript='';
       c.speechDone=new Promise(resolve=>{
-        const finish=()=>resolve(c.transcript);
         sr.onresult=e=>{
           c.transcript=Array.from(e.results).filter(r=>r.isFinal!==false).map(r=>r[0].transcript).join(' ').trim();
         };
-        sr.onerror=finish;sr.onend=finish;
+        sr.onerror=e=>{c.speechError=e.error||'unknown';resolve(c.transcript);};
+        sr.onend=()=>resolve(c.transcript);
       });
-      sr.start();
-    }catch(_){c.speech=null;c.speechDone=null;}
+      const desktopChrome=/Chrome\/(\d+)/.exec(navigator.userAgent);
+      const sharesTrack=!!desktopChrome&&Number(desktopChrome[1])>=135&&!/Android|Mobile/.test(navigator.userAgent);
+      if(sharesTrack||useLocal){
+        const track=c.stream.getAudioTracks()[0];
+        sr.start(track);
+      }else sr.start();
+    }catch(_){c.speech=null;c.speechDone=null;c.speechError='start';}
   }
   async function finishFreeSpeech(c){
     if(!c.speech||!c.speechDone)return '';
     try{c.speech.stop();}catch(_){}
     let timeout;
-    try{return await Promise.race([c.speechDone,new Promise(resolve=>{timeout=setTimeout(()=>resolve(c.transcript||''),1600);})]);}
-    finally{clearTimeout(timeout);}
+    try{return await Promise.race([c.speechDone,new Promise(resolve=>{timeout=setTimeout(()=>{
+      c.speechError||='timeout';
+      try{c.speech.abort();}catch(_){}
+      resolve(c.transcript||'');
+    },4500);})]);}
+    finally{clearTimeout(timeout);closeMic(c);}
+  }
+  function clearLocalSpeechOption(p){p.querySelector('[data-pron-local-speech]')?.remove();}
+  function offerLocalSpeech(p,SR){
+    clearLocalSpeechOption(p);
+    const button=node('button','安装本机英文转写','secondary');
+    button.type='button';button.dataset.pronLocalSpeech='';
+    p.querySelector('.pron-controls').append(button);
+    button.onclick=async()=>{
+      button.disabled=true;
+      button.textContent='正在安装英语语言包…';
+      try{
+        if(!await SR.install(localSpeechOptions))throw new Error();
+        if(!button.isConnected)return;
+        clearLocalSpeechOption(p);
+        if(p.dataset.phase==='ready')show(p,'本机英文转写已安装。再录一遍试试。','再录一遍','ready');
+      }catch(_){
+        if(!button.isConnected)return;
+        button.disabled=false;
+        button.textContent='重试安装本机英文转写';
+        if(p.dataset.phase==='ready')show(p,'英语语言包没安装成功。请检查网络后重试。','再录一遍','ready');
+      }
+    };
+  }
+  function speechFailure(error){
+    if(error==='network')return '浏览器英文转写连不上。录音可以回听。';
+    if(error==='not-allowed'||error==='service-not-allowed')return '浏览器不允许英文转写。录音可以回听。';
+    if(error==='audio-capture')return '英文转写没接到麦克风声音。请确认浏览器选对了麦克风。';
+    if(['unsupported','start','language-not-supported','language-unavailable'].includes(error))return '这个浏览器没有启动英文转写。录音可以回听。';
+    if(error==='timeout')return '英文转写等太久，没有返回文字。录音可以回听。';
+    return '没有识别到本次说的英文。可回听、再录一遍，或进入下一步。';
+  }
+  const apostropheFixes=new Map(
+    ['aren','couldn','didn','doesn','don','hadn','hasn','haven','isn','mightn','mustn',
+      'needn','shan','shouldn','wasn','weren','won','wouldn','can']
+    .map(stem=>[stem.slice(0,-1)+"'nt",stem+"'t"])
+  );
+  function fixApostrophes(text){
+    const changes=new Map();
+    const corrected=text.replace(/\b[a-z]+['’][a-z]+\b/gi,word=>{
+      const fix=apostropheFixes.get(word.toLowerCase().replace(/’/g,"'"));
+      if(!fix)return word;
+      const changed=word===word.toUpperCase()?fix.toUpperCase():/^[A-Z]/.test(word)?fix[0].toUpperCase()+fix.slice(1):fix;
+      changes.set(word,changed);
+      return changed;
+    });
+    return {corrected,changes};
+  }
+  function matchesHeard(heard,transcript){
+    const expected=tokens(fixApostrophes(heard).corrected),actual=tokens(transcript);
+    if(!expected.length||!actual.length)return false;
+    // Ordered overlap lets users fix recognition mistakes without scoring unrelated typed text.
+    const row=new Uint8Array(actual.length+1);
+    for(const word of expected){
+      let diag=0;
+      for(let j=1;j<=actual.length;j++){
+        const previous=row[j];
+        row[j]=word===actual[j-1]?diag+1:Math.max(previous,row[j-1]);
+        diag=previous;
+      }
+    }
+    return row[actual.length]>=Math.ceil(Math.max(expected.length,actual.length)*2/3);
+  }
+  function clearTranscriptFix(p){p.querySelector('[data-pron-fix]')?.remove();}
+  function offerTranscriptFix(p,input,submit,original,fix){
+    const replacements=[...fix.changes].map(([from,to])=>`「${from}」改为「${to}」`).join('，');
+    show(p,`拼写建议：${replacements}。改完可用原录音评分。`,'再录一遍','awaiting-text');
+    const button=node('button','应用拼写修正并评分','secondary');
+    button.type='button';button.dataset.pronFix='';
+    submit.before(button);
+    button.onclick=()=>{
+      if(!p.isConnected||input.value.trim()!==original){button.remove();return;}
+      input.value=fix.corrected;
+      input.dispatchEvent(new Event('input',{bubbles:true}));
+      submit.focus();
+      void scoreTranscript(p);
+    };
+    button.focus();
   }
   async function scoreTranscript(p=panel()){
     const entry=p&&freeRecordings.get(p),input=p?.querySelector('[data-pron-transcript]'),submit=p?.querySelector('[data-pron-submit]');
-    if(!p?.isConnected||!entry||p.dataset.phase==='scoring')return;
+    if(!p?.isConnected||!input||!submit||p.dataset.phase==='scoring')return;
+    clearTranscriptFix(p);
+    p.querySelector('[data-pron-result]').hidden=true;
+    summaryScores.delete(p);
+    if(!entry?.heard){
+      show(p,'没有识别到本次说的英文。仅输入文字不能评发音，可以再录一遍或进入下一步。','再录一遍','ready');
+      submit.hidden=true;
+      return;
+    }
     const transcript=input.value.trim(),token=epoch,alive=()=>p.isConnected&&token===epoch;
-    if(!/[a-z]/i.test(transcript)||transcript.split(/s+/).length>90){p.querySelector('[role=status]').textContent='请填你实际说的英文，最多 90 个词。';input.focus();return;}
-    submit.disabled=true;pauseReplay();
+    if(!/[a-z]/i.test(transcript)||transcript.split(/\s+/).length>90){p.querySelector('[role=status]').textContent='请填你实际说的英文，最多 90 个词。';input.focus();return;}
+    const fix=fixApostrophes(transcript);
+    if(fix.changes.size){offerTranscriptFix(p,input,submit,transcript,fix);return;}
+    if(!matchesHeard(entry.heard,transcript)){
+      show(p,'这段文字和本次录音识别到的内容差别较大。请核对实际说的话，或再录一遍。','再录一遍','awaiting-text');
+      input.focus();return;
+    }
+    submit.disabled=true;input.readOnly=true;pauseReplay();
     show(p,'正在本机分析这段表达的发音…','评分中…','scoring',true);
     try{
       const samples=entry.samples.slice();
@@ -333,7 +442,7 @@
       show(p,'发音评分已完成。','再录一遍','result');
     }catch(e){
       if(alive())show(p,e.message||'没能评分，请核对文字后重试。','再录一遍','awaiting-text');
-    }finally{if(alive())submit.disabled=false;}
+    }finally{if(alive()){submit.disabled=false;input.readOnly=false;}}
   }
   async function click(p=panel()){
     if(!p||!p.isConnected)return;
@@ -344,12 +453,17 @@
       show(p,'这个浏览器不支持本地录音评分。请用最新版 Chrome 或 Safari，或跳过评分进入下一句。','本地评分不可用','unavailable',true);return;
     }
     if(phase==='initial'||phase==='download-error'||!engineReady)return loadPanel(p);
-    pauseReplay();p.querySelector('[data-pron-result]').hidden=true;summaryScores.delete(p);
-    freeRecordings.delete(p);if(isFree(p)){p.querySelector('[data-pron-submit]').hidden=true;p.querySelector('.pron-transcript-check').open=false;}
+    pauseReplay();
+    if(typeof window.stopAudio==='function')window.stopAudio();
+    p.querySelector('[data-pron-result]').hidden=true;summaryScores.delete(p);
+    freeRecordings.delete(p);if(isFree(p)){clearTranscriptFix(p);clearLocalSpeechOption(p);p.querySelector('[data-pron-submit]').hidden=true;p.querySelector('.pron-transcript-check').open=false;p.querySelector('[data-pron-transcript]').value='';}
     show(p,'等待浏览器麦克风授权…','等待麦克风…','permission',true);
     let stream;
     try{
       stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true},video:false});
+      if(!alive()){stream.getTracks().forEach(t=>t.stop());return;}
+      const freeMode=isFree(p),SR=freeMode?speechClass():null;
+      const localState=freeMode?await localSpeechState(SR):'unavailable';
       if(!alive()){stream.getTracks().forEach(t=>t.stop());return;}
       const rec=new MediaRecorder(stream),chunks=[],c={rec,stream,timer:null};
       recording=c;
@@ -360,10 +474,11 @@
         if(alive())show(p,'录音没能完成，请再试一次。','重录','ready');
       };
       rec.onstop=async()=>{
-        closeMic(c);
-        if(recording===c)recording=null;
-        if(!alive())return;
-        const free=isFree(p),transcriptPromise=free?finishFreeSpeech(c):null;
+        clearTimeout(c.timer);
+        if(!alive()){if(recording===c)recording=null;try{c.speech?.abort();}catch(_){}closeMic(c);return;}
+        const free=isFree(p);
+        const transcriptPromise=free?finishFreeSpeech(c).finally(()=>closeMic(c)):null;
+        if(!free)closeMic(c);
         show(p,free?'正在准备录音和识别文字…':'正在这台设备上分析发音…',free?'处理中…':'评分中…','scoring',true);
         try{
           const blob=new Blob(chunks,{type:rec.mimeType||chunks[0]?.type||'audio/webm'});
@@ -374,11 +489,23 @@
             const heard=await transcriptPromise;
             if(!alive())return;
             const input=p.querySelector('[data-pron-transcript]');
-            input.value=String(heard||'').slice(0,600);
-            freeRecordings.set(p,{samples});
-            p.querySelector('.pron-transcript-check').open=true;
-            p.querySelector('[data-pron-submit]').hidden=false;
-            show(p,heard?'看一下浏览器有没有听错，再评分。':'浏览器没有转写成功。可填你实际说的话再评分，或直接进入下一步。','再录一遍','awaiting-text');
+            const recognized=String(heard||'').slice(0,600).trim();
+            const canScore=tokens(recognized).some(word=>/[a-z]/i.test(word));
+            input.value=recognized;
+            if(canScore){
+              freeRecordings.set(p,{samples,heard:recognized});
+              if(!observedInputs.has(input)){
+                observedInputs.add(input);
+                input.addEventListener('input',()=>{
+                  clearTranscriptFix(p);
+                  p.querySelector('[data-pron-result]').hidden=true;summaryScores.delete(p);
+                });
+              }
+            }
+            p.querySelector('.pron-transcript-check').open=canScore;
+            p.querySelector('[data-pron-submit]').hidden=!canScore;
+            show(p,canScore?'核对浏览器识别的英文，再用本次录音评分。':speechFailure(c.speechError),'再录一遍',canScore?'awaiting-text':'ready');
+            if(!canScore&&['downloadable','downloading'].includes(localState))offerLocalSpeech(p,SR);
             return;
           }
           const result=await engineCall('score',{lesson:Number(p.dataset.pronunciation),samples},[samples.buffer]);
@@ -387,10 +514,10 @@
           show(p,'本地评分已完成。分数供跟读练习参考。','再读一遍','result');
         }catch(e){
           if(alive())show(p,e.message||'没能完成本地评分。','重录','ready');
-        }finally{chunks.length=0;}
+        }finally{if(recording===c)recording=null;chunks.length=0;}
       };
       rec.start();clearReplay();
-      if(isFree(p))startFreeSpeech(c);
+      if(freeMode)startFreeSpeech(c,SR,localState==='available');
       c.timer=setTimeout(()=>stop(c),durationMax);
       show(p,isFree(p)?'正在录音。说完后点「结束录音」，最长 30 秒。':'正在录音。读完后点「结束并评分」，最长 30 秒。',
         isFree(p)?'结束录音':'结束并评分','recording');

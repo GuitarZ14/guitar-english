@@ -12,44 +12,77 @@ fs.writeFileSync(wav,raw);
  try{for(const width of [1440,390,320]){
   const p=await b.newPage({viewport:{width,height:860},permissions:['microphone'],serviceWorkers:'block'}),errors=[];
   p.on('pageerror',e=>errors.push(e.message));await p.route('**/*',r=>r.request().url().startsWith(url)||r.request().url().startsWith('blob:')?r.continue():r.abort());
-  await p.addInitScript(()=>{
-   window.audioRequests=[];window.srText="Excuse me, I wanted key, not coffee.";
-   const Recognizer=class{start(){} stop(){if(window.srText){const first=[{transcript:window.srText}];first.isFinal=true;this.onresult?.({results:[first]});}this.onend?.();} abort(){this.onend?.();}};
+  await p.addInitScript((width)=>{
+   window.audioRequests=[];window.srEvents=[];window.localState=width===1440?'available':'downloadable';window.srText="Excuse me, I wanted key, not coffee.";
+   const Recognizer=class{
+    static async available(){return window.localState;}
+    static async install(){window.localState='available';return true;}
+    start(track){this.track=track;window.srEvents.push({start:true,local:this.processLocally===true,track:track?.readyState||null});}
+    stop(){
+     window.srEvents.push({stop:true,track:this.track?.readyState||null});
+     if(window.srError)this.onerror?.({error:window.srError});
+     if(window.srText){const first=[{transcript:window.srText}];first.isFinal=true;this.onresult?.({results:[first]});}
+     this.onend?.();
+    }
+    abort(){this.onend?.();}
+   };
    window.SpeechRecognition=Recognizer;window.webkitSpeechRecognition=Recognizer;
    window.Worker=class{postMessage(x){setTimeout(()=>{
     if(x.action==='score-expression')window.audioRequests.push({lesson:x.lesson,transcript:x.transcript,hasAudio:x.samples.length>=8000});
     this.onmessage?.({data:{id:x.id,ok:true,result:x.action==='ready'?{}:{accuracy:.81,fluency:.83,completeness:1,words:[{text:'tea',prob:.52,phones:['iː']},{text:'coffee',prob:.97}]}}});
    },10)}terminate(){}};
-  });
+  },width);
   await p.goto(url);
   await p.evaluate(()=>{afterLogin({uid:'expression-mic-fixture',name:'表达测试'});D=ensureData(initialData());go('today');beginSession([0,1]);ses.stage='speaking';itemState().speakingMode='shadow';step();});
   await p.getByRole('button',{name:'跳过评分，去中文转英文'}).click();
   const box=p.getByRole('region',{name:'本地发音评分'}),input=p.locator('[data-pron-transcript]');
   await box.getByRole('button',{name:'加载本地评分'}).click();
-  const capture=async()=>{
-   await box.getByRole('button',{name:'开始表达评分'}).click();
+  const capture=async(expected=true)=>{
+   await box.getByRole('button',{name:/^(开始表达评分|再录一遍)$/}).click();
    const stop=box.getByRole('button',{name:'结束录音'});await stop.waitFor();await p.waitForTimeout(1000);await stop.click();
-   await box.getByRole('button',{name:'按这段文字评分'}).waitFor();
+   await p.waitForFunction(()=>['awaiting-text','ready'].includes(document.querySelector('[data-pronunciation]').dataset.phase));
+   assert.equal(await box.getByRole('button',{name:'用本次录音评分'}).isVisible(),expected);
    assert.equal(await p.evaluate(()=>window.audioRequests.some(x=>!x.hasAudio)),false);
    assert.ok(await box.getByRole('button',{name:'回听我的录音'}).isVisible());
   };
   await capture();
+  if(width===1440)assert.deepEqual(await p.evaluate(()=>window.srEvents.slice(0,2)),[{start:true,local:true,track:'live'},{stop:true,track:'live'}]);
   assert.equal(await input.inputValue(),"Excuse me, I wanted key, not coffee.");
   assert.equal(await p.evaluate(()=>window.audioRequests.length),0);
   await input.fill("Excuse me, I wanted tea, not coffee.");
-  await box.getByRole('button',{name:'按这段文字评分'}).click();
+  await box.getByRole('button',{name:'用本次录音评分'}).click();
   await box.getByRole('button',{name:'再录一遍'}).waitFor();
   await box.locator('[data-pron-result]').waitFor({state:'visible'});
   assert.match(await box.locator('[data-pron-result]').innerText(),/81 \/ 100[\s\S]*录音与本次文字的对齐程度[\s\S]*tea/);
   assert.match(await box.innerText(),/不判断意思是否答对/);
   assert.equal(await p.locator('[data-audio-id=sentence]').count(),0);
   await p.getByRole('button',{name:'下一步：关键词表达'}).click();
-  await p.evaluate(()=>{window.srText=''});
-  await capture();assert.equal(await input.inputValue(),'');assert.match(await box.innerText(),/没有转写成功/);
+  await p.evaluate(w=>{window.srText='';window.srError=w===390?'network':'';},width);
+  await capture(false);
+  assert.equal(await input.inputValue(),'');
+  if(width===390){
+   assert.match(await box.innerText(),/转写连不上/);
+   await box.getByRole('button',{name:'安装本机英文转写'}).click();
+   assert.match(await box.innerText(),/本机英文转写已安装/);
+  }else assert.match(await box.innerText(),/没有识别到本次说的英文/);
+  await box.locator('summary').click();
   await input.fill("I would like tea instead of coffee.");
-  await box.getByRole('button',{name:'按这段文字评分'}).click();
-  await box.getByRole('button',{name:'再录一遍'}).waitFor();
-  assert.deepEqual(await p.evaluate(()=>window.audioRequests.map(x=>x.transcript)),["Excuse me, I wanted tea, not coffee.","I would like tea instead of coffee."]);
+  await p.evaluate(()=>window.GEPronunciation.scoreTranscript());
+  assert.equal(await box.locator('[data-pron-result]').isVisible(),false);
+  assert.equal(await p.evaluate(()=>window.audioRequests.length),1);
+  await p.evaluate(()=>{window.srError="";window.srText="Sorry, I didn't catch your name. Could you say it again?";});
+  await capture();
+  await input.fill("I would like tea instead of coffee.");
+  await box.getByRole('button',{name:'用本次录音评分'}).click();
+  assert.match(await box.innerText(),/差别较大/);
+  assert.equal(await p.evaluate(()=>window.audioRequests.length),1);
+  await input.fill("Sorry, I did'nt catch your name. Could you say it again?");
+  await box.getByRole('button',{name:'用本次录音评分'}).click();
+  assert.match(await box.innerText(),/「did'nt」改为「didn't」/);
+  assert.equal(await p.evaluate(()=>window.audioRequests.length),1);
+  await box.getByRole('button',{name:'应用拼写修正并评分'}).click();
+  await box.locator('[data-pron-result]').waitFor({state:'visible'});
+  assert.deepEqual(await p.evaluate(()=>window.audioRequests.map(x=>x.transcript)),["Excuse me, I wanted tea, not coffee.","Sorry, I didn't catch your name. Could you say it again?"]);
   assert.equal(await p.locator('[data-audio-id=sentence]').count(),0);
   await p.getByRole('button',{name:'完成练习，看本句小结'}).click();
   assert.ok(await p.getByRole('heading',{name:'参考表达'}).isVisible());
@@ -57,7 +90,7 @@ fs.writeFileSync(wav,raw);
   assert.ok(await p.getByRole('button',{name:'回听我的录音'}).isVisible());
   assert.equal(await p.evaluate(()=>Object.values(D.learn.events).some(e=>e.type==='expression'&&e.automatic)),false);
   assert.deepEqual(errors,[]);
-  console.log(width+'px: shared local scoring, correctable recognition, no reference leak, replay, recap and manual fallback passed');
+  console.log(width+'px: shared local scoring, correctable recognition, no reference leak, replay, recap, no-speech rejection, unrelated-text rejection and apostrophe retry passed');
   await p.close();
  }}finally{await b.close();fs.rmSync(folder,{recursive:true,force:true})}
 })().catch(e=>{console.error(e);process.exit(1)});
