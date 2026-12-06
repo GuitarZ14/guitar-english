@@ -19,6 +19,21 @@ const url=process.env.GE_TEST_URL||'http://127.0.0.1:8841/';
    const bar=p.locator('.keyword-rate-bar'),slider=bar.getByRole('slider',{name:'播放语速'}),output=bar.locator('output');
    const cards=p.locator('.keyword-card');
    assert.equal(await slider.count(),1);
+   const dock=p.locator('.return-home-bar.keyword-rate-dock');
+   assert.equal(await p.locator('.keyword-rate-dock .keyword-rate-bar').count(),1);
+   assert.equal(await dock.getByRole('button',{name:'返回首页'}).count(),1);
+   const facing=await dock.evaluate(e=>{
+    const [home,speed]=e.children;
+    const a=home.getBoundingClientRect(),b=speed.getBoundingClientRect(),c=e.getBoundingClientRect();
+    return a.right<b.left&&Math.abs(b.right-c.right)<1&&Math.abs(a.y-b.y)<8;
+   });
+   assert.equal(facing,true,'return and slider stay on one row');
+   await p.setViewportSize({width,height:520});
+   await p.evaluate(()=>window.scrollTo(0,Math.max(280,window.scrollY)));
+   await p.waitForFunction(()=>window.scrollY>160&&document.querySelector('.keyword-rate-dock').getBoundingClientRect().top<=1);
+   assert.ok(await slider.evaluate(el=>{const r=el.getBoundingClientRect(),hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return hit===el}));
+   await p.evaluate(()=>window.scrollTo(0,0));
+   await p.setViewportSize({width,height:850});
    assert.equal(await slider.getAttribute('step'),'0.1');
    assert.equal(await slider.getAttribute('min'),'0.5');
    assert.equal(await slider.getAttribute('max'),'1.5');
@@ -60,8 +75,11 @@ const url=process.env.GE_TEST_URL||'http://127.0.0.1:8841/';
    assert.ok(await p.locator('.audio-rate').count()>0,'other training controls remain available');
    await p.getByRole('button',{name:'上一步'}).click();
    assert.equal(await p.locator('#keyword-rate-value').innerText(),'0.7×');
+   await p.evaluate(()=>{go('study');beginSession([0],'专项单句复习')});
+   assert.equal(await dock.getByRole('button',{name:'返回首页'}).count(),0);
+   assert.equal(await dock.getByRole('slider',{name:'播放语速'}).count(),1);
    assert.deepEqual(errs,[]);
-   console.log(width+'px: one drag/keyboard slider, 0.1 step, same speed for word+phrase, playback/loop preserved');
+   console.log(width+'px: sticky right toolbar, one drag/keyboard slider, 0.1 step and unchanged audio');
    await p.close();
   }
  }finally{await b.close()}

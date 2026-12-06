@@ -249,15 +249,15 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 @media(min-width:701px){.word-today-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}
 @media(min-width:1000px){.word-today-list{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:1280px){.word-today-list{grid-template-columns:repeat(5,minmax(0,1fr))}}
- .keyword-rate-bar{display:grid;grid-template-columns:minmax(115px,1fr) minmax(130px,340px) auto;gap:.6rem 1rem;align-items:center;margin-top:.9rem;padding:.65rem .9rem;background:var(--paper,#fcfaf4);border:1px solid var(--line,#ded3c1);border-radius:12px}
- .keyword-rate-copy label{font-size:.94rem;font-weight:800;margin:0}
- .keyword-rate-copy p,.keyword-rate-endpoints{margin:.12rem 0 0;color:var(--muted,#566670);font-size:.73rem}
+ .return-home-bar.keyword-rate-dock{align-items:center;gap:.6rem}
+ .keyword-rate-dock>button{flex:none}
+ .keyword-rate-bar{display:grid;grid-template-columns:auto minmax(54px,1fr) auto;flex:0 1 274px;gap:.52rem;align-items:center;margin-left:auto;min-width:0;padding:0 .54rem;background:var(--paper,#fcfaf4);border:1px solid var(--line,#ded3c1);border-radius:10px}
+ .keyword-rate-bar label{font-size:.83rem;font-weight:800;margin:0;white-space:nowrap}
  .keyword-rate-track{min-width:0}
- .keyword-rate-track input[type=range]{display:block;width:100%;margin:0;padding:0;height:30px;accent-color:var(--red,#b7543a);touch-action:none;cursor:pointer}
- .keyword-rate-endpoints{display:flex;justify-content:space-between;line-height:1}
- .keyword-rate-bar output{font-size:1.04rem;font-weight:850;color:var(--ink,#293744);min-width:3.4rem;text-align:center;padding:.3rem .42rem;border-radius:8px;background:#efe6d5;font-variant-numeric:tabular-nums}
+ .keyword-rate-track input[type=range]{display:block;width:100%;margin:0;padding:0;min-height:42px;height:42px;accent-color:var(--red,#b7543a);touch-action:none;cursor:pointer}
+ .keyword-rate-bar output{font-size:.87rem;font-weight:850;color:var(--ink,#293744);min-width:2.5rem;text-align:center;padding:.22rem .35rem;border-radius:6px;background:#efe6d5;font-variant-numeric:tabular-nums}
  .keyword-audio[data-phase=idle] .audio-motion{display:none}
- @media(max-width:560px){.keyword-rate-bar{grid-template-columns:minmax(0,1fr) auto;gap:.2rem .6rem}.keyword-rate-track{grid-row:2;grid-column:1/-1}.keyword-rate-bar output{grid-row:1;grid-column:2}}
+ @media(max-width:560px){.return-home-bar.keyword-rate-dock{gap:.4rem}.keyword-rate-bar{gap:.3rem;padding-inline:.38rem}.keyword-rate-bar label{font-size:.74rem}.keyword-rate-bar output{padding-inline:.22rem;min-width:2.25rem;font-size:.78rem}}
 </style>
 
 <style>
@@ -2151,7 +2151,12 @@ function previewVoice(){var el=document.querySelector('[data-audio-id="voice-pre
 
 var planFromHome=false,finishedFromHome=false,wordsFromReview=false;
 function homeReturnVisible(){return (tab==='words'&&!wordsFromReview)||tab==='setup'||(tab==='plan'&&planFromHome)||(tab==='study'&&(ses?ses.label==='每日句子训练':finishedFromHome))}
-function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=(tab==='words'&&wordsFromReview?'<div class="return-home-bar">'+button('返回复习中心','review','return-home')+'</div>':homeReturnVisible()?'<div class="return-home-bar">'+button(icon('home')+'返回首页','return-home','return-home')+'</div>':'')+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav()}
+function viewToolbar(){
+ var back=tab==='words'&&wordsFromReview?button('返回复习中心','review','return-home'):homeReturnVisible()?button(icon('home')+'返回首页','return-home','return-home'):'';
+ var rate=ses&&ses.stage==='keywords'&&keywords(S[ses.ids[ses.i]]).length?keywordRateControl():'';
+ return back||rate?'<div class="return-home-bar'+(rate?' keyword-rate-dock':'')+'">'+back+rate+'</div>':'';
+}
+function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=viewToolbar()+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav()}
 function syncNav(){var group=((tab==='study'||tab==='plan')&&homeReturnVisible())?'today':({setup:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study','study-favorite-sentences':'study',mistakes:'review',favorites:'review','study-favorite-words':'study',bank:'bank',plan:'progress',settings:'profile',friends:'profile',about:'profile',data:'profile'}[tab]||tab);document.querySelectorAll('[data-t]').forEach(function(b){var t=b.dataset.t;b.setAttribute('aria-selected',String(t===group));b.classList.toggle('active',t===group)});document.getElementById('pause-top').hidden=!(ses||ws&&!ws.recentOnly)}
 function wordPauseKey(){return KEY+':paused-words:'+activeOwner}
 function rememberWords(){
@@ -2309,16 +2314,16 @@ function keywords(s){
 function keywordRateLabel(value){return (Math.round(Number(value)*10)/10).toFixed(1)+'×'}
 function keywordRateControl(){
  var label=keywordRateLabel(D.rate);
- return '<div class="keyword-rate-bar" aria-label="关键词播放设置"><div class="keyword-rate-copy"><label for="keyword-rate-input">播放语速</label><p>单词和词组共用</p></div>'+
-  '<div class="keyword-rate-track"><input id="keyword-rate-input" type="range" min="0.5" max="1.5" step="0.1" value="'+esc(D.rate)+'" aria-valuetext="'+label+' 倍速"><div class="keyword-rate-endpoints" aria-hidden="true"><span>0.5×</span><span>1.5×</span></div></div>'+
+ return '<div class="keyword-rate-bar" role="group" aria-label="关键词播放设置"><label for="keyword-rate-input">语速</label>'+
+  '<div class="keyword-rate-track"><input id="keyword-rate-input" type="range" min="0.5" max="1.5" step="0.1" value="'+esc(D.rate)+'" aria-label="播放语速" aria-valuetext="'+label.slice(0,-1)+' 倍"></div>'+
   '<output id="keyword-rate-value" for="keyword-rate-input">'+label+'</output></div>';
 }
 function syncKeywordRate(value){
  var input=document.getElementById('keyword-rate-input');if(!input)return;
  var label=keywordRateLabel(value);
- input.value=value;input.setAttribute('aria-valuetext',label+' 倍速');document.getElementById('keyword-rate-value').textContent=label;
+ input.value=value;input.setAttribute('aria-valuetext',label.slice(0,-1)+' 倍');document.getElementById('keyword-rate-value').textContent=label;
 }
-function keywordsUI(s){var list=keywords(s);return card('<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,true)+'</div>'+lessonArt()+'</div>')+(list.length?keywordRateControl():'')+'<div class="grid g2 mt keyword-grid">'+(list.length?list.map(function(x,i){var key=x[0],state=D.learn.wordFlags[key],knownWord=ALL().some(function(w){return kk(w)===key});return card('<div class="row"><span class="iconbox '+(i%2?'gold':'blue')+'">'+icon(i%2?'layers':'volume')+'</span><div class="grow"><h3>'+esc(key)+'</h3><p>'+esc(x[1])+'</p></div>'+(knownWord?favoriteButton('w:'+key):'')+'</div>'+audioUI({id:'keyword:'+i,text:key,label:'关键词发音',proof:false,compact:true,sharedRate:true})+'<div class="actions keyword-actions">'+button('不熟悉','word-unfamiliar',state&&state.value==='unknown'?'selected':'','data-index="'+i+'"')+button('已熟悉','word-familiar',state&&state.value==='known'?'selected':'','data-index="'+i+'"')+button('加入复习','word-add','','data-index="'+i+'"')+'</div>','keyword-card')}).join(''):card('<p>这句话暂无已整理的关键词，先结合中文读懂原句。</p>'))+'</div>'+lessonNotes(ses.ids[ses.i],'vocab')}
+function keywordsUI(s){var list=keywords(s);return card('<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,true)+'</div>'+lessonArt()+'</div>')+'<div class="grid g2 mt keyword-grid">'+(list.length?list.map(function(x,i){var key=x[0],state=D.learn.wordFlags[key],knownWord=ALL().some(function(w){return kk(w)===key});return card('<div class="row"><span class="iconbox '+(i%2?'gold':'blue')+'">'+icon(i%2?'layers':'volume')+'</span><div class="grow"><h3>'+esc(key)+'</h3><p>'+esc(x[1])+'</p></div>'+(knownWord?favoriteButton('w:'+key):'')+'</div>'+audioUI({id:'keyword:'+i,text:key,label:'关键词发音',proof:false,compact:true,sharedRate:true})+'<div class="actions keyword-actions">'+button('不熟悉','word-unfamiliar',state&&state.value==='unknown'?'selected':'','data-index="'+i+'"')+button('已熟悉','word-familiar',state&&state.value==='known'?'selected':'','data-index="'+i+'"')+button('加入复习','word-add','','data-index="'+i+'"')+'</div>','keyword-card')}).join(''):card('<p>这句话暂无已整理的关键词，先结合中文读懂原句。</p>'))+'</div>'+lessonNotes(ses.ids[ses.i],'vocab')}
 function lessonData(id){return TEACHING_BANK[id]||null}
 function chunkData(id){var d=lessonData(id);return d?d.c:null}
 function lessonPairs(pairs){return '<ul class="lesson-pairs">'+pairs.map(function(x){return '<li><b lang="en">'+esc(x[0])+'</b> · '+esc(x[1])+'</li>'}).join('')+'</ul>'}
