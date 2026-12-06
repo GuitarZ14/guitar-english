@@ -108,17 +108,21 @@
     const card=p.parentElement;
     return [...(card.querySelector('[data-pron-chunks]')?.querySelectorAll('.audio-player')||[])];
   }
-  function practiceClip(p,word){
-    const chunks=chunkPlayers(p),key=word?tokens(word).join(' '):'';
-    const found=key?chunks.find(c=>(' '+tokens(c.dataset.audioText).join(' ')+' ').includes(' '+key+' ')):chunks[0];
-    const target=found||p.parentElement.querySelector('[data-audio-id="sentence"]');
-    return {target,found};
+  function chunkAlignment(p,words){
+    const chunks=chunkPlayers(p),groups=chunks.map(c=>tokens(c.dataset.audioText));
+    const spoken=words.map(w=>tokens(w.text));
+    if(!groups.length||spoken.some(w=>w.length!==1)||groups.flat().join(' ')!==spoken.flat().join(' '))return null;
+    return {chunks,which:groups.flatMap((g,i)=>g.map(()=>i))};
+  }
+  function practiceClip(p,words,word){
+    const alignment=chunkAlignment(p,words);
+    const found=alignment?.chunks[alignment.which[words.indexOf(word)]];
+    return {target:found||p.parentElement.querySelector('[data-audio-id="sentence"]'),found};
   }
   function sequence(p,words){
-    const chunks=chunkPlayers(p),groups=chunks.map(c=>tokens(c.dataset.audioText));
-    if(!groups.length||groups.flat().join(' ')!==words.flatMap(w=>tokens(w.text)).join(' '))return null;
-    const which=groups.flatMap((g,i)=>g.map(()=>i));
-    if(which.length!==words.length)return null;
+    const alignment=chunkAlignment(p,words);
+    if(!alignment)return null;
+    const {chunks,which}=alignment;
     let longest=null;
     for(let i=1;i<words.length;i++){
       if(which[i]!==which[i-1])continue; // A short break at an intended boundary is normal.
@@ -145,7 +149,7 @@
     const missing=words.filter(w=>w.omitted);
     const weak=words.filter(w=>!w.omitted&&w.prob<.65).sort((a,b)=>a.prob-b.prob);
     const first=missing[0]||weak[0]||null;
-    const chunks=chunkPlayers(p),allClear=words.length>0&&words.every(w=>!w.omitted&&w.prob>=.85);
+    const allClear=words.length>0&&words.every(w=>!w.omitted&&w.prob>=.85);
     if(allClear)out.append(node('p','逐词都没有检出明显错音，不等于整句满分。整句发音和流利度是另外评估的。','pron-note'));
     const coach=node('div',null,'pron-coaching');
     const card=(title,value,cls)=>{
@@ -157,54 +161,51 @@
     else if(stable.length)keep.push(stable.map(w=>w.text).join('、')+' 这些词没有检出明显错音。');
     if(!keep.some(Boolean))keep.push(r.completeness>0?'有些词已经读出；先把漏读或不稳的部分补齐。':'这次没找到能可靠点评的强项，换个安静环境再试。');
     coach.append(card('读得好的地方',keep.filter(Boolean).join(''),'keep'));
-    let focus, drill, timed=null;
+    let focus='',drill='',targetWord=null,timed=null;
     if(first?.omitted){
-      focus='可能漏读：'+missing.slice(0,3).map(w=>w.text).join('、')+'。先补上 '+first.text+'。';
-      drill='先听包含 '+first.text+' 的示范，跟读这小段两遍，再把它放回整句。';
+      targetWord=first;
+      focus='可能漏读：'+missing.slice(0,3).map(w=>w.text).join('、')+'。';
+      drill='听一下含 '+first.text+' 的示范，再把这个词连同前后词一起读。';
     }else if(first){
-      const phone=first.phones?.find(a=>soundPractice[a]),hint=phone?soundPractice[phone]:'先只读 '+first.text+'，听一遍示范、跟读两遍，再连上前后词。';
-      focus=first.text+' 的发音相对不稳，建议先练这个词。';
-      drill=hint+(phone?' 然后跟着示范读一小段。':'');
-    }else if(r.fluency<.9){
-      timed=sequence(p,words);
-      if(timed){
-        focus='对齐结果估计在 '+timed.left.text+' 和 '+timed.right.text+' 中间停了约 '+timed.gap.toFixed(1)+' 秒；这两个词在同一意群里。';
-        drill='跟着示范把 '+timed.left.text+' '+timed.right.text+' 连读两遍，然后读整段。';
-      }else{
-        focus='未可靠定位某个错音或异常停顿；下一遍先练整句衔接。';
-        if(chunks.length>=2){
-          const quote=x=>'“'+x.dataset.audioText.trim().replace(/[,:;.?!]+$/,'')+'”';
-          const boundary=chunks[0].dataset.audioText.trim().replace(/[,:;.?!]+$/,'').split(/\s+/).pop();
-          drill='先把'+quote(chunks[0])+'连着读到 '+boundary+'，短停一下，再接'+quote(chunks[1])+'。两段读顺后，再按整句示范读一遍。';
-        }else if(chunks.length===1){
-          drill='听一遍'+('“'+chunks[0].dataset.audioText.trim()+'”')+'，按示范一口气读完，不必提速。';
-        }else drill='先听整句，模仿示范停顿的位置，再跟读一遍。不必为了分数刻意加快。';
-      }
-    }else if(r.accuracy<.9){
-      focus='暂时没定位具体错音。先对照示范，不必猜哪个音读错了。';
-      drill='慢听一段，注意重读的词和词尾，然后原速跟读一遍。';
+      targetWord=first;
+      const phone=first.phones?.find(a=>soundPractice[a]);
+      focus=first.text+' 是这遍里辨识把握较低的词。';
+      drill=phone?'可以对照听 '+first.text+' 的 /'+phone+'/。'+soundPractice[phone]:'先对照示范读 '+first.text+'，再把它连回原句。';
+    }else if(r.fluency<.9&&(timed=sequence(p,words))){
+      focus='这遍在 '+timed.left.text+' 和 '+timed.right.text+' 之间估计停了 '+timed.gap.toFixed(1)+' 秒。这两个词在同一意群。';
+      drill='跟示范把 '+timed.left.text+' '+timed.right.text+' 连起来读，再放回整段。';
     }else{
-      focus='暂时没有明显需要单独重练的词。';
-      drill='听一遍原句，按示范的节奏再读一次，保持词与词之间自然衔接。';
-    }
-    coach.append(card('这次优先改',focus,'focus'));
-    const drillCard=node('section',null,'pron-next-drill');
-    drillCard.append(node('b','下一遍怎么练'),node('p',drill));
-    const {target,found}=timed?{target:timed.chunk,found:timed.chunk}:practiceClip(p,first?.text);
-    if(target){
-      const btn=node('button',found?'听这一段示范':'听整句示范','ghost');btn.type='button';
-      btn.addEventListener('click',()=>{
-        const d=target.closest('details');if(d)d.open=true;
-        target.querySelector('.audio-toggle')?.click();
-      });
-      drillCard.append(btn);
-      if(!first&&!timed&&chunks.length>=2){
-        const second=node('button','听下一段示范','ghost');second.type='button';
-        second.addEventListener('click',()=>{const c=chunks[1],d=c.closest('details');if(d)d.open=true;c.querySelector('.audio-toggle')?.click();});
-        drillCard.append(second);
+      const check=r.accuracy<.9?words.filter(w=>!w.omitted&&w.prob>=.65&&w.prob<.80).sort((a,b)=>a.prob-b.prob)[0]:null;
+      if(check){
+        targetWord=check;
+        focus=check.text+' 可以对照听一下：这遍对这个词的辨识把握不够高，不一定读错了。';
+        drill='听完示范，再回听你的录音，对比 '+check.text+'。不用改其他词。';
+      }else if(r.completeness<.999){
+        focus='完整度偏低，但这遍没定位到具体漏词。回听录音，对一下有没有读到句尾。';
+      }else if(r.fluency<.9){
+        focus='流利度还有空间，但这遍没定位到具体停顿。回听时可以留意哪里卡住，不用照固定位置停。';
+      }else if(r.accuracy<.9){
+        focus='整句发音分还有空间，但这遍没定位到具体错音。不用猜哪个词读错了。';
+      }else{
+        focus='这遍没发现需要单练的地方，可以继续下一句。';
       }
     }
-    out.append(coach,drillCard);
+    coach.append(card(drill?'这次优先改':'本次反馈',focus,'focus'));
+    out.append(coach);
+    if(drill){
+      const drillCard=node('section',null,'pron-next-drill');
+      drillCard.append(node('b','下一遍怎么练'),node('p',drill));
+      const {target,found}=timed?{target:timed.chunk,found:timed.chunk}:practiceClip(p,words,targetWord);
+      if(target){
+        const btn=node('button',found?'听这一段示范':'听整句示范','ghost');btn.type='button';
+        btn.addEventListener('click',()=>{
+          const d=target.closest('details');if(d)d.open=true;
+          target.querySelector('.audio-toggle')?.click();
+        });
+        drillCard.append(btn);
+      }
+      out.append(drillCard);
+    }
     if(words.length){
       const details=node('details',null,'pron-word-details'),grid=node('div',null,'pron-word-grid');
       details.append(node('summary','查看逐词点评'));
