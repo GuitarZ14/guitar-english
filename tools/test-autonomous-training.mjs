@@ -35,7 +35,7 @@ try {
  const wordQueue=await run("ws.ids.slice()");
  await click('#tabs [data-t=today]');
  assert.equal(await run("!!document.querySelector('.home-page [data-action=words], .home-page [data-t=review], .home-page .home-review .linkcard')"),false);
- assert.ok(await run("document.querySelector('.home-page .home-review').textContent.includes('连续天数')"));
+ assert.ok(await run("document.querySelector('.home-page .home-review').textContent.includes('累计学习天数')"));
  await click('#tabs [data-t=review]');
  assert.equal(await run("document.querySelector('main h1').textContent"),'复习中心');
  await click('.review-word-tools [data-action=words]');

@@ -2,7 +2,7 @@
 (()=>{
   const workerURL=new URL('worker.js?v=clarity1',document.currentScript.src);
   const durationMax=30000;
-  let worker=null, readiness=null, engineReady=false, cacheProbe=null, next=0, epoch=0, recording=null;
+  let worker=null, readiness=null, engineReady=false, cacheProbe=null, next=0, epoch=0, recording=null, replay=null;
   const pending=new Map();
   const panel=()=>document.querySelector('[data-pronunciation]');
   const node=(tag,text,cls)=>{
@@ -40,7 +40,7 @@
   }
   function show(p,text,label,phase,disabled=false){
     p.dataset.phase=phase;
-    const b=p.querySelector('button');
+    const b=p.querySelector('[data-action=pron-score]');
     b.textContent=label;b.disabled=disabled;
     b.classList.toggle('primary',phase!=='result');
     b.classList.toggle('ghost',phase==='result');
@@ -221,8 +221,48 @@
       next.classList.remove('ghost');next.classList.add('primary');
     }
   }
+  function pauseReplay(){
+    if(replay&&!replay.audio.paused)replay.audio.pause();
+  }
+  function clearReplay(){
+    if(!replay)return;
+    const q=replay;replay=null;
+    q.audio.pause();q.audio.removeAttribute('src');q.audio.load();
+    URL.revokeObjectURL(q.url);
+    q.button.hidden=true;q.note.hidden=true;q.button.onclick=null;
+  }
+  function attachReplay(p,blob){
+    if(!blob.size||!window.URL?.createObjectURL||typeof Audio!=='function')return;
+    const button=p.querySelector('[data-pron-replay]'),note=p.querySelector('[data-pron-replay-note]');
+    if(!button||!note)return;
+    clearReplay();
+    const url=URL.createObjectURL(blob);let audio;
+    try{audio=new Audio(url);}catch(_){URL.revokeObjectURL(url);return;}
+    const q=replay={button,note,url,audio};
+    audio.preload='metadata';
+    button.hidden=false;note.hidden=false;
+    const setStatus=(playing,text)=>{
+      if(replay!==q)return;
+      button.textContent=playing?'暂停回听':'回听我的录音';
+      button.setAttribute('aria-pressed',String(playing));
+      note.textContent=text||'仅保留本句最近一次录音，换句或刷新后清除。';
+    };
+    button.onclick=()=>{
+      if(replay!==q||!p.isConnected)return;
+      if(!audio.paused){audio.pause();return;}
+      if(typeof window.stopAudio==='function')window.stopAudio();
+      if(audio.ended)audio.currentTime=0;
+      try{Promise.resolve(audio.play()).catch(()=>setStatus(false,'暂时无法回听这段录音，请重试。'));}
+      catch(_){setStatus(false,'暂时无法回听这段录音，请重试。');}
+    };
+    audio.onplaying=()=>setStatus(true,'正在播放你的录音。');
+    audio.onpause=()=>setStatus(false);
+    audio.onended=()=>setStatus(false);
+    audio.onerror=()=>setStatus(false,'这个浏览器无法播放这段录音，请改用 Chrome 或 Safari。');
+    setStatus(false);
+  }
   function detach(){
-    epoch++;
+    epoch++;clearReplay();
     const c=recording;recording=null;
     if(c&&c.rec.state!=='inactive'){
       c.rec.onstop=null;c.rec.ondataavailable=null;
@@ -255,7 +295,7 @@
       show(p,'这个浏览器不支持本地录音评分。请用最新版 Chrome 或 Safari，或跳过评分进入下一句。','本地评分不可用','unavailable',true);return;
     }
     if(phase==='initial'||phase==='download-error'||!engineReady)return loadPanel(p);
-    p.querySelector('[data-pron-result]').hidden=true;
+    pauseReplay();p.querySelector('[data-pron-result]').hidden=true;
     show(p,'等待浏览器麦克风授权…','等待麦克风…','permission',true);
     let stream;
     try{
@@ -275,7 +315,9 @@
         if(!alive())return;
         show(p,'正在这台设备上分析发音…','评分中…','scoring',true);
         try{
-          const samples=await pcm(new Blob(chunks,{type:rec.mimeType||chunks[0]?.type||'audio/webm'}));
+          const blob=new Blob(chunks,{type:rec.mimeType||chunks[0]?.type||'audio/webm'});
+          try{attachReplay(p,blob);}catch(_){} // Replay is optional; never block local scoring.
+          const samples=await pcm(blob);
           if(!alive())return;
           const result=await engineCall('score',{lesson:Number(p.dataset.pronunciation),samples},[samples.buffer]);
           if(!alive())return;
@@ -285,7 +327,7 @@
           if(alive())show(p,e.message||'没能完成本地评分。','重录','ready');
         }finally{chunks.length=0;}
       };
-      rec.start();
+      rec.start();clearReplay();
       c.timer=setTimeout(()=>stop(c),durationMax);
       show(p,'正在录音。读完后点「结束并评分」，最长 30 秒。','结束并评分','recording');
     }catch(_){
@@ -293,7 +335,7 @@
       if(alive())show(p,'麦克风未开启。请允许访问后重试，或跳过评分。','重试录音','ready');
     }
   }
-  window.GEPronunciation={click,detach,syncPanel};
+  window.GEPronunciation={click,detach,syncPanel,pauseReplay};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>syncPanel(),{once:true});
   else syncPanel();
   window.addEventListener('pageshow',()=>syncPanel());

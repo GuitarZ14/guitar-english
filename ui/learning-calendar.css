@@ -1,0 +1,27 @@
+.learning-overview{display:grid;grid-template-columns:minmax(170px,.58fr) minmax(0,1.42fr);gap:16px;align-items:start}
+.study-totals{min-width:0}
+.study-totals>.card{height:auto}
+.study-totals .study-calendar-rule{font-size:.85rem;color:var(--muted,#566670);margin:.8rem 0 0;line-height:1.55}
+#study-calendar-box{min-width:0;padding:1rem}
+.study-cal-head,.study-cal-foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.45rem .75rem}
+.study-cal-head h2{margin:0}
+.study-cal-head p{font-size:.84rem;margin:.2rem 0 0;color:var(--muted,#566670)}
+.study-cal-month{display:flex;align-items:center;gap:.42rem;font-weight:700;font-size:.87rem}
+.study-cal-month button{display:grid;place-items:center;width:44px;min-width:44px;height:44px;min-height:44px;padding:0}
+.study-cal-month button:disabled{opacity:.45}
+.study-cal-month button>span{font-size:1.45rem;line-height:1}
+.study-cal-grid{margin:.65rem 0}
+.study-cal-weekdays,.study-cal-dates{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.2rem}
+.study-cal-weekdays{font-size:.8rem;text-align:center;padding:0 0 .4rem;color:var(--muted,#566670)}
+.study-cal-date{position:relative;display:grid;place-content:center;height:44px;min-height:44px;min-width:0;gap:.13rem;padding:0;border:1px solid transparent;border-radius:.6rem;background:none;box-shadow:none;font-variant-numeric:tabular-nums;line-height:1.15}
+.study-cal-date:disabled{opacity:.35}
+.study-cal-number{display:grid;place-items:center;width:32px;max-width:100%;aspect-ratio:1;border:1px solid #e5dacf;border-radius:50%}
+.study-cal-date.has-study .study-cal-number{background:#f2d6c8;color:#602b1e;border-color:#f2d6c8;font-weight:800}
+.study-cal-date.is-today .study-cal-number{border-color:#aa5a40;border-width:2px}
+.study-cal-date[aria-pressed="true"]{outline:2px solid #aa5a40;outline-offset:-2px}
+.study-cal-foot i{display:block;background:#d89a84;width:8px;height:8px;border-radius:50%}
+.study-cal-foot{font-size:.8rem;color:var(--muted,#566670);border-top:1px solid var(--line,#ddd2bf);padding-top:.6rem}
+.study-cal-foot>span:first-child{display:inline-flex;gap:.35rem;align-items:center}
+.study-cal-detail b{color:var(--ink,#293744)}
+@media(max-width:760px){.learning-overview{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:370px){#study-calendar-box{padding:.72rem}.study-cal-weekdays,.study-cal-dates{gap:.1rem}}
