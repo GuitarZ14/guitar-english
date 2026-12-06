@@ -405,7 +405,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 .home-progress-records div{display:flex;justify-content:space-between;gap:10px;padding:6px 0}
 .home-progress-records dd{margin:0;font-weight:700;white-space:nowrap}
 </style>
-<link rel="stylesheet" href="./ui/podcast.css?v=1">
+<link rel="stylesheet" href="./ui/podcast.css?v=2">
 <style id="top-account-style">
 .topright .top-guest{flex:none;white-space:nowrap;font-size:14px}
 .topright #top-profile{min-width:44px;max-width:170px}
@@ -452,6 +452,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 </main>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;window.authConnectionFailed&&window.authConnectionFailed()"></script>
 <script src="./podcast/catalog.js?v=1"></script>
+<script src="./podcast/travel/index.js?v=travel-b001"></script>
 <script src="./audio/heart-v1/map.js?v=onset-full-v1"></script>
 <script src="./audio/heart-vocab-v1/map.js?v=late-reply-onsets-v3"></script>
 <script src="./vocabulary/daily-v1.js"></script>
@@ -2080,7 +2081,7 @@ function load(){
 function save(){D=ensureData(D);D.updatedAt=Date.now();writeLocal(KEY+':'+activeOwner,D);writeLocal(KEY,D);writeLocal(OWNER_KEY,activeOwner);push();showStorageProblem()}
 function showStorageProblem(){var e=document.getElementById('storage-status');if(e){e.hidden=!storageProblem;e.textContent=storageProblem}}
 function switchOwner(owner){
- pausePodcast();podcastChosen='';podcastTopic='all';
+ pausePodcast();podcastChosen='';podcastTopic='all';podcastGroup='all';podcastQuery='';podcastPageNumber=1;
  closeHomeProgressDetails(false);
  resetStudyTimer();sentenceRecapLocal=null;finishedReturnTab=null;scenarioReturnTab='study';
  stopAudio();stopRecognition();clearTimeout(pt);rememberWords();ses=null;ws=null;
@@ -2450,13 +2451,37 @@ function home(){
   '<div class="training-pair" aria-label="每日训练">'+homeTrainingTile(true,h,w)+homeTrainingTile(false,h,w)+'</div>'+
   homePodcastEntry()+homeProgressOverview()+'</div>');
 }
-var podcastChosen='',podcastTopic='all';
+var podcastChosen='',podcastTopic='all',podcastGroup='all',podcastQuery='',podcastPageNumber=1;
+var podcastBatchRequests=new Map();
 var podcastTopics={guitar:'吉他乐理',daily:'日常对话'};
-function podcastCatalog(){return window.GE_PODCAST_EPISODES||[]}
+function travelPodcasts(){return window.GE_TRAVEL_PODCAST_INDEX||[]}
+function podcastCatalog(){return travelPodcasts().concat(window.GE_PODCAST_EPISODES||[])}
 function todayPodcast(){
- var choices=podcastCatalog();if(!choices.length)return null;
+ var travel=travelPodcasts(),all=podcastCatalog(),choices=travel.length?travel:all;if(!choices.length)return null;
  var day=Math.round(Date.parse(td()+'T00:00:00Z')/86400000)-Math.round(Date.parse('2026-12-06T00:00:00Z')/86400000);
- return choices[(day%choices.length+choices.length)%choices.length];
+ var key='ge:podcast:recommendation:'+td();
+ try{var saved=all.find(function(e){return e.id===localStorage.getItem(key)});if(saved&&(!travel.length||saved.topic==='travel'))return saved}catch(e){}
+ var chosen=choices[(day%choices.length+choices.length)%choices.length];
+ try{localStorage.setItem(key,chosen.id)}catch(e){}
+ return chosen;
+}
+function podcastTopicLabel(e){return e.groupTitle||podcastTopics[e.topic]||'出国旅行'}
+function podcastLoadDetails(e){
+ if(e.chapters)return Promise.resolve(e);
+ var cached=(window.GE_TRAVEL_PODCAST_EPISODES||[]).find(function(x){return x.id===e.id});if(cached)return Promise.resolve(cached);
+ if(!/^travel\/batch-\d+\.js\?v=[a-f0-9]+$/.test(e.batch||''))return Promise.reject(new Error('Missing transcript'));
+ if(!podcastBatchRequests.has(e.batch)){
+  podcastBatchRequests.set(e.batch,new Promise(function(resolve,reject){
+   var script=document.createElement('script');
+   script.src='./podcast/'+e.batch;
+   script.onload=resolve;script.onerror=function(){script.remove();podcastBatchRequests.delete(e.batch);reject(new Error('Transcript not loaded'))};
+   document.head.append(script);
+  }));
+ }
+ return podcastBatchRequests.get(e.batch).then(function(){
+  var result=(window.GE_TRAVEL_PODCAST_EPISODES||[]).find(function(x){return x.id===e.id});
+  if(!result)throw new Error('Missing episode transcript');return result;
+ });
 }
 function podcastTime(value){
  var s=Math.max(0,Math.floor(Number(value)||0));
@@ -2485,17 +2510,28 @@ function homePodcastEntry(position){
 }
 function renderPodcastList(){
  var node=document.getElementById('podcast-episodes');if(!node)return;
- var recommended=todayPodcast()?.id,choices=podcastCatalog().filter(function(e){return podcastTopic==='all'||e.topic===podcastTopic});
- node.innerHTML=choices.map(function(e){
+ var recommended=todayPodcast()?.id,words=podcastQuery.toLowerCase().trim().split(/\s+/).filter(Boolean);
+ var choices=podcastCatalog().filter(function(e){
+  if(podcastTopic!=='all'&&e.topic!==podcastTopic)return false;
+  if(podcastTopic==='travel'&&podcastGroup!=='all'&&e.group!==podcastGroup)return false;
+  var hay=[e.title,e.english,e.description,e.groupTitle,podcastTopicLabel(e)].join(' ').toLowerCase();
+  return words.every(function(q){return hay.includes(q)});
+ });
+ var per=10,pages=Math.max(1,Math.ceil(choices.length/per));podcastPageNumber=Math.max(1,Math.min(pages,podcastPageNumber));
+ node.innerHTML=choices.slice((podcastPageNumber-1)*per,podcastPageNumber*per).map(function(e){
   var last=podcastSaved(activeOwner,e.id),label=e.id===recommended?'今日推荐 · ':'',extra=last.pos>=5?' · '+podcastTime(last.pos):last.done?' · 已听完':'';
-  return button('<span class="iconbox '+(e.topic==='guitar'?'gold':'blue')+'" aria-hidden="true">'+icon('headphones')+'</span><span><b>'+esc(e.title)+'</b><small>'+label+podcastTopics[e.topic]+' · '+podcastTime(e.duration)+extra+'</small></span>'+icon('chevron'),
+  return button('<span class="iconbox '+(e.topic==='guitar'?'gold':'blue')+'" aria-hidden="true">'+icon('headphones')+'</span><span><b>'+esc(e.title)+'</b><small>'+label+esc(podcastTopicLabel(e))+' · '+podcastTime(e.duration)+extra+'</small></span>'+icon('chevron'),
    'podcast-select','podcast-episode','data-value="'+esc(e.id)+'" aria-pressed="'+(podcastChosen===e.id)+'"');
- }).join('');
+ }).join('')||'<p class="muted">没有找到符合条件的节目。</p>';
+ var pager=document.getElementById('podcast-pager');
+ pager.innerHTML='<span>'+choices.length+' 集'+(pages>1?' · '+podcastPageNumber+' / '+pages:'')+'</span>'+
+ (pages>1?'<div>'+button('上一页','podcast-pager','small','data-value="-1"'+(podcastPageNumber===1?' disabled':''))+
+   button('下一页','podcast-pager','small','data-value="1"'+(podcastPageNumber===pages?' disabled':''))+'</div>':'');
 }
 function podcastTranscript(e){
  return '<details class="podcast-transcript"><summary>文稿与重点表达</summary><dl>'+e.words.map(function(w){return '<dt lang="en"><strong>'+esc(w[0])+'</strong></dt><dd>'+esc(w[1])+'</dd>'}).join('')+'</dl>'+
  e.chapters.map(function(c){return '<article><h3>'+esc(c.title)+button(podcastTime(c.start),'podcast-jump','ghost small','data-value="'+c.start+'" aria-label="跳到'+esc(c.title)+' '+podcastTime(c.start)+'"')+'</h3>'+
- c.lines.map(function(l){return '<p lang="en">'+esc(l[1])+'</p>'}).join('')+'</article>'}).join('')+'</details>';
+ c.lines.map(function(l){return '<p lang="en">'+(e.topic==='travel'&&['先听一遍','再听一次对话'].includes(c.title)?'<span class="podcast-role" lang="zh-CN">'+(l[0]==='student'?'旅客':'对方')+'</span>':'')+esc(l[1])+'</p>'}).join('')+'</article>'}).join('')+'</details>';
 }
 function podcastPage(){
  var e=podcastCatalog().find(function(x){return x.id===podcastChosen})||todayPodcast();
@@ -2504,15 +2540,34 @@ function podcastPage(){
  var current=document.getElementById('podcast-audio');
  if(current?.dataset.episode===e.id&&current.dataset.owner===activeOwner)return;
  var saved=podcastSaved(activeOwner,e.id);
- var audio='<audio id="podcast-audio" controls preload="metadata" aria-label="'+esc(e.title)+'" data-episode="'+esc(e.id)+'" data-owner="'+esc(activeOwner)+'" src="./podcast/'+esc(e.id)+'.mp3"></audio>';
- var left=card(pill(podcastTopics[e.topic],'gold')+' '+pill(podcastTime(e.duration))+'<h2>'+esc(e.title)+'</h2><p lang="en">'+esc(e.english)+'</p><p>'+esc(e.description)+'</p>'+
+ var audio='<audio id="podcast-audio" controls preload="metadata" aria-label="'+esc(e.title)+'" data-episode="'+esc(e.id)+'" data-owner="'+esc(activeOwner)+'" src="./podcast/'+esc(e.file||e.id+'.mp3')+'"></audio>';
+ var left=card(pill(podcastTopicLabel(e),'gold')+' '+pill(podcastTime(e.duration))+'<h2>'+esc(e.title)+'</h2><p lang="en">'+esc(e.english)+'</p><p>'+esc(e.description)+'</p>'+
  audio+'<div class="podcast-play-options">'+
  button(saved.pos>=5?'从 '+podcastTime(saved.pos)+' 继续听':'播放本集','podcast-play','primary','id="podcast-play-button"')+
  '<label>语速<select id="podcast-speed" aria-label="播客语速"><option value="0.8">0.8×</option><option value="1" selected>1.0×</option><option value="1.2">1.2×</option></select></label></div>'+
- '<p id="podcast-error" role="status" hidden>这集暂时播不了，等一下再试。</p>'+podcastTranscript(e),'podcast-player');
- var right=card('<h2>节目列表</h2><div class="podcast-filter">'+field('节目分类','podcast-filter',[['all','全部'],['guitar','吉他乐理'],['daily','日常对话']],podcastTopic)+'</div><div class="podcast-episodes" id="podcast-episodes"></div>','podcast-list-panel');
+ '<p id="podcast-error" role="status" hidden>这集暂时播不了，等一下再试。</p>'+(e.chapters?podcastTranscript(e):'<details class="podcast-transcript" id="podcast-lazy-transcript"><summary>文稿与重点表达</summary><p>正在加载文稿…</p></details>'),'podcast-player');
+ var groups=new Map(travelPodcasts().map(function(x){return [x.group,x.groupTitle]}));
+ var options=[['all','全部'],['travel','出国旅行'],['guitar','吉他乐理'],['daily','日常对话']];
+ var right=card('<h2>节目列表</h2><div class="podcast-filter">'+field('节目分类','podcast-filter',options,podcastTopic)+'</div>'+
+ '<div class="podcast-search"><input type="search" id="podcast-search" aria-label="搜索节目" placeholder="搜场景、中文或英文" value="'+esc(podcastQuery)+'">'+
+ '<select id="podcast-group"'+(podcastTopic==='travel'?'':' hidden')+' aria-label="旅行场景"><option value="all">所有旅行场景</option>'+
+ Array.from(groups).map(function(g){return '<option value="'+esc(g[0])+'"'+(g[0]===podcastGroup?' selected':'')+'>'+esc(g[1])+'</option>'}).join('')+'</select></div>'+
+ '<div class="podcast-episodes" id="podcast-episodes"></div><div id="podcast-pager" class="podcast-pager" aria-live="polite"></div>','podcast-list-panel');
  $('<div class="podcast-page">'+heading('5 分钟英语播客')+'<div class="podcast-layout">'+left+right+'</div></div>');
  var player=document.getElementById('podcast-audio'),playButton=document.getElementById('podcast-play-button');
+ document.getElementById('podcast-search').addEventListener('input',function(){podcastQuery=this.value;podcastPageNumber=1;renderPodcastList()});
+ document.getElementById('podcast-group').addEventListener('change',function(){podcastGroup=this.value;podcastPageNumber=1;renderPodcastList()});
+ var lazy=document.getElementById('podcast-lazy-transcript');
+ if(lazy)lazy.addEventListener('toggle',function(){
+  if(!lazy.open||lazy.dataset.loading)return;lazy.dataset.loading='1';
+  podcastLoadDetails(e).then(function(details){
+   if(!lazy.isConnected)return;
+   var template=document.createElement('template');template.innerHTML=podcastTranscript(details);
+   var replacement=template.content.firstElementChild;replacement.open=lazy.open;
+   var focus=lazy.contains(document.activeElement);lazy.replaceWith(replacement);
+   if(focus)replacement.querySelector('summary').focus({preventScroll:true});
+  }).catch(function(){lazy.querySelector('p').textContent='文稿没载入。关掉后再打开试试。';delete lazy.dataset.loading});
+ });
  function restorePosition(){
   var pos=Number(player.dataset.pendingSeek??saved.pos);
   if(pos>0&&pos<player.duration-2)player.currentTime=pos;
@@ -2520,12 +2575,14 @@ function podcastPage(){
  }
  if(player.readyState)restorePosition();else player.addEventListener('loadedmetadata',restorePosition,{once:true});
  player.addEventListener('play',function(){
-  stopAudio();player.dataset.started='1';playButton.textContent='暂停';
+  stopAudio();player.dataset.started='1';playButton.textContent='加载音频…';
   if(navigator.mediaSession&&window.MediaMetadata){
    navigator.mediaSession.metadata=new MediaMetadata({title:e.title,artist:'Guitar English'});
    navigator.mediaSession.playbackState='playing';
   }
  });
+ player.addEventListener('playing',function(){playButton.textContent='暂停'});
+ player.addEventListener('waiting',function(){if(!player.paused)playButton.textContent='加载音频…'});
  player.addEventListener('pause',function(){
   podcastRemember(player,true);
   playButton.textContent=player.currentTime>0&&!player.ended?'继续播放':'播放本集';
@@ -2549,16 +2606,20 @@ function playPodcast(player=document.getElementById('podcast-audio')){
  player.play().catch(function(e){if(e.name!=='AbortError')document.getElementById('podcast-error')?.removeAttribute('hidden')});
 }
 function podcastAction(action,b,value){
- if(action==='podcast-open'){podcastChosen=todayPodcast()?.id||'';podcastTopic='all';go('podcast');playPodcast();return}
+ if(action==='podcast-open'){podcastChosen=todayPodcast()?.id||'';podcastTopic='all';podcastGroup='all';podcastQuery='';podcastPageNumber=1;go('podcast');playPodcast();return}
  if(action==='podcast-filter'){
-  if(value!=='all'&&!Object.prototype.hasOwnProperty.call(podcastTopics,value))return;
-  podcastTopic=value;
+  if(!['all','travel','daily','guitar'].includes(value))return;
+  podcastTopic=value;podcastGroup='all';podcastPageNumber=1;
+  document.getElementById('podcast-group').hidden=value!=='travel';document.getElementById('podcast-group').value='all';
   V.querySelectorAll('[data-action=podcast-filter]').forEach(function(x){var on=x.dataset.value===value;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on))});
   renderPodcastList();return;
  }
+ if(action==='podcast-pager'){if(value==='-1'||value==='1'){podcastPageNumber+=Number(value);renderPodcastList()}return}
  if(action==='podcast-select'&&podcastCatalog().some(function(e){return e.id===value})){
   podcastChosen=value;podcastPage();playPodcast();
-  document.getElementById('podcast-play-button')?.focus({preventScroll:true});return;
+  document.getElementById('podcast-play-button')?.focus({preventScroll:true});
+  if(matchMedia('(max-width:840px)').matches)document.querySelector('.podcast-player')?.scrollIntoView({block:'start'});
+  return;
  }
  var player=document.getElementById('podcast-audio');if(!player)return;
  if(action==='podcast-play'){if(player.paused)playPodcast(player);else player.pause()}

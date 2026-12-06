@@ -1,0 +1,175 @@
+# airport | At the airport | 机场与航班
+@ airport-connection | 转机时间不够怎么办 | Making a Tight Connection | 听懂登机截止、航站楼接驳和改签。
++ boarding closes at nine forty | 九点四十停止登机
++ on the same booking | 在同一张订单上
++ the shuttle runs every ten minutes | 接驳车每十分钟一班
++ put me on a later flight | 帮我改到晚一点的航班
+> My first flight landed late. I'm going to Lisbon, and my boarding pass says gate B twelve. Am I in the right terminal?
+< You're in Terminal One. B twelve is in Terminal Two. What time is your flight?
+> It leaves at ten. Does that mean I have until ten to get there?
+< No. Boarding closes at nine forty. Take the shuttle from door four. It runs every ten minutes, but there can be a queue at security.
+> Is my bag going straight to Lisbon? Both flights are on the same booking.
+< Let me see your bag tag. Yes, it says Lisbon. Keep the tag with you, but don't go to baggage claim here.
+> If I miss boarding, where do I ask for help?
+< Go to the airline desk next to the shuttle entrance. They can check whether there's a later flight. If you can reach the gate, talk to the gate agent first.
+? Which time matters: nine forty or ten? | Nine forty. That's when boarding closes, even though the plane is due to leave at ten.
+? Does the traveler need to collect the bag here? | No. The agent checked the tag and said the bag was going through to Lisbon.
+! Your shuttle just left. Ask the agent whether a later flight is available. | I think I'm going to miss my connection. Could you put me on a later flight to Lisbon?
+
+@ airport-missing-bag | 托运行李没出来 | When Your Bag Doesn't Arrive | 学会辨认行李、出示行李牌和确认配送。
++ all the bags have come out | 行李都已经出来了
++ baggage claim tag | 行李托运凭证
++ a black case with a green strap | 带绿绑带的黑色箱子
++ have it delivered to my hotel | 把它送到我住的酒店
+> Hi. All the bags have come out, but mine isn't here. This is the tag from check-in.
+< Thanks. What's the bag like? It helps if you can describe something besides the color.
+> It's a black hard-shell case with a green strap around the middle. There's a small sticker near one wheel.
+< Got it. The last scan shows it at your connecting airport. I'll give you a reference number for the report.
+> I'm staying at the Park Hotel tonight, but I'm moving to another hotel on Thursday. Can you deliver it?
+< Give us the first address and a phone number you can answer. If it hasn't arrived by Thursday, contact us with the reference number before you move.
+> Should I come back here tomorrow and look for it myself?
+< Not unless we ask you to. Check the status with your reference number, and keep your original bag tag.
+? What makes the black case easy to recognize? | It has a green strap and a small sticker near one wheel.
+? What should the traveler use to update the delivery address? | The reference number on the missing-bag report.
+! Describe a gray suitcase with a broken handle, then ask for the report number. | It's a gray suitcase with a broken handle. Could you give me the reference number for my report?
+
+# hotel | At the hotel | 酒店与住宿
+@ hotel-early-arrival | 提前到酒店，先寄存行李 | Checking In Before Your Room Is Ready | 学会问入住时间、寄存地点和取包凭证。
++ the room won't be ready until three | 房间要到三点才准备好
++ leave my luggage here | 把行李寄存在这里
++ keep this claim ticket | 留好这张取件凭证
++ I need to grab something from my bag | 我要从包里拿件东西
+> I have a reservation under Chen. I'm a few hours early. Is there any chance I can check in now?
+< Let me check. Your room won't be ready until three, but we can store your luggage behind the desk.
+> That's fine. Can I leave both the suitcase and the small backpack?
+< Of course. Keep your passport and anything you'll need this afternoon with you. We'll give each bag the same ticket number.
+> Actually, I need to grab a jacket from the suitcase first. Is there somewhere I can open it?
+< You can use the bench over there. When you're done, bring the bags back and keep this claim ticket.
+> Do I need to come back exactly at three?
+< No, any time after three is fine. Show the ticket at this desk when you're ready to collect your bags.
+? When can the guest get into the room? | At three or any time after three, not before.
+? What should the guest keep to collect the bags? | The claim ticket from the front desk.
+! You left your charger in a stored bag. Ask to get it without checking in yet. | Could I get my charger out of my bag? I'll leave the bag here until my room is ready.
+
+@ hotel-night-noise | 酒店房间太吵，怎么要求换房 | Asking for a Quieter Room | 练习具体说明噪音、确认收费和处理时间。
++ it's coming from the hallway | 声音是从走廊传来的
++ a room away from the elevator | 一间离电梯远一点的房间
++ at no extra charge | 不额外收费
++ do I need to bring the old key back | 要把旧房卡还回来吗
+> Hi. I'm in room six oh two. There's been a loud sound every few minutes for the past hour.
+< I'm sorry about that. Can you tell where it's coming from?
+> It sounds like the hallway. I can hear the elevator doors and people talking, even with my door shut.
+< We have a room at the other end of the floor. It's the same room type, so there's no extra charge.
+> Thanks. Can I move now? I have an early train, and I'd rather not wait until morning.
+< Yes. Keep your things where they are for a moment. I'll check that the new room is ready and make two new keys.
+> Do I need to bring the old key back before I move?
+< No. Use the old key to get your bags, then drop it off at the desk when you've moved.
+? Does the new room cost more? | No. It's the same room type, so there's no extra charge.
+? When does the guest return the old key? | After moving the bags, not before.
+! The noise is from the street. Ask for a room facing the courtyard. | The street noise is keeping me awake. Do you have a quieter room facing the courtyard?
+
+# transit | Getting around | 城市交通
+@ transit-wrong-platform | 差点在错站台上车 | Checking the Train Platform | 一起核对站台、开车时间和终点。
++ the departure board | 出发信息屏
++ it's been moved to platform six | 改到六号站台了
++ the final stop on the screen | 屏幕上的终点站
++ does this train stop at Central | 这趟车停中央站吗
+> Excuse me. I have a ticket to Central. My phone says platform three, but the screen here says Riverside.
+< Which train are you after?
+> The one at two fifteen. It was supposed to leave from this platform.
+< It's been moved to platform six. Check the departure board by the stairs. The train's final stop is Northport, but it calls at Central on the way.
+> So I should look for Northport, not Central, on the big screen?
+< That's right. Check the two fifteen departure as well. There's another Northport train at two twenty, but that one doesn't stop at Central.
+> Can I get to platform six without going out through the ticket gate?
+< Yes. Use the bridge inside the station. Go upstairs here and follow the blue signs.
+? What is the final stop of the train the traveler needs? | Northport. Central is a stop along the way.
+? Why check the time as well as the destination? | The two twenty also goes to Northport but skips Central.
+! The board shows two trains for the same city. Check that the next one stops where you need. | Does the next train to Northport stop at Central, or do I need a different one?
+
+@ transit-last-bus | 错过末班车，怎么问替代路线 | Missing the Last Bus | 练习听懂夜班车、换乘和剩余步行距离。
++ the last bus has already left | 末班车已经开走了
++ there is a night bus | 有夜班车
++ get off at Market Square | 在市场广场下车
++ a ten-minute walk from there | 从那儿步行十分钟
+> Is the number eight bus still running? I'm trying to get back to the station.
+< The last number eight left at eleven. The night bus is still running, though. It's the N four.
+> Does it stop right outside the station?
+< Not at this time of night. Get off at Market Square. It's about a ten-minute walk from there.
+> Where do I catch the N four? Is it this stop?
+< Across the street, next to the pharmacy. The sign should say Eastbound. If it says Westbound, you're on the wrong side.
+> Do you know when the next one comes? I don't want to wait here if it has already gone.
+< The display says eight minutes. If it changes to Cancelled, the taxi stand is around the corner.
+? What landmark helps the traveler find the correct bus stop? | The pharmacy across the street. The stop should say Eastbound.
+? Does the night bus take the traveler all the way to the station? | No. The traveler gets off at Market Square and walks the rest.
+! You don't know which side of the street to use. Ask where to catch the night bus going east. | Where do I catch the eastbound night bus? Is it across the street?
+
+# food | Food and drink | 餐厅与咖啡店
+@ food-wrong-order | 餐厅上错菜，不尴尬地提醒 | Telling a Server You Got the Wrong Dish | 把已点菜品和桌上这份说清楚，同时问还要等多久。
++ this looks like the chicken | 这份看起来是鸡肉
++ I ordered the mushroom pasta | 我点的是蘑菇意面
++ I'll check with the kitchen | 我去厨房确认一下
++ will it take much longer | 还要等很久吗
+> Excuse me. I think this might be for another table. This looks like the chicken, but I ordered the mushroom pasta.
+< You're right. Let me check your order. Did you ask for the sauce on the side?
+> I did, thanks. My friend ordered chicken, but that plate is hers, over here.
+< I see what happened. I'll take this plate back and check with the kitchen.
+> Will the pasta take much longer? We have to leave in about twenty minutes.
+< The kitchen says five to seven minutes. I can bring your friend's side dish now while you wait.
+> Great. Could you also leave the bill when you bring the pasta?
+< Of course. I'll make sure the extra chicken isn't on the bill.
+? How does the customer know which order was theirs? | They ordered mushroom pasta with the sauce on the side, not chicken.
+? Why does the customer ask when the pasta will be ready? | They need to leave in about twenty minutes.
+! You ordered iced tea but got iced coffee. Point out the mix-up politely. | Excuse me, I ordered iced tea, but I think this is iced coffee. Could you check my order?
+
+@ food-allergy | 点餐前说明食物过敏 | Asking About Peanuts Before Ordering | 区分“不加花生”和“共用器具”，听清服务员能确认什么。
++ I have a peanut allergy | 我对花生过敏
++ what's in the dressing | 沙拉汁里有什么
++ is it prepared separately | 是分开制作的吗
++ I can't confirm that it's safe | 我没法确认它是安全的
+> Before I order, I need to mention that I have a peanut allergy. What's in the dressing on the noodle salad?
+< I'll check. The menu only lists the main ingredients. The dressing comes from the kitchen.
+> Thanks. Can you also ask whether the dish is prepared separately from dishes with peanuts?
+< The chef says the dressing itself doesn't contain peanuts, but the salad is made on the same counter. I can't confirm that it's safe for you.
+> I understand. Is there anything the chef can prepare with separate utensils?
+< I'll ask the chef directly and tell you exactly what they can confirm.
+> Thanks. Please don't put in an order until we've checked.
+< Of course. I'll leave the menu here and come back when I've spoken to the chef.
+? Why doesn't the traveler simply order the salad without peanuts? | The salad is made on a shared counter, and the server can't confirm it's safe.
+? Has the server placed the order yet? | No. The traveler asked them to wait until they had checked with the chef.
+! Tell a server you have a sesame allergy. Ask whether the sauce contains sesame and whether equipment is shared. | I have a sesame allergy. Does the sauce contain sesame? Is it made with any equipment that's also used for sesame?
+
+# shopping | Shopping and payments | 购物与付款
+@ shopping-card-currency | 刷卡时选当地货币 | Choosing the Currency at Checkout | 听懂刷卡机的币种提示，付款前确认金额。
++ pay in the local currency | 用当地货币支付
++ the amount on the screen | 屏幕上显示的金额
++ can we cancel that and try again | 可以取消后重来吗
++ a copy of the receipt | 一份收据
+> The card reader is asking me to choose between pounds and dollars. The price tag says forty-two pounds. Which button keeps the charge in pounds?
+< The button on the left says GBP. Check the amount above it before you tap.
+> I pressed the other button by mistake, but I haven't tapped my card yet. Can we cancel that and try again?
+< Sure. I'll reset the reader. Let me know when you see forty-two pounds on your screen.
+> Yes, I've got it now. Do I tap here or insert the card?
+< You can try tapping first. If it's declined, the reader may ask you to insert the card.
+> It says approved. Could I have a copy of the receipt, please?
+< Of course. Here it is. The currency and amount are both printed at the bottom.
+? Had the first charge been approved when the customer asked for a reset? | No. They had selected the other currency, but hadn't tapped their card.
+? Where does the cashier say the currency is shown on the receipt? | At the bottom, next to the amount.
+! The terminal is showing your home currency. Ask to switch it before tapping. | Could you switch this to the local currency before I tap, please?
+
+# essentials | Everyday problems | 旅行中的小麻烦
+@ essentials-lost-phone | 把手机落在出租车上 | Calling About a Phone Left in a Taxi | 练习提供时间、上下车地点和联系方式。
++ I think I left my phone in a taxi | 我好像把手机落在出租车上了
++ where were you picked up | 你在哪儿上的车
++ I don't have the plate number | 我没有车牌号
++ a number where we can reach you | 一个能联系到你的号码
+> Hello. I think I left my phone in one of your taxis about half an hour ago.
+< Okay. Do you have a receipt or the car's plate number?
+> I don't have the plate number. The driver picked me up outside the museum at four fifteen and dropped me at the station.
+< That helps. What does the phone look like?
+> It's a blue phone in a clear case. I was in the back, on the right, so it may have slipped down beside the seat.
+< I'll ask dispatch to check which driver had that trip. Can you give me a number where we can reach you?
+> I'm calling from the hotel desk. You can call this number and ask for Chen. Should I call you again if I don't hear back?
+< Yes, give us an hour. We'll tell you where to collect it if the driver finds it.
+? What can dispatch use instead of a plate number? | The pickup time and the pickup and drop-off locations.
+? How can the taxi company reach the traveler without the lost phone? | Call the hotel desk and ask for Chen.
+! Your phone is in a red case. Say where you got out and give a callback option. | It's in a red case. I got out at the station. You can reach me through the hotel front desk.

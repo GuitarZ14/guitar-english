@@ -30,3 +30,11 @@
 .podcast-transcript dd{margin:0;color:var(--muted)}
 @media(max-width:840px){.podcast-layout{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.podcast-shortcut{gap:8px;padding:10px}.podcast-shortcut .podcast-cta{font-size:12px}.podcast-shortcut .podcast-cta .icon{display:none}.podcast-transcript dl{grid-template-columns:1fr;gap:1px}.podcast-transcript dd{margin-bottom:6px}}
+
+.podcast-search{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.podcast-search input{flex:2 1 155px;min-width:0;padding:8px 12px}
+.podcast-search select{flex:1 1 138px;min-width:0;padding:8px 12px}
+.podcast-pager{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px}
+.podcast-pager>div{display:flex;gap:6px}
+.podcast-role{display:inline-block;font-size:12px;color:var(--muted);margin-right:.55em}
+@media(max-width:480px){.podcast-filter .segments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
