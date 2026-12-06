@@ -7,7 +7,7 @@
 - 经典版：<https://guitarz14.github.io/guitar-english/>
 - 新体系 v2 Beta：<https://guitarz14.github.io/guitar-english/v2/>
 
-经典版保留原有背词、句库、好友榜和 12 周计划；新体系在 `v2/` 里并行开发，不改旧数据。
+经典版保留原有背词、句库、全站学习排行榜和 12 周计划；新体系在 `v2/` 里并行开发，不改旧数据。
 
 ## 文档
 

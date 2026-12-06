@@ -273,6 +273,8 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
  .sentence-quick-panel .sentence-quick-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:11px}
  .sentence-quick-actions button{padding:5px 7px;font-size:.84rem}
  @media(max-width:440px){.sentence-heading-tools{gap:4px;flex-direction:column-reverse;align-items:flex-end}.sentence-quick-options>summary{padding-inline:7px;font-size:.8rem}}
+ .rank-own{padding:10px 12px;border-radius:9px;background:var(--soft)}
+ .rank-own p{margin:3px 0}
  .oral-path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0;margin:0 0 18px;list-style:none}
  .oral-path li{display:flex;align-items:center;justify-content:center;gap:5px;padding:8px 4px;min-height:44px;border-radius:8px;background:var(--soft);font-size:.84rem;text-align:center}
  .oral-path li[aria-current=step]{background:var(--ink);color:var(--card);font-weight:800}
@@ -327,7 +329,7 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 <button class="btn" type="submit">登录</button>
 </form>
 <form id="signform" hidden>
-<label for="sg-u">昵称（好友榜显示，可用中文/大写）</label><input id="sg-u" autocomplete="nickname" maxlength="24" required title="好友榜显示的名字，可用中文、大写字母，1-24 字">
+<label for="sg-u">昵称（排行榜显示，可用中文/大写）</label><input id="sg-u" autocomplete="nickname" maxlength="24" required title="排行榜显示的名字，可用中文、大写字母，1-24 字">
 <label for="sg-e">邮箱（接收验证码）</label><input id="sg-e" type="email" autocomplete="email" required>
 <label for="sg-p">密码</label><input id="sg-p" type="password" autocomplete="new-password" required>
 <button class="btn" id="sg-send" type="submit">发送验证码</button>
@@ -2881,7 +2883,7 @@ function profileDisplayName(){
  }
  return 'Guitar English 学员';
 }
-function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+card('<div class="row"><span class="iconbox blue">'+icon('user')+'</span><div class="grow"><h2>'+esc(profileDisplayName())+'</h2><p>'+ (activeOwner==='guest'?'本机学习账户':'已登录学习账户')+'</p></div>'+button('编辑资料','edit-profile')+'</div>')+'<div class="col mt">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','登录、注册与退出账户','account','gold')+linkCard('user','好友榜','查看好友学习进度','friends','green')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
+function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+card('<div class="row"><span class="iconbox blue">'+icon('user')+'</span><div class="grow"><h2>'+esc(profileDisplayName())+'</h2><p>'+ (activeOwner==='guest'?'本机学习账户':'已登录学习账户')+'</p></div>'+button('编辑资料','edit-profile')+'</div>')+'<div class="col mt">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','登录、注册与退出账户','account','gold')+linkCard('user','全站学习排行榜','查看已上榜用户的学习进度','friends','green')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
 function settings(){$('<div class="settings-page">'+heading('学习设置','训练偏好自动保存，随时可以调整。')+'<div class="split">'+card('<h2>训练偏好</h2>'+fields()+field('默认语速','rate',[[0.7,'0.7×'],[0.8,'0.8×'],[1,'1.0×']],D.rate)+field('每日新学目标','goal',[[10,10],[20,20],[30,30]],D.goal)+'<p class="tiny mt">单词和词组共用目标，只记录达标，不限制继续学习。</p><div class="line"></div><h3>课程音源</h3><p class="tiny">句子、意群、单词、固定词组和例句优先用美式 Heart，默认 0.8×。</p>'+audioUI({id:'heart-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'美式 Heart 试听',proof:false})+'<h3 class="mt">其他内容的发音</h3><label for="vc">浏览器英语声音</label><select id="vc"></select>'+audioUI({id:'voice-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'系统语音试听',proof:false})+'<p class="tiny mt">未预录的单词和例句，或课程音频暂时不可用时，使用此处的系统声音。</p>')+card('<h2>辅助功能与数据</h2><div class="listrow"><span class="grow">自动保存训练</span>'+pill('已启用','green')+'</div><div class="listrow"><span class="grow">逐级提示</span>'+pill('按顺序展开','blue')+'</div><div class="listrow"><span class="grow">切换页面</span>'+pill('停止播放')+'</div><h3 class="mt">实战重播上限</h3><label>0 表示不限次数 <input id="replay-limit" type="number" min="0" max="100" value="'+(D.learn.replayLimit||0)+'"></label><h3 class="mt">计划管理</h3><div class="actions">'+button('重新开始计划','restart-plan')+button('数据备份与同步','data')+'</div>')+'</div></div>');fillVoices()}
 function dataPage(){$(heading('数据与同步','保留原有学习记录，分账户保存。')+card('<h2>'+ (UID?'已登录账户':'本地模式')+'</h2><p>本地账户与登录账户分别保存；登录不会自动把访客记录上传到新账户。</p><p class="mt">登录后会同步当前账户的学习记录、收藏和设置。同一次答题不会重复累计。</p><div class="actions">'+button('导出当前账户备份','export-data','primary')+button('导出升级前备份','export-legacy')+(UID?button('合并本机访客进度','import-guest')+button('立即同步','sync-now'):'')+'</div><p class="tiny mt">切换设备前请确认同步完成。你可以随时导出备份；访客记录不会自动加入登录账户。</p>'))}
 function about(){$(heading('关于与反馈','Guitar English · 学习系统 2.0')+card('<h2>让英语成为你的音乐语言</h2><p>词库 '+ALL().length+' 条 · 句库 '+S.length+' 句。保留原有经典内容。</p><p class="mt">音频由浏览器语音合成提供；语音识别仅提供文字反馈。课堂情景是结构化预设练习。</p><div class="actions"><a class="button" href="https://github.com/GuitarZ14/guitar-english/issues" target="_blank" rel="noopener">提交反馈</a><a class="button" href="./v2/">原有 v2 Beta 入口</a></div>'))}
@@ -3358,7 +3360,7 @@ function handleAction(action,b){
  case 'word-summary-back':go(wordSummaryReturnRoute);break;
  case 'restart-plan':confirmDialog('重新开始学习计划？','只重置日期进度，历史句子、单词及所有学习记录均保留。',function(){D.start=td();save();render()});break;
  case 'account':go('profile');document.getElementById('acct').scrollIntoView({block:'center'});break;
- case 'edit-profile':showDialog('编辑本机显示名','<label for="profile-name">个人显示名（不更改好友榜昵称）</label><input id="profile-name" maxlength="24" value="'+esc(D.learn.profileName||'')+'">'+button('保存','profile-save','primary'));break;
+ case 'edit-profile':showDialog('编辑本机显示名','<label for="profile-name">个人显示名（不更改排行榜昵称）</label><input id="profile-name" maxlength="24" value="'+esc(D.learn.profileName||'')+'">'+button('保存','profile-save','primary'));break;
  case 'profile-save':D.learn.profileName=document.getElementById('profile-name').value.trim();save();acct();document.getElementById('app-dialog').close();profile();break;
  case 'export-data':download('guitar-english-backup-'+td()+'.json',D);break;case 'export-legacy':var backup=stored(KEY+':backup-before-v2');if(backup)download('guitar-english-before-v2.json',backup);else notice('没有升级前数据。');break;
  case 'import-guest':confirmDialog('合并访客学习记录？','这会将本机访客进度合并到当前登录账户并参与云同步，原访客备份仍保留。',function(){var guest=stored(KEY+':guest');if(guest){D=mergeData(D,guest);save();render()}});break;
@@ -3726,7 +3728,7 @@ var syncing=false,syncAgain=false,rankNoticeOwner=null;
 function showRankNotice(){
  var e=document.getElementById('rank-notice');if(!e)return;
  var visible=tab==='friends'&&!!UID&&rankNoticeOwner===activeOwner;
- e.hidden=!visible;e.textContent=visible?'你的学习记录已同步，好友榜上的个人进度暂未更新。':'';
+ e.hidden=!visible;e.textContent=visible?'你的学习记录已同步，但全站排行榜上的进度暂未更新。':'';
 }
 function push(){
  if(!DB||!UID||activeOwner!=='account:'+UID)return;
@@ -3801,29 +3803,46 @@ function flushSync(){
   });
  }).catch(function(e){if(activeOwner===owner&&UID===id)syncMsg('云端同步失败，本机记录已保留：'+errText(e),true)}).finally(function(){syncing=false;if(syncAgain){syncAgain=false;push()}});
 }
+function rankCount(value){
+  return typeof value==='number'&&Number.isFinite(value)?Math.max(0,Math.floor(value)):0;
+}
+function rankDisplayName(row){
+  var name=String(row.nick||row.name||'').trim();
+  return name&&!name.includes('@')?name.slice(0,24):'学习用户';
+}
 function friends(){
-  if(typeof cloudbase==="undefined"||!DB){$('<div class="card"><h2>好友进度榜</h2><p>云服务未连接。</p></div>');return}
+  var title='全站学习排行榜';
   if(!UID){
-    $('<div class="card"><h2>好友进度榜</h2><p>登录后才能看到你和朋友的进度。</p><p><button class="btn" id="fLogin">登录</button></p></div>');
-    var b=document.getElementById("fLogin");
-    if(b)b.onclick=function(){openAuth("login")};
-    return
+    $(card('<h2>'+title+'</h2><p>登录后可查看榜单。</p><button type="button" id="fLogin">登录</button>'));
+    document.getElementById('fLogin').onclick=function(){openAuth('login')};return;
   }
-  $('<div class="card"><h2>好友进度榜</h2><p class="tiny" id="rank-notice" role="status" hidden></p><p class="sub" id="fm">加载中…</p><div id="fl"></div></div>');
+  var own=summary(),id=UID,owner=activeOwner;
+  $(card('<div class="row between"><h2>'+title+'</h2><button type="button" id="rank-refresh" class="ghost">刷新榜单</button></div>'+
+    '<p class="sub">无需加好友。按已学单词数显示已同步到榜单的前 100 位用户。</p>'+
+    '<div class="soft mt rank-own"><b>你的学习进度</b><p>已学 '+own.words+' 词 · 已掌握 '+own.mastered+' 词 · 今日新词 '+own.today+'</p><small>这是当前设备的记录，与榜单同步状态分开。</small></div>'+
+    '<p class="tiny mt" id="rank-notice" role="status" hidden></p><p class="sub mt" id="fm" role="status">正在读取榜单…</p><div id="fl"></div>'));
   showRankNotice();
-  var fm=document.getElementById("fm"),t=setTimeout(function(){if(fm)fm.textContent="加载超时，请刷新重试。"},10000);
-  DB.collection(RANK_COL).limit(100).get().then(function(res){
-    clearTimeout(t);
-    var rows=((res&&res.data)||[]).map(function(d){var v=d||{};v.id=d._id||v.uid||"";return v}).filter(function(r){return r.id}).sort(function(a,b){return (b.words||0)-(a.words||0)});
-    if(!fm)return;
-    fm.textContent="共 "+rows.length+" 人，按已学单词数排序。";
-    var fl=document.getElementById("fl");
-    if(!fl)return;
+  var fm=document.getElementById('fm'),fl=document.getElementById('fl'),retry=document.getElementById('rank-refresh');
+  retry.onclick=friends;retry.disabled=true;
+  var current=function(){return fm.isConnected&&UID===id&&activeOwner===owner&&tab==='friends'};
+  if(!DB){fm.textContent='云服务未连接，暂时无法读取排行榜。';retry.disabled=false;return}
+  var expired=false,t=setTimeout(function(){expired=true;if(current()){fm.textContent='读取榜单超时，可以刷新重试。';retry.disabled=false}},10000);
+  Promise.resolve().then(function(){
+    return DB.collection(RANK_COL).orderBy('words','desc').limit(100).get();
+  }).then(function(res){
+    if(!current()||expired)return;
+    var data=checkedCloud(res).data;
+    if(!Array.isArray(data))throw new Error('榜单未返回列表');
+    var rows=data.filter(function(r){return r&&(r._id||r.uid)&&typeof r.words==='number'&&Number.isFinite(r.words)}).sort(function(a,b){return b.words-a.words});
+    if(data.length&&!rows.length)throw new Error('榜单数据格式异常');
+    fm.textContent=rows.length?'本次显示 '+rows.length+' 位已上榜用户。':'暂时没有已同步的榜单记录。注册成功后，学习进度同步到榜单才会显示。';
     fl.innerHTML=rows.map(function(r,i){
-      var me=r.id===UID,n=r.nick||r.name||"某位朋友";
-      return '<div class="it fr'+(me?' me':'')+'"><b class="rk">'+(i+1)+'</b><div><b>'+esc(n)+(me?'（你）':'')+'</b><br><small>已学 '+(r.words||0)+' 词，掌握 '+(r.mastered||0)+'，连续 '+(r.streak||0)+' 天，今日新词 '+(r.day===td()?(r.today||0):0)+'，'+(r.accType==='independent'?'独立听力':'历史答题')+' '+(r.acc==null?'尚未测试':r.acc+'%')+'</small></div></div>'
-    }).join("")
-  }).catch(function(e){clearTimeout(t);if(fm)fm.textContent="读取失败："+((e&&e.message)||"请刷新重试")})
+      var me=(r._id||r.uid)===id,acc=typeof r.acc==='number'&&Number.isFinite(r.acc)?Math.max(0,Math.min(100,Math.round(r.acc)))+'%':'尚未测试';
+      return '<div class="it fr'+(me?' me':'')+'"><b class="rk">'+(i+1)+'</b><div><b>'+esc(rankDisplayName(r))+(me?'（你）':'')+'</b><br><small>已学 '+rankCount(r.words)+' 词，掌握 '+rankCount(r.mastered)+'，连续 '+rankCount(r.streak)+' 天，今日新词 '+(r.day===td()?rankCount(r.today):0)+'，'+(r.accType==='independent'?'独立听力':'历史答题')+' '+acc+'</small></div></div>';
+    }).join('');
+  }).catch(function(){
+    if(current()&&!expired)fm.textContent='暂时读不到排行榜，可以刷新重试。你的学习记录不受影响。';
+  }).finally(function(){clearTimeout(t);if(current()&&!expired)retry.disabled=false});
 }
 var cloudStarted=false;
 window.startCloudWhenReady=function(){if(cloudStarted||typeof cloudbase==='undefined')return;cloudStarted=true;initCloud()};
