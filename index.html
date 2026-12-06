@@ -274,6 +274,18 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
  .sentence-quick-panel .sentence-quick-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:11px}
  .sentence-quick-actions button{padding:5px 7px;font-size:.84rem}
  @media(max-width:440px){.sentence-heading-tools{gap:4px;flex-direction:column-reverse;align-items:flex-end}.sentence-quick-options>summary{padding-inline:7px;font-size:.8rem}}
+ .review-workspace{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
+ .review-workspace>section,.review-workspace>.review-main{min-width:0}
+ .review-method-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 14px}
+ .review-method-heading h2{margin:0}
+ .review-method-pane .training-settings-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .review-method-pane .catalog-options{grid-template-columns:minmax(0,1fr)}
+ .review-method-pane .linkcard{min-height:60px;padding:9px 12px}
+ .review-method-pane .linkcard strong{font-size:17px}
+ .review-method-pane .iconbox{width:36px;height:36px}
+ .review-method-pane .smalltext{font-size:13px}
+ @media(min-width:1100px){.review-workspace.has-methods{grid-template-columns:minmax(0,1.12fr) minmax(350px,1fr)}.review-method-pane{position:sticky;top:12px}}
+ @media(max-width:430px){.review-method-pane .training-settings-grid{grid-template-columns:minmax(0,1fr)}}
  .study-time-chip{display:flex;justify-content:flex-end;margin:0 0 10px;font-variant-numeric:tabular-nums}
  .rank-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
  .rank-own{padding:10px 12px;border-radius:9px;background:var(--soft)}
@@ -1974,7 +1986,7 @@ function load(){
 function save(){D=ensureData(D);D.updatedAt=Date.now();writeLocal(KEY+':'+activeOwner,D);writeLocal(KEY,D);writeLocal(OWNER_KEY,activeOwner);push();showStorageProblem()}
 function showStorageProblem(){var e=document.getElementById('storage-status');if(e){e.hidden=!storageProblem;e.textContent=storageProblem}}
 function switchOwner(owner){
- resetStudyTimer();sentenceRecapLocal=null;
+ resetStudyTimer();sentenceRecapLocal=null;reviewMethodsOpen=false;
  stopAudio();stopRecognition();clearTimeout(pt);rememberWords();ses=null;ws=null;
  writeLocal(KEY+':'+activeOwner,D);activeOwner=owner;D=ensureData(stored(KEY+':'+owner));restoreStudyTime();
  writeLocal(KEY,D);writeLocal(OWNER_KEY,owner);tab='today';render();
@@ -2188,7 +2200,7 @@ function setSpeed(value){
 // Voice selection uses the same player/controller, preserving the existing preview behavior.
 function previewVoice(){var el=document.querySelector('[data-audio-id="voice-preview"]');if(el)startAudio(audioElementSource(el))}
 
-var planFromHome=false,finishedFromHome=false,wordsFromReview=false;
+var planFromHome=false,finishedFromHome=false,wordsFromReview=false,reviewMethodsOpen=false;
 function homeReturnVisible(){return (tab==='words'&&!wordsFromReview)||tab==='setup'||(tab==='plan'&&planFromHome)||(tab==='study'&&(ses?ses.label==='每日句子训练':finishedFromHome))}
 function viewToolbar(){
  var back=tab==='words'&&wordsFromReview?button('返回复习中心','review','return-home'):homeReturnVisible()?button(icon('home')+'返回首页','return-home','return-home'):'';
@@ -2219,7 +2231,7 @@ function resumeWords(){
  if(ses)checkpoint();
  ses=null;ws=clone(p.round);wordsFromReview=tab==='review'||(tab==='words'&&wordsFromReview);tab=p.route==='review'?'review':'words';clearWordPause();wordStep();window.scrollTo(0,0);
 }
-function go(t){sentenceRecapLocal=null;if(t==='words'&&tab!=='words')wordsFromReview=tab==='review';if(t==='plan'&&tab!=='plan')planFromHome=tab==='today';finishedFromHome=false;if(tab==='scenarios'&&t!==tab){scenarioSetupCancel(true);clearScenarioPractice()}if(ses)checkpoint();rememberWords();ses=null;ws=null;tab=t;render();window.scrollTo(0,0)}
+function go(t){sentenceRecapLocal=null;if(t!=='review'&&t!=='word-today-summary')reviewMethodsOpen=false;if(t==='words'&&tab!=='words')wordsFromReview=tab==='review';if(t==='plan'&&tab!=='plan')planFromHome=tab==='today';finishedFromHome=false;if(tab==='scenarios'&&t!==tab){scenarioSetupCancel(true);clearScenarioPractice()}if(ses)checkpoint();rememberWords();ses=null;ws=null;tab=t;render();window.scrollTo(0,0)}
 function returnHome(){go('today');var title=V.querySelector('h1');if(title){title.setAttribute('tabindex','-1');title.focus({preventScroll:true})}}
 function render(){D=ensureData(D);var routes={today:home,study:studyCenter,setup:trainingSetup,words:words,'word-today-summary':wordTodaySummary,review:reviewCenter,mistakes:function(){collection('mistakes')},favorites:function(){collection('favorites')},bank:bank,progress:progress,plan:plan,profile:profile,settings:settings,scenarios:scenarios,special:special,'study-favorite-words':studyFavoriteWords,'study-favorite-sentences':studyFavoriteSentences,about:about,data:dataPage,friends:friends};(routes[tab]||home)()}
 function button(text,action,classes,attrs){return '<button type="button" class="'+(classes||'')+'" data-action="'+action+'" '+(attrs||'')+'>'+text+'</button>'}
@@ -2868,10 +2880,34 @@ function studyFavoriteSentences(){
 function collection(kind){var fav=kind==='favorites',ids=fav?S.map(function(s,i){return i}).filter(function(i){var x=D.learn.favorites['s:'+i];return x&&x.value}):weakIds(),wkeys=ALL().filter(function(x){var f=D.learn.favorites['w:'+kk(x)],flag=D.learn.wordFlags[kk(x)];return fav?f&&f.value:flag&&flag.value==='unknown'});$('<div class="collection-page">'+heading(fav?'我的收藏':'我的错题',fav?'随时回顾重要句子与专业词汇。':'首次错误与薄弱标记，集中安排练习。')+card(field('内容','collection-tab',[['sentences','句子'],['words','单词']],collectionTab)+(collectionTab==='sentences'?sentenceRows(ids,kind):wordRows(wkeys))+'<div class="actions">'+button(fav?'练习收藏内容':'开始薄弱专项','collection-start','primary full','data-kind="'+kind+'"')+(fav?button('查找收藏句子和例句','study-favorite-sentences','ghost'):'')+'</div>')+'</div>')}
 function wordRows(words){return words.length?'<div class="record-list">'+words.slice(0,60).map(function(x){return '<div class="listrow audio-sentence-entry record-row">'+audioUI({id:'word-list:'+kk(x),text:x.w,label:'单词发音',proof:false,compact:true,inline:true,actions:'<div class="record-actions">'+favoriteButton('w:'+kk(x))+'</div>',content:'<div class="chunk-copy"><b class="en">'+esc(x.w)+'</b><p>'+esc(x.z)+'</p></div>'})+'</div>'}).join('')+'</div>':'<div class="empty"><p>暂无单词记录</p></div>'}
 
-function reviewCenter(){var wordTools=card('<div class="row between"><div><h3>单词专项练法</h3><p class="smalltext">记忆、主动回忆、听辨与情境应用。</p></div>'+button('选择练法','words','ghost')+'</div>','review-word-tools mt');var dd=due(),ww=wdue(),empty=!dd.length&&!ww.length,recent=recentWordReviewCard();
+function wordMethodChoices(label){
+ return '<div class="grid g2 mt catalog-options">'+linkCard('book',label+'记忆','英文 → 中文','word-memory')+linkCard('target','主动回忆','中文 → 英文','word-recall','gold')+linkCard('headphones',label+'听力','听发音辨认词义','word-listening','blue')+linkCard('chat','情境应用','在真实句库中理解词义','word-context','green')+'</div>';
+}
+function reviewMethodPane(){
+ var label=wordKind==='phrase'?'固定词组':'单词';
+ return '<section class="card review-method-pane" id="review-method-pane" aria-labelledby="review-method-title"><div class="review-method-heading"><h2 id="review-method-title" tabindex="-1">选择练法</h2>'+
+  button('收起','review-method-close','ghost','aria-label="收起练法"')+'</div>'+wordKindTabs()+trainingSettingsGrid(true)+wordMethodChoices(label)+wordResumeCard()+'</section>';
+}
+function setReviewMethods(open){
+ if(tab!=='review'||ws)return;
+ reviewMethodsOpen=open;reviewCenter();
+ var target=document.getElementById(open?'review-method-title':'review-method-toggle');
+ if(!target)return;
+ if(open){
+  if(window.matchMedia('(min-width:1100px)').matches)window.scrollTo(0,0);
+  else document.getElementById('review-method-pane').scrollIntoView({block:'start'});
+  target.focus({preventScroll:true});
+ }else target.focus();
+}
+function reviewCenter(){
+ var wasOpen=V.querySelector('.review-more')?.open;
+ var wordTools=card('<div class="row between"><div><h3>单词专项练法</h3></div>'+
+   button('选择练法','review-method-toggle','ghost','id="review-method-toggle" aria-expanded="'+reviewMethodsOpen+'"'+(reviewMethodsOpen?' aria-controls="review-method-pane"':''))+'</div>','review-word-tools mt');
+ var dd=due(),ww=wdue(),empty=!dd.length&&!ww.length,recent=recentWordReviewCard();
  var metrics='<div class="grid g2">'+metric('headphones',dd.length,'待复习句子')+metric('layers',ww.length,'待复习单词','gold')+'</div>';
  var entries='<div class="grid g2 mt">'+linkCard('headphones','句子复习','所有主题到期句子','review-sentences')+linkCard('layers','单词复习','根据遗忘曲线复习','review-words','gold')+linkCard('alert','我的错题','集中练习薄弱内容','mistakes','blue')+linkCard('bookmark','我的收藏','反复学习重要表达','favorites','green')+'</div><div class="mt">'+card('<div class="row between"><h3>复习主题</h3>'+pill('全部主题','blue')+'</div><p class="mt">默认覆盖所有主题，不漏掉到期内容。</p>')+'</div>';
- $('<div class="review-page">'+heading('复习中心',empty?'按自己的节奏学习。':'优先巩固刚学过的内容；默认覆盖全部主题。')+recent+(empty?card('<div class="empty review-empty"><span class="iconbox green">'+icon('check')+'</span><h2>现在没有到期复习</h2><p>可以继续学习新句，或复习收藏的表达。</p><div class="actions">'+button('查看收藏','favorites','ghost')+button('开始新学习','setup','primary')+'</div></div>')+'<details class="review-more mt"><summary>复习入口与统计</summary>'+metrics+entries+'</details>':metrics+entries)+wordTools+'</div>')}
+ $('<div class="review-page">'+heading('复习中心',empty?'按自己的节奏学习。':'优先巩固刚学过的内容；默认覆盖全部主题。')+'<div class="review-workspace'+(reviewMethodsOpen?' has-methods':'')+'"><div class="review-main">'+recent+(empty?card('<div class="empty review-empty"><span class="iconbox green">'+icon('check')+'</span><h2>现在没有到期复习</h2><p>可以继续学习新句，或复习收藏的表达。</p><div class="actions">'+button('查看收藏','favorites','ghost')+button('开始新学习','setup','primary')+'</div></div>')+'<details class="review-more mt"'+(wasOpen?' open':'')+'><summary>复习入口与统计</summary>'+metrics+entries+'</details>':metrics+entries)+wordTools+'</div>'+(reviewMethodsOpen?reviewMethodPane():'')+'</div></div>');
+}
 
 function progress(){var ev=Object.values(D.learn.events),a=ev.filter(function(e){return e.type==='answer'&&e.first}),counts=[0,0,0,0,0],expression=ev.filter(function(e){return e.type==='expression'});S.forEach(function(s,i){counts[mastery(i).level]++});var known=Object.values(D.W).filter(function(x){return x.s>=9}).length;
  var history=Array.from({length:7},function(_,i){var d=new Date();d.setDate(d.getDate()-(6-i));var k=dateKey(d),h=D.hist[k]||{n:0};return {day:k,n:Number(h.n)||0}}),max=Math.max.apply(null,history.map(function(h){return h.n}).concat([1]));
@@ -3090,7 +3126,7 @@ function todaysStudiedWords(){
 }
 var wordSummaryReturnRoute='words';
 function openWordTodaySummary(){
- wordSummaryReturnRoute=tab==='review'?'review':'words';
+ wordSummaryReturnRoute=tab==='review'||(tab==='words'&&wordsFromReview&&reviewMethodsOpen)?'review':'words';
  go('word-today-summary');
  var title=V.querySelector('h1');title.setAttribute('tabindex','-1');title.focus({preventScroll:true});
 }
@@ -3366,6 +3402,7 @@ function handleAction(action,b){
  case 'independent':start(shuffle(S.map(function(x,i){return i}).filter(function(i){return mastery(i).level>=1})).slice(0,D.scount),'独立盲听验收','blind');break;
  case 'expression':start(shuffle(S.map(function(x,i){return i}).filter(function(i){return mastery(i).level>=1})).slice(0,D.scount),'主动表达专项','expression');break;
  case 'review-sentences':start(due().slice(0,D.scount),'到期句子复习');break;case 'review-words':startWords('memory',true);break;
+ case 'review-method-toggle':setReviewMethods(!reviewMethodsOpen);break;case 'review-method-close':setReviewMethods(false);break;
  case 'review-today-words':startRecentWordReview();break;
  case 'word-summary-open':openWordTodaySummary();break;
  case 'word-summary-back':go(wordSummaryReturnRoute);break;
@@ -3387,7 +3424,7 @@ function handleAction(action,b){
  case 'study-favorites-start':startStudyFavorites();break;
  case 'review-today-next':if(ws&&ws.recentOnly&&ws.revealed)advanceWord();break;
  case 'word-rate':if(!ws||ws.recentOnly||ws.submitted)break;ws.submitted=true;scheduleWord(word,ws.correct===false?'unknown':value,ws.id+':'+ws.i);advanceWord();break;
- case 'word-exit':if(ws&&ws.recentOnly){leaveRecentWordReview();break}ws=null;words();break;
+ case 'word-exit':if(ws&&ws.recentOnly){leaveRecentWordReview();break}ws=null;if(wordsFromReview&&reviewMethodsOpen)go('review');else words();break;
  case 'word-import':var count=0,have={};ALL().forEach(function(x){have[kk(x)]=true});document.getElementById('word-import').value.split(/\n/).forEach(function(line){var m=line.match(/^\s*([A-Za-z][A-Za-z' -]*?)\s*[,，\t|:：]\s*(.+?)\s*$/);if(m&&!have[m[1].toLowerCase()]){D.custom.push({w:m[1],z:m[2]});have[m[1].toLowerCase()]=true;count++}});WM=null;save();document.getElementById('word-import-result').textContent='已添加 '+count+' 个词条；重复词条已跳过。';break;
  case 'scenario-select':scenarioChange(index);break;
  case 'scenario-next':scenarioChange(scenarioIndex+1);break;
@@ -3504,6 +3541,7 @@ document.addEventListener('click',function(e){
 document.addEventListener('keydown',function(e){
  if(e.key!=='Escape')return;
  if(activeWordTooltip){hideWordTooltip(true);return}
+ if(tab==='review'&&reviewMethodsOpen&&!document.getElementById('app-dialog')?.open){setReviewMethods(false);return}
  var options=document.querySelector('.sentence-quick-options[open]');
  if(options){options.open=false;options.querySelector('summary').focus({preventScroll:true})}
 });

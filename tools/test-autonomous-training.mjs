@@ -38,10 +38,10 @@ try {
  assert.ok(await run("document.querySelector('.home-page .home-review').textContent.includes('累计学习天数')"));
  await click('#tabs [data-t=review]');
  assert.equal(await run("document.querySelector('main h1').textContent"),'复习中心');
- await click('.review-word-tools [data-action=words]');
- assert.equal(await run("document.querySelector('.return-home-bar button').textContent"),'返回复习中心');
- assert.equal(await run("document.querySelector('main h1').textContent"),'单词学习');
- assert.deepEqual(await run("[...document.querySelectorAll('.catalog-options strong')].map(x=>x.textContent)"),['单词记忆','主动回忆','单词听力','情境应用']);
+ await click('.review-word-tools [data-action=review-method-toggle]');
+ assert.equal(await run("document.querySelector('main h1').textContent"),'复习中心');
+ assert.equal(await run("document.querySelector('.review-method-pane h2').textContent"),'选择练法');
+ assert.deepEqual(await run("[...document.querySelectorAll('.review-method-pane .catalog-options strong')].map(x=>x.textContent)"),['单词记忆','主动回忆','单词听力','情境应用']);
  await click('main [data-action=resume-words]');
  assert.deepEqual(await run("ws.ids"),wordQueue);
  await click('#tabs [data-t=study]');
