@@ -31,10 +31,10 @@ try {
  assert.equal(await run('document.activeElement.textContent'),'今日词表');
  assert.deepEqual(await list(),await run(`(${JSON.stringify(first)}).map(id=>{const x=ALL().find(y=>kk(y)===id);return[x.w,x.z]})`));
  const once=await snapshot();
- await click('word-summary-back');
+ await click('back-to-section');
  await click('word-summary-open','.vocabulary-page');
  assert.equal(await snapshot(),once);
- await click('word-summary-back');
+ await click('back-to-section');
  // A second planned round may mix a repeated due item and new items; the summary only lists the repeat once.
  await run(`var firstToday=${JSON.stringify(first)};D.W[firstToday[0]].t=Date.now()-1;startPlannedWords('memory');`);
  const second=await run('ws.ids');
@@ -58,14 +58,14 @@ try {
   })()`);
   assert.deepEqual(layout,{columns,wraps:true,overflow:false},`grid at ${width}px`);
  }
- await click('word-summary-back');
+ await click('back-to-section');
  await click('review-today-words','.vocabulary-page');
  await finishRecent();
  assert.equal(await run('tab'),'words');
  assert.equal(await snapshot(),twice);
  await run('go("review")');
  await click('word-summary-open','.review-page');
- await click('word-summary-back');
+ await click('back-to-section');
  assert.equal(await run('tab'),'review');
  await run('go("words");startPlannedWords("memory")');
  await click('word-exit');

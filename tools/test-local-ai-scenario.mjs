@@ -17,13 +17,13 @@ try {
  await run("go('today');go('plan')");
  assert.ok(await run("!!document.querySelector('.return-home-bar')"));
  await run("go('progress');go('plan')");
- assert.equal(await run("!!document.querySelector('.return-home-bar')"),false);
+ assert.equal(await run("document.querySelector('.return-home-bar .return-home').textContent"),'返回学习进度');
  await run("go('today');beginSession([0,1])");
  assert.ok(await run("!!document.querySelector('.return-home-bar')"));
  await run("go('study');beginSession([0,1],'独立盲听验收','blind')");
- assert.equal(await run("!!document.querySelector('.return-home-bar')"),false);
+ assert.equal(await run("document.querySelector('.return-home-bar .return-home').textContent"),'返回专项训练');
  await run("go('study');go('scenarios')");
- assert.equal(await run("!!document.querySelector('.return-home-bar')"),false);
+ assert.equal(await run("document.querySelector('.return-home-bar .return-home').textContent"),'返回自主训练');
  assert.equal(await run("!!document.querySelector('[data-action=scenario-ai]')"),false);
  for(const width of [1440,768,390,320]){
    await browserPage.call('Emulation.setDeviceMetricsOverride',{width,height:820,deviceScaleFactor:1,mobile:width<=390});
