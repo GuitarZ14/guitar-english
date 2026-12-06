@@ -420,7 +420,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 <header class="top"><div class="brand"><svg class="brand-symbol" viewBox="65 15 230 210" role="img" aria-label="Guitar English"><image href="./logo.svg" width="1280" height="250"/></svg><span class="brand-label">GUITAR ENGLISH</span><b></b></div><div class="topright"><button id="top-settings" data-t="settings" aria-label="学习设置" hidden><span class="settings-label">设置</span></button><span id="top-guest" class="top-guest">游客</span><button id="top-profile" data-t="profile" aria-label="个人中心" hidden><span class="profile-label" id="top-profile-name"></span></button><button id="pause-top" data-action="pause" hidden>暂停 / 退出</button></div></header>
 <div id="study-app" hidden inert>
 <div id="syncmsg" class="syncmsg" role="status" aria-live="polite" hidden></div><div id="storage-status" class="feedback warn" role="alert" hidden></div>
-<div class="shell"><div class="sidebar"><nav id="tabs" aria-label="主要导航"><button class="nav" data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button class="nav" data-t="study" aria-selected="false"><span data-icon="book"></span>自主训练</button><button class="nav" data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习中心</button><button class="nav" data-t="bank" aria-selected="false"><span data-icon="layers"></span>词句库</button><button class="nav" data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></nav></div><main id="view" class="main"></main></div><footer class="foot" aria-label="移动端导航"><button data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button data-t="study" aria-selected="false"><span data-icon="book"></span>自主训练</button><button data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习</button><button data-t="bank" aria-selected="false"><span data-icon="layers"></span>词句库</button><button data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></footer><dialog id="home-progress-drawer" aria-labelledby="home-progress-drawer-title">
+<div class="shell"><div class="sidebar"><nav id="tabs" aria-label="主要导航"><button class="nav" data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button class="nav" data-t="study" aria-selected="false"><span data-icon="book"></span>自主训练</button><button class="nav" data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习中心</button><button class="nav" data-t="bank" aria-selected="false"><span data-icon="layers"></span>词句库</button><button class="nav" data-t="friends" aria-selected="false"><span data-icon="chart"></span>排行榜</button><button class="nav" data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></nav></div><main id="view" class="main"></main></div><footer class="foot" aria-label="移动端导航"><button data-t="today" aria-selected="true"><span data-icon="home"></span>首页</button><button data-t="study" aria-selected="false"><span data-icon="book"></span>自主训练</button><button data-t="review" aria-selected="false"><span data-icon="refresh"></span>复习</button><button data-t="bank" aria-selected="false"><span data-icon="layers"></span>词句库</button><button data-t="friends" aria-selected="false"><span data-icon="chart"></span>排行榜</button><button data-t="profile" aria-selected="false"><span data-icon="user"></span>我的</button></footer><dialog id="home-progress-drawer" aria-labelledby="home-progress-drawer-title">
 <div class="home-progress-drawer-header"><h2 id="home-progress-drawer-title">练习明细</h2><button type="button" class="home-progress-drawer-close" data-action="home-progress-close" aria-label="关闭练习明细" autofocus>×</button></div>
 <div id="home-progress-details"></div>
 </dialog><dialog id="app-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><div id="dialog-body"></div></dialog>
@@ -2298,7 +2298,7 @@ function previewVoice(){var el=document.querySelector('[data-audio-id="voice-pre
 
 var finishedReturnTab=null,wordsFromReview=false,scenarioReturnTab='study';
 var RETURN_LABELS={today:'首页',review:'复习中心',study:'自主训练',bank:'词句库',profile:'我的',words:'单词学习',special:'专项训练',mistakes:'我的错题',favorites:'我的收藏'};
-var RETURN_PARENTS={setup:'today',podcast:'today',mistakes:'review',favorites:'review',special:'study',settings:'profile',friends:'profile',data:'profile',about:'profile',account:'profile'};
+var RETURN_PARENTS={setup:'today',podcast:'today',mistakes:'review',favorites:'review',special:'study',settings:'profile',data:'profile',about:'profile',account:'profile'};
 var SESSION_ORIGINS=['today','review','bank','special','mistakes','favorites'];
 function sentenceReturnTab(session){
  if(!session)return null;
@@ -2341,7 +2341,7 @@ function viewToolbar(){
  return back||rate?'<div class="return-home-bar'+(rate?' keyword-rate-dock':'')+'">'+back+rate+'</div>':'';
 }
 function $(h){pausePodcast();stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=viewToolbar()+studyTimerMarkup()+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav();renderStudyTimer()}
-function syncNav(){var mapping={setup:'today',podcast:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study',mistakes:'review',favorites:'review',plan:'today',settings:'profile',friends:'profile',about:'profile',data:'profile',account:'profile'};
+function syncNav(){var mapping={setup:'today',podcast:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study',mistakes:'review',favorites:'review',plan:'today',settings:'profile',about:'profile',data:'profile',account:'profile'};
  var parent=((tab==='study'||tab==='word-today-summary'||ws)?currentReturnTab():null),anchor=parent||tab;
  var group=mapping[anchor]||anchor;document.querySelectorAll('[data-t]').forEach(function(b){var t=b.dataset.t;b.setAttribute('aria-selected',String(t===group));b.classList.toggle('active',t===group)});document.getElementById('pause-top').hidden=!(ses||ws&&!ws.recentOnly)}
 function wordPauseKey(){return KEY+':paused-words:'+activeOwner}
@@ -2446,7 +2446,7 @@ function homeProgressOverview(){
 }
 function home(){
  var h=D.hist[td()]||{n:0},w=wh();
- $('<div class="home-page">'+heading('今天的学习',null,brandArt())+
+ $('<div class="home-page">'+heading('今天的学习')+
   '<div class="training-pair" aria-label="每日训练">'+homeTrainingTile(true,h,w)+homeTrainingTile(false,h,w)+'</div>'+
   homePodcastEntry()+homeProgressOverview()+'</div>');
 }
@@ -3331,7 +3331,7 @@ function profileDisplayName(){
  }
  return 'Guitar English 学员';
 }
-function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+'<div class="col">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','更改显示名或退出','account','gold')+linkCard('user','全站学习排行榜','查看已上榜用户的学习进度','friends','green')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
+function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+'<div class="col">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','更改显示名或退出','account','gold')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
 function settings(){$('<div class="settings-page">'+heading('学习设置','训练偏好自动保存，随时可以调整。')+'<div class="split">'+card('<h2>训练偏好</h2>'+fields()+field('默认语速','rate',[[0.7,'0.7×'],[0.8,'0.8×'],[1,'1.0×']],D.rate)+field('每日新学目标','goal',[[10,10],[20,20],[30,30]],D.goal)+'<p class="tiny mt">单词和词组共用目标，只记录达标，不限制继续学习。</p><div class="line"></div><h3>课程音源</h3><p class="tiny">句子、意群、单词、固定词组和例句优先用美式 Heart，默认 0.8×。</p>'+audioUI({id:'heart-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'美式 Heart 试听',proof:false})+'<h3 class="mt">其他内容的发音</h3><label for="vc">浏览器英语声音</label><select id="vc"></select>'+audioUI({id:'voice-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'系统语音试听',proof:false})+'<p class="tiny mt">未预录的单词和例句，或课程音频暂时不可用时，使用此处的系统声音。</p>')+card('<h2>辅助功能与数据</h2><div class="listrow"><span class="grow">自动保存训练</span>'+pill('已启用','green')+'</div><div class="listrow"><span class="grow">逐级提示</span>'+pill('按顺序展开','blue')+'</div><div class="listrow"><span class="grow">切换页面</span>'+pill('停止播放')+'</div><h3 class="mt">实战重播上限</h3><label>0 表示不限次数 <input id="replay-limit" type="number" min="0" max="100" value="'+(D.learn.replayLimit||0)+'"></label><h3 class="mt">计划管理</h3><div class="actions">'+button('重新开始计划','restart-plan')+button('数据备份与同步','data')+'</div>')+'</div></div>');fillVoices()}
 function dataPage(){$(heading('数据与同步','保留原有学习记录，分账户保存。')+card('<h2>'+ (UID?'已登录账户':'本地模式')+'</h2><p>本地账户与登录账户分别保存；登录不会自动把访客记录上传到新账户。</p><p class="mt">登录后会同步当前账户的学习记录、收藏和设置。同一次答题不会重复累计。</p><div class="actions">'+button('导出当前账户备份','export-data','primary')+button('导出升级前备份','export-legacy')+(UID?button('合并本机访客进度','import-guest')+button('立即同步','sync-now'):'')+'</div><p class="tiny mt">切换设备前请确认同步完成。你可以随时导出备份；访客记录不会自动加入登录账户。</p>'))}
 function accountPage(){
@@ -4345,7 +4345,7 @@ function friends(){
     document.getElementById('fLogin').onclick=function(){openAuth('login')};return;
   }
   var own=summary(),times=studyTotals(),id=UID,owner=activeOwner,joined=D.learn.preferences.rankStudyTime?.value===true;
-  $(card('<div class="row between"><h2>'+title+'</h2><button type="button" id="rank-refresh" class="ghost">刷新榜单</button></div>'+
+  $(heading(title)+card('<div class="row between"><h2>榜单</h2><button type="button" id="rank-refresh" class="ghost">刷新榜单</button></div>'+
     '<div class="rank-tabs" aria-label="榜单类型">'+button('单词榜','rank-words',time?'ghost':'selected','aria-pressed="'+!time+'"')+
     button('学习时长榜','rank-time',time?'selected':'ghost','aria-pressed="'+time+'"')+'</div>'+
     '<div class="soft mt rank-own"><b>本机学习进度</b><p>已学 '+own.words+' 词 · 已掌握 '+own.mastered+' 词 · 今日新词 '+own.today+'</p>'+
