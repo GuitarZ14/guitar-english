@@ -260,6 +260,19 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
  @media(max-width:560px){.return-home-bar.keyword-rate-dock{gap:.4rem}.keyword-rate-bar{gap:.3rem;padding-inline:.38rem}.keyword-rate-bar label{font-size:.74rem}.keyword-rate-bar output{padding-inline:.22rem;min-width:2.25rem;font-size:.78rem}}
  .chunk-side .audio-player.shared-audio-rate{grid-template-columns:54px minmax(0,1fr) 44px}
  @media(max-width:700px){.chunk-side .audio-player.shared-audio-rate{grid-template-columns:44px minmax(0,1fr) 44px}}
+ .sentence-heading-tools{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:8px;flex:none}
+ .sentence-quick-options{position:relative}
+ .sentence-quick-options>summary{display:flex;align-items:center;gap:5px;list-style:none;min-height:44px;padding:6px 11px;border:1px solid var(--line);border-radius:9px;background:var(--card);font-size:.87rem;font-weight:750;white-space:nowrap;cursor:pointer}
+ .sentence-quick-options>summary::-webkit-details-marker{display:none}
+ .sentence-quick-options>summary .icon{width:14px;height:14px;transform:rotate(90deg)}
+ .sentence-quick-options[open]>summary .icon{transform:rotate(-90deg)}
+ .sentence-quick-panel{position:absolute;right:0;top:calc(100% + 7px);z-index:5;width:min(320px,calc(100vw - 34px));padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:0 10px 26px #382b2626}
+ .sentence-quick-panel .field{display:block;margin:0}
+ .sentence-quick-panel .field .segments{margin-top:6px}
+ .sentence-quick-panel p{margin:6px 0 0}
+ .sentence-quick-panel .sentence-quick-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:11px}
+ .sentence-quick-actions button{padding:5px 7px;font-size:.84rem}
+ @media(max-width:440px){.sentence-heading-tools{gap:4px;flex-direction:column-reverse;align-items:flex-end}.sentence-quick-options>summary{padding-inline:7px;font-size:.8rem}}
  .chunk-main>.chunk-next{width:100%;min-height:48px;font-weight:800}
 </style>
 
@@ -2275,6 +2288,15 @@ function resume(){var s=D.learn.session;if(!s||s.i>=s.ids.length){go('setup');re
 function stageName(s){return {keywords:'关键词预习',chunks:'意群拆解',listening:'辅助听力',test:'理解测试',speaking:'朗读与主动表达',recap:'本句小结'}[s]||'开始学习'}
 function stepsUI(){var names=['关键词','意群','听力','理解','跟读'],idx=['keywords','chunks','listening','test','speaking'].indexOf(ses.stage);return '<div class="stepbar">'+names.map(function(n,i){return '<div class="step '+(idx===i?'on':idx>i?'done':'')+'"><b>'+(idx>i?'✓':i+1)+'</b>'+n+'</div>'}).join('')+'</div><div class="row mb"><div class="grow">'+bar(ses.i/ses.ids.length*100)+'</div>'+pill('第 '+(ses.i+1)+' / '+ses.ids.length+' 句','blue')+'</div>'}
 function sentenceBlock(s,translation){return '<div class="sentence"><div class="sentence-favorite-line"><div class="en">'+(translation?lookupText(s.e):esc(s.e))+'</div>'+sentenceStar('s:'+ses.ids[ses.i])+'</div>'+(translation?'<p>'+esc(s.z)+'</p>':'')+'</div>'}
+function sentenceHeadingTools(){
+ var modes=Object.keys(DIFFICULTIES).map(function(k){return [k,DIFFICULTIES[k].name]});
+ return '<div class="sentence-heading-tools">'+pill(DIFFICULTIES[ses.difficulty].name,'blue')+
+  '<details class="sentence-quick-options"><summary>难度与复习 '+icon('chevron')+'</summary><div class="sentence-quick-panel">'+
+  field('整轮难度','difficulty',modes,ses.difficulty)+'<p class="tiny">切换整轮难度也会调整默认语速。</p>'+
+  '<div class="sentence-quick-actions" role="group" aria-label="本句操作">'+button('太简单，去听力','difficulty-easy')+
+  button('有点难，回关键词','difficulty-hard')+button('从关键词重学','difficulty-relearn')+
+  button('明天复习','difficulty-later')+'</div></div></details></div>';
+}
 function step(){
  if(!ses)return;if(ses.i>=ses.ids.length)return done();var s=S[ses.ids[ses.i]],r=itemState();
  if(ses.stage==='keywords'||ses.stage==='chunks'||(ses.stage==='listening'&&ses.mode!=='blind')){r.exposed=true;r.reference=true}if(ses.stage==='speaking'&&r.speakingMode==='shadow')r.reference=true;
@@ -2284,7 +2306,7 @@ function step(){
  var description=ses.stage==='keywords'?'先认识重点词汇，让后面的听力更轻松。':ses.stage==='chunks'?'把长句拆成有意义的短片段。':ses.stage==='listening'?({subtitle:'看英文、听声音，逐渐建立联系。',keyword:'听不懂时，逐步获取帮助。',blind:'仅用于已熟悉的句子或主动选择的实战训练。'}[ses.mode]):ses.stage==='test'?'理解主要意思比逐字翻译更重要。':ses.stage==='speaking'?'先模仿声音，再尝试自己表达。':'按自己的节奏学习，可随时重播与返回。';
  if(ses.label.indexOf('复习')>=0){title='句子复习';description='按到期安排逐句巩固，结果按实际练习记录。'}else if(ses.stage==='speaking'&&r.speakingMode==='expression'){title='主动表达';description='根据中文意思，试着用自己的英文表达。'}
  var primary=ses.stage==='keywords'?button('进入意群学习','next','primary'):'';
- $(heading(title,description,pill(DIFFICULTIES[ses.difficulty].name,'blue'))+stepsUI()+body+'<div class="actions training-actions'+(ses.stage==='listening'?' listening-back':'')+'">'+button('上一步','back','ghost')+primary+'</div>'+card('<details><summary>本句难度与复习安排</summary>'+field('训练难度','difficulty',Object.keys(DIFFICULTIES).map(function(k){return [k,DIFFICULTIES[k].name]}),ses.difficulty)+'<div class="actions">'+button('这句太简单','difficulty-easy')+button('这句有点难','difficulty-hard')+button('重新学习','difficulty-relearn')+button('稍后复习','difficulty-later')+'</div><p class="tiny mt">调整练习难度不会直接提升掌握等级。</p></details>'));audio.state='准备播放';audioStatus();var position=ses.id+':'+ses.i+':'+ses.stage+':'+ses.mode;if(step.position!==position)window.scrollTo(0,0);step.position=position;
+ $(heading(title,description,sentenceHeadingTools())+stepsUI()+body+'<div class="actions training-actions'+(ses.stage==='listening'?' listening-back':'')+'">'+button('上一步','back','ghost')+primary+'</div>');audio.state='准备播放';audioStatus();var position=ses.id+':'+ses.i+':'+ses.stage+':'+ses.mode;if(step.position!==position)window.scrollTo(0,0);step.position=position;
 }
 var lessonKeywordFix={
  1:[['major scale','大调音阶'],['pattern','排列顺序'],['whole','全音（whole step 的简称）'],['half','半音（half step 的简称）']],
@@ -3359,7 +3381,16 @@ document.addEventListener('click',function(e){
  if(el){if(el===activeWordTooltip&&wordTooltipPinned)hideWordTooltip();else showWordTooltip(el,true,e.detail===0);}
  else if(activeWordTooltip)hideWordTooltip();
 });
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&activeWordTooltip){hideWordTooltip(true)}});
+document.addEventListener('click',function(e){
+ var details=document.querySelector('.sentence-quick-options[open]');
+ if(details&&!details.contains(e.target))details.open=false;
+});
+document.addEventListener('keydown',function(e){
+ if(e.key!=='Escape')return;
+ if(activeWordTooltip){hideWordTooltip(true);return}
+ var options=document.querySelector('.sentence-quick-options[open]');
+ if(options){options.open=false;options.querySelector('summary').focus({preventScroll:true})}
+});
 window.addEventListener('scroll',function(){if(wordTooltipPinned)placeWordTooltip();else hideWordTooltip();},{passive:true});
 window.addEventListener('resize',placeWordTooltip);
 document.addEventListener('click',function(e){var b=e.target.closest('[data-action],[data-t]');if(!b||b.disabled)return;if(b.dataset.action)handleAction(b.dataset.action,b);else handleAction(b.dataset.t,b)});
