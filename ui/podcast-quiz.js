@@ -45,7 +45,7 @@
    const options=opts.slice(0,4);options.unshift(...options.splice(4-correct,correct));
    const chapter=episode.chapters?.[row[5]],line=chapter?.lines?.[row[6]];
    if(typeof line?.[1]!=='string')return null;
-   return {question,options,correct,evidence:line[1],chapter};
+   return {question,options,correct,evidence:line[1],chapter,ci:row[5],li:row[6]};
   }).filter(Boolean);
  }
  async function mount(root,episode,{loadDetails,replay,owner}){
@@ -94,6 +94,10 @@
      review.append(node('p',{text:(answers[i]===q.correct?'答对了':'正确选项')+'：'+letters[q.correct]+'. '+q.options[q.correct]}),
       node('blockquote',{text:q.evidence,attrs:{lang:'en'}}));
      box.append(review);
+     window.GEPodcastZh?.has(episode).then(yes=>yes?window.GEPodcastZh.load(episode):null).then(data=>{
+      if(!review.isConnected||!data?.[q.ci]?.[q.li])return;
+      review.append(node('p',{cls:'podcast-quiz-evidence-zh',text:data[q.ci][q.li],attrs:{lang:'zh-CN'}}));
+     }).catch(()=>{});
     }
     fields.append(box);
    });

@@ -405,7 +405,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 .home-progress-records div{display:flex;justify-content:space-between;gap:10px;padding:6px 0}
 .home-progress-records dd{margin:0;font-weight:700;white-space:nowrap}
 </style>
-<link rel="stylesheet" href="./ui/podcast.css?v=3">
+<link rel="stylesheet" href="./ui/podcast.css?v=4">
 <style id="top-account-style">
 .topright .top-guest{flex:none;white-space:nowrap;font-size:14px}
 .topright #top-profile{min-width:44px;max-width:170px}
@@ -452,7 +452,9 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 </main>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;window.authConnectionFailed&&window.authConnectionFailed()"></script>
 <script src="./podcast/catalog.js?v=1"></script>
-<script src="./ui/podcast-quiz.js?v=1"></script>
+<script src="./ui/podcast-quiz.js?v=2"></script>
+<script src="./ui/podcast-zh.js?v=1"></script>
+<script src="./ui/podcast-glosses.js?v=1"></script>
 <script src="./podcast/travel/index.js?v=travel-b009"></script>
 <script src="./audio/heart-v1/map.js?v=onset-full-v1"></script>
 <script src="./audio/heart-vocab-v1/map.js?v=late-reply-onsets-v3"></script>
@@ -2531,9 +2533,13 @@ function renderPodcastList(){
    button('下一页','podcast-pager','small','data-value="1"'+(podcastPageNumber===pages?' disabled':''))+'</div>':'');
 }
 function podcastTranscript(e){
- return '<details class="podcast-transcript"><summary>文稿与重点表达</summary><dl>'+e.words.map(function(w){return '<dt lang="en"><strong>'+esc(w[0])+'</strong></dt><dd>'+esc(w[1])+'</dd>'}).join('')+'</dl>'+
- e.chapters.map(function(c){return '<article><h3>'+esc(c.title)+button(podcastTime(c.start),'podcast-jump','ghost small','data-value="'+c.start+'" aria-label="跳到'+esc(c.title)+' '+podcastTime(c.start)+'"')+'</h3>'+
- c.lines.map(function(l){return '<p lang="en">'+(e.topic==='travel'&&['先听一遍','再听一次对话'].includes(c.title)?'<span class="podcast-role" lang="zh-CN">'+(l[0]==='student'?'旅客':'对方')+'</span>':'')+esc(l[1])+'</p>'}).join('')+'</article>'}).join('')+'</details>';
+ var terms=Object.create(null);
+ Object.entries(window.GE_PODCAST_GLOSSES||{}).forEach(function(pair){terms[wordTokens(pair[0]).join(' ')]=pair[1]});
+ e.words.forEach(function(pair){var key=wordTokens(pair[0]).join(' ');if(key&&!terms[key])terms[key]=pair[1]});
+ return '<details class="podcast-transcript"><summary>文稿与重点表达</summary>'+
+ '<div class="podcast-transcript-tools"><span class="tiny">点带下划线的词看释义</span><button type="button" class="ghost small podcast-zh-toggle" aria-pressed="false" hidden>显示中文</button></div><p class="podcast-zh-status" role="status"></p><dl>'+e.words.map(function(w){return '<dt lang="en"><strong>'+esc(w[0])+'</strong></dt><dd>'+esc(w[1])+'</dd>'}).join('')+'</dl>'+
+ e.chapters.map(function(c,ci){return '<article><h3>'+esc(c.title)+button(podcastTime(c.start),'podcast-jump','ghost small','data-value="'+c.start+'" aria-label="跳到'+esc(c.title)+' '+podcastTime(c.start)+'"')+'</h3>'+
+ c.lines.map(function(l,li){return '<p lang="en" data-podcast-line="'+ci+':'+li+'">'+(e.topic==='travel'&&['先听一遍','再听一次对话'].includes(c.title)?'<span class="podcast-role" lang="zh-CN">'+(l[0]==='student'?'旅客':'对方')+'</span>':'')+lookupText(l[1],'',terms)+'</p>'}).join('')+'</article>'}).join('')+'</details>';
 }
 function podcastPage(){
  var e=podcastCatalog().find(function(x){return x.id===podcastChosen})||todayPodcast();
@@ -2565,6 +2571,7 @@ function podcastPage(){
  document.getElementById('podcast-search').addEventListener('input',function(){podcastQuery=this.value;podcastPageNumber=1;renderPodcastList()});
  document.getElementById('podcast-group').addEventListener('change',function(){podcastGroup=this.value;podcastPageNumber=1;renderPodcastList()});
  var lazy=document.getElementById('podcast-lazy-transcript');
+ if(!lazy)window.GEPodcastZh?.paint(document.querySelector('.podcast-transcript'),e);
  if(lazy)lazy.addEventListener('toggle',function(){
   if(!lazy.open||lazy.dataset.loading)return;lazy.dataset.loading='1';
   podcastLoadDetails(e).then(function(details){
@@ -2572,6 +2579,7 @@ function podcastPage(){
    var template=document.createElement('template');template.innerHTML=podcastTranscript(details);
    var replacement=template.content.firstElementChild;replacement.open=lazy.open;
    var focus=lazy.contains(document.activeElement);lazy.replaceWith(replacement);
+   window.GEPodcastZh?.paint(replacement,e);
    if(focus)replacement.querySelector('summary').focus({preventScroll:true});
   }).catch(function(){lazy.querySelector('p').textContent='文稿没载入。关掉后再打开试试。';delete lazy.dataset.loading});
  });
@@ -3729,7 +3737,7 @@ function prepareLookup(){
   row.v.concat(row.p).forEach(function(pair){var term=wordTokens(pair[0]).join(' ');if(term&&!map[term]&&pair[1])map[term]=pair[1]});
  });
 }
-function lookupText(text,headword){
+function lookupText(text,headword,podcastTerms){
  prepareLookup();
  var words=Array.from(text.matchAll(/[\p{L}0-9]+(?:['’][\p{L}0-9]+)*/gu)),tokens=words.map(function(m){return wordTokens(m[0])[0]||m[0].toLowerCase()}),head=wordTokens(headword).join(' '),context=lookupContexts[tokens.join(' ')]||Object.create(null),reserved=new Set(),matches=[];
  var curated=(lookupExampleContexts[tokens.join(' ')]||Object.create(null));
@@ -3739,8 +3747,8 @@ function lookupText(text,headword){
    var term=tokens.slice(i,i+len).join(' ');
    var phrase=LOOKUP_PHRASE_GUIDE[term],hasOther=tokens.slice(i,i+len).some(function(_,j){return !reserved.has(i+j)});
    if(!curated[term]&&tokens.slice(i,i+len).some(function(_,j){return reserved.has(i+j)})&&!(phrase&&hasOther))continue;
-   var specific=curated[term]||context[term],known=LOOKUP_CORE[term]||LOOKUP_EXTRA[term],extra=LOOKUP_WORD_GUIDE[term];
-   var meaning=specific||phrase||known||extra||lookupLexicon[term],priority=curated[term]?90:context[term]?(len>1?68:52):phrase?58:known?38:extra?24:len>1?14:0;
+   var podcastMeaning=podcastTerms?.[term],specific=podcastMeaning||curated[term]||context[term],known=LOOKUP_CORE[term]||LOOKUP_EXTRA[term],extra=LOOKUP_WORD_GUIDE[term];
+   var meaning=specific||phrase||known||extra||lookupLexicon[term],priority=podcastMeaning?80:curated[term]?90:context[term]?(len>1?68:52):phrase?58:known?38:extra?24:len>1?14:0;
    if(len>1&&!curated[term]&&/[;:,.?!]/.test(text.slice(words[i].index,words[i+len-1].index)))continue;
    var derived=false;
    if(!meaning&&len===1&&term.length>=4){
@@ -3764,7 +3772,7 @@ function lookupText(text,headword){
  }
  var selected=[],used=new Set();
  matches.sort(function(a,b){return b.priority-a.priority||a.first-b.first}).forEach(function(m){
-  var cap=Math.min(15,Math.max(5,Math.ceil(words.length*0.62)));
+  var cap=podcastTerms?Math.min(8,Math.max(3,Math.ceil(words.length*.43))):Math.min(15,Math.max(5,Math.ceil(words.length*0.62)));
   if((selected.length>=cap&&m.priority<90)||tokens.slice(m.first,m.last+1).some(function(_,i){return used.has(m.first+i)}))return;
   for(var i=m.first;i<=m.last;i++)used.add(i);selected.push(m);
  });

@@ -62,3 +62,8 @@
 .podcast-quiz p.podcast-quiz-error{color:#983e2c;font-weight:650}
 @media(max-width:480px){.podcast-quiz-options{grid-template-columns:1fr}.podcast-quiz-question{padding-inline:8px}}
 .podcast-quiz[hidden],.podcast-quiz-body[hidden]{display:none}
+.podcast-transcript-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.podcast-zh-status:empty{display:none}
+.podcast-line-zh{display:none;margin-top:3px;padding-left:1em;color:var(--muted);font-size:.94em}
+.podcast-show-zh .podcast-line-zh{display:block}
+.podcast-player .podcast-quiz-evidence-zh{color:var(--muted);font-weight:400;margin:.35rem 0 0 12px}
