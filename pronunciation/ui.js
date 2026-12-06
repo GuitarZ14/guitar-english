@@ -484,6 +484,7 @@
       if(!alive())return;
       input.dispatchEvent(new Event('input',{bubbles:true}));
       showResult(p,result,transcript);
+      entry.confirmedExpression=transcript;
       show(p,'发音评分已完成。','再录一遍','result');
     }catch(e){
       if(alive())show(p,e.message||'没能评分，请核对文字后重试。','再录一遍','awaiting-text');
@@ -574,7 +575,8 @@
   function currentArtifacts(p=panel()){
     if(!p)return null;
     const scores=summaryScores.get(p)||null,blob=replay?.button.closest('[data-pronunciation]')===p?replay.blob:null;
-    return scores||blob?{scores,blob}:null;
+    const confirmedExpression=scores&&isFree(p)?freeRecordings.get(p)?.confirmedExpression||'':'';
+    return scores||blob?{scores,blob,confirmedExpression}:null;
   }
   function mountReplay(p,blob){try{attachReplay(p,blob);}catch(_){}}
   window.GEPronunciation={click,detach,syncPanel,pauseReplay,currentArtifacts,mountReplay,scoreTranscript};

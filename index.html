@@ -458,7 +458,8 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 <script src="./vocabulary/daily-v1.js"></script>
 <script src="./vocabulary/travel-v1.js"></script>
 <script src="./vocabulary/british-v1.js"></script>
-<script src="./pronunciation/ui.js?v=mode-coaching-v1" defer></script>
+<script src="./pronunciation/ui.js?v=recorded-expression-v1" defer></script>
+<script src="./ui/local-expression-coach.js?v=1" defer></script>
 <script>
 var S=[
 {e:"Intervals can express the pitch distance between two notes.",z:"音程可以表示两个音之间的音高距离。",k:["音程","音高","距离"],q:"What do intervals describe?",o:["The pitch distance between notes","The speed of picking","The thickness of strings"],w:["intervals","pitch","distance"]},
@@ -2890,6 +2891,8 @@ function showSentenceRecap(s,r){
  var isExpression=stored.result==='expression'||stored.result==='self-check';
  var samples=sentenceRecapLocal?.round===ses.id&&sentenceRecapLocal?.sid===id?sentenceRecapLocal.steps:{},oral=r.oralSteps;
  var replayMode=['keywords','expression','shadow'].find(function(mode){return samples[mode]?.blob}),data=replayMode?samples[replayMode]:null;
+ var coachMode=['keywords','expression'].find(function(mode){return samples[mode]?.confirmedExpression});
+ var coachText=coachMode?samples[coachMode].confirmedExpression:'';
  var terms=keywords(s).slice(0,3);
  function scoreLine(mode){
   var scores=samples[mode]?.scores;
@@ -2904,9 +2907,11 @@ function showSentenceRecap(s,r){
  $('<div class="sentence-recap"><header class="recap-banner"><span class="iconbox" aria-hidden="true">'+icon('check')+'</span><div><h1 id="recap-heading" tabindex="-1">本句小结</h1><p>第 '+(ses.i+1)+' / '+ses.ids.length+' 句</p></div></header>'+
   card((isExpression?'<h2>参考表达</h2>':'')+sentenceBlock(s,true)+'<details class="recap-tools"><summary>'+(isExpression?'听参考表达':'重听原句')+'</summary>'+demo+'</details>'+replay+
   '<div class="recap-status"><div><span>理解测试</span><b>'+esc(comprehension)+'</b></div><div><span>'+(oral||!isExpression?'模仿跟读':'表达练习')+'</span><b>'+esc(oral?({scored:'已完成本地评分',recorded:'已录音，未得到评分',skipped:'已跳过评分'}[oral.shadow]||'未记录评分'):oralLabel)+'</b>'+scoreLine(oral||!isExpression?'shadow':'expression')+'</div>'+(oral?'<div><span>中文转英文</span><b>'+oralStatus('expression')+'</b>'+scoreLine('expression')+'</div><div><span>关键词表达</span><b>'+oralStatus('keywords')+'</b>'+scoreLine('keywords')+'</div>':'')+'</div>'+
+  (coachText?'<div class="recap-tools" data-recap-expression-coach></div>':'')+
   (terms.length?'<div><h2>重点词和词组</h2><ul class="recap-words">'+terms.map(function(x){return '<li><b lang="en">'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></li>'}).join('')+'</ul></div>':'')+
   '<div class="recap-actions">'+button(last?'查看本轮总结 →':'下一句 →','recap-next','primary')+'</div>','recap-card')+'</div>');
  if(data?.blob)window.GEPronunciation?.mountReplay(document.querySelector('[data-recap-replay]'),data.blob);
+ if(coachText)window.GEExpressionCoach?.mount(document.querySelector('[data-recap-expression-coach]'),coachText);
  window.scrollTo(0,0);document.getElementById('recap-heading')?.focus({preventScroll:true});
 }
 function nextSentence(){sentenceRecapLocal=null;itemState().completed.speaking=true;ses.i++;if(ses.i>=ses.ids.length){done();return}enterItem();checkpoint();step()}

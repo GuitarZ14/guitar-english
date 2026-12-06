@@ -27,6 +27,19 @@ fs.writeFileSync(wav,raw);
     abort(){this.onend?.();}
    };
    window.SpeechRecognition=Recognizer;window.webkitSpeechRecognition=Recognizer;
+   window.coachCalls=[];
+   Object.defineProperty(window,'LanguageModel',{configurable:true,value:width===320?undefined:{
+    availability:async()=>width===390?'downloadable':'available',
+    create:async()=>({
+     prompt:async(q,opts)=>{
+      if(!opts.responseConstraint)return '{}';
+      window.coachCalls.push(q);
+      return JSON.stringify({verdict:'suggest',note:'Try this in conversation.',rewrite:'Let me add one more point.'});
+     },
+     destroy(){}
+    })
+   }});
+
    window.Worker=class{postMessage(x){setTimeout(()=>{
     if(x.action==='score-expression')window.audioRequests.push({lesson:x.lesson,transcript:x.transcript,hasAudio:x.samples.length>=8000});
     this.onmessage?.({data:{id:x.id,ok:true,result:x.action==='ready'?{}:{accuracy:.81,fluency:.83,completeness:1,words:window.resultWords||[{text:'tea',prob:.52,phones:['iː']},{text:'coffee',prob:.97}]}}});
@@ -102,6 +115,37 @@ fs.writeFileSync(wav,raw);
   assert.match(await p.locator('.recap-status').innerText(),/中文转英文[\s\S]*发音 81[\s\S]*关键词表达[\s\S]*发音 81/);
   assert.ok(await p.getByRole('button',{name:'回听我的录音'}).isVisible());
   assert.equal(await p.evaluate(()=>Object.values(D.learn.events).some(e=>e.type==='expression'&&e.automatic)),false);
+  const opener=p.getByRole('button',{name:'帮我看看怎么说更自然'});
+  const initialHistory=await p.evaluate(()=>JSON.stringify(D.learn.events));
+  const initialScore=await p.locator('.recap-scores').allTextContents();
+  if(width===320){
+   assert.equal(await opener.count(),0);
+   assert.match(await p.locator('[data-recap-expression-coach]').innerText(),/桌面 Chrome/);
+  }else{
+   assert.equal(await p.evaluate(()=>window.coachCalls.length),0);
+   await opener.click();
+   if(width===390){
+    await p.getByRole('button',{name:'启用本机模型'}).waitFor();
+    assert.equal(await p.evaluate(()=>window.coachCalls.length),0);
+    await p.getByRole('button',{name:'启用本机模型'}).click();
+   }
+   await p.getByRole('button',{name:'收起点评'}).waitFor();
+   const box=p.locator('[data-recap-expression-coach]');
+   assert.match(await box.innerText(),/Try this in conversation.|本机建议，不计分/);
+   const used=await p.evaluate(()=>window.coachCalls);
+   assert.equal(used.length,1);
+   const data=JSON.parse(used[0].split('\nInput: ').at(-1));
+   assert.deepEqual(Object.keys(data),['learnerEnglish']);
+   assert.equal(data.learnerEnglish,sampleCue+' and one more thing');
+   const scoreAfter=await p.locator('.recap-scores').allTextContents();
+   assert.deepEqual(scoreAfter,initialScore);
+   assert.equal(await p.evaluate(()=>JSON.stringify(D.learn.events)),initialHistory);
+   await p.getByRole('button',{name:'收起点评'}).click();
+   assert.equal(await box.locator('.pron-coaching').isVisible(),false);
+   await opener.click();
+   assert.equal(await p.evaluate(()=>window.coachCalls.length),1);
+  }
+
   assert.deepEqual(errors,[]);
   console.log(width+'px: shared local scoring, correctable recognition, no reference leak, replay, recap, no-speech rejection, unrelated-text rejection and apostrophe retry passed');
   await p.close();
