@@ -1,0 +1,215 @@
+# airport | Airports and flights | 机场与航班
+@ airport-gate-changed-boarding | 登机口改了，还赶得上吗？ | Finding a Gate After a Last-Minute Change | 学会核对变更后的登机口，并问是否已经停止登机。
++ the gate has changed | 登机口变更了
++ follow the signs | 跟着指示牌走
++ take the moving walkway | 走自动步道
++ boarding is still open | 还可以登机
+> Excuse me, my phone says gate fourteen, but the screen here says twenty-eight. Is gate fourteen still the right one for the flight to Lisbon?
+< No, the gate has changed. Go to twenty-eight. The change only went up on the board a few minutes ago.
+> Do I need to go through security again? The map on my phone shows a different building.
+< You can stay on this level. Follow the signs for gates twenty to thirty and take the moving walkway past the bookstore.
+> How long does it take to walk there? The board says we're already boarding.
+< About seven minutes. Boarding is still open, but go straight there. Don't stop at the shops on this side.
+> Can I show the same boarding pass even though it has the old gate on it?
+< Yes, the gate printed on it doesn't affect the barcode. Check the flight number on the screen when you get there.
+? Which gate should the traveler go to? | Gate twenty-eight.
+? What should the traveler check once they reach the new gate? | The flight number on the screen.
+! Ask if an old boarding pass is still valid after the gate changes. | My boarding pass shows the old gate. Can I still use it at the new one?
+
+# hotel | Hotels and accommodation | 酒店与住宿
+@ hotel-keybox-checkin | 民宿自助入住，钥匙盒打不开 | Opening a Lockbox at a Vacation Rental | 确认门口、编号和入住时间，别把楼门密码当房门密码。
++ the key box | 钥匙盒
++ the shared front door | 共用大门
++ a separate code | 另一个密码
++ line up the numbers | 把数字对齐
+> Hi, I'm outside the apartment building. I used the number in your message to open the front door, but the key box won't open.
+< The front door and the key box use separate codes. Which box are you trying? There are three next to the mailboxes.
+> The silver one in the middle. It has a small number two on it. My booking says apartment two B.
+< That's the right box. The code for it is in the second message, below the photo of the hallway. The first number is only for the shared front door.
+> I found it. After I line up the numbers, do I pull the cover or push the black tab down?
+< Push the tab down first, then pull the cover toward you. The key is on a blue ring. Don't take the red key next to it.
+> I've got the blue one now. Do I close the box before going upstairs?
+< Yes, close it and turn all the wheels away from the code.
+? Which key should the guest take? | The one on the blue ring.
+? Where was the code for the key box? | In the second message below the hallway photo.
+! Tell a host you entered the building but need the separate code for your key box. | I'm inside the building, but I can't open the key box. Is there a separate code for it?
+
+# transit | City transit | 城市交通
+@ transit-taxi-meter-or-fixed | 打车到底走表还是一口价？ | Checking How a Taxi Fare Is Calculated | 上车前问清起步计价、附加费和刷卡选择。
++ run the meter | 打表计价
++ a fixed fare | 固定车费
++ a pickup charge | 上车附加费
++ pay by card at the end | 到了再刷卡
+> Are you free? I need to go to the Riverside Hotel. Is that a fixed fare from this station, or do you run the meter?
+< I run the meter for that trip. The fixed fare on the sign is only for the airport. There's a two-euro station pickup charge, which is shown on the meter.
+> So the meter will include the pickup charge? I don't want to find out about another fee when we arrive.
+< Yes. It starts with the pickup charge already included, and there isn't a separate charge for your bag.
+> About how long will it take? I'd like to get to the hotel before the desk closes at eleven.
+< About twenty minutes right now. I can use the main road. The shorter route has road work tonight.
+> That's fine. Can I pay by card at the end?
+< Yes. Tell me if you need the receipt, and I'll print it before you get out.
+? Which trip has the fixed fare on the sign? | The trip to the airport.
+? Why does the driver suggest the main road? | The shorter route has road work.
+! Before getting into a taxi, ask whether the fare is fixed and whether luggage costs extra. | Is this a fixed fare? Is there any extra charge for luggage?
+
+# trains | Rail and long-distance travel | 铁路与长途
+@ trains-left-luggage-locker | 火车站寄存柜，能晚点来取吗？ | Using Station Luggage Lockers | 选对柜子尺寸，问清付款时长和关门时间。
++ a large locker | 大号储物柜
++ the pickup deadline | 最晚取件时间
++ pay for extra hours | 补付多用时间
++ the locker slip | 存包凭条
+> I'd like to leave my suitcase here while I look around. Will it fit in one of these lockers, or do I need to go to a counter?
+< That case should fit in a large locker. The first row is full, but number twelve in the back is free.
+> The price says six euros for six hours. What happens if I get back a little after that? My return time isn't fixed.
+< You can pay for extra hours when you return. But the locker room closes at ten, so you must collect the bag before then.
+> My train is at nine twenty. That should be fine. Can I open the locker once to get my jacket and then lock it again?
+< Once you open it, the booking ends. Take anything you might need before you close the door.
+> Good to know. What do I need to open it later?
+< Keep the locker slip. You'll need its code at the screen near the entrance.
+? What time must the traveler collect the bag by? | Before ten.
+? What happens if the traveler opens the locker to get a jacket? | The booking ends.
+! Ask whether you can pay for extra hours and when the locker room closes. | Can I pay for extra hours when I come back? What time does the locker room close?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+@ food-menu-sold-out-substitute | 想吃的卖完了，可以换什么？ | Choosing a Substitute When a Dish Sells Out | 不认识替代菜名时，问清做法、口味和配菜。
++ sold out for today | 今天卖完了
++ cooked the same way | 用同样的方法烹调
++ comes with rice | 配米饭
++ put the sauce on the side | 酱汁单独放
+> Could I have the grilled chicken with rice? I saw a picture of it outside, but I can't see it on this shorter menu.
+< It's sold out for today. The grilled fish is cooked the same way, and we still have two portions left.
+> Is it a whole fish with bones, or is it a fillet? I'd like something that's easy to eat.
+< It's a fillet. It comes with rice and a salad. We usually put a spicy tomato sauce over the fish.
+> Could you put the sauce on the side? I'm happy to try it, but I don't like a lot of heat.
+< Yes. There is also plain lemon if you prefer that. Would you like the same soup that comes with the chicken?
+> No soup, thanks. Is the fish extra, or is it the same lunch price?
+< The same price. I'll tell the kitchen to leave the sauce off the fish and bring it separately.
+? How is the fish served, as a whole fish or a fillet? | As a fillet.
+? What did the customer ask the restaurant to serve separately? | The spicy tomato sauce.
+! Ask about a substitute when grilled chicken is sold out, and confirm whether the price changes. | What could I order instead of the chicken? Is it the same price?
+
+# shopping | Shopping and payments | 购物与付款
+@ shopping-guitar-strings-thickness | 旅行时断弦，怎么在琴行买对？ | Buying Replacement Guitar Strings Abroad | 说明木吉他或电吉他、要单根还是一套，并问清粗细。
++ the thinnest string | 最细的那根弦
++ an acoustic set | 木吉他弦套装
++ a single string | 一根单弦
++ a lighter set | 一套更细的弦
+> Hi. The thinnest string on my guitar broke last night. Do you sell a single string, or do I have to buy a whole set?
+< We sell singles. Is it for an electric guitar or an acoustic? Do you know what size you use?
+> An acoustic. I think the old box said twelve to fifty-three. Does that tell you the size of the thin string?
+< Yes. The twelve is the thinnest string in that set. I'll get you a matching single. Would you like an acoustic set as a spare?
+> Maybe. If I get a lighter set, will I have to change all six strings to make them feel even?
+< If you want the guitar to feel the same as before, use this matching single. Save a full set for when you're ready to change them all.
+> That makes sense. I'll take one single and one pack of the same size, please.
+< Sure. This pack says twelve to fifty-three on the front, just like your old one.
+? Which size matches the broken string? | Twelve.
+? What did the traveler buy in the end? | One single string and one set of the same size.
+! At a music shop, ask for a single thick string instead of a whole set. | Do you sell the thickest string on its own? I don't need a full set.
+
+# attractions | Tickets and activities | 景区门票和活动
+@ attractions-sunset-last-return | 上山看日落，末班缆车几点？ | Checking the Last Cable Car Down | 分清售票截止、最后上山和最后下山三个时间。
++ the last ride down | 最后一班下山车
++ the ticket office closes | 售票处关门
++ a return ticket | 往返票
++ be in line by eight | 八点前去排队
+> I'd like to take the cable car up for sunset. The sign says seven thirty. Is that the last ride up or the last ride down?
+< Seven thirty is the last ride up. The last ride down is at eight fifteen. You need to be in line by eight.
+> Does the ticket office stay open until the last ride up? My friend will be here about ten past seven.
+< The ticket office closes at seven. You can buy both tickets now and wait for your friend at the lower entrance.
+> Can I buy two return tickets now even though she's not here to show hers?
+< Yes. Keep both paper tickets until she arrives. The same ticket gets you down, so leave it somewhere safe while you're up there.
+> Thanks. Is the queue for the last ride down in the same place where we get off?
+< Yes. Turn around after you exit and you'll see the entry gate on the other side.
+? What does seven thirty on the sign refer to? | The last ride up.
+? By what time must visitors be in the line to come down? | By eight.
+! Ask about the final downhill ride and how early to join the line. | What time is the last ride down, and how early do I need to be in line?
+
+# rental | Car rental | 租车自驾
+@ rental-key-drop-before-opening | 清早还车，柜台没开钥匙放哪？ | Returning a Rental Car Before the Desk Opens | 问清停车区、投钥匙位置，以及需要自己留哪些记录。
++ drop the key in the box | 把钥匙投进箱子
++ the return bays | 还车车位
++ take a picture of the dashboard | 拍一张仪表盘照片
++ confirmation by email | 邮件确认
+> My flight leaves at seven, so I need to return the car before your desk opens. Can I leave the key somewhere safe?
+< Yes. Park in one of the return bays on level two. There is a black key box next to the lift.
+> Does it have your company name on it? There were several different rental desks when I picked up the car.
+< It has our name in white on the front. Leave the key in the slot, and write the bay number on the small slip beside it.
+> Should I take a picture of the dashboard before I lock the doors?
+< Yes, keep a photo with the fuel level and mileage, and one of the parking bay number. Take your bags out before you drop the key.
+> When will I know you've received the car?
+< The morning team will check it after six and send confirmation by email. Call us if you haven't received it by noon.
+? Where should the traveler park? | In a return bay on level two.
+? What should the dashboard photo show? | The fuel level and mileage.
+! Ask how to return a rental before opening and how to confirm the company received it. | How do I return the car before you open? Will I get an email when it's been checked in?
+
+# devices | Internet and devices | 网络与设备
+@ devices-phone-offline-pass | 手机没网，电子门票还能打开吗？ | Keeping a Ticket Available Offline | 确认离线保存方式和截图是否能用，不把两者混为一谈。
++ download it before you leave | 出发前先下载
++ an offline copy | 一份离线副本
++ the code changes | 二维码会变
++ show your booking email | 出示预订邮件
+> I'm going to the concert tonight, and I may not have mobile data at the venue. Can I just take a screenshot of my ticket code?
+< For this show the code changes, so a screenshot won't scan. Open the ticket in the app while you're online and choose “save for offline use.”
+> Does that mean the code will still open if my phone has no signal at the door?
+< Yes, once it's saved in the app. Try opening it with Wi-Fi and mobile data turned off now, so you can check before you leave.
+> I can see the moving symbol with both turned off. If my phone battery dies later, can I show my booking email on my friend's phone?
+< The ticket desk can look up the order number. Your friend can show the email, but bring your own ID as well.
+> Great. Where is that desk?
+< By the main entrance, to the left of the security line.
+? Why won't a screenshot work for this event? | The ticket code changes.
+? What should the traveler bring besides the email if the phone dies? | Their own ID.
+! Ask a venue how to save a ticket offline if screenshots aren't accepted. | Can I save this ticket for offline use? I won't have mobile data at the door.
+
+# help | Help and communication | 求助与沟通
+@ help-cash-machine-card-kept | ATM 吞卡了，该找谁？ | Reporting a Card Kept by an ATM | 把时间、地点、机器编号说清楚，别把密码告诉别人。
++ the machine kept my card | 机器把我的卡扣住了
++ the machine number | 机器编号
++ no cash came out | 没有吐出现金
++ speak to your bank | 联系你的银行
+> Sorry, the cash machine outside kept my card. It made a noise but no cash came out. Is it one of your bank's machines?
+< Yes, the one by the stairs belongs to us. Do you remember what time you used it and whether it showed an error?
+> About ten forty. It said the service was unavailable. Then it went back to the welcome screen without giving me the card.
+< I can log the machine number and the time. Is the card from this bank or from another one?
+> It's from my bank at home. Can you take the card out for me while I'm here?
+< We're not able to open that machine at the branch. Speak to your own bank about the card as soon as possible. Use the bank's app or a number you already trust.
+> Okay. Do you need my PIN for the report?
+< No. Don't tell anyone your PIN. I can write the machine number and the time on a slip for you.
+? Did the machine give the traveler any cash? | No.
+? Which details can the branch put on the slip? | The machine number and the time.
+! Tell a bank worker that the machine kept your card and give the approximate time. | The machine kept my card around ten forty, and no cash came out. Could you give me the machine number?
+
+# access | Accessibility | 无障碍出行
+@ access-bus-ramp-stop | 公交车要用坡板，怎么和司机说？ | Asking for the Ramp on a Bus | 先问从哪扇门上车，再说要在哪一站下。
++ lower the ramp | 放下坡板
++ use the middle doors | 走中间的门
++ the space near the door | 门旁的空间
++ let me know before the stop | 到站前跟我说一声
+> Could you lower the ramp, please? I'm not sure whether I'm supposed to wait by the front door or the middle one.
+< Use the middle doors. Stay back from the edge for a moment while I move the bus closer to the curb.
+> Thanks. Is there enough room by the middle doors, or should I wait for the next bus?
+< There is a free space on the left, just inside. You can come on as soon as the ramp stops moving.
+> Great. I'm getting off at the public library, but I've never been on this line before.
+< That's the fourth stop. There's a blue button at the space you're using. Press it after we leave the park.
+> Is the ramp available at the library stop too?
+< Yes. I'll come back to the middle doors and lower it there for you. Wait until I've opened the doors fully.
+? Which doors should the rider use? | The middle doors.
+? When should the rider press the blue button? | After the bus leaves the park.
+! Ask for the ramp and let the driver know you're getting off at the museum. | Could you lower the ramp, please? I'll need it again when I get off at the museum.
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-hostel-neighborhood-walk | 青旅遇到旅伴，聊附近哪儿值得走走 | Making Small Talk About the Neighborhood | 从轻松闲聊过渡到一个具体建议，既自然又听得懂。
++ a good place for a walk | 适合散步的地方
++ away from the crowds | 远离人群
++ along the river | 沿着河边
++ head back before dark | 天黑前往回走
+> Have you been staying here long? I just arrived this morning and I'm looking for somewhere to walk before dinner.
+< I came on Tuesday. The old town is nice, but it fills up around five. If you want to get away from the crowds, try the path along the river.
+> That sounds good. Do I head toward the big road when I leave the hostel, or turn the other way?
+< Turn left at the door and go down the steps by the corner shop. You'll come out beside the water.
+> Is there anywhere along there to sit and have a coffee, or is it more of a quiet path?
+< There's a little cafe at the first bridge. It closes at six, so get there first if you want coffee.
+> I might bring a book and sit there for a bit. Is the path lit after dark?
+< Not all the way. I'd head back before dark, or take the main street if you stay out longer.
+? When is the old town likely to get crowded? | Around five.
+? Where is the cafe along the path? | At the first bridge.
+! Ask a fellow traveler for a quiet place nearby to walk and read. | Have you found a quiet place nearby where I could go for a walk and sit with a book?
