@@ -258,6 +258,8 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
  .keyword-rate-bar output{font-size:.87rem;font-weight:850;color:var(--ink,#293744);min-width:2.5rem;text-align:center;padding:.22rem .35rem;border-radius:6px;background:#efe6d5;font-variant-numeric:tabular-nums}
  .keyword-audio[data-phase=idle] .audio-motion{display:none}
  @media(max-width:560px){.return-home-bar.keyword-rate-dock{gap:.4rem}.keyword-rate-bar{gap:.3rem;padding-inline:.38rem}.keyword-rate-bar label{font-size:.74rem}.keyword-rate-bar output{padding-inline:.22rem;min-width:2.25rem;font-size:.78rem}}
+ .chunk-side .audio-player.shared-audio-rate{grid-template-columns:54px minmax(0,1fr) 44px}
+ @media(max-width:700px){.chunk-side .audio-player.shared-audio-rate{grid-template-columns:44px minmax(0,1fr) 44px}}
  .chunk-main>.chunk-next{width:100%;min-height:48px;font-weight:800}
 </style>
 
@@ -313,7 +315,7 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 </main>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;window.authConnectionFailed&&window.authConnectionFailed()"></script>
 <script src="./audio/heart-v1/map.js?v=onset-full-v1"></script>
-<script src="./audio/heart-vocab-v1/map.js?v=onset-full-v1"></script>
+<script src="./audio/heart-vocab-v1/map.js?v=pour-ending-v1"></script>
 <script src="./vocabulary/daily-v1.js"></script>
 <script src="./vocabulary/travel-v1.js"></script>
 <script src="./vocabulary/british-v1.js"></script>
@@ -1998,9 +2000,9 @@ function wordExampleAudio(text,key,sense,example){
 function audioUI(options){
  var o=options||{},s=ses&&S[ses.ids[ses.i]];
  var id=o.id||'sentence',text=o.text==null?(s?s.e:''):o.text,label=o.label||'整句示范';
- return '<div class="audio-player'+(o.compact?' compact':'')+(o.inline?' inline':'')+(o.sharedRate?' keyword-audio':'')+'" data-audio-id="'+esc(id)+'" data-audio-text="'+esc(text)+'" data-audio-label="'+esc(label)+'" data-audio-proof="'+(o.proof===false?'none':o.proof||'sentence')+'"'+(o.segments?' data-audio-segments="'+esc(JSON.stringify(o.segments))+'"':'')+(o.chunkIndexes?' data-audio-chunks="'+esc(JSON.stringify(o.chunkIndexes))+'"':'')+' data-loop="false" data-phase="idle">'+
+ return '<div class="audio-player'+(o.compact?' compact':'')+(o.inline?' inline':'')+(o.sharedRate?(o.id.startsWith('keyword:')?' keyword-audio':' shared-audio-rate'):'')+'" data-audio-id="'+esc(id)+'" data-audio-text="'+esc(text)+'" data-audio-label="'+esc(label)+'" data-audio-proof="'+(o.proof===false?'none':o.proof||'sentence')+'"'+(o.segments?' data-audio-segments="'+esc(JSON.stringify(o.segments))+'"':'')+(o.chunkIndexes?' data-audio-chunks="'+esc(JSON.stringify(o.chunkIndexes))+'"':'')+' data-loop="false" data-phase="idle">'+
   '<button type="button" class="audio-toggle" data-action="audio-toggle" aria-label="播放'+esc(label)+'" aria-pressed="false">'+icon('play')+'</button>'+
-  '<div class="audio-status">'+(o.content||'')+'<span class="audio-motion" aria-hidden="true"><i></i><i></i><i></i></span><span class="audio-status-text" role="status" aria-live="polite">'+(o.sharedRate?'播放发音':'准备播放')+'</span>'+(o.sharedRate?'':'<span class="audio-label">'+esc(label)+'</span>')+'</div>'+
+  '<div class="audio-status">'+(o.content||'')+'<span class="audio-motion" aria-hidden="true"><i></i><i></i><i></i></span><span class="audio-status-text" role="status" aria-live="polite">'+(o.sharedRate&&id.startsWith('keyword:')?'播放发音':'准备播放')+'</span>'+(o.sharedRate&&id.startsWith('keyword:')?'':'<span class="audio-label">'+esc(label)+'</span>')+'</div>'+
   (o.inline?'<details class="chunk-playback-settings"><summary aria-label="播放设置">设置</summary><div class="chunk-settings-actions">':'')+(o.sharedRate?'':'<button type="button" class="audio-rate" data-action="audio-rate" aria-label="调整播放倍速" aria-expanded="false">'+esc(formatRate(D.rate))+'×'+icon('chevron')+'</button>')+
   '<button type="button" class="audio-loop" data-action="audio-loop" aria-label="循环播放'+esc(label)+'" aria-pressed="false">'+icon('refresh')+'</button>'+(o.inline?'</div></details>':'')+(o.actions||'')+
   (o.sharedRate?'':'<div class="audio-rate-panel" hidden><label>播放倍速 <output>'+esc(formatRate(D.rate))+'×</output><input class="audio-rate-input" type="range" min="0.5" max="1.5" step="0.1" value="'+D.rate+'" aria-label="播放倍速"></label><div class="audio-presets">'+[0.5,0.7,0.8,1,1.2,1.5].map(function(rate){return button(formatRate(rate)+'×','audio-speed','','data-value="'+rate+'"')}).join('')+'</div><p class="tiny">调整倍速后，从当前词句或意群的开头播放。</p></div>')+
@@ -2063,8 +2065,9 @@ function playAudioPart(){
  if(vocab&&words&&Object.prototype.hasOwnProperty.call(words,spoken)){directory='heart-vocab-v1';clip=words[spoken]}
  if(source.locale==='en-GB'){
   directory='british-vocab-v1';
-  clip=/^(repertoire|chorus|pick up on)$/i.test(spoken)?spoken.toLowerCase().replace(/ /g,'-'):null;
+  clip=/^(repertoire|chorus|pick up on|pour)$/i.test(spoken)?spoken.toLowerCase().replace(/ /g,'-'):null;
   if(clip==='pick-up-on')clip='3e3361325964c3c6';
+  if(clip==='pour')clip='a9fe92b2ee2a07cc';
  }
  if(clip&&source.id!=='voice-preview'&&typeof Audio==='function'&&!(source.skippedClips&&source.skippedClips[audio.index])){playHeartClip(source,clip,directory);return}
  playSystemSpeech(source);
@@ -2155,7 +2158,7 @@ var planFromHome=false,finishedFromHome=false,wordsFromReview=false;
 function homeReturnVisible(){return (tab==='words'&&!wordsFromReview)||tab==='setup'||(tab==='plan'&&planFromHome)||(tab==='study'&&(ses?ses.label==='每日句子训练':finishedFromHome))}
 function viewToolbar(){
  var back=tab==='words'&&wordsFromReview?button('返回复习中心','review','return-home'):homeReturnVisible()?button(icon('home')+'返回首页','return-home','return-home'):'';
- var rate=ses&&ses.stage==='keywords'&&keywords(S[ses.ids[ses.i]]).length?keywordRateControl():'';
+ var rate=tab==='study'&&ses&&(ses.stage==='chunks'||(ses.stage==='keywords'&&keywords(S[ses.ids[ses.i]]).length))?keywordRateControl():'';
  return back||rate?'<div class="return-home-bar'+(rate?' keyword-rate-dock':'')+'">'+back+rate+'</div>':'';
 }
 function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=viewToolbar()+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav()}
@@ -2317,7 +2320,7 @@ function keywords(s){
 function keywordRateLabel(value){return (Math.round(Number(value)*10)/10).toFixed(1)+'×'}
 function keywordRateControl(){
  var label=keywordRateLabel(D.rate);
- return '<div class="keyword-rate-bar" role="group" aria-label="关键词播放设置"><label for="keyword-rate-input">语速</label>'+
+ return '<div class="keyword-rate-bar" role="group" aria-label="本页播放设置"><label for="keyword-rate-input">语速</label>'+
   '<div class="keyword-rate-track"><input id="keyword-rate-input" type="range" min="0.5" max="1.5" step="0.1" value="'+esc(D.rate)+'" aria-label="播放语速" aria-valuetext="'+label.slice(0,-1)+' 倍"></div>'+
   '<output id="keyword-rate-value" for="keyword-rate-input">'+label+'</output></div>';
 }
@@ -2340,8 +2343,8 @@ function lessonNotes(id,scope){
 }
 function chunksUI(s){
  var d=lessonData(ses.ids[ses.i]),chunks=d&&d.c,r=itemState(),sub=r.subtitles||'both',single=chunks&&chunks.length===1;
- var rows=chunks?chunks.map(function(x,i){return '<div class="audio-chunk-entry" data-chunk-row="'+i+'">'+audioUI({id:'chunk:'+i,text:x[0],label:single?'短句整体':'意群 '+(i+1),proof:false,chunkIndexes:[i],compact:true,inline:true,content:'<div class="row chunk-copy"><span class="pill blue">'+(i+1)+'</span><div class="grow">'+(sub!=='none'?'<b class="en">'+esc(x[0])+'</b>':'意群 '+(i+1))+(sub==='both'?'<p>'+esc(x[1])+'</p>':'')+'</div></div>'})+'</div>'}).join(''):'<div class="feedback"><b>此句意群待补充</b><p>暂时使用完整原句听读；不会按固定词数机械切分。</p></div>';
- return card(sub==='none'?'<p>字幕已隐藏，可播放意群或完整原句。</p>':'<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,sub==='both')+'</div>'+lessonArt()+'</div>')+'<div class="split wideleft mt"><div class="col chunk-main">'+card(field('字幕','subtitles',[['both','英文和中文'],['en','仅英文'],['none','隐藏字幕']],sub)+(single?'<p class="tiny mt">这句适合整体听读，不需要硬拆。</p>':'')+'<div class="chunk-list">'+rows+'</div>')+button('进入辅助听力','next','primary full chunk-next')+'</div><div class="col chunk-side">'+card('<h2>播放控制</h2>'+audioUI({id:'chunk-original',text:d?d.spoken:s.e,label:'完整原句',proof:false})+(chunks&&!single?'<h3 class="mt">顺序连续听读</h3>'+audioUI({id:'chunk-sequence',segments:chunks.map(function(x){return x[0]}),chunkIndexes:chunks.map(function(x,i){return i}),label:'全部意群 · 顺序播放',proof:false}):''))+card('<div class="row"><span class="iconbox gold">'+icon('bulb')+'</span><div class="grow"><h3>学习小贴士</h3><p>'+(single?'先整句听一遍，再试着跟读。':'先听懂每个意群，再听完整句子。')+'</p></div></div>')+'</div></div>';
+ var rows=chunks?chunks.map(function(x,i){return '<div class="audio-chunk-entry" data-chunk-row="'+i+'">'+audioUI({id:'chunk:'+i,sharedRate:true,text:x[0],label:single?'短句整体':'意群 '+(i+1),proof:false,chunkIndexes:[i],compact:true,inline:true,content:'<div class="row chunk-copy"><span class="pill blue">'+(i+1)+'</span><div class="grow">'+(sub!=='none'?'<b class="en">'+esc(x[0])+'</b>':'意群 '+(i+1))+(sub==='both'?'<p>'+esc(x[1])+'</p>':'')+'</div></div>'})+'</div>'}).join(''):'<div class="feedback"><b>此句意群待补充</b><p>暂时使用完整原句听读；不会按固定词数机械切分。</p></div>';
+ return card(sub==='none'?'<p>字幕已隐藏，可播放意群或完整原句。</p>':'<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,sub==='both')+'</div>'+lessonArt()+'</div>')+'<div class="split wideleft mt"><div class="col chunk-main">'+card(field('字幕','subtitles',[['both','英文和中文'],['en','仅英文'],['none','隐藏字幕']],sub)+(single?'<p class="tiny mt">这句适合整体听读，不需要硬拆。</p>':'')+'<div class="chunk-list">'+rows+'</div>')+button('进入辅助听力','next','primary full chunk-next')+'</div><div class="col chunk-side">'+card('<h2>播放控制</h2>'+audioUI({id:'chunk-original',sharedRate:true,text:d?d.spoken:s.e,label:'完整原句',proof:false})+(chunks&&!single?'<h3 class="mt">顺序连续听读</h3>'+audioUI({id:'chunk-sequence',sharedRate:true,segments:chunks.map(function(x){return x[0]}),chunkIndexes:chunks.map(function(x,i){return i}),label:'全部意群 · 顺序播放',proof:false}):''))+card('<div class="row"><span class="iconbox gold">'+icon('bulb')+'</span><div class="grow"><h3>学习小贴士</h3><p>'+(single?'先整句听一遍，再试着跟读。':'先听懂每个意群，再听完整句子。')+'</p></div></div>')+'</div></div>';
 }
 
 function hintUI(s){var r=itemState(),k=keywords(s),c=chunkData(ses.ids[ses.i]);return card('<div class="row"><span class="iconbox gold">'+icon('bulb')+'</span><div class="grow"><h2>听不懂？获取提示</h2><p>已使用 '+r.hint+' / 4 级提示</p></div></div>'+[k.map(function(x){return esc(x[0])}).join(' · ')||s.w.map(esc).join(' · '),k.map(function(x){return esc(x[0])+'：'+esc(x[1])}).join('；')||'请返回整句学习查看词义。',c?c.map(function(x){return esc(x[0])}).join(' / '):esc(s.e)+'（意群数据待补充）',c?c.map(function(x){return esc(x[0])+'：'+esc(x[1])}).join('<br>')+'<p>'+esc(s.z)+'</p>':esc(s.z)].map(function(x,i){return '<div class="hint"><div class="row"><b class="n">'+(i+1)+'</b><div class="grow"><b>'+['显示英文关键词','显示关键词中文含义','显示完整英文意群','显示分段解析与完整翻译'][i]+'</b><p class="smalltext">'+(r.hint>i?x:'点击下一次提示后展开')+'</p></div>'+icon(r.hint>i?'check':'chevron')+'</div></div>'}).join('')+button(r.hint<4?'显示下一级提示':'提示已全部展开','hint','primary full',r.hint>=4?'disabled':'')+'<p class="tiny mt">提示不会让学习失败；查看提示后不计入独立盲听。</p>','hint-panel')}
@@ -3135,6 +3138,7 @@ function wordIpa(w){
 }
 function accentReadings(term,us){
  var key=String(term).toLowerCase().trim().replace(/[’‘]/g,"'").replace(/[–‑]/g,'-');
+ if(key==='pour')return [['pɔː'],['pɔːr']];
  return [expandedWordMap.get(key)?.uk||window.GE_BRITISH_IPA_V1?.[key]||[],us||wordIpa(key)];
 }
 function wordAccentUI(term,id,us){
