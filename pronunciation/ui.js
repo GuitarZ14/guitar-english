@@ -3,7 +3,7 @@
   const workerURL=new URL('worker.js?v=clarity1',document.currentScript.src);
   const durationMax=30000;
   let worker=null, readiness=null, engineReady=false, cacheProbe=null, next=0, epoch=0, recording=null, replay=null;
-  const pending=new Map();
+  const pending=new Map(), summaryScores=new WeakMap();
   const panel=()=>document.querySelector('[data-pronunciation]');
   const node=(tag,text,cls)=>{
     const n=document.createElement(tag);
@@ -133,6 +133,7 @@
   function showResult(p,r){
     const out=p.querySelector('[data-pron-result]');
     const pct=x=>Math.round(x*100);
+    if([r.accuracy,r.fluency,r.completeness].every(x=>Number.isFinite(x)&&x>=0&&x<=1))summaryScores.set(p,{accuracy:pct(r.accuracy),fluency:pct(r.fluency),completeness:pct(r.completeness)});
     const dl=node('div',null,'pron-metrics');
     for(const [label,value,note] of [['整句发音',r.accuracy,'不是逐词平均'],['流利度',r.fluency,'语速、停顿和衔接'],['完整度',r.completeness,'有没有漏读']]){
       const m=node('div',null,'pron-metric');
@@ -216,7 +217,7 @@
     out.hidden=false;
     const next=p.parentElement.querySelector('[data-pron-next]');
     if(next){
-      const label=p.dataset.finalLesson==='true'?'查看练习总结':'下一句';
+      const label='查看本句小结';
       next.textContent=label;next.setAttribute('aria-label',label);
       next.classList.remove('ghost');next.classList.add('primary');
     }
@@ -232,13 +233,13 @@
     q.button.hidden=true;q.note.hidden=true;q.button.onclick=null;
   }
   function attachReplay(p,blob){
-    if(!blob.size||!window.URL?.createObjectURL||typeof Audio!=='function')return;
+    if(!p||!blob?.size||!window.URL?.createObjectURL||typeof Audio!=='function')return;
     const button=p.querySelector('[data-pron-replay]'),note=p.querySelector('[data-pron-replay-note]');
     if(!button||!note)return;
     clearReplay();
     const url=URL.createObjectURL(blob);let audio;
     try{audio=new Audio(url);}catch(_){URL.revokeObjectURL(url);return;}
-    const q=replay={button,note,url,audio};
+    const q=replay={button,note,url,audio,blob};
     audio.preload='metadata';
     button.hidden=false;note.hidden=false;
     const setStatus=(playing,text)=>{
@@ -295,7 +296,7 @@
       show(p,'这个浏览器不支持本地录音评分。请用最新版 Chrome 或 Safari，或跳过评分进入下一句。','本地评分不可用','unavailable',true);return;
     }
     if(phase==='initial'||phase==='download-error'||!engineReady)return loadPanel(p);
-    pauseReplay();p.querySelector('[data-pron-result]').hidden=true;
+    pauseReplay();p.querySelector('[data-pron-result]').hidden=true;summaryScores.delete(p);
     show(p,'等待浏览器麦克风授权…','等待麦克风…','permission',true);
     let stream;
     try{
@@ -335,7 +336,13 @@
       if(alive())show(p,'麦克风未开启。请允许访问后重试，或跳过评分。','重试录音','ready');
     }
   }
-  window.GEPronunciation={click,detach,syncPanel,pauseReplay};
+  function currentArtifacts(p=panel()){
+    if(!p)return null;
+    const scores=summaryScores.get(p)||null,blob=replay?.button.closest('[data-pronunciation]')===p?replay.blob:null;
+    return scores||blob?{scores,blob}:null;
+  }
+  function mountReplay(p,blob){try{attachReplay(p,blob);}catch(_){}}
+  window.GEPronunciation={click,detach,syncPanel,pauseReplay,currentArtifacts,mountReplay};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>syncPanel(),{once:true});
   else syncPanel();
   window.addEventListener('pageshow',()=>syncPanel());
