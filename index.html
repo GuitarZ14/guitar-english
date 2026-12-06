@@ -3728,7 +3728,7 @@ var syncing=false,syncAgain=false,rankNoticeOwner=null;
 function showRankNotice(){
  var e=document.getElementById('rank-notice');if(!e)return;
  var visible=tab==='friends'&&!!UID&&rankNoticeOwner===activeOwner;
- e.hidden=!visible;e.textContent=visible?'你的学习记录已同步，但全站排行榜上的进度暂未更新。':'';
+ e.hidden=!visible;e.textContent=visible?'榜单未更新，学习记录已同步。':'';
 }
 function push(){
  if(!DB||!UID||activeOwner!=='account:'+UID)return;
@@ -3818,8 +3818,7 @@ function friends(){
   }
   var own=summary(),id=UID,owner=activeOwner;
   $(card('<div class="row between"><h2>'+title+'</h2><button type="button" id="rank-refresh" class="ghost">刷新榜单</button></div>'+
-    '<p class="sub">无需加好友。按已学单词数显示已同步到榜单的前 100 位用户。</p>'+
-    '<div class="soft mt rank-own"><b>你的学习进度</b><p>已学 '+own.words+' 词 · 已掌握 '+own.mastered+' 词 · 今日新词 '+own.today+'</p><small>这是当前设备的记录，与榜单同步状态分开。</small></div>'+
+    '<div class="soft mt rank-own"><b>本机学习进度</b><p>已学 '+own.words+' 词 · 已掌握 '+own.mastered+' 词 · 今日新词 '+own.today+'</p></div>'+
     '<p class="tiny mt" id="rank-notice" role="status" hidden></p><p class="sub mt" id="fm" role="status">正在读取榜单…</p><div id="fl"></div>'));
   showRankNotice();
   var fm=document.getElementById('fm'),fl=document.getElementById('fl'),retry=document.getElementById('rank-refresh');
@@ -3835,13 +3834,13 @@ function friends(){
     if(!Array.isArray(data))throw new Error('榜单未返回列表');
     var rows=data.filter(function(r){return r&&(r._id||r.uid)&&typeof r.words==='number'&&Number.isFinite(r.words)}).sort(function(a,b){return b.words-a.words});
     if(data.length&&!rows.length)throw new Error('榜单数据格式异常');
-    fm.textContent=rows.length?'本次显示 '+rows.length+' 位已上榜用户。':'暂时没有已同步的榜单记录。注册成功后，学习进度同步到榜单才会显示。';
+    fm.textContent=rows.length?rows.length+' 人上榜':'暂无榜单记录';
     fl.innerHTML=rows.map(function(r,i){
       var me=(r._id||r.uid)===id,acc=typeof r.acc==='number'&&Number.isFinite(r.acc)?Math.max(0,Math.min(100,Math.round(r.acc)))+'%':'尚未测试';
       return '<div class="it fr'+(me?' me':'')+'"><b class="rk">'+(i+1)+'</b><div><b>'+esc(rankDisplayName(r))+(me?'（你）':'')+'</b><br><small>已学 '+rankCount(r.words)+' 词，掌握 '+rankCount(r.mastered)+'，连续 '+rankCount(r.streak)+' 天，今日新词 '+(r.day===td()?rankCount(r.today):0)+'，'+(r.accType==='independent'?'独立听力':'历史答题')+' '+acc+'</small></div></div>';
     }).join('');
   }).catch(function(){
-    if(current()&&!expired)fm.textContent='暂时读不到排行榜，可以刷新重试。你的学习记录不受影响。';
+    if(current()&&!expired)fm.textContent='榜单读取失败，请刷新重试。';
   }).finally(function(){clearTimeout(t);if(current()&&!expired)retry.disabled=false});
 }
 var cloudStarted=false;

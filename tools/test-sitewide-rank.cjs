@@ -23,20 +23,21 @@ const url=process.env.GE_TEST_URL;
   });
   await p.getByRole('button',{name:/全站学习排行榜/}).click();
   assert.ok(await p.getByRole('heading',{name:'全站学习排行榜',exact:true}).isVisible());
-  await p.getByText('本次显示 3 位已上榜用户。').waitFor();
+  await p.getByText('3 人上榜').waitFor();
+  assert.doesNotMatch(await p.locator('#view').innerText(),/无需加好友|按已学单词数显示|与榜单同步状态分开/);
   const rows=p.locator('#fl .fr');
   assert.match(await rows.first().innerText(),/朋友甲/);
   assert.match(await rows.nth(1).innerText(),/本机昵称（你）/);
   assert.match(await rows.nth(2).innerText(),/学习用户/);
   assert.doesNotMatch(await rows.nth(2).innerText(),/@|secret/);
   assert.match(await p.locator('.rank-own').innerText(),/已学 2 词 · 已掌握 1 词/);
-  assert.match(await p.locator('#rank-notice').innerText(),/全站排行榜上的进度暂未更新/);
+  assert.match(await p.locator('#rank-notice').innerText(),/榜单未更新/);
   const refresh=p.getByRole('button',{name:'刷新榜单',exact:true});
   for(const [fixture,result] of [
-   [{data:[]},'暂时没有已同步的榜单记录。'],
-   [{code:'DATABASE_PERMISSION_DENIED'},'暂时读不到排行榜'],
-   [null,'暂时读不到排行榜'],
-   ['reject','暂时读不到排行榜']
+   [{data:[]},'暂无榜单记录'],
+   [{code:'DATABASE_PERMISSION_DENIED'},'榜单读取失败'],
+   [null,'榜单读取失败'],
+   ['reject','榜单读取失败']
   ]){
    await p.evaluate(x=>{window.reply=x;window.rankReject=x==='reject'},fixture);
    await refresh.click();
