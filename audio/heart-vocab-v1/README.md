@@ -26,3 +26,14 @@ confirmed by a second alignment passed the cut gate. The patch does not
 change example-sentence, standalone-word, or lesson clips. Asset hashes,
 per-file cut points and alignment checks are in
 `phrase-onset-corrections-v1.json`.
+
+## Keyword-card onset corrections
+
+Screened 156 mapped, previously uncorrected S-initial vocabulary and phrase
+keys drawn from the sentence-training keyword bank. This revision adds 20
+sample-specific replacements, including the reported `swimming`: the
+extraneous lead-in is removed, the initial /s/ is retained, and the original
+Heart voice and 0.8× native speed remain. The sidecar
+`keyword-onset-corrections-v1.json` records the original and replacement
+asset IDs, alignment checks, and exact trim points. Example and whole-sentence
+audio mappings are unchanged by this revision.
