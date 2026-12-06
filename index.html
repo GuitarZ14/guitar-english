@@ -2286,7 +2286,7 @@ function previewVoice(){var el=document.querySelector('[data-audio-id="voice-pre
 
 var finishedReturnTab=null,wordsFromReview=false,scenarioReturnTab='study';
 var RETURN_LABELS={today:'首页',review:'复习中心',study:'自主训练',bank:'词句库',profile:'我的',words:'单词学习',special:'专项训练',mistakes:'我的错题',favorites:'我的收藏'};
-var RETURN_PARENTS={setup:'today',mistakes:'review',favorites:'review',special:'study',settings:'profile',friends:'profile',data:'profile',about:'profile'};
+var RETURN_PARENTS={setup:'today',mistakes:'review',favorites:'review',special:'study',settings:'profile',friends:'profile',data:'profile',about:'profile',account:'profile'};
 var SESSION_ORIGINS=['today','review','bank','special','mistakes','favorites'];
 function sentenceReturnTab(session){
  if(!session)return null;
@@ -2329,7 +2329,7 @@ function viewToolbar(){
  return back||rate?'<div class="return-home-bar'+(rate?' keyword-rate-dock':'')+'">'+back+rate+'</div>':'';
 }
 function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=viewToolbar()+studyTimerMarkup()+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav();renderStudyTimer()}
-function syncNav(){var mapping={setup:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study',mistakes:'review',favorites:'review',plan:'today',settings:'profile',friends:'profile',about:'profile',data:'profile'};
+function syncNav(){var mapping={setup:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study',mistakes:'review',favorites:'review',plan:'today',settings:'profile',friends:'profile',about:'profile',data:'profile',account:'profile'};
  var parent=((tab==='study'||tab==='word-today-summary'||ws)?currentReturnTab():null),anchor=parent||tab;
  var group=mapping[anchor]||anchor;document.querySelectorAll('[data-t]').forEach(function(b){var t=b.dataset.t;b.setAttribute('aria-selected',String(t===group));b.classList.toggle('active',t===group)});document.getElementById('pause-top').hidden=!(ses||ws&&!ws.recentOnly)}
 function wordPauseKey(){return KEY+':paused-words:'+activeOwner}
@@ -2356,7 +2356,7 @@ function resumeWords(){
 }
 function go(t){closeHomeProgressDetails(false);var progressShortcut=t==='progress';if(progressShortcut)t='today';if(t==='study-favorite-words'||t==='study-favorite-sentences'){favoriteTab=t==='study-favorite-words'?'words':'sentences';t='favorites'}sentenceRecapLocal=null;if(t==='words'&&tab!=='words')wordsFromReview=tab==='review';if(t==='scenarios'&&tab!=='scenarios')scenarioReturnTab=tab==='special'?'special':'study';finishedReturnTab=null;if(tab==='scenarios'&&t!==tab){scenarioSetupCancel(true);clearScenarioPractice()}if(ses)checkpoint();rememberWords();ses=null;ws=null;tab=t;render();if(progressShortcut){var h=document.getElementById('home-progress-title');h?.focus({preventScroll:true});h?.scrollIntoView({block:'start'});}else window.scrollTo(0,0)}
 function returnHome(){go('today');var title=V.querySelector('h1');if(title){title.setAttribute('tabindex','-1');title.focus({preventScroll:true})}}
-function render(){D=ensureData(D);var routes={today:home,study:studyCenter,setup:trainingSetup,words:words,'word-today-summary':wordTodaySummary,review:reviewCenter,mistakes:mistakeCollection,favorites:favoriteCollection,bank:bank,plan:plan,profile:profile,settings:settings,scenarios:scenarios,special:special,about:about,data:dataPage,friends:friends};(routes[tab]||home)()}
+function render(){D=ensureData(D);var routes={today:home,study:studyCenter,setup:trainingSetup,words:words,'word-today-summary':wordTodaySummary,review:reviewCenter,mistakes:mistakeCollection,favorites:favoriteCollection,bank:bank,plan:plan,profile:profile,settings:settings,scenarios:scenarios,special:special,about:about,data:dataPage,friends:friends,account:accountPage};(routes[tab]||home)()}
 function button(text,action,classes,attrs){return '<button type="button" class="'+(classes||'')+'" data-action="'+action+'" '+(attrs||'')+'>'+text+'</button>'}
 function card(body,c){return '<section class="card '+(c||'')+'">'+body+'</section>'}
 // UI copy: use concrete labels and status. Omit motivational taglines.
@@ -3184,10 +3184,16 @@ function profileDisplayName(){
  }
  return 'Guitar English 学员';
 }
-function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+card('<div class="row"><span class="iconbox blue">'+icon('user')+'</span><div class="grow"><h2>'+esc(profileDisplayName())+'</h2><p>'+ (activeOwner==='guest'?'本机学习账户':'已登录学习账户')+'</p></div>'+button('编辑资料','edit-profile')+'</div>')+'<div class="col mt">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','登录、注册与退出账户','account','gold')+linkCard('user','全站学习排行榜','查看已上榜用户的学习进度','friends','green')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
+function profile(){$('<div class="profile-page">'+heading('我的','管理账户、学习偏好和数据。')+card('<div class="row"><span class="iconbox blue">'+icon('user')+'</span><div class="grow"><h2>'+esc(profileDisplayName())+'</h2><p>'+ (activeOwner==='guest'?'本机学习账户':'已登录学习账户')+'</p></div>'+button('编辑资料','edit-profile')+'</div>')+'<div class="col mt">'+linkCard('settings','学习设置','难度、语速、主题及声音','settings')+linkCard('cloud','数据与同步','备份、账户隔离及同步状态','data','blue')+linkCard('shield','账户与安全','查看登录状态、编辑昵称或退出','account','gold')+linkCard('user','全站学习排行榜','查看已上榜用户的学习进度','friends','green')+linkCard('alert','关于与反馈','版本信息及问题反馈','about')+'</div></div>')}
 function settings(){$('<div class="settings-page">'+heading('学习设置','训练偏好自动保存，随时可以调整。')+'<div class="split">'+card('<h2>训练偏好</h2>'+fields()+field('默认语速','rate',[[0.7,'0.7×'],[0.8,'0.8×'],[1,'1.0×']],D.rate)+field('每日新学目标','goal',[[10,10],[20,20],[30,30]],D.goal)+'<p class="tiny mt">单词和词组共用目标，只记录达标，不限制继续学习。</p><div class="line"></div><h3>课程音源</h3><p class="tiny">句子、意群、单词、固定词组和例句优先用美式 Heart，默认 0.8×。</p>'+audioUI({id:'heart-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'美式 Heart 试听',proof:false})+'<h3 class="mt">其他内容的发音</h3><label for="vc">浏览器英语声音</label><select id="vc"></select>'+audioUI({id:'voice-preview',text:"Hey guys, welcome back. Let's take a look at this chord slowly.",label:'系统语音试听',proof:false})+'<p class="tiny mt">未预录的单词和例句，或课程音频暂时不可用时，使用此处的系统声音。</p>')+card('<h2>辅助功能与数据</h2><div class="listrow"><span class="grow">自动保存训练</span>'+pill('已启用','green')+'</div><div class="listrow"><span class="grow">逐级提示</span>'+pill('按顺序展开','blue')+'</div><div class="listrow"><span class="grow">切换页面</span>'+pill('停止播放')+'</div><h3 class="mt">实战重播上限</h3><label>0 表示不限次数 <input id="replay-limit" type="number" min="0" max="100" value="'+(D.learn.replayLimit||0)+'"></label><h3 class="mt">计划管理</h3><div class="actions">'+button('重新开始计划','restart-plan')+button('数据备份与同步','data')+'</div>')+'</div></div>');fillVoices()}
 function dataPage(){$(heading('数据与同步','保留原有学习记录，分账户保存。')+card('<h2>'+ (UID?'已登录账户':'本地模式')+'</h2><p>本地账户与登录账户分别保存；登录不会自动把访客记录上传到新账户。</p><p class="mt">登录后会同步当前账户的学习记录、收藏和设置。同一次答题不会重复累计。</p><div class="actions">'+button('导出当前账户备份','export-data','primary')+button('导出升级前备份','export-legacy')+(UID?button('合并本机访客进度','import-guest')+button('立即同步','sync-now'):'')+'</div><p class="tiny mt">切换设备前请确认同步完成。你可以随时导出备份；访客记录不会自动加入登录账户。</p>'))}
-function about(){$(heading('关于与反馈','Guitar English · 学习系统 2.0')+card('<h2>让英语成为你的音乐语言</h2><p>词库 '+ALL().length+' 条 · 句库 '+S.length+' 句。保留原有经典内容。</p><p class="mt">音频由浏览器语音合成提供；语音识别仅提供文字反馈。课堂情景是结构化预设练习。</p><div class="actions"><a class="button" href="https://github.com/GuitarZ14/guitar-english/issues" target="_blank" rel="noopener">提交反馈</a><a class="button" href="./v2/">原有 v2 Beta 入口</a></div>'))}
+function accountPage(){
+ var label=UID?'已登录':'未登录';
+ var controls=UID?'<div class="actions">'+button('编辑昵称','edit-profile','ghost')+
+ button('退出登录','account-signout','ghost','id="account-signout"')+'</div>':'';
+ $('<div class="account-page">'+heading('账户与安全')+card('<div class="row"><span class="iconbox gold" aria-hidden="true">'+icon('shield')+'</span><div class="grow"><h2>'+esc(profileDisplayName())+'</h2><p>'+label+'</p></div></div>'+controls)+'</div>');
+}
+function about(){$(heading('关于与反馈','Guitar English · 学习系统 2.0')+card('<h2>让英语成为你的音乐语言</h2><p>词库 '+ALL().length+' 条 · 句库 '+S.length+' 句。保留原有经典内容。</p><p class="mt">音频由浏览器语音合成提供；语音识别仅提供文字反馈。课堂情景是结构化预设练习。</p><div class="actions"><a class="button" href="https://github.com/GuitarZ14/guitar-english/issues" target="_blank" rel="noopener">提交反馈</a></div>'))}
 function special(){$(heading('专项训练','针对薄弱点练习，不用等到下一阶段。')+'<div class="grid g2">'+linkCard('headphones','独立盲听验收','另开一轮，无字幕无提示才算独立','independent')+linkCard('alert','薄弱句子','回到低难度巩固','weak','gold')+linkCard('mic','中文转英文','独立表达与明确人工自评','expression','blue')+linkCard('chat','吉他课堂情景','预设课堂提问与回答','scenarios','green')+'</div>')}
 var SCENARIOS=[
  ['自我介绍','Tell me a little about your guitar experience.','介绍你的吉他经历。','experience · years · enjoy',"I've been playing guitar for two years, and I enjoy fingerstyle.",'我弹吉他两年了，喜欢指弹。'],
@@ -3682,9 +3688,10 @@ function handleAction(action,b){
  case 'review-today-words':startRecentWordReview();break;
  case 'word-summary-open':openWordTodaySummary();break;
  case 'restart-plan':confirmDialog('重新开始学习计划？','只重置日期进度，历史句子、单词及所有学习记录均保留。',function(){D.start=td();save();render()});break;
- case 'account':go('profile');document.getElementById('acct').scrollIntoView({block:'center'});break;
+ case 'account':go('account');break;
+ case 'account-signout':signOutFromAccount(b);break;
  case 'edit-profile':showDialog('编辑本机显示名','<label for="profile-name">个人显示名（不更改排行榜昵称）</label><input id="profile-name" maxlength="24" value="'+esc(D.learn.profileName||'')+'">'+button('保存','profile-save','primary'));break;
- case 'profile-save':D.learn.profileName=document.getElementById('profile-name').value.trim();save();acct();document.getElementById('app-dialog').close();profile();break;
+ case 'profile-save':D.learn.profileName=document.getElementById('profile-name').value.trim();save();acct();document.getElementById('app-dialog').close();render();break;
  case 'export-data':download('guitar-english-backup-'+td()+'.json',D);break;case 'export-legacy':var backup=stored(KEY+':backup-before-v2');if(backup)download('guitar-english-before-v2.json',backup);else notice('没有升级前数据。');break;
  case 'import-guest':confirmDialog('合并访客学习记录？','这会将本机访客进度合并到当前登录账户并参与云同步，原访客备份仍保留。',function(){var guest=stored(KEY+':guest');if(guest){D=mergeData(D,guest);save();render()}});break;
  case 'sync-now':syncAccount();break;
@@ -3898,10 +3905,15 @@ function acct(){
   if(!UID)return;
   acctMsg('<span class="acctmsg"><b>已登录</b>：'+esc(profileDisplayName())+'，学习进度按账户保存。</span><span class="acts"><button id="btnOut">退出</button></span>');
   var o=document.getElementById("btnOut");
-  if(o)o.onclick=function(){
-    o.disabled=true;
-    AUTH.signOut().then(function(r){if(r&&r.error)throw r.error;if(UID)returnToAuth()}).catch(function(e){o.disabled=false;syncMsg("退出失败："+errText(e),true)})
-  };
+  if(o)o.onclick=function(){signOutFromAccount(o)};
+}
+function signOutFromAccount(origin){
+ if(!UID||!origin||origin.disabled)return;
+ origin.disabled=true;
+ Promise.resolve().then(function(){return AUTH.signOut()}).then(function(r){
+  if(r&&r.error)throw r.error;
+  if(UID)returnToAuth();
+ }).catch(function(e){origin.disabled=false;syncMsg("退出失败："+errText(e),true)});
 }
 function openAuth(mode,focus){
   if(UID||!AUTH)return;
