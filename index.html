@@ -273,6 +273,11 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
  .sentence-quick-panel .sentence-quick-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:11px}
  .sentence-quick-actions button{padding:5px 7px;font-size:.84rem}
  @media(max-width:440px){.sentence-heading-tools{gap:4px;flex-direction:column-reverse;align-items:flex-end}.sentence-quick-options>summary{padding-inline:7px;font-size:.8rem}}
+ .song-example{margin-top:14px;padding:11px 12px;border-left:3px solid var(--yellow);border-radius:0 8px 8px 0;background:var(--soft);overflow-wrap:anywhere}
+ .song-example .song-source{display:flex;flex-wrap:wrap;align-items:center;gap:2px 9px}
+ .song-example .song-source a{color:var(--ink);text-decoration:underline;text-underline-offset:.18em}
+ .song-example p{margin:5px 0 0}
+ .song-example .song-line{font-weight:750;color:var(--ink)}
  .chunk-main>.chunk-next{width:100%;min-height:48px;font-weight:800}
 </style>
 
@@ -2351,7 +2356,23 @@ function syncKeywordRate(value){
  var label=keywordRateLabel(value);
  input.value=value;input.setAttribute('aria-valuetext',label.slice(0,-1)+' 倍');document.getElementById('keyword-rate-value').textContent=label;
 }
-function keywordsUI(s){var list=keywords(s);return card('<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,true)+'</div>'+lessonArt()+'</div>')+'<div class="grid g2 mt keyword-grid">'+(list.length?list.map(function(x,i){var key=x[0],state=D.learn.wordFlags[key],knownWord=ALL().some(function(w){return kk(w)===key});return card('<div class="row"><span class="iconbox '+(i%2?'gold':'blue')+'">'+icon(i%2?'layers':'volume')+'</span><div class="grow"><h3>'+esc(key)+'</h3><p>'+esc(x[1])+'</p></div>'+(knownWord?favoriteButton('w:'+key):'')+'</div>'+audioUI({id:'keyword:'+i,text:key,label:'关键词发音',proof:false,compact:true,sharedRate:true})+'<div class="actions keyword-actions">'+button('不熟悉','word-unfamiliar',state&&state.value==='unknown'?'selected':'','data-index="'+i+'"')+button('已熟悉','word-familiar',state&&state.value==='known'?'selected':'','data-index="'+i+'"')+button('加入复习','word-add','','data-index="'+i+'"')+'</div>','keyword-card')}).join(''):card('<p>这句话暂无已整理的关键词，先结合中文读懂原句。</p>'))+'</div>'+lessonNotes(ses.ids[ses.i],'vocab',list)}
+// Keep the lyric excerpt beside the matching phrase. The recording stays with its official publisher.
+var keywordSongExamples={
+ "it's been a long day":{
+  song:'See You Again', artist:'Wiz Khalifa feat. Charlie Puth', href:'https://www.youtube.com/watch?v=RgKAFK5djSk',
+  quote:"It's been a long day without you, my friend.",
+  meaning:'朋友，没有你的这一天，过得格外漫长。',
+  note:'这里的 It’s 是 It has。平时说这句常是在说今天很累，歌里则是因为想念朋友，觉得一天特别漫长。'
+ }
+};
+function keywordSongExample(term){
+ var key=String(term).toLowerCase().trim().replace(/[‘’]/g,"'");
+ if(!Object.prototype.hasOwnProperty.call(keywordSongExamples,key))return '';
+ var song=keywordSongExamples[key];
+ return '<section class="song-example" aria-label="歌曲例句"><div class="song-source"><strong>歌曲例句</strong><a href="'+esc(song.href)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(song.song+' 官方 MV（在新标签页打开）')+'">《'+esc(song.song)+'》 · 官方 MV</a></div>'+
+   '<p class="tiny">'+esc(song.artist)+'</p><p class="song-line" lang="en">'+esc(song.quote)+'</p><p>'+esc(song.meaning)+'</p><p class="tiny">'+esc(song.note)+'</p></section>';
+}
+function keywordsUI(s){var list=keywords(s);return card('<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,true)+'</div>'+lessonArt()+'</div>')+'<div class="grid g2 mt keyword-grid">'+(list.length?list.map(function(x,i){var key=x[0],state=D.learn.wordFlags[key],knownWord=ALL().some(function(w){return kk(w)===key});return card('<div class="row"><span class="iconbox '+(i%2?'gold':'blue')+'">'+icon(i%2?'layers':'volume')+'</span><div class="grow"><h3>'+esc(key)+'</h3><p>'+esc(x[1])+'</p></div>'+(knownWord?favoriteButton('w:'+key):'')+'</div>'+audioUI({id:'keyword:'+i,text:key,label:'关键词发音',proof:false,compact:true,sharedRate:true})+'<div class="actions keyword-actions">'+button('不熟悉','word-unfamiliar',state&&state.value==='unknown'?'selected':'','data-index="'+i+'"')+button('已熟悉','word-familiar',state&&state.value==='known'?'selected':'','data-index="'+i+'"')+button('加入复习','word-add','','data-index="'+i+'"')+'</div>'+keywordSongExample(key),'keyword-card')}).join(''):card('<p>这句话暂无已整理的关键词，先结合中文读懂原句。</p>'))+'</div>'+lessonNotes(ses.ids[ses.i],'vocab',list)}
 function lessonData(id){return TEACHING_BANK[id]||null}
 function chunkData(id){var d=lessonData(id);return d?d.c:null}
 function lessonPairs(pairs){return '<ul class="lesson-pairs">'+pairs.map(function(x){return '<li><b lang="en">'+esc(x[0])+'</b> · '+esc(x[1])+'</li>'}).join('')+'</ul>'}
