@@ -1,9 +1,10 @@
 'use strict';
 (()=>{
-  const workerURL=new URL('worker.js?v=clarity1',document.currentScript.src);
+  const workerURL=new URL('worker.js?v=free-expression-v1',document.currentScript.src);
   const durationMax=30000;
   let worker=null, readiness=null, engineReady=false, cacheProbe=null, next=0, epoch=0, recording=null, replay=null;
-  const pending=new Map(), summaryScores=new WeakMap();
+  const pending=new Map(), summaryScores=new WeakMap(), freeRecordings=new WeakMap();
+  const isFree=p=>['expression','keywords'].includes(p.dataset.pronunciationMode);
   const panel=()=>document.querySelector('[data-pronunciation]');
   const node=(tag,text,cls)=>{
     const n=document.createElement(tag);
@@ -48,7 +49,8 @@
   }
   const supported=()=>window.isSecureContext&&navigator.mediaDevices?.getUserMedia&&window.MediaRecorder&&window.Worker;
   function readyPanel(p){
-    show(p,'已就绪。听完示范后，点一下开始录音。','开始跟读评分','ready');
+    show(p,isFree(p)?'录完可以核对浏览器识别的文字；发音评分在本机完成。':'已就绪。听完示范后，点一下开始录音。',
+      isFree(p)?'开始表达评分':'开始跟读评分','ready');
   }
   function initEngine(){
     if(readiness)return readiness;
@@ -121,11 +123,11 @@
   }
   function sequence(p,words){
     const alignment=chunkAlignment(p,words);
-    if(!alignment)return null;
-    const {chunks,which}=alignment;
+    if(!alignment&&!isFree(p))return null;
+    const {chunks,which}=alignment||{chunks:[],which:[]};
     let longest=null;
     for(let i=1;i<words.length;i++){
-      if(which[i]!==which[i-1])continue; // A short break at an intended boundary is normal.
+      if(alignment&&which[i]!==which[i-1])continue; // A short break at an intended boundary is normal.
       const left=words[i-1],right=words[i];
       if(left.omitted||right.omitted||!(left.prob>=.75&&right.prob>=.75))continue;
       if(![left.start,left.end,right.start,right.end].every(Number.isFinite)||left.end-left.start<.07||right.end-right.start<.07)continue;
@@ -135,15 +137,16 @@
     return longest;
   }
   function showResult(p,r){
-    const out=p.querySelector('[data-pron-result]');
+    const out=p.querySelector('[data-pron-result]'),free=isFree(p);
     const pct=x=>Math.round(x*100);
     if([r.accuracy,r.fluency,r.completeness].every(x=>Number.isFinite(x)&&x>=0&&x<=1))summaryScores.set(p,{accuracy:pct(r.accuracy),fluency:pct(r.fluency),completeness:pct(r.completeness)});
     const dl=node('div',null,'pron-metrics');
-    for(const [label,value,note] of [['整句发音',r.accuracy,'不是逐词平均'],['流利度',r.fluency,'语速、停顿和衔接'],['完整度',r.completeness,'有没有漏读']]){
+    for(const [label,value,note] of [['整句发音',r.accuracy,'不是逐词平均'],['流利度',r.fluency,'语速、停顿和衔接'],['完整度',r.completeness,free?'录音与本次文字的对齐程度':'有没有漏读']]){
       const m=node('div',null,'pron-metric');
       m.append(node('span',label),node('strong',pct(value)+' / 100'),node('small',note));dl.append(m);
     }
     out.replaceChildren(dl);
+    if(free)out.append(node('p','只评价这次的发音和流利度，不判断意思是否答对。','pron-note'));
     const words=r.words.filter(w=>w.text&&(w.omitted||Number.isFinite(w.prob)));
     const stable=words.filter(w=>!w.omitted&&w.prob>=.85).sort((a,b)=>b.prob-a.prob).slice(0,3);
     const missing=words.filter(w=>w.omitted);
@@ -156,7 +159,7 @@
       const el=node('section',null,'pron-coach-card '+cls);
       el.append(node('b',title),node('p',value));return el;
     };
-    const keep=[r.completeness>=.999?'这句读完整了，没有检出漏词。':''];
+    const keep=[r.completeness>=.999?(free?'录音与核对过的文字对齐了。':'这句读完整了，没有检出漏词。'):''];
     if(allClear)keep.push('各词都没检出明显错音，不用拆开重练每个词。');
     else if(stable.length)keep.push(stable.map(w=>w.text).join('、')+' 这些词没有检出明显错音。');
     if(!keep.some(Boolean))keep.push(r.completeness>0?'有些词已经读出；先把漏读或不稳的部分补齐。':'这次没找到能可靠点评的强项，换个安静环境再试。');
@@ -164,30 +167,31 @@
     let focus='',drill='',targetWord=null,timed=null;
     if(first?.omitted){
       targetWord=first;
-      focus='可能漏读：'+missing.slice(0,3).map(w=>w.text).join('、')+'。';
-      drill='听一下含 '+first.text+' 的示范，再把这个词连同前后词一起读。';
+      focus=(free?'录音中没有可靠对上：':'可能漏读：')+missing.slice(0,3).map(w=>w.text).join('、')+'。';
+      drill=free?'回听 '+first.text+' 前后，确认转写对不对；如果文字没错，再把这几个词连起来说。':'听一下含 '+first.text+' 的示范，再把这个词连同前后词一起读。';
     }else if(first){
       targetWord=first;
       const phone=first.phones?.find(a=>soundPractice[a]);
       focus=first.text+' 是这遍里辨识把握较低的词。';
-      drill=phone?'可以对照听 '+first.text+' 的 /'+phone+'/。'+soundPractice[phone]:'先对照示范读 '+first.text+'，再把它连回原句。';
+      drill=phone?(free?'可以单练 ':'可以对照听 ')+first.text+' 的 /'+phone+'/。'+soundPractice[phone]:
+       free?'回听 '+first.text+'，把这个词和前后词连起来说一遍。':'先对照示范读 '+first.text+'，再把它连回原句。';
     }else if(r.fluency<.9&&(timed=sequence(p,words))){
-      focus='这遍在 '+timed.left.text+' 和 '+timed.right.text+' 之间估计停了 '+timed.gap.toFixed(1)+' 秒。这两个词在同一意群。';
-      drill='跟示范把 '+timed.left.text+' '+timed.right.text+' 连起来读，再放回整段。';
+      focus='这遍在 '+timed.left.text+' 和 '+timed.right.text+' 之间估计停了 '+timed.gap.toFixed(1)+' 秒。'+(free?'':'这两个词在同一意群。');
+      drill=free?'如果不是刻意停顿，把 '+timed.left.text+' '+timed.right.text+' 连起来再说一次。':'跟示范把 '+timed.left.text+' '+timed.right.text+' 连起来读，再放回整段。';
     }else{
       const check=r.accuracy<.9?words.filter(w=>!w.omitted&&w.prob>=.65&&w.prob<.80).sort((a,b)=>a.prob-b.prob)[0]:null;
       if(check){
         targetWord=check;
         focus=check.text+' 可以对照听一下：这遍对这个词的辨识把握不够高，不一定读错了。';
-        drill='听完示范，再回听你的录音，对比 '+check.text+'。不用改其他词。';
+        drill=free?'回听你的录音，留意 '+check.text+'；不需要改成参考答案的说法。':'听完示范，再回听你的录音，对比 '+check.text+'。不用改其他词。';
       }else if(r.completeness<.999){
-        focus='完整度偏低，但这遍没定位到具体漏词。回听录音，对一下有没有读到句尾。';
+        focus=free?'这次录音和核对文字没有完全对上。回听时可以核对文字，不能据此判断哪里答错。':'完整度偏低，但这遍没定位到具体漏词。回听录音，对一下有没有读到句尾。';
       }else if(r.fluency<.9){
         focus='流利度还有空间，但这遍没定位到具体停顿。回听时可以留意哪里卡住，不用照固定位置停。';
       }else if(r.accuracy<.9){
         focus='整句发音分还有空间，但这遍没定位到具体错音。不用猜哪个词读错了。';
       }else{
-        focus='这遍没发现需要单练的地方，可以继续下一句。';
+        focus=free?'这遍没发现需要单练的发音，可以继续。':'这遍没发现需要单练的地方，可以继续下一句。';
       }
     }
     coach.append(card(drill?'这次优先改':'本次反馈',focus,'focus'));
@@ -210,7 +214,7 @@
       const details=node('details',null,'pron-word-details'),grid=node('div',null,'pron-word-grid');
       details.append(node('summary','查看逐词点评'));
       for(const w of words){
-        const label=w.omitted?'可能漏读':w.prob>=.85?'未检出明显错音':w.prob<.65?'建议重练':'可对照示范';
+        const label=w.omitted?(free?'未可靠对齐':'可能漏读'):w.prob>=.85?'未检出明显错音':w.prob<.65?'建议重练':free?'可回听':'可对照示范';
         grid.append(node('span',w.text+' · '+label,'pron-word-score'));
       }
       details.append(grid);out.append(details);
@@ -270,6 +274,7 @@
       c.rec.onstop=null;c.rec.ondataavailable=null;
       try{c.rec.stop();}catch(_){}
     }
+    try{c?.speech?.abort();}catch(_){}
     closeMic(c);
   }
   async function pcm(blob){
@@ -288,6 +293,48 @@
   function stop(c){
     if(c&&c.rec.state!=='inactive'){try{c.rec.stop();}catch(_){closeMic(c);}}
   }
+  function startFreeSpeech(c){
+    const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+    if(!SR)return;
+    try{
+      const sr=new SR();
+      c.speech=sr;sr.lang='en-US';sr.interimResults=false;sr.continuous=true;
+      c.transcript='';
+      c.speechDone=new Promise(resolve=>{
+        const finish=()=>resolve(c.transcript);
+        sr.onresult=e=>{
+          c.transcript=Array.from(e.results).filter(r=>r.isFinal!==false).map(r=>r[0].transcript).join(' ').trim();
+        };
+        sr.onerror=finish;sr.onend=finish;
+      });
+      sr.start();
+    }catch(_){c.speech=null;c.speechDone=null;}
+  }
+  async function finishFreeSpeech(c){
+    if(!c.speech||!c.speechDone)return '';
+    try{c.speech.stop();}catch(_){}
+    let timeout;
+    try{return await Promise.race([c.speechDone,new Promise(resolve=>{timeout=setTimeout(()=>resolve(c.transcript||''),1600);})]);}
+    finally{clearTimeout(timeout);}
+  }
+  async function scoreTranscript(p=panel()){
+    const entry=p&&freeRecordings.get(p),input=p?.querySelector('[data-pron-transcript]'),submit=p?.querySelector('[data-pron-submit]');
+    if(!p?.isConnected||!entry||p.dataset.phase==='scoring')return;
+    const transcript=input.value.trim(),token=epoch,alive=()=>p.isConnected&&token===epoch;
+    if(!/[a-z]/i.test(transcript)||transcript.split(/s+/).length>90){p.querySelector('[role=status]').textContent='请填你实际说的英文，最多 90 个词。';input.focus();return;}
+    submit.disabled=true;pauseReplay();
+    show(p,'正在本机分析这段表达的发音…','评分中…','scoring',true);
+    try{
+      const samples=entry.samples.slice();
+      const result=await engineCall('score-expression',{lesson:Number(p.dataset.pronunciation),transcript,samples},[samples.buffer]);
+      if(!alive())return;
+      input.dispatchEvent(new Event('input',{bubbles:true}));
+      showResult(p,result);
+      show(p,'发音评分已完成。','再录一遍','result');
+    }catch(e){
+      if(alive())show(p,e.message||'没能评分，请核对文字后重试。','再录一遍','awaiting-text');
+    }finally{if(alive())submit.disabled=false;}
+  }
   async function click(p=panel()){
     if(!p||!p.isConnected)return;
     const phase=p.dataset.phase,token=epoch,alive=()=>epoch===token&&p.isConnected;
@@ -298,6 +345,7 @@
     }
     if(phase==='initial'||phase==='download-error'||!engineReady)return loadPanel(p);
     pauseReplay();p.querySelector('[data-pron-result]').hidden=true;summaryScores.delete(p);
+    freeRecordings.delete(p);if(isFree(p)){p.querySelector('[data-pron-submit]').hidden=true;p.querySelector('.pron-transcript-check').open=false;}
     show(p,'等待浏览器麦克风授权…','等待麦克风…','permission',true);
     let stream;
     try{
@@ -308,19 +356,31 @@
       rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
       rec.onerror=()=>{
         if(recording!==c)return;
-        recording=null;rec.onstop=null;closeMic(c);
+        recording=null;rec.onstop=null;try{c.speech?.abort();}catch(_){}closeMic(c);
         if(alive())show(p,'录音没能完成，请再试一次。','重录','ready');
       };
       rec.onstop=async()=>{
         closeMic(c);
         if(recording===c)recording=null;
         if(!alive())return;
-        show(p,'正在这台设备上分析发音…','评分中…','scoring',true);
+        const free=isFree(p),transcriptPromise=free?finishFreeSpeech(c):null;
+        show(p,free?'正在准备录音和识别文字…':'正在这台设备上分析发音…',free?'处理中…':'评分中…','scoring',true);
         try{
           const blob=new Blob(chunks,{type:rec.mimeType||chunks[0]?.type||'audio/webm'});
           try{attachReplay(p,blob);}catch(_){} // Replay is optional; never block local scoring.
           const samples=await pcm(blob);
           if(!alive())return;
+          if(free){
+            const heard=await transcriptPromise;
+            if(!alive())return;
+            const input=p.querySelector('[data-pron-transcript]');
+            input.value=String(heard||'').slice(0,600);
+            freeRecordings.set(p,{samples});
+            p.querySelector('.pron-transcript-check').open=true;
+            p.querySelector('[data-pron-submit]').hidden=false;
+            show(p,heard?'看一下浏览器有没有听错，再评分。':'浏览器没有转写成功。可填你实际说的话再评分，或直接进入下一步。','再录一遍','awaiting-text');
+            return;
+          }
           const result=await engineCall('score',{lesson:Number(p.dataset.pronunciation),samples},[samples.buffer]);
           if(!alive())return;
           showResult(p,result);
@@ -330,8 +390,10 @@
         }finally{chunks.length=0;}
       };
       rec.start();clearReplay();
+      if(isFree(p))startFreeSpeech(c);
       c.timer=setTimeout(()=>stop(c),durationMax);
-      show(p,'正在录音。读完后点「结束并评分」，最长 30 秒。','结束并评分','recording');
+      show(p,isFree(p)?'正在录音。说完后点「结束录音」，最长 30 秒。':'正在录音。读完后点「结束并评分」，最长 30 秒。',
+        isFree(p)?'结束录音':'结束并评分','recording');
     }catch(_){
       stream?.getTracks().forEach(t=>t.stop());
       if(alive())show(p,'麦克风未开启。请允许访问后重试，或跳过评分。','重试录音','ready');
@@ -343,7 +405,7 @@
     return scores||blob?{scores,blob}:null;
   }
   function mountReplay(p,blob){try{attachReplay(p,blob);}catch(_){}}
-  window.GEPronunciation={click,detach,syncPanel,pauseReplay,currentArtifacts,mountReplay};
+  window.GEPronunciation={click,detach,syncPanel,pauseReplay,currentArtifacts,mountReplay,scoreTranscript};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>syncPanel(),{once:true});
   else syncPanel();
   window.addEventListener('pageshow',()=>syncPanel());

@@ -31,6 +31,7 @@ const url=process.env.GE_TEST_URL;
   };
   await noSpoiler();
   await p.getByRole('button',{name:'关键词提示'}).click();await noSpoiler();
+  await p.getByText('手动输入或核对识别文字',{exact:true}).click();
   await p.locator('#expression-input').fill('My version of the sentence.');
   await p.getByRole('button',{name:'下一步：关键词表达'}).click();
   assert.match(await step.innerText(),/关键词表达/);await noSpoiler();
