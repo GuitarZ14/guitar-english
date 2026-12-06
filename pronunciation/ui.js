@@ -218,7 +218,7 @@
     out.hidden=false;
     const next=p.parentElement.querySelector('[data-pron-next]');
     if(next){
-      const label='查看本句小结';
+      const label=next.dataset.nextLabel||'查看本句小结';
       next.textContent=label;next.setAttribute('aria-label',label);
       next.classList.remove('ghost');next.classList.add('primary');
     }
