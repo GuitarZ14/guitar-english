@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="./ui/learning-calendar.css?v=2">
 <link rel="stylesheet" href="./ui/sentence-recap.css?v=1">
 <script src="./ui/learning-calendar.js?v=1"></script>
+<script src="./ui/study-time.js?v=1"></script>
 <link rel="apple-touch-icon" href="./favicon.svg?v=20261201">
 
 
@@ -273,6 +274,8 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
  .sentence-quick-panel .sentence-quick-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:11px}
  .sentence-quick-actions button{padding:5px 7px;font-size:.84rem}
  @media(max-width:440px){.sentence-heading-tools{gap:4px;flex-direction:column-reverse;align-items:flex-end}.sentence-quick-options>summary{padding-inline:7px;font-size:.8rem}}
+ .study-time-chip{display:flex;justify-content:flex-end;margin:0 0 10px;font-variant-numeric:tabular-nums}
+ .rank-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
  .rank-own{padding:10px 12px;border-radius:9px;background:var(--soft)}
  .rank-own p{margin:3px 0}
  .oral-path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0;margin:0 0 18px;list-style:none}
@@ -1953,7 +1956,7 @@ function ensureData(d){
  d.wtravel=d.wtravel===true;
  d.wdifficulty=['beginner','intermediate','practice'].includes(d.wdifficulty)?d.wdifficulty:'beginner';
  d.wcount=[10,20,30].includes(d.wcount)?d.wcount:30;
- d.learn=d.learn||{};var l=d.learn;l.version=2;l.events=l.events||{};l.favorites=l.favorites||{};l.wordFlags=l.wordFlags||{};l.preferences=l.preferences||{};l.completedSessions=l.completedSessions||{};
+ d.learn=d.learn||{};var l=d.learn;l.version=2;l.events=l.events||{};l.favorites=l.favorites||{};l.wordFlags=l.wordFlags||{};l.preferences=l.preferences||{};l.completedSessions=l.completedSessions||{};l.studyTime=l.studyTime&&typeof l.studyTime==='object'?l.studyTime:{};
  // Freeze history before the first new event, never infer independent ability from legacy b.
  l.legacyHist=l.legacyHist||clone(d.hist);l.legacyWh=l.legacyWh||clone(d.wh);l.session=l.session||null;
  return d;
@@ -1965,14 +1968,15 @@ function load(){
  if(last&&!stored(KEY+':backup-before-v2'))writeLocal(KEY+':backup-before-v2',last);
  activeOwner='guest';
  D=ensureData(guest||(owner==='guest'?last:null));
+ restoreStudyTime();
  writeLocal(OWNER_KEY,'guest');
 }
 function save(){D=ensureData(D);D.updatedAt=Date.now();writeLocal(KEY+':'+activeOwner,D);writeLocal(KEY,D);writeLocal(OWNER_KEY,activeOwner);push();showStorageProblem()}
 function showStorageProblem(){var e=document.getElementById('storage-status');if(e){e.hidden=!storageProblem;e.textContent=storageProblem}}
 function switchOwner(owner){
- sentenceRecapLocal=null;
+ resetStudyTimer();sentenceRecapLocal=null;
  stopAudio();stopRecognition();clearTimeout(pt);rememberWords();ses=null;ws=null;
- writeLocal(KEY+':'+activeOwner,D);activeOwner=owner;D=ensureData(stored(KEY+':'+owner));
+ writeLocal(KEY+':'+activeOwner,D);activeOwner=owner;D=ensureData(stored(KEY+':'+owner));restoreStudyTime();
  writeLocal(KEY,D);writeLocal(OWNER_KEY,owner);tab='today';render();
 }
 function mergeCounts(a,b){var out=clone(a||{});Object.keys(b||{}).forEach(function(k){var x=out[k]||{},y=b[k];Object.keys(y).forEach(function(f){x[f]=Math.max(Number(x[f])||0,Number(y[f])||0)});out[k]=x});return out}
@@ -1980,6 +1984,7 @@ function recoverLegacyCounters(d){var expected=rebuildHistory(clone(d));[['hist'
 function mergeData(local,remote){
  var a=recoverLegacyCounters(ensureData(clone(local))),b=recoverLegacyCounters(ensureData(clone(remote))),newer=(b.updatedAt||0)>(a.updatedAt||0)?b:a,out=clone(newer);
  out.learn.events=Object.assign({},a.learn.events,b.learn.events);out.learn.completedSessions=Object.assign({},a.learn.completedSessions,b.learn.completedSessions);
+ out.learn.studyTime=GEStudyTime.merge(a.learn.studyTime,b.learn.studyTime);
  out.learn.legacyHist=mergeCounts(a.learn.legacyHist,b.learn.legacyHist);out.learn.legacyWh=mergeCounts(a.learn.legacyWh,b.learn.legacyWh);
  ['favorites','wordFlags','preferences'].forEach(function(field){var all=Object.assign({},a.learn[field]);Object.keys(b.learn[field]).forEach(function(k){if(!all[k]||(b.learn[field][k].at||0)>(all[k].at||0))all[k]=b.learn[field][k]});out.learn[field]=all});
  ['W','box'].forEach(function(field){var all=Object.assign({},a[field]);Object.keys(b[field]).forEach(function(k){if(!all[k]||(b[field][k].updatedAt||0)>(all[k].updatedAt||0))all[k]=b[field][k]});out[field]=all});
@@ -2190,7 +2195,7 @@ function viewToolbar(){
  var rate=tab==='study'&&ses&&(ses.stage==='chunks'||(ses.stage==='keywords'&&keywords(S[ses.ids[ses.i]]).length))?keywordRateControl():'';
  return back||rate?'<div class="return-home-bar'+(rate?' keyword-rate-dock':'')+'">'+back+rate+'</div>':'';
 }
-function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=viewToolbar()+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav()}
+function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=viewToolbar()+studyTimerMarkup()+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav();renderStudyTimer()}
 function syncNav(){var group=((tab==='study'||tab==='plan')&&homeReturnVisible())?'today':({setup:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study','study-favorite-sentences':'study',mistakes:'review',favorites:'review','study-favorite-words':'study',bank:'bank',plan:'progress',settings:'profile',friends:'profile',about:'profile',data:'profile'}[tab]||tab);document.querySelectorAll('[data-t]').forEach(function(b){var t=b.dataset.t;b.setAttribute('aria-selected',String(t===group));b.classList.toggle('active',t===group)});document.getElementById('pause-top').hidden=!(ses||ws&&!ws.recentOnly)}
 function wordPauseKey(){return KEY+':paused-words:'+activeOwner}
 function rememberWords(){
@@ -3318,6 +3323,12 @@ function handleAction(action,b){
  case 'home-toggle-rate':var homePanel=document.getElementById('home-rate-panel');if(homePanel){homePanel.hidden=!homePanel.hidden;b.setAttribute('aria-expanded',String(!homePanel.hidden))}break;
  case 'home-set-rate':setSpeed(value);break;
  case 'return-home':returnHome();break;case 'resume-words':resumeWords();break;
+ case 'rank-words':case 'rank-time':rankMode=action==='rank-time'?'time':'words';friends();break;
+ case 'rank-study-sharing':
+  if(!UID||tab!=='friends')break;
+  if(D.learn.preferences.rankStudyTime?.value===true){rememberPreference('rankStudyTime',false);save();friends();break}
+  confirmDialog('参加学习时长榜？','其他已登录用户可以看到你的昵称和累计学习时长。',function(){rememberPreference('rankStudyTime',true);save();friends()});
+  break;
  case 'start':start();break;case 'resume':resume();break;case 'next':nextStage();break;
  case 'pause':pause();break;case 'pause-home':document.getElementById('app-dialog').close();returnHome();break;
  case 'dialog-close':document.getElementById('app-dialog').close();pendingConfirmation=null;break;
@@ -3502,11 +3513,46 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-acti
 document.addEventListener('change',function(e){var el=e.target;if(el.id==='keyword-rate-input'){setSpeed(Math.round(Number(el.value)*10)/10);return}var action=el.dataset.trainingPref;if(!action)return;changePreference(action,el.value);var next=document.querySelector('[data-training-pref="'+action+'"]');if(next)next.focus({preventScroll:true})});
 document.addEventListener('input',function(e){if(e.target.id==='keyword-rate-input'){syncKeywordRate(e.target.value);return}if(e.target.id==='saved-sentence-search'){savedSentenceSearch=e.target.value;stopAudio();paintSavedSentences();return}if(e.target.classList.contains('audio-rate-input')){setSpeed(e.target.value);return}if(e.target.id==='expression-input'){if(ses){itemState().draft=e.target.value;checkpoint()}if(ws)ws.draft=e.target.value}if(e.target.id==='bank-search'){var input=e.target,pos=input.selectionStart;bankSearch=input.value;bankPage=0;bank();var next=document.getElementById('bank-search');next.focus();next.setSelectionRange(pos,pos)}if(e.target.id==='replay-limit'){D.learn.replayLimit=Math.max(0,Math.min(100,Number(e.target.value)||0));save()}});
 window.addEventListener('focus',function(){if(UID)syncAccount()});
-window.addEventListener('pagehide',function(){sentenceRecapLocal=null;if(ses)checkpoint();rememberWords();stopAudio();stopRecognition()});
+window.addEventListener('pagehide',function(){resetStudyTimer();sentenceRecapLocal=null;if(ses)checkpoint();rememberWords();stopAudio();stopRecognition()});
 window.addEventListener('storage',function(e){if(e.key===KEY+':'+activeOwner&&e.newValue){var incoming=JSON.parse(e.newValue);D=mergeData(D,incoming);if(!ses&&!ws)render()}});
 document.querySelectorAll('[data-icon]').forEach(function(e){e.innerHTML=icon(e.dataset.icon)});
 document.querySelector('.topright [data-t="settings"]').insertAdjacentHTML('afterbegin',icon('settings'));document.querySelector('.topright [data-t="profile"]').insertAdjacentHTML('afterbegin',icon('user'));
+var studyClock,studyClient,studyDirty=false,studySavedAt=0;
+function studyTotals(){return GEStudyTime.totals(D.learn.studyTime,td())}
+function studyArea(){return (tab==='study'&&!!ses&&ses.stage!=='recap')||!!ws||tab==='scenarios'&&!scenarioSetup}
+function studyTimerMarkup(){
+ return studyArea()?'<div class="study-time-chip"><span class="pill blue" data-study-clock>今日 0 秒</span></div>':'';
+}
+function renderStudyTimer(){
+ var el=document.querySelector('[data-study-clock]');
+ if(!el||!D)return;
+ el.textContent='今日 '+GEStudyTime.format(studyTotals().today).trim();
+}
+function studyTimeStorageKey(){return KEY+':timer:'+activeOwner}
+function restoreStudyTime(){D.learn.studyTime=GEStudyTime.merge(D.learn.studyTime,stored(studyTimeStorageKey()))}
+function persistStudyTime(){
+ if(!studyDirty||!D)return;
+ restoreStudyTime();
+ if(writeLocal(studyTimeStorageKey(),D.learn.studyTime)){studyDirty=false;studySavedAt=Date.now()}
+}
+function resetStudyTimer(){persistStudyTime();studyClock?.reset()}
+function tickStudyTimer(activity){
+ if(!studyClock||!D)return;
+ var now=Date.now(),active=studyArea()&&document.visibilityState==='visible'&&document.hasFocus()&&
+  !document.getElementById('app-dialog')?.open&&!document.getElementById('study-app')?.hidden;
+ var interval=studyClock.update(now,active,activity===true||['loading','playing'].includes(audio.phase));
+ if(interval&&GEStudyTime.add(D.learn.studyTime,studyClient,interval[0],interval[1]))studyDirty=true;
+ if(studyDirty&&(!active||now-studySavedAt>=15000))persistStudyTime();
+ renderStudyTimer();
+}
 load();
+studyClock=GEStudyTime.clock();
+studyClient=stored(KEY+':timer-device')||uid();writeLocal(KEY+':timer-device',studyClient);
+studySavedAt=Date.now();
+['pointerdown','keydown','wheel'].forEach(function(name){document.addEventListener(name,function(){tickStudyTimer(true)},{passive:true})});
+['focus','blur'].forEach(function(name){window.addEventListener(name,function(){tickStudyTimer(false)})});
+document.addEventListener('visibilitychange',function(){tickStudyTimer(false)});
+setInterval(function(){tickStudyTimer(false)},1000);
 /* ===== CloudBase 账号层：复用已有云环境，集合与 GuitarBuddy 隔离 ===== */
 var ENV_ID="cloud1-d8g72uobwdbbdb2eb",SAVE_COL="en_saves",RANK_COL="en_progress";
 /* 云开发控制台 → API Key 配置 → 客户端 Publishable Key。可公开写在前端。 */
@@ -3785,6 +3831,11 @@ async function mergeAndSaveCloud(id,owner,nick,snapshot){
  }
  throw new Error('另一台设备正在同时保存，请稍后重试');
 }
+function publishedRankSummary(id,nick){
+ var rank=summary();rank.uid=id;rank.nick=nick;
+ if(D.learn.preferences.rankStudyTime?.value===true)rank.studySeconds=studyTotals().total;
+ return rank;
+}
 function flushSync(){
  if(!DB||!UID||activeOwner!=='account:'+UID)return Promise.resolve();
  if(syncing){syncAgain=true;return Promise.resolve()}
@@ -3792,7 +3843,7 @@ function flushSync(){
  return mergeAndSaveCloud(id,owner,nick,snapshot).then(function(merged){
   if(activeOwner!==owner||UID!==id)return;
   D=mergeData(D,merged);writeLocal(KEY+':'+owner,D);writeLocal(KEY,D);
-  var rank=summary();rank.uid=id;rank.nick=nick;
+  var rank=publishedRankSummary(id,nick);
   return Promise.resolve().then(function(){
    if(activeOwner!==owner||UID!==id)return;
    return DB.collection(RANK_COL).doc(id).set(rank).then(checkedCloud);
@@ -3810,15 +3861,20 @@ function rankDisplayName(row){
   var name=String(row.nick||row.name||'').trim();
   return name&&!name.includes('@')?name.slice(0,24):'学习用户';
 }
+var rankMode='words';
 function friends(){
-  var title='全站学习排行榜';
+  var time=rankMode==='time',title='全站学习排行榜';
   if(!UID){
     $(card('<h2>'+title+'</h2><p>登录后可查看榜单。</p><button type="button" id="fLogin">登录</button>'));
     document.getElementById('fLogin').onclick=function(){openAuth('login')};return;
   }
-  var own=summary(),id=UID,owner=activeOwner;
+  var own=summary(),times=studyTotals(),id=UID,owner=activeOwner,joined=D.learn.preferences.rankStudyTime?.value===true;
   $(card('<div class="row between"><h2>'+title+'</h2><button type="button" id="rank-refresh" class="ghost">刷新榜单</button></div>'+
-    '<div class="soft mt rank-own"><b>本机学习进度</b><p>已学 '+own.words+' 词 · 已掌握 '+own.mastered+' 词 · 今日新词 '+own.today+'</p></div>'+
+    '<div class="rank-tabs" aria-label="榜单类型">'+button('单词榜','rank-words',time?'ghost':'selected','aria-pressed="'+!time+'"')+
+    button('学习时长榜','rank-time',time?'selected':'ghost','aria-pressed="'+time+'"')+'</div>'+
+    '<div class="soft mt rank-own"><b>本机学习进度</b><p>已学 '+own.words+' 词 · 已掌握 '+own.mastered+' 词 · 今日新词 '+own.today+'</p>'+
+    '<p>今日学习 '+GEStudyTime.format(times.today).trim()+' · 累计 '+GEStudyTime.format(times.total).trim()+'</p>'+
+    (time?button(joined?'退出时长榜':'参加时长榜','rank-study-sharing','ghost'):'')+'</div>'+
     '<p class="tiny mt" id="rank-notice" role="status" hidden></p><p class="sub mt" id="fm" role="status">正在读取榜单…</p><div id="fl"></div>'));
   showRankNotice();
   var fm=document.getElementById('fm'),fl=document.getElementById('fl'),retry=document.getElementById('rank-refresh');
@@ -3827,17 +3883,18 @@ function friends(){
   if(!DB){fm.textContent='云服务未连接，暂时无法读取排行榜。';retry.disabled=false;return}
   var expired=false,t=setTimeout(function(){expired=true;if(current()){fm.textContent='读取榜单超时，可以刷新重试。';retry.disabled=false}},10000);
   Promise.resolve().then(function(){
-    return DB.collection(RANK_COL).orderBy('words','desc').limit(100).get();
+    return DB.collection(RANK_COL).orderBy(time?'studySeconds':'words','desc').limit(100).get();
   }).then(function(res){
     if(!current()||expired)return;
     var data=checkedCloud(res).data;
     if(!Array.isArray(data))throw new Error('榜单未返回列表');
-    var rows=data.filter(function(r){return r&&(r._id||r.uid)&&typeof r.words==='number'&&Number.isFinite(r.words)}).sort(function(a,b){return b.words-a.words});
-    if(data.length&&!rows.length)throw new Error('榜单数据格式异常');
+    var field=time?'studySeconds':'words';
+    var rows=data.filter(function(r){return r&&(r._id||r.uid)&&typeof r[field]==='number'&&Number.isFinite(r[field])&&(!time||r[field]>0)}).sort(function(a,b){return b[field]-a[field]});
+    if(!time&&data.length&&!rows.length)throw new Error('榜单数据格式异常');
     fm.textContent=rows.length?rows.length+' 人上榜':'暂无榜单记录';
     fl.innerHTML=rows.map(function(r,i){
       var me=(r._id||r.uid)===id,acc=typeof r.acc==='number'&&Number.isFinite(r.acc)?Math.max(0,Math.min(100,Math.round(r.acc)))+'%':'尚未测试';
-      return '<div class="it fr'+(me?' me':'')+'"><b class="rk">'+(i+1)+'</b><div><b>'+esc(rankDisplayName(r))+(me?'（你）':'')+'</b><br><small>已学 '+rankCount(r.words)+' 词，掌握 '+rankCount(r.mastered)+'，连续 '+rankCount(r.streak)+' 天，今日新词 '+(r.day===td()?rankCount(r.today):0)+'，'+(r.accType==='independent'?'独立听力':'历史答题')+' '+acc+'</small></div></div>';
+      return '<div class="it fr'+(me?' me':'')+'"><b class="rk">'+(i+1)+'</b><div><b>'+esc(rankDisplayName(r))+(me?'（你）':'')+'</b><br><small>'+(time?'累计 '+GEStudyTime.format(rankCount(r.studySeconds)).trim():'已学 '+rankCount(r.words)+' 词，掌握 '+rankCount(r.mastered)+'，连续 '+rankCount(r.streak)+' 天，今日新词 '+(r.day===td()?rankCount(r.today):0)+'，'+(r.accType==='independent'?'独立听力':'历史答题')+' '+acc)+'</small></div></div>';
     }).join('');
   }).catch(function(){
     if(current()&&!expired)fm.textContent='榜单读取失败，请刷新重试。';
