@@ -23,7 +23,6 @@ const url=process.env.GE_TEST_URL;
   const edges=[
    ['review','favorites','返回复习中心'],['study','special','返回自主训练'],
    ['study','scenarios','返回自主训练'],['special','scenarios','返回专项训练'],
-   ['study','study-favorite-words','返回自主训练'],['study','study-favorite-sentences','返回自主训练'],
    ['today','plan','返回首页'],['progress','plan','返回学习进度'],
    ['profile','settings','返回我的'],['profile','friends','返回我的'],['profile','about','返回我的'],['profile','data','返回我的'],
    ['review','words','返回复习中心'],['today','words','返回首页'],['today','setup','返回首页']
