@@ -1,0 +1,53 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright');
+const url=process.env.GE_TEST_URL;
+(async()=>{
+ const b=await chromium.launch({executablePath:process.env.CHROME_PATH,args:['--no-sandbox','--autoplay-policy=no-user-gesture-required']});
+ try{for(const width of [1440,768,390,320]){
+  const p=await b.newPage({viewport:{width,height:830},timezoneId:'Asia/Shanghai',serviceWorkers:'block'}),errors=[];
+  p.on('pageerror',e=>errors.push(e.message));
+  await p.route('**/*',r=>r.request().url().startsWith(url)?r.continue():r.abort());
+  await p.clock.setFixedTime(new Date('2026-12-06T04:00:00Z'));
+  await p.goto(url);
+  const original=await p.evaluate(()=>{
+   afterLogin({uid:'pod-fixture',name:'播客测试'});D=ensureData(initialData());go('today');
+   return JSON.stringify([D.hist,D.wh,D.learn.events,D.learn.studyTime]);
+  });
+  const launch=p.getByRole('button',{name:/5 分钟英语播客/});
+  assert.match(await launch.innerText(),/大七和属七/);await launch.click();
+  const audio=p.locator('#podcast-audio');
+  await p.waitForFunction(()=>{const a=document.getElementById('podcast-audio');return a?.currentTime>0&&!a.paused});
+  assert.ok(await audio.evaluate(x=>x.duration>250&&x.duration<325));
+  assert.equal(await p.locator('.podcast-transcript').getAttribute('open'),null);
+  assert.equal(await p.getByRole('button',{name:'返回首页'}).count(),1);
+  await p.getByRole('button',{name:'日常对话',exact:true}).click();
+  assert.equal(await p.locator('.podcast-episode').count(),2);
+  assert.equal(await audio.getAttribute('data-episode'),'major-dominant');
+  await p.getByRole('button',{name:/在咖啡店改订单/}).click();
+  await p.waitForFunction(()=>{const a=document.getElementById('podcast-audio');return a?.dataset.episode==='coffee-order'&&a.currentTime>0&&!a.paused});
+  assert.ok(await audio.evaluate(x=>x.duration>250&&x.duration<325));
+  await p.getByLabel('播客语速',{exact:true}).selectOption('0.8');
+  assert.equal(await audio.evaluate(a=>a.playbackRate),.8);
+  await p.getByText('文稿与重点表达',{exact:true}).click();
+  assert.ok(await p.getByText('需要另外加钱吗？',{exact:true}).isVisible());
+  await p.getByRole('button',{name:/跳到听完整点单对话/}).click();
+  await p.waitForFunction(()=>document.getElementById('podcast-audio').currentTime>25);
+  await audio.evaluate(a=>{a.pause();a.currentTime=43.2});
+  await p.waitForFunction(()=>Math.abs(podcastSaved(activeOwner,'coffee-order').pos-43.2)<.5);
+  await p.getByRole('button',{name:'返回首页'}).click();
+  assert.equal(await audio.count(),0);
+  assert.equal(await p.evaluate(()=>JSON.stringify([D.hist,D.wh,D.learn.events,D.learn.studyTime])),original);
+  await p.reload();await p.evaluate(()=>{afterLogin({uid:'pod-fixture',name:'播客测试'});podcastChosen='coffee-order';go('podcast')});
+  await p.waitForFunction(()=>Math.abs(document.getElementById('podcast-audio').currentTime-43.2)<.5);
+  await p.getByRole('button',{name:/问路：我该在哪一站下车/}).click();
+  await p.waitForFunction(()=>{const a=document.getElementById('podcast-audio');return a?.dataset.episode==='asking-directions'&&a.currentTime>0&&!a.paused});
+  assert.ok(await audio.evaluate(x=>x.duration>250&&x.duration<325));
+  await p.evaluate(()=>{afterLogin({uid:'pod-test-other-account',name:'第二账号'});podcastChosen='coffee-order';go('podcast')});
+  await p.waitForFunction(()=>document.getElementById('podcast-audio').readyState>=1);
+  assert.equal(await audio.evaluate(x=>x.currentTime),0);
+  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  assert.deepEqual(errors,[]);console.log(width+'px: three real MP3s, topic filter, playback rate, chapter seeking, saved position, home navigation, isolated accounts passed');
+  await p.close();
+ }}finally{await b.close()}
+})().catch(e=>{console.error(e);process.exit(1)});

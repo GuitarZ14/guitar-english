@@ -22,7 +22,7 @@ const url=process.env.GE_TEST_URL;
   const progress=p.locator('.home-progress');
   assert.equal(await p.locator('[data-t=progress]').count(),0);
   assert.deepEqual(await p.locator('.training-pair h2').allTextContents(),['单词训练','句子训练']);
-  assert.equal(await p.locator('.training-pair').evaluate(x=>x.nextElementSibling.classList.contains('home-progress')),true);
+  assert.equal(await p.locator('.training-pair').evaluate(x=>!!(x.compareDocumentPosition(document.querySelector('.home-progress'))&Node.DOCUMENT_POSITION_FOLLOWING)),true);
   assert.deepEqual(await progress.locator('.home-progress-stat strong').allTextContents(),['5','34','1']);
   assert.deepEqual(await progress.locator('.home-progress-day .home-progress-meter strong').allTextContents(),['1','0','0','0','12','0','16']);
   assert.equal(await progress.locator('[aria-current=date][role=listitem] time').getAttribute('datetime'),'2026-12-06');

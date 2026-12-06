@@ -1,0 +1,379 @@
+[
+  {
+    "id": "major-dominant",
+    "topic": "guitar",
+    "title": "大七和属七，听哪里？",
+    "english": "Major Seventh or Dominant Seventh?",
+    "description": "听老师用同一个 C 大三和弦，带你分清两种七音。",
+    "words": [
+      [
+        "top note",
+        "最高音"
+      ],
+      [
+        "a half step lower",
+        "低半音"
+      ],
+      [
+        "resolve to F",
+        "解决到 F 和弦"
+      ],
+      [
+        "keep the other notes in place",
+        "其余音保持不动"
+      ]
+    ],
+    "chapters": [
+      {
+        "title": "先听完整讲解",
+        "lines": [
+          [
+            "guide",
+            "Today we are listening to two chords that are almost the same: C major seventh and C dominant seventh. Guitar players usually call the second one C seven. Here is the useful part: you do not need to change every note. If the notes are arranged from low to high as C, E, G, and B, you only need to move the top note."
+          ],
+          [
+            "guide",
+            "Start with C, E, and G. That is your C major triad. For C major seventh, add B natural. For C seven, use B flat instead. B flat is a half step lower than B natural. The root, the third, and the fifth stay exactly the same. Listen for this instruction: keep the other notes in place."
+          ],
+          [
+            "guide",
+            "A major seventh chord can sound settled in the right song. A dominant seventh chord often sounds like it wants to go somewhere. In a song in F major, C seven often leads to F. You do not have to hear that pull in every song. In a blues progression, for instance, dominant seventh chords can be used without that same kind of resolution."
+          ]
+        ]
+      },
+      {
+        "title": "听一段师生对话",
+        "lines": [
+          [
+            "student",
+            "I can hear a change, but I keep listening to the lowest note."
+          ],
+          [
+            "guide",
+            "That makes sense. This time, keep your attention on the top note. I will play the same three notes underneath it, so the bass will not tell you which chord it is."
+          ],
+          [
+            "student",
+            "So if I hear the top note go down by a half step, does that give me C seven?"
+          ],
+          [
+            "guide",
+            "Yes, if you are starting with C major seventh. Try singing the two top notes without the chord. First B natural, then B flat. That tiny move is the entire difference between the two chords we are using today."
+          ],
+          [
+            "student",
+            "Do I have to play them up near the twelfth fret?"
+          ],
+          [
+            "guide",
+            "No. You can use any comfortable position. If you already know one grip for the chord, see whether you can lower only the seventh without moving the other notes. If that is awkward, play the notes one at a time."
+          ]
+        ]
+      },
+      {
+        "title": "换个说法，再听一次",
+        "lines": [
+          [
+            "guide",
+            "Imagine that you are teaching this to a student. You might say, Leave the bottom three notes alone. Just lower the top note. Or you can say, Keep the other notes in place, and move the seventh down a half step. Those two instructions mean the same thing here."
+          ],
+          [
+            "guide",
+            "Now listen to the contrast in one sentence. C major seventh has B natural. C seven has B flat. C major seventh has B natural. C seven has B flat. You can quietly say the two endings with me: natural, flat. If you lose track of the notes, just come back to the next sentence."
+          ],
+          [
+            "guide",
+            "Here is one last way to remember it. Put C seven before an F chord and listen to how B flat can move down to A. In that same move, E often goes up to F. If you can hear those two little moves, you will start to hear why musicians say that C seven resolves to F."
+          ],
+          [
+            "guide",
+            "One more classroom example. A teacher says, Play the first chord, then lower only the seventh. A student asks, Do I have to change the bass? The answer is no. The bass stays on C. Now imagine a bandmate says, Let that C seven resolve to F on the next beat. This time, you are not moving just one note within the chord. You are changing to the next chord in the song."
+          ]
+        ]
+      },
+      {
+        "title": "带走三个表达",
+        "lines": [
+          [
+            "guide",
+            "Three expressions to keep: the top note, a half step lower, and resolve to F. The next time a teacher says, Keep the other notes in place, listen for which note is meant to move. For this pair of chords, it is the seventh. That is enough for today."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coffee-order",
+    "topic": "daily",
+    "title": "在咖啡店改订单",
+    "english": "Changing a Coffee Order",
+    "description": "从点单到改成燕麦奶，再确认外带和价格。",
+    "words": [
+      [
+        "Could I change that to …?",
+        "可以把刚才点的换成……吗？"
+      ],
+      [
+        "Is there an extra charge?",
+        "需要另外加钱吗？"
+      ],
+      [
+        "for here or to go",
+        "在这喝还是外带"
+      ],
+      [
+        "Could you say that again?",
+        "能再说一遍吗？"
+      ]
+    ],
+    "chapters": [
+      {
+        "title": "先弄懂场景",
+        "lines": [
+          [
+            "guide",
+            "Imagine you have just ordered coffee in a busy shop. The person at the counter asks a question, and you catch only the last few words. You want oat milk, you are not sure whether it costs extra, and you would rather take the drink with you. You do not need perfect English for any of that. A few short questions will get the job done."
+          ],
+          [
+            "guide",
+            "Listen for three pieces of information in this conversation. What drink does the customer order? What does she change? And how does she want the drink at the end? You can just listen, without trying to translate every word. The conversation will make more sense as those three details come together."
+          ]
+        ]
+      },
+      {
+        "title": "听完整点单对话",
+        "lines": [
+          [
+            "guide",
+            "Hi there. What can I get for you?"
+          ],
+          [
+            "student",
+            "Could I get a small iced latte, please?"
+          ],
+          [
+            "guide",
+            "Sure. Anything else?"
+          ],
+          [
+            "student",
+            "Actually, could I change that to oat milk? I meant to ask before you rang it up."
+          ],
+          [
+            "guide",
+            "Of course. We can make it with oat milk. There is a fifty-cent charge for that. Is that all right?"
+          ],
+          [
+            "student",
+            "Sorry, could you say that last part again?"
+          ],
+          [
+            "guide",
+            "The oat milk costs fifty cents extra."
+          ],
+          [
+            "student",
+            "That is fine, thanks. Could you also make it with less ice?"
+          ],
+          [
+            "guide",
+            "Less ice, no problem. Is that for here or to go?"
+          ],
+          [
+            "student",
+            "To go, please. I am catching a train."
+          ],
+          [
+            "guide",
+            "Great. A small iced oat latte, less ice, to go. That will be five fifty."
+          ],
+          [
+            "student",
+            "Thanks. Can I pay by card?"
+          ],
+          [
+            "guide",
+            "Yes. You can tap your card here. We will call your name when it is ready."
+          ],
+          [
+            "student",
+            "Perfect. The name is Alex."
+          ]
+        ]
+      },
+      {
+        "title": "听懂店员常用的说法",
+        "lines": [
+          [
+            "guide",
+            "The drink was a small iced latte. The customer asked for oat milk and less ice, and she took the drink to go. Did you notice how she made a change? She did not start the whole order again. She said, Actually, could I change that to oat milk? That works because the person at the counter already knows what she is talking about."
+          ],
+          [
+            "guide",
+            "You can also say, Could you make that with oat milk? If you want a larger size, say, Could I change that to a medium? The word that points back to the drink you have just ordered. Try hearing the question with two different endings: to oat milk; to a medium."
+          ],
+          [
+            "guide",
+            "For here or to go is one of those questions that can sound like a single long word. The two parts are for here, and to go. You can answer with just one of them. There is no need for a full sentence. For here, please. Or: to go, please."
+          ],
+          [
+            "guide",
+            "When a cashier says five fifty, in this situation it means five dollars and fifty cents, not fifty-five dollars. If you are not sure about an extra charge, ask, Is there an extra charge? If you missed the answer, ask, Could you say that again? It sounds completely normal at a busy counter."
+          ],
+          [
+            "guide",
+            "There is one other phrase worth hearing. The barista says, We will call your name when it is ready. That means you can step away from the counter and wait. If you cannot hear the names, stand near the pickup area, or ask, Is this the small iced oat latte? If the cup is wrong, say, I think this one was meant to be iced. Then give the person a moment to check."
+          ]
+        ]
+      },
+      {
+        "title": "用另一种订单收尾",
+        "lines": [
+          [
+            "student",
+            "Could I get a hot chocolate, please? Actually, could I change that to a small one?"
+          ],
+          [
+            "guide",
+            "Sure. For here or to go?"
+          ],
+          [
+            "student",
+            "For here, please."
+          ],
+          [
+            "guide",
+            "That is the same pattern with a different drink. Next time you order, listen for just the part you need to answer. The rest can wait."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asking-directions",
+    "topic": "daily",
+    "title": "问路：我该在哪一站下车？",
+    "english": "Which Stop Should I Get Off At?",
+    "description": "没听懂方向时，学会确认站名、站数和地标。",
+    "words": [
+      [
+        "get off at …",
+        "在……下车"
+      ],
+      [
+        "two stops after …",
+        "过了……再坐两站"
+      ],
+      [
+        "across from the park",
+        "在公园对面"
+      ],
+      [
+        "Have I gone too far?",
+        "我是不是坐过站了？"
+      ]
+    ],
+    "chapters": [
+      {
+        "title": "先听几个关键词",
+        "lines": [
+          [
+            "guide",
+            "You are on a bus in a city you do not know. Your phone is running low on battery, and the map says to get off near the art museum. A passenger gives you directions, but the street names are new to you. When that happens, ask for a stop, a number, or something you can see. It is easier to recognize a park or a bridge than to catch every unfamiliar name."
+          ],
+          [
+            "guide",
+            "Listen for two short phrases: get on, and get off. You get on a bus when you enter it. You get off when you leave it. Here is the question we will use today: Which stop should I get off at? You can ask the driver before you sit down or ask a passenger who knows the route."
+          ]
+        ]
+      },
+      {
+        "title": "公交车上的对话",
+        "lines": [
+          [
+            "student",
+            "Excuse me. Does this bus go past the art museum?"
+          ],
+          [
+            "guide",
+            "It goes near it. Get off at River Park. It is two stops after the bridge."
+          ],
+          [
+            "student",
+            "Sorry, did you say two stops after the bridge?"
+          ],
+          [
+            "guide",
+            "Yes. The bus stops just before the bridge, crosses it, and then makes two stops. River Park is the second one on the other side."
+          ],
+          [
+            "student",
+            "Okay. What should I look for when I get off?"
+          ],
+          [
+            "guide",
+            "You will see a park on your right. The museum is across from the park, next to a little bakery."
+          ],
+          [
+            "student",
+            "Is it a long walk from the stop?"
+          ],
+          [
+            "guide",
+            "No, about three minutes. There is a crossing right by the bus stop."
+          ],
+          [
+            "student",
+            "Great. Thanks for your help."
+          ],
+          [
+            "guide",
+            "No problem. I am getting off there too. I can let you know when we get there."
+          ]
+        ]
+      },
+      {
+        "title": "没记住整句话，也能接上",
+        "lines": [
+          [
+            "guide",
+            "The stop is River Park. The passenger says it is two stops after the bridge. That word after matters. The stop just before the bridge is not one of the two stops you need to count. When you hear a number in directions, try to catch the word next to it. Two stops after the bridge is not the same as two stops before the bridge."
+          ],
+          [
+            "guide",
+            "What if you did not catch the name? Say, Sorry, what was the name of the stop? You can also check the bit you think you heard. Did you say River Park? That is often quicker than asking the other person to repeat all the directions. You only need the part you missed."
+          ],
+          [
+            "guide",
+            "The museum is across from the park. Across from means on the other side, facing it. Next to means beside it. Here, the museum is across from the park, but next to the bakery. Imagine those three places on a simple map. The museum and the bakery are on one side of the road. The park is on the other side."
+          ],
+          [
+            "guide",
+            "If you think you missed the stop, ask, Have I gone too far? Or say, I think I missed my stop. Do not worry about making a perfect sentence. You want a useful answer, such as, Get off at the next stop and walk back."
+          ],
+          [
+            "guide",
+            "Listen to one more situation. The driver says, We have already passed River Park. You can get off at the next stop and walk back along this road. Already passed tells you the stop is behind you. The next stop is where you can get out now. If that sounds like a long walk, ask, How far back is it? The answer might be just a couple of blocks."
+          ]
+        ]
+      },
+      {
+        "title": "最后复听两句",
+        "lines": [
+          [
+            "student",
+            "Excuse me. Which stop should I get off at?"
+          ],
+          [
+            "guide",
+            "Get off at River Park. It is two stops after the bridge."
+          ],
+          [
+            "guide",
+            "That is a good pair of sentences to hear a few times. On your next ride, try listening for the stop name first, and the directions second."
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -405,6 +405,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 .home-progress-records div{display:flex;justify-content:space-between;gap:10px;padding:6px 0}
 .home-progress-records dd{margin:0;font-weight:700;white-space:nowrap}
 </style>
+<link rel="stylesheet" href="./ui/podcast.css?v=1">
 </head>
 <body>
 <div id="study-app" hidden inert>
@@ -441,6 +442,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 </div>
 </main>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;window.authConnectionFailed&&window.authConnectionFailed()"></script>
+<script src="./podcast/catalog.js?v=1"></script>
 <script src="./audio/heart-v1/map.js?v=onset-full-v1"></script>
 <script src="./audio/heart-vocab-v1/map.js?v=late-reply-onsets-v3"></script>
 <script src="./vocabulary/daily-v1.js"></script>
@@ -2069,6 +2071,7 @@ function load(){
 function save(){D=ensureData(D);D.updatedAt=Date.now();writeLocal(KEY+':'+activeOwner,D);writeLocal(KEY,D);writeLocal(OWNER_KEY,activeOwner);push();showStorageProblem()}
 function showStorageProblem(){var e=document.getElementById('storage-status');if(e){e.hidden=!storageProblem;e.textContent=storageProblem}}
 function switchOwner(owner){
+ pausePodcast();podcastChosen='';podcastTopic='all';
  closeHomeProgressDetails(false);
  resetStudyTimer();sentenceRecapLocal=null;finishedReturnTab=null;scenarioReturnTab='study';
  stopAudio();stopRecognition();clearTimeout(pt);rememberWords();ses=null;ws=null;
@@ -2286,7 +2289,7 @@ function previewVoice(){var el=document.querySelector('[data-audio-id="voice-pre
 
 var finishedReturnTab=null,wordsFromReview=false,scenarioReturnTab='study';
 var RETURN_LABELS={today:'首页',review:'复习中心',study:'自主训练',bank:'词句库',profile:'我的',words:'单词学习',special:'专项训练',mistakes:'我的错题',favorites:'我的收藏'};
-var RETURN_PARENTS={setup:'today',mistakes:'review',favorites:'review',special:'study',settings:'profile',friends:'profile',data:'profile',about:'profile',account:'profile'};
+var RETURN_PARENTS={setup:'today',podcast:'today',mistakes:'review',favorites:'review',special:'study',settings:'profile',friends:'profile',data:'profile',about:'profile',account:'profile'};
 var SESSION_ORIGINS=['today','review','bank','special','mistakes','favorites'];
 function sentenceReturnTab(session){
  if(!session)return null;
@@ -2328,8 +2331,8 @@ function viewToolbar(){
  var rate=tab==='study'&&ses&&(ses.stage==='chunks'||(ses.stage==='keywords'&&keywords(S[ses.ids[ses.i]]).length))?keywordRateControl():'';
  return back||rate?'<div class="return-home-bar'+(rate?' keyword-rate-dock':'')+'">'+back+rate+'</div>':'';
 }
-function $(h){stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=viewToolbar()+studyTimerMarkup()+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav();renderStudyTimer()}
-function syncNav(){var mapping={setup:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study',mistakes:'review',favorites:'review',plan:'today',settings:'profile',friends:'profile',about:'profile',data:'profile',account:'profile'};
+function $(h){pausePodcast();stopAudio();stopRecognition();hideWordTooltip();V.innerHTML=viewToolbar()+studyTimerMarkup()+(ws&&ws.recentOnly?card('<b>'+(ws.favoriteCards?'收藏单词 · 专项复习':'今天学过的词 · 即时巩固')+'</b><p class="smalltext">不再计入新词数，也不会改变掌握状态或下次复习日期。</p>','mb'):'')+h;audioStatus();if(window.GEPronunciation?.syncPanel)window.GEPronunciation.syncPanel();document.body.classList.toggle('training',!!(ses||ws));showStorageProblem();syncNav();renderStudyTimer()}
+function syncNav(){var mapping={setup:'today',podcast:'today',words:wordsFromReview?'review':'today',scenarios:'study',special:'study',mistakes:'review',favorites:'review',plan:'today',settings:'profile',friends:'profile',about:'profile',data:'profile',account:'profile'};
  var parent=((tab==='study'||tab==='word-today-summary'||ws)?currentReturnTab():null),anchor=parent||tab;
  var group=mapping[anchor]||anchor;document.querySelectorAll('[data-t]').forEach(function(b){var t=b.dataset.t;b.setAttribute('aria-selected',String(t===group));b.classList.toggle('active',t===group)});document.getElementById('pause-top').hidden=!(ses||ws&&!ws.recentOnly)}
 function wordPauseKey(){return KEY+':paused-words:'+activeOwner}
@@ -2356,7 +2359,7 @@ function resumeWords(){
 }
 function go(t){closeHomeProgressDetails(false);var progressShortcut=t==='progress';if(progressShortcut)t='today';if(t==='study-favorite-words'||t==='study-favorite-sentences'){favoriteTab=t==='study-favorite-words'?'words':'sentences';t='favorites'}sentenceRecapLocal=null;if(t==='words'&&tab!=='words')wordsFromReview=tab==='review';if(t==='scenarios'&&tab!=='scenarios')scenarioReturnTab=tab==='special'?'special':'study';finishedReturnTab=null;if(tab==='scenarios'&&t!==tab){scenarioSetupCancel(true);clearScenarioPractice()}if(ses)checkpoint();rememberWords();ses=null;ws=null;tab=t;render();if(progressShortcut){var h=document.getElementById('home-progress-title');h?.focus({preventScroll:true});h?.scrollIntoView({block:'start'});}else window.scrollTo(0,0)}
 function returnHome(){go('today');var title=V.querySelector('h1');if(title){title.setAttribute('tabindex','-1');title.focus({preventScroll:true})}}
-function render(){D=ensureData(D);var routes={today:home,study:studyCenter,setup:trainingSetup,words:words,'word-today-summary':wordTodaySummary,review:reviewCenter,mistakes:mistakeCollection,favorites:favoriteCollection,bank:bank,plan:plan,profile:profile,settings:settings,scenarios:scenarios,special:special,about:about,data:dataPage,friends:friends,account:accountPage};(routes[tab]||home)()}
+function render(){D=ensureData(D);var routes={today:home,study:studyCenter,setup:trainingSetup,words:words,'word-today-summary':wordTodaySummary,review:reviewCenter,mistakes:mistakeCollection,favorites:favoriteCollection,bank:bank,plan:plan,podcast:podcastPage,profile:profile,settings:settings,scenarios:scenarios,special:special,about:about,data:dataPage,friends:friends,account:accountPage};(routes[tab]||home)()}
 function button(text,action,classes,attrs){return '<button type="button" class="'+(classes||'')+'" data-action="'+action+'" '+(attrs||'')+'>'+text+'</button>'}
 function card(body,c){return '<section class="card '+(c||'')+'">'+body+'</section>'}
 // UI copy: use concrete labels and status. Omit motivational taglines.
@@ -2436,7 +2439,125 @@ function home(){
  var h=D.hist[td()]||{n:0},w=wh();
  $('<div class="home-page">'+heading('今天的学习',null,brandArt())+
   '<div class="training-pair" aria-label="每日训练">'+homeTrainingTile(true,h,w)+homeTrainingTile(false,h,w)+'</div>'+
-  homeProgressOverview()+'</div>');
+  homePodcastEntry()+homeProgressOverview()+'</div>');
+}
+var podcastChosen='',podcastTopic='all';
+var podcastTopics={guitar:'吉他乐理',daily:'日常对话'};
+function podcastCatalog(){return window.GE_PODCAST_EPISODES||[]}
+function todayPodcast(){
+ var choices=podcastCatalog();if(!choices.length)return null;
+ var day=Math.round(Date.parse(td()+'T00:00:00Z')/86400000)-Math.round(Date.parse('2026-12-06T00:00:00Z')/86400000);
+ return choices[(day%choices.length+choices.length)%choices.length];
+}
+function podcastTime(value){
+ var s=Math.max(0,Math.floor(Number(value)||0));
+ return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+}
+function podcastLocalKey(owner,id){return KEY+':podcast:'+owner+':'+id}
+function podcastSaved(owner,id){try{return JSON.parse(localStorage.getItem(podcastLocalKey(owner,id)))||{}}catch(e){return {}}}
+function podcastRemember(player,force=false){
+ if(!player?.dataset.episode||player.readyState<1||(!player.dataset.started&&!player.ended))return;
+ var last=Number(player.dataset.savedAt)||0,now=Date.now();
+ if(!force&&now-last<4500)return;
+ player.dataset.savedAt=now;
+ var old=podcastSaved(player.dataset.owner,player.dataset.episode),done=player.ended||old.done===true;
+ try{localStorage.setItem(podcastLocalKey(player.dataset.owner,player.dataset.episode),JSON.stringify({pos:player.ended?0:Math.round(player.currentTime*10)/10,done:done}))}catch(e){}
+}
+function pausePodcast(){
+ var player=document.getElementById('podcast-audio');
+ if(!player)return;
+ podcastRemember(player,true);player.pause();
+ if(navigator.mediaSession){navigator.mediaSession.metadata=null;navigator.mediaSession.playbackState='none'}
+}
+function homePodcastEntry(position){
+ var episode=todayPodcast();if(!episode)return '';
+ var content='<span class="iconbox gold" aria-hidden="true">'+icon('headphones')+'</span><span><strong>5 分钟英语播客</strong><small>今日推荐 · '+esc(episode.title)+'</small></span><span class="podcast-cta">去听 '+icon('chevron')+'</span>';
+ return button(content,'podcast-open','podcast-shortcut'+(position?' '+position:''));
+}
+function renderPodcastList(){
+ var node=document.getElementById('podcast-episodes');if(!node)return;
+ var recommended=todayPodcast()?.id,choices=podcastCatalog().filter(function(e){return podcastTopic==='all'||e.topic===podcastTopic});
+ node.innerHTML=choices.map(function(e){
+  var last=podcastSaved(activeOwner,e.id),label=e.id===recommended?'今日推荐 · ':'',extra=last.pos>=5?' · '+podcastTime(last.pos):last.done?' · 已听完':'';
+  return button('<span class="iconbox '+(e.topic==='guitar'?'gold':'blue')+'" aria-hidden="true">'+icon('headphones')+'</span><span><b>'+esc(e.title)+'</b><small>'+label+podcastTopics[e.topic]+' · '+podcastTime(e.duration)+extra+'</small></span>'+icon('chevron'),
+   'podcast-select','podcast-episode','data-value="'+esc(e.id)+'" aria-pressed="'+(podcastChosen===e.id)+'"');
+ }).join('');
+}
+function podcastTranscript(e){
+ return '<details class="podcast-transcript"><summary>文稿与重点表达</summary><dl>'+e.words.map(function(w){return '<dt lang="en"><strong>'+esc(w[0])+'</strong></dt><dd>'+esc(w[1])+'</dd>'}).join('')+'</dl>'+
+ e.chapters.map(function(c){return '<article><h3>'+esc(c.title)+button(podcastTime(c.start),'podcast-jump','ghost small','data-value="'+c.start+'" aria-label="跳到'+esc(c.title)+' '+podcastTime(c.start)+'"')+'</h3>'+
+ c.lines.map(function(l){return '<p lang="en">'+esc(l[1])+'</p>'}).join('')+'</article>'}).join('')+'</details>';
+}
+function podcastPage(){
+ var e=podcastCatalog().find(function(x){return x.id===podcastChosen})||todayPodcast();
+ if(!e){$(heading('5 分钟英语播客')+card('<p>暂无节目。</p>'));return}
+ podcastChosen=e.id;
+ var current=document.getElementById('podcast-audio');
+ if(current?.dataset.episode===e.id&&current.dataset.owner===activeOwner)return;
+ var saved=podcastSaved(activeOwner,e.id);
+ var audio='<audio id="podcast-audio" controls preload="metadata" aria-label="'+esc(e.title)+'" data-episode="'+esc(e.id)+'" data-owner="'+esc(activeOwner)+'" src="./podcast/'+esc(e.id)+'.mp3"></audio>';
+ var left=card(pill(podcastTopics[e.topic],'gold')+' '+pill(podcastTime(e.duration))+'<h2>'+esc(e.title)+'</h2><p lang="en">'+esc(e.english)+'</p><p>'+esc(e.description)+'</p>'+
+ audio+'<div class="podcast-play-options">'+
+ button(saved.pos>=5?'从 '+podcastTime(saved.pos)+' 继续听':'播放本集','podcast-play','primary','id="podcast-play-button"')+
+ '<label>语速<select id="podcast-speed" aria-label="播客语速"><option value="0.8">0.8×</option><option value="1" selected>1.0×</option><option value="1.2">1.2×</option></select></label></div>'+
+ '<p id="podcast-error" role="status" hidden>这集暂时播不了，等一下再试。</p>'+podcastTranscript(e),'podcast-player');
+ var right=card('<h2>节目列表</h2><div class="podcast-filter">'+field('节目分类','podcast-filter',[['all','全部'],['guitar','吉他乐理'],['daily','日常对话']],podcastTopic)+'</div><div class="podcast-episodes" id="podcast-episodes"></div>','podcast-list-panel');
+ $('<div class="podcast-page">'+heading('5 分钟英语播客')+'<div class="podcast-layout">'+left+right+'</div></div>');
+ var player=document.getElementById('podcast-audio'),playButton=document.getElementById('podcast-play-button');
+ function restorePosition(){
+  var pos=Number(player.dataset.pendingSeek??saved.pos);
+  if(pos>0&&pos<player.duration-2)player.currentTime=pos;
+  delete player.dataset.pendingSeek;
+ }
+ if(player.readyState)restorePosition();else player.addEventListener('loadedmetadata',restorePosition,{once:true});
+ player.addEventListener('play',function(){
+  stopAudio();player.dataset.started='1';playButton.textContent='暂停';
+  if(navigator.mediaSession&&window.MediaMetadata){
+   navigator.mediaSession.metadata=new MediaMetadata({title:e.title,artist:'Guitar English'});
+   navigator.mediaSession.playbackState='playing';
+  }
+ });
+ player.addEventListener('pause',function(){
+  podcastRemember(player,true);
+  playButton.textContent=player.currentTime>0&&!player.ended?'继续播放':'播放本集';
+  if(player.isConnected&&navigator.mediaSession)navigator.mediaSession.playbackState='paused';
+ });
+ player.addEventListener('timeupdate',function(){podcastRemember(player)});
+ player.addEventListener('seeked',function(){podcastRemember(player,true)});
+ player.addEventListener('ended',function(){
+  podcastRemember(player,true);playButton.textContent='再听一遍';renderPodcastList();
+ });
+ player.addEventListener('error',function(){
+  document.getElementById('podcast-error')?.removeAttribute('hidden');
+ });
+ document.getElementById('podcast-speed').addEventListener('change',function(){player.playbackRate=Number(this.value)||1});
+ renderPodcastList();
+}
+function playPodcast(player=document.getElementById('podcast-audio')){
+ if(!player)return;
+ document.getElementById('podcast-error')?.setAttribute('hidden','');
+ if(player.error)player.load();
+ player.play().catch(function(e){if(e.name!=='AbortError')document.getElementById('podcast-error')?.removeAttribute('hidden')});
+}
+function podcastAction(action,b,value){
+ if(action==='podcast-open'){podcastChosen=todayPodcast()?.id||'';podcastTopic='all';go('podcast');playPodcast();return}
+ if(action==='podcast-filter'){
+  if(value!=='all'&&!Object.prototype.hasOwnProperty.call(podcastTopics,value))return;
+  podcastTopic=value;
+  V.querySelectorAll('[data-action=podcast-filter]').forEach(function(x){var on=x.dataset.value===value;x.classList.toggle('selected',on);x.setAttribute('aria-pressed',String(on))});
+  renderPodcastList();return;
+ }
+ if(action==='podcast-select'&&podcastCatalog().some(function(e){return e.id===value})){
+  podcastChosen=value;podcastPage();playPodcast();
+  document.getElementById('podcast-play-button')?.focus({preventScroll:true});return;
+ }
+ var player=document.getElementById('podcast-audio');if(!player)return;
+ if(action==='podcast-play'){if(player.paused)playPodcast(player);else player.pause()}
+ if(action==='podcast-jump'){
+  var n=Number(value);if(!Number.isFinite(n)||n<0)return;
+  if(player.readyState)player.currentTime=Math.min(player.duration,n);else player.dataset.pendingSeek=n;
+  playPodcast(player);
+ }
 }
 function lessonArt(){return "<div class=\"art lesson-illustration\" aria-hidden=\"true\"><svg viewBox=\"0 0 180 114\" focusable=\"false\" aria-hidden=\"true\"><ellipse cx=\"88\" cy=\"62\" rx=\"69\" ry=\"38\" transform=\"rotate(-9 88 62)\" fill=\"#f2e5d4\"/><path d=\"M27 87c20 17 65 18 107-2\" fill=\"none\" stroke=\"#d2af75\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"2 5\"/><circle cx=\"146\" cy=\"42\" r=\"12\" fill=\"#e3e9e8\"/><path d=\"M146 36v12m-6-6h12\" stroke=\"#577782\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"m29 40 5-4m-5 4-5-4m5 4v6\" fill=\"none\" stroke=\"#bc603f\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><g transform=\"translate(65 72) rotate(52) scale(.89)\" stroke-linecap=\"round\" stroke-linejoin=\"round\"> <path d=\"M0-21c-11-2-19 3-19 12 0 5 3 8 1 12-3 6-9 9-9 19 0 13 12 20 27 20s27-7 27-20c0-10-6-13-9-19-2-4 1-7 1-12 0-9-8-14-19-12Z\" fill=\"#c77954\" stroke=\"#2d424d\" stroke-width=\"1.8\"/> <path d=\"M0-18c-9-2-16 2-16 9 0 5 3 8 1 13-3 6-9 9-9 18 0 11 10 17 24 17s24-6 24-17c0-9-6-12-9-18-2-5 1-8 1-13 0-7-7-11-16-9Z\" fill=\"#edc68f\" stroke=\"#f8e4ba\" stroke-width=\"1.4\"/> <path d=\"M11 5c9 4 12 16 5 22-3 2-6 1-8-2 5-3 6-10 3-20Z\" fill=\"#ad5c42\" opacity=\".88\"/> <circle cx=\"0\" cy=\"8\" r=\"8.3\" fill=\"#a96547\" stroke=\"#f8e4ba\" stroke-width=\"1.2\"/><circle cx=\"0\" cy=\"8\" r=\"5.9\" fill=\"#2d424d\"/> <path d=\"M-4.1-52H4.1L5.7-1H-5.7Z\" fill=\"#516975\" stroke=\"#2d424d\" stroke-width=\"1.5\"/> <path d=\"M-4-44h8m-8.4 8h8.8m-9 7h9.2m-9.4 6.5h9.6m-10 5.8h10.4m-10.6 5.2h10.8m-11 4.5h11.2\" stroke=\"#dcc39b\" stroke-width=\".9\"/> <path d=\"M-4.1-52l-2-13 3-2.3h6.2l3 2.3L4.1-52Z\" fill=\"#b26349\" stroke=\"#2d424d\" stroke-width=\"1.5\"/> <path d=\"M-7-63h2m-2 4h2m-2 4h2m10-8h2m-2 4h2m-2 4h2\" stroke=\"#2d424d\" stroke-width=\"1.25\"/> <rect x=\"-9\" y=\"24\" width=\"18\" height=\"5.5\" rx=\"1.8\" fill=\"#36505b\"/> <path d=\"M-5 25.6H5M-2.6-60l-.8 85m2.3-87-.1 87m2.1-87 .3 87m1.4-85 1.1 85\" fill=\"none\" stroke=\"#f8e8c7\" stroke-width=\".63\"/></g></svg></div>"}
 function studyCenter(){var pending=resumeCard(true);$(heading('自主训练','选一个情景或专项，按自己的节奏练。',lessonArt())+'<div class="grid g2 study-options">'+linkCard('chat','吉他课堂情景','预设真实吉他课堂交流','scenarios','blue')+linkCard('target','专项训练','听力、跟读、主动表达','special','green')+'</div>'+(pending?'<div class="mt">'+pending+'</div>':''))}
@@ -3610,6 +3731,7 @@ function download(name,data){var url=URL.createObjectURL(new Blob([JSON.stringif
 function rememberPreference(field,value){D[field]=value;D.learn.preferences[field]={value:value,at:Date.now()}}
 function changePreference(action,value){if(action==='topic')rememberPreference('stopic',value);else if(action==='count')rememberPreference('scount',+value);else if(action==='difficulty'){rememberPreference('difficulty',value);rememberPreference('rate',DIFFICULTIES[value].rate);if(ses){ses.difficulty=value;checkpoint()}}else if(action==='rate')rememberPreference('rate',+value);else if(action==='goal')rememberPreference('goal',+value);else if(action==='word-topic'&&value==='t'&&wordKind==='word')rememberPreference('wtravel',true);else if(action==='word-topic'&&['mix','g','d'].includes(value)){rememberPreference('wtopic',value);if(wordKind==='word')rememberPreference('wtravel',false);}else if(action==='word-difficulty'&&WORD_LEVELS.some(function(o){return o[0]===value}))rememberPreference('wdifficulty',value);else if(action==='word-count'&&[10,20,30].includes(+value))rememberPreference('wcount',+value);save();if(ses)step();else render()}
 function handleAction(action,b){
+ if(action.startsWith('podcast-')){podcastAction(action,b,b?.dataset.value);return}
  var value=b&&b.dataset.value,index=b&&+b.dataset.index,s=ses&&S[ses.ids[ses.i]],r=ses&&itemState(),word=ws&&ALL().find(function(x){return kk(x)===ws.ids[ws.i]});
  if(action.indexOf('audio-')===0){
   var el=b.closest('.audio-player');if(!el)return;
@@ -3831,7 +3953,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-acti
 document.addEventListener('change',function(e){var el=e.target;if(el.id==='keyword-rate-input'){setSpeed(Math.round(Number(el.value)*10)/10);return}var action=el.dataset.trainingPref;if(!action)return;changePreference(action,el.value);var next=document.querySelector('[data-training-pref="'+action+'"]');if(next)next.focus({preventScroll:true})});
 document.addEventListener('input',function(e){if(e.target.id==='keyword-rate-input'){syncKeywordRate(e.target.value);return}if(e.target.id==='favorite-search'){favoriteSearch[favoriteTab]=e.target.value;stopAudio();paintFavoriteResults();return}if(e.target.classList.contains('audio-rate-input')){setSpeed(e.target.value);return}if(e.target.id==='expression-input'){if(ses){itemState().draft=e.target.value;checkpoint()}if(ws)ws.draft=e.target.value}if(e.target.id==='word-bank-search'){wordBankQuery=e.target.value;wordBankPage=0;stopAudio();hideWordTooltip();renderWordBankResults();return}if(e.target.id==='bank-search'){var input=e.target,pos=input.selectionStart;bankSearch=input.value;bankPage=0;bank();var next=document.getElementById('bank-search');next.focus();next.setSelectionRange(pos,pos)}if(e.target.id==='replay-limit'){D.learn.replayLimit=Math.max(0,Math.min(100,Number(e.target.value)||0));save()}});
 window.addEventListener('focus',function(){if(UID)syncAccount()});
-window.addEventListener('pagehide',function(){resetStudyTimer();sentenceRecapLocal=null;if(ses)checkpoint();rememberWords();stopAudio();stopRecognition()});
+window.addEventListener('pagehide',function(){podcastRemember(document.getElementById('podcast-audio'),true);resetStudyTimer();sentenceRecapLocal=null;if(ses)checkpoint();rememberWords();stopAudio();stopRecognition()});
 window.addEventListener('storage',function(e){if(e.key===KEY+':'+activeOwner&&e.newValue){var incoming=JSON.parse(e.newValue);D=mergeData(D,incoming);if(!ses&&!ws)render()}});
 document.querySelectorAll('[data-icon]').forEach(function(e){e.innerHTML=icon(e.dataset.icon)});
 document.querySelector('.topright [data-t="settings"]').insertAdjacentHTML('afterbegin',icon('settings'));document.querySelector('.topright [data-t="profile"]').insertAdjacentHTML('afterbegin',icon('user'));
@@ -3883,6 +4005,7 @@ function showStudyApp(show){
  var app=document.getElementById("study-app"),mask=document.getElementById("authmask");
  var changed=app.hidden===show;
  if(!show){
+   pausePodcast();
    closeHomeProgressDetails(false);
    var dialog=document.getElementById("app-dialog");if(dialog.open)dialog.close();
    pendingConfirmation=null;hideWordTooltip();app.inert=true;app.hidden=true;mask.hidden=false;
