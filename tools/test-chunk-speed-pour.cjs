@@ -42,7 +42,7 @@ const url=process.env.GE_TEST_URL;
    await tip.locator('[data-audio-locale="'+locale+'"] .audio-toggle').click();
   }
   const probe=(await p.evaluate(()=>audioProbe)).slice(-2).map(x=>[x.directory,x.clip,x.rate]);
-  assert.deepEqual(probe,[['british-vocab-v1','a9fe92b2ee2a07cc',.8],['heart-vocab-v1','a9ec8b71fbec9aa8',.8]]);
+  assert.deepEqual(probe,[['british-vocab-v1','c5d310e54a36c771',.8],['heart-vocab-v1','a9ec8b71fbec9aa8',.8]]);
   for(const [dir,clip] of probe)assert.ok((await p.request.get(new URL('audio/'+dir+'/'+clip+'.mp3',url).href)).ok());
   await p.evaluate(()=>{ses.stage='keywords';step()});
   assert.equal(await slider.inputValue(),'0.8');

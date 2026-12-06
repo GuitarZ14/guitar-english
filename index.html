@@ -315,7 +315,7 @@ button.word-lookup:hover,button.word-lookup:focus-visible{background:var(--blue)
 </main>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;window.authConnectionFailed&&window.authConnectionFailed()"></script>
 <script src="./audio/heart-v1/map.js?v=onset-full-v1"></script>
-<script src="./audio/heart-vocab-v1/map.js?v=pour-ending-v1"></script>
+<script src="./audio/heart-vocab-v1/map.js?v=keyword-audio-clean-v2"></script>
 <script src="./vocabulary/daily-v1.js"></script>
 <script src="./vocabulary/travel-v1.js"></script>
 <script src="./vocabulary/british-v1.js"></script>
@@ -2067,7 +2067,7 @@ function playAudioPart(){
   directory='british-vocab-v1';
   clip=/^(repertoire|chorus|pick up on|pour)$/i.test(spoken)?spoken.toLowerCase().replace(/ /g,'-'):null;
   if(clip==='pick-up-on')clip='3e3361325964c3c6';
-  if(clip==='pour')clip='a9fe92b2ee2a07cc';
+  if(clip==='pour')clip='c5d310e54a36c771';
  }
  if(clip&&source.id!=='voice-preview'&&typeof Audio==='function'&&!(source.skippedClips&&source.skippedClips[audio.index])){playHeartClip(source,clip,directory);return}
  playSystemSpeech(source);
@@ -2329,15 +2329,22 @@ function syncKeywordRate(value){
  var label=keywordRateLabel(value);
  input.value=value;input.setAttribute('aria-valuetext',label.slice(0,-1)+' 倍');document.getElementById('keyword-rate-value').textContent=label;
 }
-function keywordsUI(s){var list=keywords(s);return card('<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,true)+'</div>'+lessonArt()+'</div>')+'<div class="grid g2 mt keyword-grid">'+(list.length?list.map(function(x,i){var key=x[0],state=D.learn.wordFlags[key],knownWord=ALL().some(function(w){return kk(w)===key});return card('<div class="row"><span class="iconbox '+(i%2?'gold':'blue')+'">'+icon(i%2?'layers':'volume')+'</span><div class="grow"><h3>'+esc(key)+'</h3><p>'+esc(x[1])+'</p></div>'+(knownWord?favoriteButton('w:'+key):'')+'</div>'+audioUI({id:'keyword:'+i,text:key,label:'关键词发音',proof:false,compact:true,sharedRate:true})+'<div class="actions keyword-actions">'+button('不熟悉','word-unfamiliar',state&&state.value==='unknown'?'selected':'','data-index="'+i+'"')+button('已熟悉','word-familiar',state&&state.value==='known'?'selected':'','data-index="'+i+'"')+button('加入复习','word-add','','data-index="'+i+'"')+'</div>','keyword-card')}).join(''):card('<p>这句话暂无已整理的关键词，先结合中文读懂原句。</p>'))+'</div>'+lessonNotes(ses.ids[ses.i],'vocab')}
+function keywordsUI(s){var list=keywords(s);return card('<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,true)+'</div>'+lessonArt()+'</div>')+'<div class="grid g2 mt keyword-grid">'+(list.length?list.map(function(x,i){var key=x[0],state=D.learn.wordFlags[key],knownWord=ALL().some(function(w){return kk(w)===key});return card('<div class="row"><span class="iconbox '+(i%2?'gold':'blue')+'">'+icon(i%2?'layers':'volume')+'</span><div class="grow"><h3>'+esc(key)+'</h3><p>'+esc(x[1])+'</p></div>'+(knownWord?favoriteButton('w:'+key):'')+'</div>'+audioUI({id:'keyword:'+i,text:key,label:'关键词发音',proof:false,compact:true,sharedRate:true})+'<div class="actions keyword-actions">'+button('不熟悉','word-unfamiliar',state&&state.value==='unknown'?'selected':'','data-index="'+i+'"')+button('已熟悉','word-familiar',state&&state.value==='known'?'selected':'','data-index="'+i+'"')+button('加入复习','word-add','','data-index="'+i+'"')+'</div>','keyword-card')}).join(''):card('<p>这句话暂无已整理的关键词，先结合中文读懂原句。</p>'))+'</div>'+lessonNotes(ses.ids[ses.i],'vocab',list)}
 function lessonData(id){return TEACHING_BANK[id]||null}
 function chunkData(id){var d=lessonData(id);return d?d.c:null}
 function lessonPairs(pairs){return '<ul class="lesson-pairs">'+pairs.map(function(x){return '<li><b lang="en">'+esc(x[0])+'</b> · '+esc(x[1])+'</li>'}).join('')+'</ul>'}
-function lessonNotes(id,scope){
+function lessonNotes(id,scope,visibleVocabulary){
  var d=lessonData(id);if(!d)return '';
  var study='<p><b>句型：</b>'+esc(d.note)+'</p>'+(d.context?'<p><b>使用场景：</b>'+esc(d.context)+'</p>':'')+'<p><b>举一反三：</b></p>'+lessonPairs(d.examples);
  var vocab='<p><b>重点词汇：</b></p>'+lessonPairs(lessonKeywordFix[id]||d.v)+'<p><b>常用短语：</b></p>'+lessonPairs(d.p);
- if(scope==='vocab')return '<details class="mt lesson-notes"><summary>查看本句词汇和短语</summary>'+vocab+'</details>';
+ if(scope==='vocab'){
+  var pairKey=function(x){return JSON.stringify([x[0].trim().toLowerCase(),x[1].replace(/\s+/g,'').trim()])};
+  var shown=new Set((visibleVocabulary||[]).map(pairKey));
+  var novel=function(x){var key=pairKey(x);if(shown.has(key))return false;shown.add(key);return true};
+  var extraWords=(lessonKeywordFix[id]||d.v).filter(novel),extraPhrases=d.p.filter(novel);
+  if(!extraWords.length&&!extraPhrases.length)return '';
+  return '<details class="mt lesson-notes"><summary>更多词汇和短语</summary>'+(extraWords.length?'<p><b>重点词汇：</b></p>'+lessonPairs(extraWords):'')+(extraPhrases.length?'<p><b>常用短语：</b></p>'+lessonPairs(extraPhrases):'')+'</details>';
+ }
  if(scope==='bank')return '<details class="mt lesson-notes" data-bank-lesson="'+id+'"><summary>教学资料</summary><p>'+esc(d.cat)+' · '+esc(d.level)+(d.role?' · '+esc(d.role==='Teacher'?'老师':d.role==='Student'?'学生':d.role):'')+'</p><p><b>参考译文：</b>'+esc(d.zh)+'</p><p><b>'+(d.c.length>1?'意群拆解':'短句整体听读')+'：</b></p>'+lessonPairs(d.c)+vocab+study+'<details><summary>理解题与参考答案</summary><p>'+esc(d.q[0])+'</p><p>'+esc(d.q[1])+'。'+esc(d.q[4])+'</p></details></details>';
  return '<details class="mt lesson-notes"><summary>句型、场景和例句</summary>'+study+'</details>';
 }
