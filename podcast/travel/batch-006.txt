@@ -1,0 +1,215 @@
+# airport | Airports and flights | 机场与航班
+@ airport-musical-instrument-cabin | 带吉他登机，琴放哪里？ | Bringing a Guitar on a Flight | 用琴盒尺寸和已有行李说明情况，问清登机前要做什么。
++ a hard case | 硬壳琴盒
++ overhead space | 头顶行李空间
++ fits in the bin | 能放进行李舱
++ check the case at the gate | 在登机口托运琴盒
+> Hi. I'm flying with this guitar in a hard case. I called yesterday, but I wanted to check again before I go through security.
+< Let me see the note on your booking. It says you can bring it to the gate, but taking it on board depends on overhead space.
+> I also have this small backpack. Can that go under the seat, or do I have to check it because of the guitar?
+< The backpack fits under the seat. At the gate, show the agent the case before boarding so they can check if it fits in the bin.
+> And if there's no room? I'd rather know now because I have a notebook inside the case.
+< They may have to check the case at the gate. Keep anything you want during the flight in that backpack.
+> Got it. Which gate should I ask at?
+< Gate nine is on your pass. Check the screen again after security in case it changes.
+? What determines whether the guitar stays in the cabin? | Whether there is enough overhead space and the case fits.
+? Where should the traveler keep things they want during the flight? | In the small backpack under the seat.
+! Show an agent a guitar case and ask what happens if there is no space in the cabin. | May I take this guitar case to the gate? What happens if there isn't room on board?
+
+# attractions | Tickets and activities | 景区门票和活动
+@ attractions-open-mic-signup | 旅行时想参加开放麦，怎么报名？ | Signing Up for an Open Mic | 问清现场报名时间、演出时长和乐器能不能借。
++ sign up at the door | 到门口报名
++ play two songs | 弹两首歌
++ an acoustic guitar | 一把木吉他
++ bring your own cable | 自带连接线
+> Hi. I saw the open mic sign outside. Can visitors play, or do you have to book a spot in advance?
+< Anyone can try. Sign up at the door from six thirty. The music starts at seven, but the list usually fills before then.
+> Thanks. How long do people get on stage? I've got one short piece and a song I can sing.
+< You can play two songs, up to eight minutes altogether. Tell the host if you need a microphone and a guitar input.
+> I didn't bring a guitar on this trip. Is there one here I could borrow, or should I just listen tonight?
+< We have an acoustic guitar you can borrow. The house guitar already has a cable, so you don't need to bring your own.
+> Great. Can I try it for a minute before people come in?
+< Ask Maya at the sound desk. She'll show you where you can tune it without disturbing the other players.
+? When can visitors put their name on the list? | From six thirty.
+? What is the limit for the two songs together? | Eight minutes.
+! Ask a host if there is a guitar to borrow and where to tune it. | Is there an acoustic guitar I can borrow? Where can I tune it before I go on?
+
+# hotel | Hotels and accommodation | 酒店与住宿
+@ hotel-aircon-room-hot | 酒店房间太热，空调怎么开？ | Asking About the Air Conditioning | 说明已经试过什么，问是操作不对还是设备没有冷风。
++ the room is getting warm | 房间越来越热
++ set it to cool | 调到制冷模式
++ the fan is running | 风扇在转
++ send someone up | 派人上楼看看
+> Hi, this is room three sixteen. The room is getting warm, and I can't tell if the air conditioning is working.
+< Is the display over the desk on? You need to leave your room card in the slot by the door for the power to stay on.
+> Yes, the card is in. The fan is running, but the screen shows a sun, and the air isn't cool at all.
+< The sun means heat. Press the lower button until you see a snowflake. That sets it to cool. Give it about five minutes.
+> I see a snowflake now. Should I close the balcony door while I test it?
+< Yes. The system turns off while that door is open, even if the display stays on.
+> Okay, I'll try that. If it's still blowing warm air, can you send someone up?
+< I can. Call this number again, and tell us you already set it to cool and closed the door.
+? What symbol indicates cooling? | A snowflake.
+? What can stop the air conditioning even if the screen stays on? | Leaving the balcony door open.
+! Tell reception the fan runs but the air is warm, and ask someone to check. | The fan is running, but the air is still warm. Could someone come up and check it?
+
+# transit | City transit | 城市交通
+@ transit-ferry-bike-ticket | 推自行车坐轮渡，要另买票吗？ | Taking a Bicycle on a Ferry | 分清人票、车票和等候通道，避免买错排错。
++ take a bike on board | 把自行车带上船
++ a separate bike ticket | 单独一张自行车票
++ wait in the marked lane | 在标出来的通道等
++ walk the bike | 推着自行车走
+> I'd like one ticket for the ferry, please. Does that include my bicycle, or do I need to pay for it separately?
+< You need a separate bike ticket. It's two euros, and it covers this crossing only. Are you coming back with the bike today?
+> Yes, probably on the six o'clock ferry. Should I buy the return bike ticket now?
+< You can. I'll print both bike tickets. The passenger return ticket is on one piece of paper, so don't throw it away after you board.
+> Do I go through the gate with the people on foot, or wait in the marked lane next to the cars?
+< Use the lane with the bicycle symbol. The crew will call you after the cars have moved. Walk the bike up the ramp.
+> Is that the lane on the left, beside the blue sign?
+< That's the one. Keep the tickets where you can reach them without taking your bag off.
+? Does one bicycle ticket cover the return crossing? | No, the traveler needs a separate bike ticket for each crossing.
+? When should the traveler go up the ramp? | When the crew calls after the cars have moved.
+! Ask whether a bicycle needs its own ticket and where to wait before boarding. | Do I need a separate ticket for my bike? Which lane should I wait in?
+
+# trains | Rail and long-distance travel | 铁路与长途
+@ trains-paper-ticket-validate | 纸质火车票要不要先打票？ | Validating a Train Ticket Before Boarding | 区分已买票和要打日期，听懂该用哪台机器。
++ validate the ticket | 给车票打日期
++ stamp today's date | 打上今天的日期
++ by the platform entrance | 在站台入口旁
++ before you get on | 上车之前
+> Excuse me. I bought this paper ticket at the station. Is it ready to use, or do I have to do something before I get on?
+< This is an open ticket. It doesn't have a date on it yet, so you need to validate it at the yellow machine.
+> Is that the big machine that sells tickets? I can see one beside the stairs.
+< No, the small yellow box by the platform entrance. Slide the ticket in with the arrow pointing up, and it will stamp today's date.
+> What if I put it in and nothing happens? My train is due in six minutes.
+< Check for a printed date. If there isn't one and neither machine works, ask the station attendant before getting on.
+> Thanks. My friend bought a ticket on her phone. Does she need to find the same machine?
+< No. Her app tells her if she needs to check in on the phone. The yellow machine is for paper tickets.
+? Which machine is for open paper tickets? | The small yellow box by the platform entrance.
+? What should the traveler look for after using it? | A printed date on the ticket.
+! Ask whether a paper ticket already has a date or needs stamping. | Is this ticket already dated, or do I need to stamp it before I board?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+@ food-coffee-milk-included | 咖啡里默认加奶吗？ | Ordering Coffee With the Milk on the Side | 先确认本店叫法，再明确奶是否另放、杯子多大。
++ comes with milk | 默认带奶
++ a shot of espresso | 一份浓缩咖啡
++ leave room for milk | 留点空间加奶
++ a little jug | 一个小奶壶
+> What comes with milk here, the long black or the flat white? At home I usually make coffee with just a little milk.
+< The flat white is made with steamed milk. A long black is hot water with a shot of espresso, so it comes without milk.
+> Then I'll have the long black. Could you leave room for milk and give me a little on the side?
+< Yes. Would you like regular milk or oat milk? We can put either one in a little jug.
+> Regular milk, please. Is the small cup about the size of this one by the till?
+< That's our large. The small one holds about half as much, but it still has one shot.
+> Small is fine. Can I have it here? I can come and get it when you call my name.
+< Of course. I'll call your name when it's ready, and the milk will be on the tray next to your cup.
+? Which drink normally has steamed milk? | The flat white.
+? Why does the customer ask for room in the cup? | To add some of the milk served on the side.
+! Ask for a black coffee, with cold milk in a separate small jug. | Could I have a black coffee with a little cold milk on the side?
+
+# shopping | Shopping and payments | 购物与付款
+@ shopping-market-cash-change | 集市小摊找不开大钞 | Paying at a Cash-Only Market Stall | 买之前先确认凑得开零钱，听懂能不能留货。
++ cash only | 只收现金
++ small change | 零钱
++ a smaller note | 面额小一点的纸币
++ set it aside | 先留出来
+> I'd like this scarf, please. Do you take cards? I only have a fifty-euro note and a few coins.
+< It's cash only, and I just opened the stall. I don't have enough change for a fifty yet. The scarf is fourteen euros.
+> I think I have four euros in coins. If I can get a ten-euro note, that would be exact. Is there a cash machine nearby?
+< There's a cash machine across the square, but it often gives twenties. The bakery might give you a smaller note when you buy something.
+> I was going there for breakfast anyway. Could you set this scarf aside while I get change? I like the blue one with the thin white stripes.
+< Sure. I'll keep it under the counter for fifteen minutes. Come straight back here instead of getting in the line again.
+> Thanks. How will I recognize your stall from the other side?
+< Look for the yellow umbrella. I'm right next to the flower stand.
+? What exact cash combination does the traveler plan to use? | A ten-euro note and four euros in coins.
+? How long will the stallholder hold the scarf? | Fifteen minutes.
+! Ask whether a seller can change a twenty and hold an item if you need smaller notes. | Can you change a twenty? If not, could you hold this for a few minutes while I get change?
+
+# essentials | Travel problems | 旅行中的小麻烦
+@ essentials-ask-photo-no-flash | 找路人帮拍照，再请他别开闪光 | Asking Someone to Take a Photo | 给对方一个简单的取景要求，并听懂镜头外需要挪几步。
++ take a picture of us | 给我们拍张照
++ get the whole tower in | 把整座塔拍进去
++ turn the flash off | 把闪光灯关掉
++ take a step back | 往后退一步
+> Excuse me. Would you mind taking a picture of us? We're trying to get the whole tower in without standing in the road.
+< Sure. Would you like one wide photo, or a tall one with more of the tower in it?
+> A tall one would be nice. The button is at the bottom of the screen. You can leave the flash off.
+< All right. Could you both take a step back toward the wall? There's a lot of empty space on the left from where I'm standing.
+> Here? My bag was in the way, but I've moved it next to the bench.
+< That's better. Look at the camera. I'll take two in case one of you blinks. There, could you check whether those work?
+> They're great. Could I take one of you and your friend in return?
+< That's kind of you. One wide shot is fine for us.
+? Which way up does the first traveler want the photo? | Tall, with more of the tower in it.
+? Why does the person take two photos? | In case one of the people blinks.
+! Ask a stranger for a wide picture that includes the bridge and your whole group. | Would you mind taking a wide picture of us with the whole bridge in the background?
+
+# rental | Car rental | 租车自驾
+@ rental-fuel-return-receipt | 还车前加油，小票要留吗？ | Refueling Before Returning a Rental Car | 核对油量归还规则、油品标记和小票要求。
++ return it with a full tank | 满油归还
++ the fuel cap | 油箱盖
++ keep the fuel receipt | 留好加油小票
++ close to the return lot | 离还车停车场近
+> My agreement says “full to full.” Does that mean I have to return it with a full tank even though I only drove forty kilometers?
+< Yes, it was full when you picked it up. Fill it before returning it, and keep the fuel receipt until your final bill comes.
+> Which kind of fuel does this car take? I don't want to rely on the pump colors. They look different here.
+< Look inside the fuel cap. This car uses unleaded petrol, and the label gives the grade. The color of the handle doesn't tell you that by itself.
+> Is there a station close to the return lot, or is it easier to fill up on the other side of town?
+< There's one two kilometers before the turnoff. It's on your side of the road as you head back.
+> Should I hand you the receipt when I drop off the key?
+< You can keep it unless we ask to see it. Take a photo of it if you want a backup.
+? Where should the traveler check the fuel type? | Inside the fuel cap.
+? How long should the traveler keep the receipt? | Until the final bill comes.
+! Ask a rental agent where to check what fuel the car takes and where to fill up nearby. | Where can I check what fuel this car takes? Is there a station near the return lot?
+
+# devices | Internet and devices | 网络与设备
+@ devices-station-usb-outlet | 候车时手机没电，哪能充？ | Finding a Place to Charge at the Station | 区分 USB 口和普通插座，知道要不要一直守着手机。
++ a wall outlet | 墙上的电源插座
++ a charging cable | 充电线
++ by the far window | 靠最远的那扇窗
++ stay with your phone | 手机别离身
+> My phone is nearly dead and my ticket is on it. Is there somewhere to charge it before the train comes?
+< There's a row of wall outlets under the table by the far window. The seats by the entrance only have USB ports.
+> I've got my charging cable and the plug. Is it all right to sit there if I haven't bought anything from the cafe?
+< Yes, the table is in the station waiting area, not the cafe. You don't need to buy anything.
+> That's a relief. Can I leave it plugged in while I go to refill my water bottle?
+< I'd stay with your phone. The water fountain is right by the table, so you can unplug it and come back in a minute.
+> Okay. Do you know if they announce boarding in this room?
+< Yes, and the screen above the door shows platform changes. Your train isn't boarding yet.
+? Where are the wall outlets? | Under the table by the far window.
+? Is the traveler required to buy anything to sit at that table? | No, it's in the station waiting area.
+! Ask where you can plug in a laptop without buying something. | Is there a wall outlet I can use without buying anything?
+
+# access | Accessibility | 无障碍出行
+@ access-museum-quiet-ear-defenders | 博物馆太吵，能借隔音耳罩吗？ | Asking for a Quiet Space in a Museum | 问清可借设备和安静区位置，不用退出重买票。
++ ear defenders | 隔音耳罩
++ a quieter place to sit | 安静一点的休息处
++ on the same floor | 在同一层
++ go back into the exhibit | 回到展厅
+> My son finds the sound in this first room a bit much. Is there a quieter place to sit for a few minutes without going out?
+< Yes. Turn right after the stairs and go into the room with the grey sofas. It's on the same floor.
+> Thank you. Can we go back into the exhibit afterwards on these tickets? We skipped the last two displays.
+< You can come and go between the rooms all afternoon. Keep your tickets with you. Would he like to borrow a pair of ear defenders?
+> That might help. Do you have a smaller pair? The ones we tried at another museum kept sliding off.
+< There are two sizes at the front desk. I'll call and ask them to set a small pair aside.
+> Thanks. Can I return them at the exit instead of coming all the way back here?
+< Yes, just hand them to the person at the exit. There's no charge to borrow them.
+? What furniture marks the quiet room? | Grey sofas.
+? Where can the ear defenders be returned? | To the person at the exit.
+! Ask staff where you can sit away from loud music and whether you can come back in after a break. | Is there somewhere quieter to sit? Can we come back into the exhibit afterwards?
+
+# help | Help and communication | 求助与沟通
+@ help-map-parallel-street | 导航定位在隔壁街，怎么确认？ | Checking Your Location When GPS Is Off | 别只问往哪走，先用路牌和店面核实出发点。
++ the blue dot | 导航上的蓝点
++ one street over | 隔着一条街
++ on the same side as | 和……在同一边
++ keep going uphill | 继续往上坡走
+> Excuse me. My map says I'm on Pine Street, but this street sign says Mill Lane. Can you tell me which street I'm on?
+< This is Mill Lane. Pine Street is one street over. The blue dot on your phone often jumps between them near these tall buildings.
+> I'm looking for the art school on Pine Street. Is that on the same side as the park, or on the other side?
+< It's across from the park. Walk uphill to the bookstore and go left at that corner. That takes you onto Pine Street.
+> Do I keep going uphill once I turn left? The map tells me to go down a set of steps.
+< Ignore the steps. Walk straight along Pine Street for one block. The school has a red door, just before the traffic light.
+> So I turn left at the bookstore, then look for the red door before the lights?
+< That's right. If you reach the park entrance, you've gone a little too far.
+? What landmark tells the traveler where to turn left? | The bookstore.
+? What color is the art school's door? | Red.
+! Tell someone your map and street sign disagree, and ask what landmark to use for the next turn. | My map and the street sign show different names. What should I look for at the next turn?
