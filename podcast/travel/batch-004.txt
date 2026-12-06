@@ -1,0 +1,212 @@
+# airport | Airports and flights | 机场与航班
+@ airport-stroller-at-plane | 婴儿车是下飞机就取吗？ | Getting a Stroller Back After Landing | 托运前确认落地取车的位置，以及转机时能不能用。
++ fold it up | 把它折起来
++ at the aircraft door | 在飞机舱门口
++ baggage claim | 行李提取处
++ on the next flight | 在下一班飞机上
+> Can I take this stroller as far as the gate? My daughter is asleep, and we still have a long way to walk.
+< Yes. I'll put a tag on it now. Fold it up just before you board and hand it to the person by the aircraft door.
+> We change planes in Amsterdam. Will I get it back there, or do I have to wait until Prague?
+< This tag says Amsterdam. Wait at the aircraft door and the ground crew will bring it up. Don't go to baggage claim there.
+> Good. I need it between flights. Do I keep this same tag for the last part of the trip?
+< Show it at the next gate, but they'll give you a new one. Ask where to pick it up in Prague because the rules there may be different.
+> Is it okay if I leave this blanket in the stroller until we board?
+< Of course. Just take it out before you hand the stroller over.
+? Where should the traveler wait for the stroller in Amsterdam? | At the aircraft door, not at baggage claim.
+? What needs to come out before handing over the stroller? | The blanket.
+! Ask about keeping a stroller until boarding and using it during a connection in Madrid. | Can I use the stroller up to the gate and get it back during my connection in Madrid?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+@ food-fish-sauce-vegetarian | 素菜里会不会放鱼露？ | Checking What's in a Vegetarian Dish | 确认酱料和汤底的配料，再选能安心吃的菜。
++ fish sauce | 鱼露
++ cooked in stock | 用高汤煮
++ already mixed in | 已经拌进去了
++ on the side | 另放在旁边
+> I'd like the vegetable noodles. Is there any fish sauce in them? I don't eat fish or meat, even in the sauce.
+< The vegetables are fine, but there is fish sauce in the dressing. It's already mixed in with the noodles.
+> Thanks for checking. What about the rice bowl? Is the rice cooked in stock, or just in water?
+< The rice is cooked in water. There are mushrooms and greens on top, and the sauce comes in a little cup.
+> Does that sauce have fish in it too? If it does, could you bring me plain soy sauce instead?
+< The sauce for that bowl is made with soy sauce and lime. I'll leave it on the side in case you want to try just a little.
+> That's perfect. I'll have the rice bowl. Could I have some extra greens with it?
+< Sure. I'll put a note on the order so the kitchen knows not to add the dressing from the noodles.
+? Why can't the noodles simply be served without fish sauce? | It is already mixed into them.
+? How will the rice bowl sauce be served? | On the side, in a cup.
+! Ask whether mushroom soup is made with chicken stock and whether there is a vegetarian option. | Is the mushroom soup made with chicken stock? If so, do you have a vegetarian soup?
+
+@ food-quick-before-show | 演出快开始了，点什么来得及？ | Ordering Before a Show | 报出离店时间，问清哪道菜能及时上桌。
++ make it to the show | 赶上演出
++ ready in ten minutes | 十分钟能做好
++ needs a bit longer | 需要再等一会儿
++ pay when you order | 点单时付款
+> We have tickets for the play next door. We need to leave in twenty-five minutes. Is there anything we can get quickly?
+< The soup is ready now, and a grilled sandwich takes about ten minutes. The pasta needs a bit longer tonight.
+> Then two soups and one sandwich to share, please. Can we pay when we order so we don't have to wait for the bill?
+< Yes, you can pay at the counter. Would you like me to bring the soups first or everything together?
+> Bring the soups first, thanks. Is that the theater entrance I can see across the street?
+< That's the staff door. Go to the end of this block and turn right. The main entrance is under a bright green sign.
+> Good to know. Could you get us some water too? We'd like to make it to the show before the doors close.
+< I'll bring water with the soups. The sandwich should be out well before you need to leave.
+? What food takes about ten minutes? | A grilled sandwich.
+? What color is the sign over the theater's main entrance? | Bright green.
+! You have fifteen minutes before a bus leaves. Ask what can be served within five minutes. | My bus leaves in fifteen minutes. What can you serve within five minutes?
+
+# transit | City transit | 城市交通
+@ transit-hail-bus-right-stop | 公交车从身边开过去，怎么拦？ | Catching a Bus at a Request Stop | 认清站牌和方向，确认需不需要举手示意。
++ wave to the driver | 向司机挥手示意
++ the stop across the road | 马路对面的站
++ only stops on request | 有人示意才停
++ outside the library | 在图书馆门外
+> Excuse me, are you waiting for the twelve? One just went past without stopping. I thought this was the right stop.
+< It is, but the driver only stops on request here. You have to wave while the bus is still a little way off.
+> That explains it. I want to go to the old market. Is this the right side of the road?
+< No, for the old market you want the stop across the road, outside the library. This side is for buses going toward the hospital.
+> I see a yellow sign by the library. Does the twelve stop there, or is that just for the school bus?
+< Look for the blue sign a few doors down. The yellow one is for school buses only.
+> Okay. Does the twelve say “Old Market” on the front?
+< It says “River Park.” Get off one stop before the park, where you see a row of fruit stalls.
+? What should a rider do to make the bus stop? | Wave to the driver while the bus is still a little way off.
+? Which sign should the traveler look for outside the library? | The blue sign, not the yellow school-bus sign.
+! Ask which side of the street and what name to look for on a bus to the beach. | Which side of the street should I wait on for the beach? What does the bus say on the front?
+
+@ transit-night-stop-move | 晚上车站改了，去哪里等？ | Finding a Night Bus's Temporary Stop | 看懂临时改站通知，问清步行路线和发车时间。
++ a temporary stop | 临时站
++ around the corner | 拐过街角
++ keep to the left | 靠左走
++ still on time | 仍然准点
+> This screen says the N8 doesn't stop here tonight. Is the service cancelled, or is it just leaving from somewhere else?
+< It's still running. There's a temporary stop by the post office because workers have closed this part of the road.
+> Is that the post office behind the station? My map shows two with the same name.
+< Use the one on King Street. Walk past the taxi line and keep to the left. It's just around the corner from the bakery.
+> Do I need to cross King Street to reach the stop? I'd rather not miss the bus while I'm looking for it.
+< No. Stay on this side. There is an orange sign on the lamp post at the corner.
+> Thanks. Is the eleven forty bus still on time? The screen here isn't showing any times.
+< It's running about five minutes late. You have time to walk over, but I wouldn't stop for food on the way.
+? Why has the bus stop moved? | Workers have closed part of the road.
+? How is the temporary stop marked? | There is an orange sign on the lamp post.
+! Ask if a service has moved or been cancelled and where the new stop is. | Is the service cancelled or has the stop moved? Where should I wait?
+
+# hotel | Hotels and accommodation | 酒店与住宿
+@ hotel-checkout-breakfast-charge | 酒店结账多出一笔早餐费 | Checking a Charge at Hotel Checkout | 用账单上的具体日期说明问题，分清是否重复收取。
++ go over the bill | 核对账单
++ included in the rate | 包含在房价里
++ charged to the room | 记在房账上
++ take it off the bill | 从账单上去掉
+> Before I pay, could we go over the bill? There's a breakfast charge for Tuesday, but I booked a room with breakfast included.
+< Let me check. Your package does include one breakfast each morning for two people. Did you order anything to the room?
+> No, we ate downstairs. We gave our room number to the person at the door. We didn't sign a separate bill.
+< I see two entries on Tuesday. One is your breakfast and the other is a sandwich charged to the room at noon.
+> We weren't here at noon. Could you check which room number is on the sandwich receipt? We're in room two fourteen.
+< You're right. The receipt says two forty-one. Someone entered the number the wrong way around. I'll take it off your bill.
+> Thanks. Could I have a new copy before I pay? I need it for work.
+< Of course. The revised copy will show only the room and the city tax.
+? What was the disputed charge actually for? | A sandwich charged at noon.
+? Which charge will still be on the revised bill besides the room? | The city tax.
+! Ask about a parking charge you didn't use and request a corrected copy. | Could you check the parking charge? I didn't park here. Could I get a corrected copy of the bill?
+
+@ hotel-shared-kitchen-label | 青旅冰箱里的东西该怎么标？ | Using a Hostel's Shared Kitchen | 先弄清公用区、个人食物和打扫时间。
++ put your name on it | 在上面写上名字
++ the free shelf | 大家自取的架子
++ clear out the fridge | 清理冰箱
++ check-out date | 退房日期
+> Is there somewhere I can keep my lunch for tomorrow? I saw a fridge in the kitchen, but I don't know if guests can use it.
+< Yes. Use the big fridge on the right. Put your name and check-out date on the bag. There are labels beside the kettle.
+> I leave on Friday, but the sign says Thursday is cleaning day. Will my food still be there on Friday morning?
+< Yes, as long as it's clearly marked. We clear out food with no name on Thursday. We leave bags with a future date alone.
+> What's the shelf called “free”? Is that where I should put something when I'm about to leave?
+< Exactly. If you have unopened food you won't take with you, you can leave it there for someone else.
+> Great. Can I warm up lunch around seven tomorrow morning?
+< You can use the microwave from six. The kitchen lights come on when you open the door.
+? What details go on the bag? | The guest's name and check-out date.
+? When can guests start using the microwave? | From six in the morning.
+! You're leaving on Sunday. Ask whether Friday's fridge clean-out will remove a bag marked Sunday. | If I put my name and Sunday's date on my bag, will it stay in the fridge after Friday's clean-out?
+
+# shopping | Shopping and payments | 购物与付款
+@ shopping-exchange-size-gift | 礼物尺码不合适，方便换吗？ | Asking About a Gift Exchange | 买礼物前问清换货条件，留一张不显示价格的小票。
++ a gift receipt | 礼品小票
++ keep the tag on | 不摘吊牌
++ a different size | 换个尺码
++ at any branch | 在任何一家分店
+> I'm buying this shirt for my brother. If it doesn't fit, can he exchange it without seeing what I paid?
+< Yes, I can print a gift receipt. It doesn't show the price. He'll need to bring the shirt with its tag still on.
+> He's coming to visit in two weeks. How much time will he have to exchange it?
+< He has thirty days from today. These shirts are on sale, so he can exchange the size, but we don't give cash refunds on them.
+> That's fine. Does he need to come back to this shop? He lives near the shop beside the station.
+< He can take it to any branch. If that shop has the size he needs, they'll exchange it right there.
+> Great. Could you put the gift receipt in the bag and give the regular receipt to me separately?
+< Sure. I'll fold the gift receipt so it doesn't get mixed up with the one that shows the price.
+? How long does the brother have to exchange the shirt? | Thirty days from the date of purchase.
+? What needs to stay on the shirt? | The tag.
+! Ask for a receipt without the price and find out if your friend can exchange the item in another city. | Could I have a gift receipt? Can my friend exchange it at a branch in another city?
+
+# attractions | Tickets and activities | 景区门票和活动
+@ attractions-audio-guide-language | 景点讲解器怎么切成英文？ | Borrowing an Audio Guide in English | 借用时问清语言、编号和归还点，不用一路试按钮。
++ switch it to English | 切换成英语
++ enter the number | 输入编号
++ return it at the exit | 在出口归还
++ headphones of your own | 自己的耳机
+> Could I borrow an audio guide in English? The one on the counter is playing something in French.
+< Yes. Hold down the little button until you see the language menu, then choose English with the arrow.
+> I've got it. Do I press play when I walk into each room, or will it start on its own?
+< Enter the number next to the object you want to hear about. The first painting is number twelve, even though it's in room one.
+> Can I use my own headphones? These feel a little loose.
+< If they have a cable, yes. This guide doesn't connect to wireless headphones. I can give you a different pair if you like.
+> That would help, thanks. Do I bring the guide back to this desk when I'm done?
+< No, return it at the exit on the lower floor. The person beside the bookshop will take it.
+? Which number should the visitor enter for the first painting? | Twelve.
+? Where must the audio guide be returned? | At the lower-floor exit, beside the bookshop.
+! Ask whether a guide has English and where to return it after the tour. | Does this guide have English? Where should I return it after the tour?
+
+# essentials | Travel problems | 旅行中的小麻烦
+@ essentials-mail-postcard-parcel | 寄明信片顺便寄盒子，该排哪队？ | Mailing a Postcard and a Small Box | 区分投递口、柜台和寄包裹的必要信息。
++ send it overseas | 寄到国外
++ put it in the slot | 投进投递口
++ write a return address | 写上寄件地址
++ tracked delivery | 可查询物流的寄送
+> I'd like to send this postcard overseas and this small box to the same address. Do I wait in this line for both?
+< You can buy a stamp for the postcard here and put it in the slot by the door. The box needs to go to counter three.
+> Can I pay for the box here first? I don't want to wait in two lines if I can avoid it.
+< Counter three needs to weigh it before setting the price. If you take everything there, they can sell you the stamp as well.
+> Great. Is it all right that I only wrote the address it's going to? I'm staying in a hotel for another week.
+< Write a return address on the top left. Tell the clerk you're visiting and ask which address will work for the service you're buying.
+> Okay. Can I ask for tracked delivery for the box but send the postcard normally?
+< Yes. Keep the box receipt. The number at the bottom lets you look it up later.
+? Why must the package go to counter three before payment? | It needs to be weighed before the price can be set.
+? Where can the traveler find the tracking number? | At the bottom of the box receipt.
+! Ask about mailing a box and whether the cheaper service includes tracking. | I'd like to mail this box. Does the cheaper service come with tracking?
+
+# rental | Car rental | 租车自驾
+@ rental-toll-pay-own | 租车上高速，过路费谁来付？ | Paying Road Tolls in a Rental Car | 出发前问明租车是否带收费设备，以及是否另收服务费。
++ a toll reader | 电子收费设备
++ an extra service fee | 额外服务费
++ pay by card | 用卡付款
++ a road without tolls | 不收费的路线
+> I plan to drive to the coast. Does this car have a toll reader, or do I need to pay the tolls myself?
+< There is one behind the mirror, but it's switched off. If you turn it on, the tolls will show up on your rental bill later.
+> Is the charge just the cost of the roads, or is there an extra service fee?
+< There's a fee for each day you use the reader. If you take the main bridge only once, you can pay by card at the booth instead.
+> Can I leave the reader off and still use that bridge? I don't want to pay twice for the same crossing.
+< Yes. Use a lane with a card sign, not the lane for electronic tags.
+> And if I don't mind a longer drive, can I take a road without tolls?
+< Yes. Ask your map app to avoid tolls. The coast road takes about twenty minutes longer.
+? Where is the toll reader in the car? | Behind the mirror.
+? How much longer is the toll-free road estimated to take? | About twenty minutes.
+! Ask a rental clerk how tolls are billed and whether there is a separate fee. | How will the tolls be billed? Is there a separate fee for using the reader?
+
+# devices | Internet and devices | 网络与设备
+@ devices-hotel-wifi-room-code | 连上酒店 Wi-Fi 却打不开网页 | Signing In to Hotel Wi-Fi | 区分连网与登录，问明验证码从哪来。
++ open a browser | 打开浏览器
++ the sign-in page | 登录页面
++ the room code | 房间验证码
++ works on two devices | 两台设备可以用
+> My phone says it's on the hotel Wi-Fi, but nothing will load. Do I need a password as well?
+< You need to sign in once. Open a browser while you're on the hotel network and the sign-in page should open.
+> I can see the page now. It asks for my room number and a code. Is the code my last name?
+< No, it's the four digits printed on the back of your key holder. That code works on two devices.
+> I have a phone and a laptop. Can I use the same code on both at the same time?
+< Yes. Sign in separately on each one. You won't need to enter it again unless you forget the network.
+> That's working now. Do I need a new code if I move to another room tomorrow?
+< Yes. Come by the desk after you get the new key, and we'll print another holder with the right code.
+? Where can the traveler find the room code? | On the back of the key holder.
+? Can the phone and laptop use the same code at the same time? | Yes, after a separate sign-in on each device.
+! You can connect but not browse. Ask a receptionist whether there is a sign-in page and where to find the code. | I'm on the Wi-Fi, but pages won't load. Is there a sign-in page? Where can I find the code?
