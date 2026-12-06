@@ -1,0 +1,64 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright');
+const url=process.env.GE_TEST_URL;
+(async()=>{
+ const b=await chromium.launch({executablePath:process.env.CHROME_PATH,args:['--no-sandbox']});
+ try{
+  for(const width of [1440,390,320]){
+   const p=await b.newPage({viewport:{width,height:830},timezoneId:'Asia/Shanghai',serviceWorkers:'block'});
+   const broken=[],banks=[];
+   p.on('pageerror',e=>broken.push(e.message));
+   p.on('request',r=>{if(/quiz\/(legacy|batch-\d+)\.json/.test(r.url()))banks.push(r.url())});
+   await p.route('**/*',r=>r.request().url().startsWith(url)?r.continue():r.abort());
+   await p.goto(url);await p.evaluate(()=>afterLogin({uid:'quiz-local',name:'本地验收'}));
+   await p.getByRole('button',{name:/5 分钟英语播客/}).click();
+   const search=p.getByRole('searchbox',{name:'搜索节目'});
+   await search.fill('托运行李没出来');
+   await p.getByRole('button',{name:/托运行李没出来/}).click();
+   await p.getByRole('button',{name:'开始答题',exact:true}).waitFor();
+   assert.equal(banks.length,0);
+   await p.getByRole('button',{name:'开始答题',exact:true}).click();
+   const quiz=p.locator('#podcast-quiz');
+   const questions=quiz.locator('fieldset');
+   await questions.first().waitFor();
+   assert.equal(await questions.count(),5);
+   assert.equal(await quiz.getByRole('radio').count(),20);
+   assert.equal(await quiz.locator('blockquote').count(),0);
+   assert.equal(await quiz.locator('.is-correct').count(),0);
+   assert.match(await quiz.innerText(),/已选 0 \/ 5 题/);
+   await quiz.getByRole('button',{name:'交卷看解析'}).click();
+   await quiz.getByText('第 1 题还没选。',{exact:true}).waitFor();
+   for(let i=0;i<5;i++)await questions.nth(i).getByRole('radio').first().check();
+   assert.match(await quiz.innerText(),/已选 5 \/ 5 题/);
+   await quiz.getByRole('button',{name:'交卷看解析'}).click();
+   assert.match(await quiz.innerText(),/答对 \d \/ 5 题/);
+   assert.equal(await quiz.locator('.is-correct').count(),5);
+   assert.match(await quiz.locator('blockquote').nth(1).innerText(),/green strap/);
+   assert.equal(await quiz.locator('blockquote').count(),5);
+   await quiz.getByRole('button',{name:'再做一次'}).click();
+   assert.equal(await quiz.locator('blockquote').count(),0);
+   assert.equal(await quiz.locator('input:checked').count(),0);
+   await questions.nth(0).getByText('值机时拿到的行李牌',{exact:false}).click();
+   await questions.nth(1).getByText('黑色硬壳，中间有绿绑带',{exact:false}).click();
+   await questions.nth(2).getByText('转机机场',{exact:false}).click();
+   await questions.nth(3).getByText('星期四',{exact:false}).click();
+   await questions.nth(4).getByText('先用报案编号查状态，保留原行李牌',{exact:false}).click();
+   await quiz.getByRole('button',{name:'交卷看解析'}).click();
+   await quiz.getByText('答对 5 / 5 题',{exact:true}).waitFor();
+   await p.evaluate(()=>{let a=document.getElementById('podcast-audio');a.pause();a.currentTime=30});
+   await quiz.getByRole('button',{name:'重听本集'}).click();
+   await p.waitForFunction(()=>{const a=document.getElementById('podcast-audio');return !a.paused&&a.currentTime<8});
+   await search.fill('Changing a Coffee Order');
+   await p.getByRole('button',{name:/咖啡/}).click();
+   await p.getByRole('button',{name:'开始答题',exact:true}).click();
+   await quiz.getByText('顾客一开始点的是什么？',{exact:false}).waitFor();
+   assert.equal(await quiz.locator('input:checked').count(),0);
+   assert.equal(await questions.count(),5);
+   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+   assert.deepEqual(broken,[]);
+   console.log(width+'px: quizzes lazy load, answers hidden, keyboard-native selection, scoring, replay, retry and independent episodes passed');
+   await p.close();
+  }
+ }finally{await b.close()}
+})().catch(e=>{console.error(e);process.exit(1)});

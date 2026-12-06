@@ -38,3 +38,27 @@
 .podcast-pager>div{display:flex;gap:6px}
 .podcast-role{display:inline-block;font-size:12px;color:var(--muted);margin-right:.55em}
 @media(max-width:480px){.podcast-filter .segments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+.podcast-quiz{margin:2px 0 12px;padding:12px 0 0;border-top:1px solid var(--line)}
+.podcast-quiz-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.podcast-quiz-head h3{margin:0;font-size:17px}
+.podcast-quiz-count{margin-right:auto;padding:3px 8px;border-radius:999px;background:#eee7da;color:var(--ink);font-size:12px}
+.podcast-quiz-head button,.podcast-quiz-actions button{min-height:40px}
+.podcast-quiz-status:empty,.podcast-quiz-error:empty{display:none}
+.podcast-quiz-body{padding:4px 0 10px}
+.podcast-quiz-progress{font-weight:700}
+.podcast-quiz-questions{display:grid;gap:12px;margin:10px 0 14px}
+.podcast-quiz-question{min-width:0;border:1px solid var(--line);padding:8px 12px 12px;border-radius:11px}
+.podcast-quiz-question legend{max-width:100%;padding:0 4px;font-weight:700;font-size:15px;overflow-wrap:anywhere}
+.podcast-quiz-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.podcast-quiz-option{display:flex;align-items:flex-start;gap:7px;padding:8px;min-height:42px;margin:0;border:1px solid var(--line);border-radius:8px;cursor:pointer;overflow-wrap:anywhere}
+.podcast-quiz-option:has(input:checked){border-color:#705438;background:#f0e7d9}
+.podcast-quiz-option input{width:16px;height:16px;min-width:16px;margin:3px 0 0;padding:0;accent-color:#754a36}
+.podcast-quiz-option.is-correct{border-color:#527362;background:#e8eee6}
+.podcast-quiz-option.is-wrong{border-color:#a05542;background:#f7e8e3}
+.podcast-quiz-actions{display:flex;gap:8px;flex-wrap:wrap}
+.podcast-quiz-review{margin-top:9px}
+.podcast-quiz-review p{color:var(--ink);font-weight:650}
+.podcast-quiz-review blockquote{margin:6px 0 0;border-left:2px solid #b69773;padding-left:10px;color:var(--ink);overflow-wrap:anywhere}
+.podcast-quiz p.podcast-quiz-error{color:#983e2c;font-weight:650}
+@media(max-width:480px){.podcast-quiz-options{grid-template-columns:1fr}.podcast-quiz-question{padding-inline:8px}}
+.podcast-quiz[hidden],.podcast-quiz-body[hidden]{display:none}

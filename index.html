@@ -405,7 +405,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 .home-progress-records div{display:flex;justify-content:space-between;gap:10px;padding:6px 0}
 .home-progress-records dd{margin:0;font-weight:700;white-space:nowrap}
 </style>
-<link rel="stylesheet" href="./ui/podcast.css?v=2">
+<link rel="stylesheet" href="./ui/podcast.css?v=3">
 <style id="top-account-style">
 .topright .top-guest{flex:none;white-space:nowrap;font-size:14px}
 .topright #top-profile{min-width:44px;max-width:170px}
@@ -452,6 +452,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 </main>
 <script async src="https://static.cloudbase.net/cloudbase-js-sdk/2.28.6/cloudbase.full.js" onload="window.startCloudWhenReady&&window.startCloudWhenReady()" onerror="window.cloudScriptFailed=true;window.authConnectionFailed&&window.authConnectionFailed()"></script>
 <script src="./podcast/catalog.js?v=1"></script>
+<script src="./ui/podcast-quiz.js?v=1"></script>
 <script src="./podcast/travel/index.js?v=travel-b008"></script>
 <script src="./audio/heart-v1/map.js?v=onset-full-v1"></script>
 <script src="./audio/heart-vocab-v1/map.js?v=late-reply-onsets-v3"></script>
@@ -2546,7 +2547,7 @@ function podcastPage(){
  audio+'<div class="podcast-play-options">'+
  button(saved.pos>=5?'从 '+podcastTime(saved.pos)+' 继续听':'播放本集','podcast-play','primary','id="podcast-play-button"')+
  '<label>语速<select id="podcast-speed" aria-label="播客语速"><option value="0.8">0.8×</option><option value="1" selected>1.0×</option><option value="1.2">1.2×</option></select></label></div>'+
- '<p id="podcast-error" role="status" hidden>这集暂时播不了，等一下再试。</p>'+(e.chapters?podcastTranscript(e):'<details class="podcast-transcript" id="podcast-lazy-transcript"><summary>文稿与重点表达</summary><p>正在加载文稿…</p></details>'),'podcast-player');
+ '<p id="podcast-error" role="status" hidden>这集暂时播不了，等一下再试。</p>'+'<section id="podcast-quiz" class="podcast-quiz" hidden aria-labelledby="podcast-quiz-title"></section>'+(e.chapters?podcastTranscript(e):'<details class="podcast-transcript" id="podcast-lazy-transcript"><summary>文稿与重点表达</summary><p>正在加载文稿…</p></details>'),'podcast-player');
  var groups=new Map(travelPodcasts().map(function(x){return [x.group,x.groupTitle]}));
  var options=[['all','全部'],['travel','出国旅行'],['guitar','吉他乐理'],['daily','日常对话']];
  var right=card('<h2>节目列表</h2><div class="podcast-filter">'+field('节目分类','podcast-filter',options,podcastTopic)+'</div>'+
@@ -2556,6 +2557,11 @@ function podcastPage(){
  '<div class="podcast-episodes" id="podcast-episodes"></div><div id="podcast-pager" class="podcast-pager" aria-live="polite"></div>','podcast-list-panel');
  $('<div class="podcast-page">'+heading('5 分钟英语播客')+'<div class="podcast-layout">'+left+right+'</div></div>');
  var player=document.getElementById('podcast-audio'),playButton=document.getElementById('podcast-play-button');
+ window.GEPodcastQuiz?.mount(document.getElementById('podcast-quiz'),e,{
+  owner:activeOwner,
+  loadDetails:function(){return podcastLoadDetails(e)},
+  replay:function(){podcastAction('podcast-jump',null,'0')}
+ });
  document.getElementById('podcast-search').addEventListener('input',function(){podcastQuery=this.value;podcastPageNumber=1;renderPodcastList()});
  document.getElementById('podcast-group').addEventListener('change',function(){podcastGroup=this.value;podcastPageNumber=1;renderPodcastList()});
  var lazy=document.getElementById('podcast-lazy-transcript');
@@ -2571,7 +2577,7 @@ function podcastPage(){
  });
  function restorePosition(){
   var pos=Number(player.dataset.pendingSeek??saved.pos);
-  if(pos>0&&pos<player.duration-2)player.currentTime=pos;
+  if(pos>=0&&pos<player.duration-2)player.currentTime=pos;
   delete player.dataset.pendingSeek;
  }
  if(player.readyState)restorePosition();else player.addEventListener('loadedmetadata',restorePosition,{once:true});
