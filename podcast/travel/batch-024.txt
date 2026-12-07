@@ -1,0 +1,179 @@
+# airport | Air travel | 机场与航班
+@ airport-cabin-seat-belt-extension | 飞机安全带太短，怎么开口借加长带 | Asking for a seat belt extender | 学会低声说明需要，并认清加长带在起飞和下机时怎么处理。
++ a seat belt extender | 安全带加长扣
++ doesn't quite reach | 差一点扣不上
++ take your coat off | 脱掉外套
++ give it back on your way out | 下机时顺手归还
+> Excuse me, could I ask you something quietly? I've pulled the belt as far as it goes, but it doesn't quite reach.
+< Of course. We have seat belt extenders in the cupboard up front. I'll bring one down before we leave the gate.
+> Thank you. I've got a thick coat on. Should I take it off before I try the extender?
+< If you're comfortable doing so, yes. Then we can check how the belt fits over your clothes. I'll show you how to clip it in.
+> Once it's fastened, do I keep it on the original belt for the whole flight? I may need to get up to use the bathroom.
+< Leave it attached to the seat belt. When the seat belt sign is off and you need to get up, undo the buckle like normal.
+> Shall I put it in the seat pocket after we land, or bring it to you?
+< Give it back on your way out. If I'm not by the door then, just hand it to the crew member who is.
+? When will the crew member bring the extender? | Before the plane leaves the gate.
+? Where should the passenger return it? | To a crew member at the door when getting off.
+! Quietly ask a crew member for an extender. | Excuse me, the seat belt doesn't quite reach. Could I have an extender, please?
+
+# transit | Getting around | 城市交通
+@ transit-ferry-boarding-on-foot-different-ramp | 买了步行船票，别跟车开进跳板 | Finding the pedestrian ramp for a ferry | 同一艘船有车道和步行跳板，搞清在哪里验票、什么时候可以上船。
++ foot passengers | 步行乘客
++ line up by the railing | 靠护栏排队
++ wave you across | 挥手示意你过去
++ scan it at the ramp | 在跳板入口扫码
+> We have tickets for the four o'clock ferry, but everyone here seems to be getting into cars. Can we board on foot from here?
+< You're at the right dock, but this lane is for vehicles. Foot passengers line up by the railing under the yellow signs.
+> Is that the ramp beside the white shelter? I've seen people walk past it, but nobody has gone down yet.
+< That's the one. Stay behind the line until a crew member waves you across. They're letting the arriving passengers get off first.
+> Do we need to check in at the little office? I've got both tickets on my phone.
+< No, just scan them at the ramp. Have the second ticket ready as well; the scanner won't open the gate for two people from one ticket.
+> My partner is still buying coffee. Can I scan both codes and wait on the boat for him?
+< Better to go through together. You can wait by the shelter for a few minutes. Be in the line by ten to four so you don't miss boarding.
+? Which passengers get to move first? | The passengers getting off the ferry.
+? Where do foot passengers have their tickets scanned? | At the ramp.
+! Ask where you should wait if you aren't taking a car onto the ferry. | We're boarding on foot. Where do foot passengers line up?
+
+# trains | Rail travel | 铁路与长途
+@ trains-luggage-label-next-station-cases | 长途列车行李牌，还要写下车站吗 | Labeling luggage on a long-distance train | 听懂车上贴行李牌的作用，写常用信息而不在公共标签上留住址。
++ set it down | 把它放下
++ write your stop | 写下车站
++ face the aisle | 朝过道
++ leave the address off | 不写地址
+> Could I put this case in the rack at the end of the carriage? I noticed the other suitcases all have large yellow tags.
+< Yes. Just put a tag on the handle before you set it down. There are blank ones in the box by the door.
+> What should I write on it? I'd rather not put my full address on a suitcase in a public place.
+< Leave the address off. Just write your first name and the stop where you're getting off. That helps us keep the right bags easy to reach.
+> I'm getting off at Lakeside. Is that the next stop? If it is, maybe I should keep my case by my seat for now.
+< Lakeside is two stops away. Use the rack, but put your case on the low shelf, with the tag facing the aisle. Then you won't have to lift it over anything.
+> Can I leave the smaller backpack next to it? I have my phone and my wallet in the top pocket.
+< I'd take the backpack back to your seat. That rack is for big items and isn't in view from some seats.
+? What should go on the tag? | A first name and the stop where the passenger gets off.
+? Which shelf should the traveler use? | The low shelf.
+! Ask what information the train's tag needs, without giving your home address. | Do I just write my name and my stop on the tag, or do you need anything else?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-shirt-display-pin-stain | 只剩展示款，发现针眼该怎么问 | Checking the condition of a display shirt | 买衣服时区分夹出来的折痕和小针眼，先看清楚再决定。
++ the display one | 展示的那件
++ a crease from the clip | 夹子留下的折痕
++ a tiny pinhole | 很小的针眼
++ check the back | 检查背面
+> Have you got this shirt in medium? The one on the wall looks the right size, but I wasn't sure if the display one was for sale.
+< That's the last medium in blue. I can take it down for you. We used a clip at the back to keep it flat on the hanger.
+> Could we check the back? I can see a faint mark around the waist, but I can't tell if it's a crease from the clip.
+< This long line is just the crease. There's also a tiny pinhole above it, though. Let me hold it up to the light so you can see.
+> I can see it now. Do you have an undamaged medium in another colour? I'm giving it to someone, so I'd rather not buy the one with a hole.
+< There are two in white. I'll bring a folded one from the drawer, not the white shirt that's out on the rack.
+> Thanks. Could I have a quick look at the cuffs and the back before you wrap it? I don't need to try this one on.
+< Sure. Take it over by the window if you like; it's brighter there. I'll get a bag while you check.
+? What's the small defect on the blue display shirt? | A tiny pinhole above the crease.
+? Where does the assistant get the white shirt? | From the drawer.
+! Ask to check the back of the only display item before paying for it. | Could I look at the back before I pay? Is that a crease or a small hole?
+
+# rental | Rental cars | 租车自驾
+@ rental-sun-visor-extension | 太阳从侧窗照进来，遮阳板还能怎么转 | Adjusting the sun visor before driving | 停车时弄清侧窗遮阳板怎么调、还有没有可拉出来的一截。
++ swing it to the side | 把它转到侧边
++ pop the inside end free | 把靠里那头从卡扣取出
++ slides out | 可以滑出来
++ snap it back in place | 把它卡回去
+> Can you show me the sun visor before I set off? It's fine at the front, but the sun is coming straight through the driver's window.
+< Sure. While you're parked, pull it down and pop the inside end free from the little clip near the mirror.
+> Okay, that end is loose now. Should I pull the whole thing toward me, or does it swing to the side?
+< Swing it towards the driver's window. Leave the outside end on its hinge. That way the visor stays attached but moves with your hand.
+> That helps, but there's still a little light coming through behind the end. Is this tab supposed to pull out?
+< Yes, a short panel slides out from that tab. It only comes out about two inches. Don't force it if it stops there.
+> When I turn back the other way, do I have to stop again to put it back? I'd rather not fiddle with it while I drive.
+< That's a good idea. Slide the panel in, swing the visor forward and snap the loose end back into its clip before you set off again.
+? Which end comes free from the clip? | The inside end near the mirror.
+? What can the driver use to cover the remaining gap? | The short panel that slides out.
+! Ask how to shade the driver's side window while the car is parked. | Could you show me how to turn the visor toward the side window?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-postcard-extra-stamp-slot | 明信片多贴一张邮票，投哪个口 | Posting a postcard with the right sort of stamp | 分清柜台卖的邮票和两个投递口，确认寄国外前是否要补一张。
++ send it overseas | 寄到国外
++ put it next to the first one | 把它贴在第一张旁边
++ slot on the right | 右边的投递口
++ last collection | 最后一趟收信
+> Can I send this postcard overseas with the stamp I've already put on it? I bought a sheet of these last week at a corner shop.
+< That stamp covers local postcards only. You don't have to peel it off. We can add a smaller one to make up the difference.
+> Where do I put it? There isn't much space left in the corner, and I don't want to cover the address.
+< Put it next to the first one, a little to the left looks best. Both stamps need to be visible, so don't put one over the other.
+> The mailbox outside has two slots, and the labels have almost worn off. Which one is for the postcard?
+< Use the slot on the right, with the little blue sticker. It takes international mail. The left slot stays in this region.
+> If I drop it in now, will it still go out today? I've got time to walk to a bigger post office if that helps.
+< The last collection here is at five. It's only quarter past four, so this box will be fine. Keep the spare stamps for local mail.
+? What should happen to the stamp already on the card? | Leave it on and add a smaller one beside it.
+? Which slot is for overseas mail? | The right slot, with the blue sticker.
+! Ask a postal clerk to check whether your stamp is enough. | Is this stamp enough to send a postcard overseas, or do I need to add another one?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-breakfast-box-for-early-hike | 天没亮就出门，早餐能不能提前打包 | Asking for a packed breakfast before an early start | 问清打包早餐的预订截止、领取位置和冷热选择。
++ a packed breakfast | 打包带走的早餐
++ before the kitchen opens | 厨房开门之前
++ put your room number on it | 在上面写房号
++ pick it up at the desk | 去前台领取
+> We have breakfast included, but we're leaving for a hike at five forty-five tomorrow. Will there be anything to eat that early?
+< The breakfast room won't be open, but we can make a packed breakfast if you ask before nine tonight. You're in time.
+> That would help. Would the box have something we can eat without heating? We won't have anywhere to stop for breakfast on the drive.
+< Yes. It comes with a cheese sandwich, fruit and a little carton of juice. We don't put anything hot in the box.
+> Could we have two boxes then? One with the sandwich as it is, and one without butter if you can do that.
+< We can do that. I'll put your room number on both boxes and mark the one with no butter. The night receptionist will have them.
+> Should I come down fifteen minutes early, or will they be ready if we get to the desk at five thirty-five?
+< They'll be ready from five thirty. Pick them up at the desk when you hand in your keys. No need to go into the breakfast room.
+? What is the deadline to request a breakfast box? | Nine tonight.
+? Where do the guests collect the boxes? | At the reception desk.
+! Explain your early departure and ask for a packed breakfast. | We're leaving before breakfast opens. Could we pick up a packed breakfast at the desk?
+
+# devices | Devices | 网络与设备
+@ devices-hotel-tv-remove-cast-profile | 酒店电视投过屏，退房前怎么断开 | Disconnecting a phone from a hotel television | 分清停止播放、断开投屏和清掉电视保存的设备，不误删自己的东西。
++ stop casting | 停止投屏
++ remove a paired device | 移除配对设备
++ bring up the options | 打开更多操作
++ stay on your phone | 仍保留在你手机里
+> I connected my phone to the room television last night. I stopped the film, but is the television still paired with my phone?
+< It can be. Stopping the film isn't the same as disconnecting it. Is the phone's name still on the television's list of devices?
+> Yes. I see mine and something called Guest Tablet. Should I remove both? I'm checking out now.
+< Only remove the phone you paired. Guest Tablet is the tablet that belongs in the room, for the welcome screen and hotel directory.
+> If I remove my phone here, does it delete the film from my phone as well? I downloaded it for the flight.
+< No, the film stays on your phone. Highlight your phone's name and press the button with three dots to bring up the options.
+> The choices are Connect, Rename and Remove. I want Remove, not just naming it something different, right?
+< Right. After you choose Remove, go back to the list and make sure your phone no longer appears there.
+? Which device should the guest remove? | Only the phone they paired.
+? How can the guest check the removal worked? | Go back to the list and check the phone is gone.
+! Ask whether stopping a video also disconnects the phone. | If I stop casting, does it remove my phone from the television too?
+
+# access | Accessibility | 无障碍出行
+@ access-pool-transfer-lift-call-button | 游泳池有下水升降椅，怎么请人使用 | Asking about a lift into a swimming pool | 提前问清操作人员、呼叫位置和入水路线，不把升降椅当成自助设备。
++ lower into the water | 把人降入水中
++ a member of staff | 一位工作人员
++ by the shallow end | 在浅水区那头
++ wait on the dry side | 在干燥区域等候
+> I don't use ladders to get into pools. Is there a lift here that can lower me into the water?
+< Yes, we have one by the shallow end. A member of staff needs to operate it. It isn't something visitors switch on by themselves.
+> Is an operator available now? I'm here with a friend, but she hasn't helped with this equipment before.
+< Yes, the lifeguard can help. Press the button by the pool entrance and ask for the lift rather than trying to find someone at the far end.
+> Will I need to cross the wet tiles to reach the chair? I can walk a short way, but the wet floor is the part I'm worried about.
+< There's a dry path on the left as you come in. Wait on the dry side by the white bench, and the lifeguard will meet you there.
+> Could you tell me what to do when I want to get out? I usually stay in the shallow part for about fifteen minutes.
+< Tell the lifeguard before you get in, so you can agree where to meet when you're ready to leave the water.
+? Who can operate the lift? | A member of staff, such as the lifeguard.
+? Where is the agreed place to wait? | On the dry side by the white bench.
+! Ask whether the pool has a staff-operated lift and where to wait. | Is there a lift I can use to get into the pool? Where should I wait for a member of staff?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-market-flower-name-in-season | 花摊遇到不认识的花，怎么聊花期 | Asking a florist what's in season | 从花名聊到本地花期和怎么带回酒店，既能搭话也能听到实用信息。
++ in season | 正是当季
++ grown nearby | 在附近种的
++ keep them out of direct sun | 别让花直接暴晒
++ ask for a short bunch | 要一扎花茎短一点的
+> Those little yellow flowers are lovely. I see them in lots of shops here this week. What are they called?
+< They're daffodils. They're in season right now, and these were grown nearby. They should last for several days once they're in water.
+> I thought they were all open in the photos. Some of these look like long green buds. Do they open once I get them indoors?
+< Yes, the buds that are starting to show yellow should open. Choose a bunch with some open flowers and some closed ones if you want to watch them change.
+> I'm staying in a hotel and only have a glass, not a vase. Do you have any with shorter stems, so they won't tip over?
+< I can shorten this bunch for you. Keep them out of direct sun in the room, though. A cool place by a wall is better than the windowsill.
+> That's helpful. Do you sell these every weekend, or is this a short season? I'd like to tell my friend about your stall.
+< Probably for two more weekends. After that I usually start bringing tulips, depending on how warm the next couple of weeks are.
+? Which buds should open indoors? | The ones already starting to show yellow.
+? Where should the flowers go in the hotel room? | A cool place away from direct sun.
+! Ask about a locally grown flower you haven't seen before. | What are these flowers called? Are they grown nearby?
