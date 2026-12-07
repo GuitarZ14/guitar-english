@@ -1,0 +1,215 @@
+# airport | Air travel | 机场与航班
+@ airport-clock-time-gate-display | 手机没切时区，登机时间看哪个 | Checking which clock a boarding time uses | 把手机时间、当地时间和停止登机时间分开核对。
++ local time | 当地时间
++ boarding starts at | 开始登机的时间是
++ the gate closes at | 登机口关闭时间是
++ set the clock automatically | 自动设置时间
+> My boarding pass says three twenty, but my phone already says four. Did I miss the flight?
+< The airport clock says two. Your phone may still be showing the time at home.
+> Does three twenty mean the plane leaves then, or is that when we start boarding?
+< That's the departure time. Boarding starts at two forty and the gate closes at three.
+> Which screen should I use if the phone won't change time until I get online?
+< Use the big clock above the departure board. Check the board for the gate number as well.
+> So twenty minutes from now is still well before boarding starts? I need to fill my water bottle.
+< Yes. The refill station is next to gate eight. Your flight leaves from gate ten, just beyond it.
+? What time does the gate close? | At three.
+? Where is the large clock? | Above the departure board.
+! Ask what local time you need to be at the gate. | My phone is still on home time. What local time do I need to be at the gate?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-two-guests-one-room-key | 两个人出门时间不同，能多拿张房卡吗 | Getting a second key card for a room | 不用把房卡藏在门外，问同住人怎样核对身份后单独取卡。
++ a second key card | 第二张房卡
++ both names on the booking | 两个人的名字都在订单上
++ pick it up later | 稍后领取
++ keep the first card active | 让第一张卡继续有效
+> My sister and I are in the same room, but she'll arrive after I go out. Can she get her own key card?
+< Yes, if her name is on the booking. Let me check the room number and both names first.
+> It's room four oh eight. Her name should be under mine. Do I need to leave my card at the desk?
+< No. Keep yours. We can make a second card and keep the first one active.
+> She may not arrive until eleven. Is this desk still open, or do I need to meet her outside?
+< The night desk is open. She should show her photo ID and give your surname.
+> Can she use the second card in the lift straight away, or only to open our room?
+< It works for both. She can tap it in the lift to select the fourth floor.
+? Does the first card stop working? | No, the first card stays active.
+? What does the sister need at the night desk? | Her photo ID and the guest's surname.
+! Ask whether a registered guest can pick up a separate card after you leave. | My sister is on the booking. Can she collect her own card at the night desk?
+
+# transit | Getting around | 城市交通
+@ transit-bus-upper-deck-luggage-rule | 双层公交，上楼前行李放哪儿 | Bringing a suitcase on a double-decker bus | 想在上层看风景，先确认大行李该放哪儿、下车怎么取。
++ the upper deck | 公交上层
++ the luggage rack downstairs | 下层的行李架
++ keep the aisle clear | 不要挡过道
++ come down one stop early | 提前一站下楼
+> Is this the bus to the waterfront? I'd like to sit upstairs, but I've got this suitcase with me.
+< Yes. Leave the suitcase in the luggage rack downstairs. Bags that size can't go up the stairs.
+> The rack by the front door looks full. Is there another one near the middle of the bus?
+< There's a lower rack next to the rear door. Put the suitcase on its side so it doesn't roll into the aisle.
+> Can I still take my small backpack upstairs? It has my wallet and the things I need for the day.
+< Yes, keep that bag with you. Come downstairs one stop before you get off so you have time to collect the case.
+> Will the screen show the name of the stop before the waterfront, or should I count the stops?
+< Look for Fish Market on the screen. That's the stop just before the waterfront.
+? Where is there space for the suitcase? | On the lower rack next to the rear door.
+? When should the passenger come downstairs? | One stop before getting off.
+! Ask if you can carry a backpack upstairs while leaving a suitcase below. | Can I take my backpack upstairs if I leave my suitcase on the rack downstairs?
+
+# trains | Rail travel | 铁路与长途
+@ trains-short-platform-open-doors | 站台太短，在哪节车厢才能下车 | Getting off at a short train platform | 听懂哪些车门会打开，提前走到能下车的车厢。
++ a short platform | 较短的站台
++ the front four coaches | 前四节车厢
++ walk through the train | 从列车内部往前走
++ the doors won't open | 车门不会打开
+> I heard an announcement about a short platform. I'm in coach six. Can I get off at Meadow Halt from here?
+< Not from this coach. At that stop, the doors open only in the front four coaches.
+> Do I need to get out at the next station and get back on nearer the front?
+< No, you can walk through the train. Pass the cafe counter, and the next coach is number four.
+> I've got a big case in the rack. Is there room to stand with it near the fourth coach door?
+< There's an open space just inside the door. Keep the narrow walkway clear while you're waiting.
+> When should I move? I'd rather not push past people just as the train is stopping.
+< Start moving after we leave Green Hill. It's about five minutes from there to your stop.
+? Which coaches will open their doors at Meadow Halt? | The first four coaches.
+? Are passengers asked to get off and board again to move forward? | No, they can walk through the train.
+! Ask which doors open at the next stop because you have luggage. | Which coach doors will open at the next stop? I need time to move with my suitcase.
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-cafe-table-number-order | 咖啡馆先找座，还是先点单 | Ordering with a table number at a cafe | 弄清是否先占座、餐点送到哪里、饮品是不是自取。
++ find a table first | 先找张桌子
++ a table number | 桌号
++ order at the counter | 到柜台点单
++ collect it by the till | 在收银台旁自取
+> Do we sit anywhere and wait for someone, or should I order food at this counter?
+< Find a table first. Then give us its number when you order. We'll bring the hot food to you.
+> There's an empty table outside, but I can't see a number on top. Do outdoor tables work the same way?
+< Yes, check the little metal plate on the side. Outside numbers start at twenty.
+> Found it, twenty-four. If I order two coffees as well, will they come out with the sandwiches?
+< Collect the coffees by the till when we call your name. The sandwiches come to your table separately.
+> I may have to move inside if it starts raining. What should I do if I've already ordered?
+< Tell us your new table number before you move. We can change it on the order.
+? Where is the outdoor table number? | On a small metal plate on the side.
+? Which item does the customer collect? | The coffees.
+! Explain that you changed tables after ordering and give the new number. | We moved inside because of the rain. Could you bring our food to table six instead?
+
+# shopping | Shopping | 购物与付款
+@ shopping-souvenir-custom-name-proof | 纪念品刻错名字怎么办，先核对样稿 | Checking a custom engraving before it's made | 把拼写、大写和确认前可修改说清楚。
++ have a name engraved | 刻上名字
++ check a preview | 核对预览
++ use capital letters | 用大写字母
++ once you approve it | 确认之后
+> I'd like this small tag with my friend's name on it. Can you engrave the letters while I'm here?
+< Yes. It takes about twenty minutes once you approve the preview on this tablet.
+> Her name is Mei Lin. Could you put a space in the middle and make all the letters capitals?
+< Sure. There are two type styles. The one on the right has wider letters. The left one is thinner.
+> I like the thin one. The preview shows a dash in the middle, though. Could you take that out?
+< Yes. I'll leave just a space. Double-check the spelling before you press the green button.
+> That looks right. Do I pay now or when I come back for it?
+< Pay now, and keep the pickup slip. We'll put the tag in a paper envelope with your order number.
+? How long does it take after approval? | About twenty minutes.
+? What change does the customer request in the preview? | Remove the dash and leave a space.
+! Tell a shop clerk how you want a two-part name to appear. | Could you use capital letters and leave a space between the two names?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-boat-tour-outside-or-covered | 游船想坐外面，突然下雨怎么办 | Choosing a seat on a sightseeing boat | 先确认能否中途挪到有遮挡处，还能不能听导览。
++ an open deck | 露天甲板
++ a covered seat | 有遮挡的座位
++ stay seated while docking | 靠岸时坐好
++ hear the commentary | 听到讲解
+> Does this boat trip have seats outside? We'd like to take pictures without a window in the way.
+< Yes, there's an open deck upstairs. Below that, there's a covered section with benches.
+> If it starts to rain, can we go downstairs halfway through? The weather looks mixed today.
+< You can change seats while we're cruising. Stay seated during departure and while we're docking.
+> Do we need to reserve the covered seats, or are they available to everyone with a ticket?
+< Same ticket for both areas. We don't assign seats, so it helps to arrive ten minutes before boarding.
+> Can we still hear the English commentary outside? I don't want to miss the part about the bridge.
+< There's a speaker by the stairs. Sit near it if the wind makes the voice hard to hear.
+? When should passengers stay seated? | During departure and docking.
+? Where is the speaker on the open deck? | By the stairs.
+! Ask whether your ticket gives you access to sheltered seating if it rains. | If it rains, can we move to a covered seat with the same ticket?
+
+# rental | Rental cars | 租车自驾
+@ rental-notice-roadside-parking-cleaning | 停车牌写某天扫街，租车要挪走吗 | Reading a street-cleaning parking sign | 把允许停车的时间和禁止停车的区间先分清。
++ street cleaning | 道路清扫
++ no parking between | 某时段禁止停车
++ the other side of the street | 街的另一边
++ move it the night before | 前一晚就把车挪走
+> I'm visiting for two nights and parked by this sign. It says Wednesday, eight to ten. Can I leave the car here overnight?
+< You can leave it tonight, but it has to be gone before eight tomorrow. That's when they clean this side.
+> My hotel breakfast starts at eight. Could I move the car to the other side of the street this evening?
+< Check that side's sign. In this block it says Thursday, so you can park there until tomorrow evening.
+> Does the ban cover the whole street or just this block between the two signs?
+< On this stretch, it starts at this sign and ends just before the next junction. The arrows show the limits.
+> I'm going to move it now. Is the car park behind the library open if the other side is full?
+< Yes, it stays open all night. Use the entrance on Pine Lane, not the exit by the library doors.
+? When must the car leave this side? | Before eight tomorrow morning.
+? Where is the car park entrance? | On Pine Lane.
+! Ask whether a sign lists the allowed hours or the times you can't leave a car there. | Does eight to ten mean I can park then, or that I have to move the car?
+
+# devices | Devices | 网络与设备
+@ devices-map-offline-download-area | 没信号前，先把地图存到手机 | Saving a map for an area with no signal | 检查下载范围和大小，离线前先试一遍路线。
++ download an area | 下载一块地图区域
++ zoom out a little | 把地图缩小一点
++ check the file size | 看下载文件的大小
++ offline directions | 离线导航
+> I'm going to the hills tomorrow. How can I save the map so it works even if my phone loses signal?
+< Open Offline Maps and choose an area to download. The blue box shows exactly what will be saved.
+> The trail starts inside the box, but the village where I'm staying is outside it. Can I include both?
+< Zoom out a little until they're both inside. Check the file size at the bottom before you download it.
+> It says eighty megabytes. Will the map still give me live bus times when I'm offline?
+< No, not live times. Save a copy of the bus timetable too if you need to check the last bus.
+> The download finished. What's a quick way to check the map will work when we're up there?
+< Turn on airplane mode now and open the area. If the road names still appear, the map is saved.
+? What shows which area will be downloaded? | The blue box.
+? Are live bus times available offline? | No, save the timetable separately.
+! Ask how to check that a map has been saved before leaving Wi-Fi. | Can I test this map in airplane mode before I leave?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-broken-suitcase-zipper-slider | 行李箱拉链拉了还开，能先修拉头吗 | Asking to fix a suitcase zipper | 区分拉头和整条拉链更换，先确认修好时间。
++ the zipper opens behind the pull | 拉头拉过后拉链还是开着
++ replace the slider | 更换拉头
++ the teeth are still intact | 拉链齿没坏
++ ready this afternoon | 今天下午能取
+> My suitcase zipper closes at the front but opens again behind the pull. Do I need a whole new zipper?
+< Let me check the teeth. They look intact. The slider is loose, so we may only need to replace that part.
+> My train leaves at six. If you have the part here, could you finish it by four?
+< I have the right size. Leave the empty case with me now, and you can collect it at three thirty.
+> Is that cheaper than changing the whole zipper? I don't need the new pull to match the old color.
+< Yes, the small repair is twelve euros. The replacement is black, even though your old one was silver.
+> That's fine. Can we test it with the case standing up before I take it away?
+< Of course. We'll close it twice before you pay. Keep the slip so I can find your case when you return.
+? What part may need replacing? | Just the slider.
+? When can the customer collect the case? | At three thirty.
+! Ask a repair shop to check the slider before quoting for a whole zipper. | Could you check the slider first? I'd rather not replace the whole zipper if the teeth are fine.
+
+# access | Accessibility | 无障碍出行
+@ access-hotel-door-alarm-flashing-alert | 酒店能不能加一个灯光提醒 | Asking about a visual alert in a hotel room | 先说听不清普通提示音，再逐项确认门铃和安全警报。
++ a flashing light | 闪光灯提示
++ a visual doorbell | 灯光门铃
++ a separate fire alarm | 独立的火警报警器
++ test it together | 一起测试
+> I can't always hear a knock on the door. Is there a room with a light that flashes when someone rings?
+< Room two ten has a visual doorbell by the bed. It's available tonight if you want to move there.
+> Does the same light come on for the fire alarm, or is there a different light for that?
+< The fire alarm has a separate flashing light in that room. It's on the wall above the wardrobe.
+> Can you show me how the doorbell works before I move my bags? I need to see where the light is.
+< Yes. I'll ring from the hall while you're inside, so you can see it from the bed.
+> Great. If I need more towels later, can I ask you to ring rather than knock?
+< Yes. I'll put a note on your booking to tell our team to use the doorbell.
+? What room has the visual doorbell? | Room two ten.
+? Where is the separate alarm light? | On the wall above the wardrobe.
+! Ask to test the doorbell lights in your room with a staff member. | Could we test the doorbell together? I want to make sure I can see the light from the bed.
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-postcard-artist-print-signature | 市集遇到插画师，怎么聊一张画 | Talking to an artist about a print | 区分原画和印刷品，问作品里画的是哪里。
++ an original sketch | 原始手稿
++ a print of the drawing | 画作的印刷品
++ drawn from life | 实地写生画的
++ sign it on the back | 在背面签名
+> I like this picture of the three boats. Did you draw it yourself, or is it from an old photo?
+< I drew it from life last winter. The original is at home. This one is a print of the drawing.
+> Do the boats still sit against that low stone wall? I'd love to see the place while I'm in town.
+< They're usually there in the morning. From the market, walk past the bakery and take the first left.
+> Thanks. Do you have this print in a small size? I don't want to bend it in my backpack.
+< Yes, the smaller ones are in the wooden box. I'll give you a board to keep yours flat.
+> Great. Would you mind signing it on the back? My friend likes to know who made the pictures I bring home.
+< Not at all. I'll write my name and the place beneath it, so you won't have to remember the spelling.
+? Is the item on sale the original drawing? | No, it's a print.
+? When are the boats usually there? | In the morning.
+! Ask politely whether an artist can sign a print and name the place in it. | Would you sign this print on the back and write down where you drew it?
