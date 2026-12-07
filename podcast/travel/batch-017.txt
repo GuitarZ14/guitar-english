@@ -1,0 +1,215 @@
+# airport | Air travel | 机场与航班
+@ airport-mobile-pass-no-barcode | 登机牌有座位却没有二维码 | A boarding pass with no barcode | 分清座位已分配和登机牌已签发，问清证件核验在哪儿办。
++ a boarding pass | 登机牌
++ a blank barcode box | 空白的条码区域
++ a document check | 证件核验
++ a paper pass | 纸质登机牌
+> My phone shows seat thirty A, but the barcode box is blank. Can I still go through security with this screen?
+< Not yet. It shows your seat, but the boarding pass hasn't been issued. Look for the message below your name.
+> It says document check required. Do I go to the gate to show my passport, or can you do that here?
+< Go to desk six in the check-in hall. Take your passport and the confirmation for your onward flight.
+> Is it the same line as the bag drop? I only have a backpack and don't need to check anything in.
+< Use the shorter line on the left, under the document check sign. The line on the right is for bags.
+> Once they've checked everything, will the barcode appear on my phone, or do I need to ask for paper?
+< They'll give you a paper pass. If the app updates afterward, you can use either one at the scanner.
+? Where should the passenger go for the document check? | To desk six in the check-in hall.
+? Which line should a traveler with no bags to check use? | The shorter line on the left.
+! Ask what to do when your seat appears but your boarding pass has no barcode. | My seat is on the screen, but there's no barcode. Where can I get my boarding pass issued?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-room-light-card-slot | 房卡拿走，房里就断电吗 | Keeping a device charged in a hotel room | 分清门卡取出后会停电的插座，以及仍供电的位置。
++ a card slot by the door | 门边的插卡槽
++ a switched outlet | 受开关控制的插座
++ stay on | 保持通电
++ unplug before checkout | 退房前拔掉插头
+> When I take the room card out, the lights switch off. Does that also stop my camera battery from charging?
+< It depends where you plug it in. The outlets by the bed turn off about a minute after you take the card.
+> I'm only going out for breakfast. Is there an outlet that stays on without leaving the card in the room?
+< Use the one next to the desk lamp, with a small green dot. It stays on when the card is out.
+> There are two sockets behind the desk. Does the green dot mean that both of them will work?
+< Only the upper one. The lower one goes off with the ceiling lights. I can show you on this diagram.
+> Great. If I check out but leave the charger behind, will housekeeping be able to hold it for me?
+< Call the desk with your room number if that happens. We'll log any item we find and tell you where to collect it.
+? How soon do the outlets by the bed turn off? | About a minute after the card comes out.
+? Which outlet stays on? | The upper socket by the desk lamp with a green dot.
+! Ask which socket you can use while you're out of the room. | Which outlet keeps charging my device when I take the room card out?
+
+# transit | Getting around | 城市交通
+@ transit-road-closed-pedestrian-route | 路封了，步行也不能过吗 | Walking around a closed road | 别照着汽车绕行线走，问有没有从侧边通过的行人通道。
++ closed to traffic | 禁止车辆通行
++ a pedestrian route | 行人路线
++ a temporary walkway | 临时步道
++ the far end of the bridge | 桥的另一头
+> I'm walking to the riverside market. The map sends me over this bridge, but there's a road closed sign.
+< The bridge is closed to cars. People on foot can still use the temporary walkway on the east side.
+> Is that the narrow path by the orange fence? I don't see any arrow from where we're standing.
+< Yes. Walk past the first barrier and turn left at the sign with a person on it. Keep inside the fence.
+> I'm pushing a suitcase. Does the walkway have steps, or can I roll the bag the whole way?
+< It's flat until the far end, where there's a short ramp. Stay on that ramp rather than taking the stairs.
+> Good. When I come off the bridge, how do I tell which way the market is?
+< Turn right at the bakery. The market is just past the bike stands, about three minutes from the bridge.
+? Which side of the bridge has a path for people on foot? | The east side.
+? What should the traveler use instead of stairs? | The short ramp at the far end.
+! Ask if a closed bridge has a route you can use with a rolling suitcase. | Is the bridge closed to people on foot too? Is there a route without steps for my suitcase?
+
+# trains | Rail travel | 铁路与长途
+@ trains-window-blind-glare | 火车上太晒，怎么调公共遮阳帘 | Asking to lower a shared train blind | 和同排乘客商量先放一半，没反应时找对开关。
++ glare on the screen | 屏幕反光刺眼
++ lower the blind | 把遮阳帘放下来
++ halfway down | 放到一半
++ a shared control | 共用的控制按钮
+> Excuse me, would you mind if I lower the blind a little? The sun is making my laptop hard to see.
+< Not at all. Could we leave it halfway down? I'd still like to see the river when we pass it.
+> Halfway is fine. I tried the little switch under the window, but nothing moved. Is that the right one?
+< That one controls the table light. The blind switch is on the wall beside your shoulder, with up and down arrows.
+> Found it. Do I hold the down arrow, or press it once and wait for the blind to stop?
+< Hold it until the blind is where you want it. Let go when it reaches the middle of the window.
+> There we go. Is that low enough for the glare without blocking the view for you?
+< That's perfect. When we reach the tunnel, you can put it up again if you need more light.
+? Why did the traveler want to lower the blind? | Sun glare made the laptop hard to see.
+? How do you stop this blind halfway? | Hold the down arrow and release it in the middle.
+! Ask a seatmate if you can lower the blind to a compromise position. | Would you mind if we lower the blind halfway? The sun is shining on my screen.
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-choose-fish-bones-menu | 不会挑鱼刺，怎么问清楚再点 | Asking if a fish dish has bones | 区分整鱼和鱼柳，问清替换和配菜。
++ served whole | 整条上桌
++ a fish fillet | 鱼柳、鱼片
++ small bones | 小鱼刺
++ served on the side | 另放在旁边
+> The grilled fish looks good. Does it come as a whole fish or as a piece without the head and tail?
+< The fish on the lunch menu comes whole. If you'd rather have a fillet, we have one on the other page.
+> I'll look at that. Does the fillet have any small bones? I'm ordering for my son, and he doesn't like picking them out.
+< The kitchen removes the bones we can find, but there may still be a few. The fish cakes are made with minced fish, so they're easier to eat.
+> Let's try the fish cakes, then. Do they come with chips, or can we have rice instead?
+< You can choose either. The rice is plain, and it costs the same as the chips.
+> Rice, please. Can you put the lemon sauce on the side? He likes to try just a little first.
+< Yes, I'll ask the kitchen for a small dish of sauce so you can add as much as you like.
+? How is the grilled fish on the lunch menu served? | It comes as a whole fish.
+? What side does the customer choose? | Plain rice.
+! Ask if a different fish dish is easier to eat without picking out bones. | Is there a fish dish with fewer bones? I'd like something easy for my son to eat.
+
+# shopping | Shopping | 购物与付款
+@ shopping-rain-jacket-waterproof-label | 防泼水和防水外套怎么挑 | Choosing a jacket for steady rain | 看清防水标签，再试帽兜和能不能套在厚衣服外。
++ water-resistant | 防泼水
++ waterproof | 防水
++ taped seams | 压胶接缝
++ try it over a sweater | 套在毛衣外试穿
+> I need a jacket for a long walk tomorrow. The label says water-resistant. Is that the same as waterproof?
+< Not quite. That one handles light showers. For steady rain, look at this model with taped seams.
+> I have a thick sweater in my bag. Could I try this jacket over it before choosing a size?
+< Of course. Start with medium. Lift your arms after you zip it up to see if it pulls at the shoulders.
+> The shoulders are fine, but the hood drops over my eyes. Can I tighten it without changing jackets?
+< Pull the short cord at the back of the hood. The side cords just shape the opening around your face.
+> That feels better. The bright one has the same hood, right? I'd rather be easier to see in the rain.
+< That one is the same model. Medium is on this rack, next to the dark green jackets.
+? Which jacket does the clerk suggest for steady rain? | The one with taped seams.
+? Which cord helps keep the hood out of the customer's eyes? | The short cord at the back.
+! Ask to test a jacket over your warm clothes and adjust the hood. | Could I try it over my sweater and check whether the hood can be tightened?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-binocular-rental-deposit | 看鸟想借望远镜，押金怎么交 | Borrowing binoculars at a nature reserve | 先试清晰度，问押金和归还处，不用把证件留在柜台。
++ borrow a pair of binoculars | 借一副双筒望远镜
++ adjust the focus | 调焦
++ pay a refundable deposit | 交可退押金
++ return it to the visitor desk | 还到游客服务台
+> Do you lend binoculars here? There's a bird on the far side of the lake, and we can't see it clearly.
+< Yes. Borrow this pair for up to two hours. There's a ten-pound deposit, but we don't need to keep your passport.
+> That's fine. Can I see whether they work with my glasses before I pay anything?
+< Of course. Fold the rubber cups down and turn the big wheel until the sign across the room is clear.
+> Good, I can read it now. Do we have to bring them back here or to the hut by the far gate?
+< Bring them to this desk before four. The hut only lends maps and doesn't handle deposits.
+> When I get the deposit back, do I need the whole receipt or the little tag attached to the strap?
+< Keep the receipt. The tag is just for us to tell which pair we lent you.
+? How long can the visitor borrow the binoculars? | Up to two hours.
+? Why should the visitor keep the receipt? | They need it to get the deposit back.
+! Ask to try the focus and confirm where to return a borrowed item. | Can I try focusing these first? Where should I bring them back afterward?
+
+# rental | Rental cars | 租车自驾
+@ rental-roadside-wiper-control | 租来的车，后雨刷怎么关 | Turning off the rear wiper in a rental | 停好后再查拨杆，分清前雨刷、后雨刷和喷水。
++ rear wiper | 后雨刷
++ the right-hand stalk | 方向盘右边的拨杆
++ a ring at the end | 末端的旋钮
++ the off mark | 关闭标记
+> I'm in the rental lot. The back wiper keeps moving, but the front ones are off. Which control should I use?
+< With the car stopped, look at the right-hand stalk by the steering wheel. The end has a little ring.
+> I see it. There are two pictures of windows. How do I tell which one is for the back?
+< The square picture is the rear window. Turn its ring until the white line points at the off mark.
+> Done. It stopped, but when I pushed the whole stalk away earlier, water sprayed on the back window.
+< That's the washer. Turning the end ring changes the rear wiper setting without spraying anything.
+> If it rains on the motorway, can I set the back wiper to move once in a while instead of constantly?
+< Yes, the first mark after off is intermittent. Set it before you leave if you think you'll need it.
+? Which picture represents the rear window? | The square one.
+? What happens when the stalk is pushed away? | It sprays washer fluid onto the rear window.
+! Ask a rental agent how to use the rear wiper before you drive away. | Could you show me which control turns the rear wiper off before I leave?
+
+# devices | Devices | 网络与设备
+@ devices-travel-sim-top-up-currency | 旅行流量用完，充值买流量还是余额 | Topping up a prepaid travel SIM | 充值余额不会自动增加流量，确认还要在哪一步买数据包。
++ top up the balance | 账户余额充值
++ buy a data pack | 买流量包
++ take it from your credit | 从账户余额扣
++ check the remaining data | 查看剩余流量
+> My travel SIM has run out of data. This page offers ten euros of credit. Is that the same as a data pack?
+< No, the credit sits in your account. After adding it, you still have to choose a pack on the next page.
+> There are two packs for ten euros. One says daily and one says weekly. Are they the same amount of data?
+< The daily pack has five gigabytes for one day. The weekly pack has three gigabytes that last seven days.
+> I leave in four days and mainly need maps. Can I choose the week pack and pay from the credit I just added?
+< Yes. Choose balance at checkout. If you choose card again, the credit will just stay in your account.
+> It says purchased, but the data number hasn't moved yet. How can I tell when the pack is ready?
+< Wait for the text message. Then reopen the usage page; it should show three gigabytes under remaining data.
+? What happens after the traveler adds credit? | They still have to buy a data pack.
+? How long does the smaller pack last? | Seven days.
+! Ask how to purchase a weekly pack without putting a second charge on your card. | Can I use the credit I already added to buy this weekly data pack?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-locker-only-coin-return | 储物柜要硬币，取物时退不退 | Using a coin locker that returns your coin | 看清是可退硬币还是租金，取东西时别把硬币落在托盘。
++ a coin-operated locker | 投币储物柜
++ the right coin | 面值合适的硬币
++ take the key with you | 把钥匙带走
++ a coin return tray | 退币托盘
+> Can I leave this small bag in a locker? The screen is off, but there's a little slot by the handle.
+< The electronic ones are full. This older locker takes a one-pound coin, and the coin comes back when you open it.
+> The only change I have is two fifty-pence coins. Do they work if I put them in one after the other?
+< No, it needs a single one-pound coin. The shop by the entrance can change those two for you.
+> Once I turn the key, do I take it with me, or leave it in and remember the locker number?
+< Take the key with you. The number is printed on its tag, so you don't need to write it down.
+> When I come back, where does the coin come out? I don't want to leave it behind.
+< Look in the little tray below the slot after you unlock the door. The coin drops into that tray.
+? What kind of coin does the locker take? | A single one-pound coin.
+? Where is the locker number printed? | On the key tag.
+! Ask whether a locker fee is returned and where to find the coin afterward. | Will I get my coin back? Where do I collect it when I open the locker?
+
+# access | Accessibility | 无障碍出行
+@ access-guide-dog-museum-entry | 带导盲犬进展馆，路线怎么走 | Entering a gallery with a guide dog | 先问导盲犬可不可以进，再确认宽一点的入口和休息位置。
++ a guide dog | 导盲犬
++ the wider entrance | 较宽的入口
++ go through the side gate | 走侧门
++ a bowl of water | 一碗水
+> I'm visiting with my guide dog. The sign at the front says no pets. Which entrance should we use?
+< Guide dogs are welcome here. I can open the wider side gate so you don't have to use the turnstile.
+> Thanks. Do I show my ticket to you, or do I need to scan it on the other side?
+< I'll scan it here. The audio guide desk is straight ahead, about ten steps past the side gate.
+> Is there somewhere we can stop for a minute before the tour? My dog could use a little water.
+< There's a bench in the small courtyard. I'll bring a bowl of water while you wait there.
+> Will the group meet in the courtyard, or should I come back to the audio guide desk first?
+< Come back to the desk at half past eleven. The guide will meet everyone next to the ticket reader.
+? Which gate avoids the turnstile? | The wider side gate.
+? Where will the staff member bring water? | To the courtyard bench.
+! Tell a museum worker you have a guide dog and ask for the easiest entrance. | I'm here with my guide dog. Is there a wider entrance we can use?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-harbor-knot-demonstration | 码头遇到打绳结的人，怎么开口请教 | Asking someone to show you a rope knot | 看对方忙不忙，先用一句问题开场，再确认能不能拍演示。
++ tie a knot | 打绳结
++ a loose end | 绳子的活动端
++ loop the rope around | 把绳子绕一圈
++ film just your hands | 只拍你的手
+> I've been watching you tie that rope. Would you mind showing me what you did when you're done with the boat?
+< Sure. Give me a minute to finish this line. Then I'll show you with a short piece of spare rope.
+> Thanks for taking the time. Is the blue end the one I move, or should I hold it still?
+< Move the blue end. Keep the other end still and watch the loop I make around my hand.
+> I think I've got it. Could I film just your hands so I can remember the order?
+< That's fine, but please keep the people on the boat out of the shot. We can stand by that plain wall.
+> This angle works. Would you do it a little slower this time? I missed where the end came through.
+< Of course. I'll stop just before I pull it tight, so you can see where the two ends cross.
+? What will the worker use for the demonstration? | A short piece of spare rope.
+? Who should stay out of the video? | The people on the boat.
+! Ask if it's okay to film only someone's hands while they show you a technique. | Could I film just your hands while you show me? It would help me remember the steps.
