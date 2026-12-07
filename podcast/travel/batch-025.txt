@@ -1,0 +1,179 @@
+# airport | Air travel | 机场与航班
+@ airport-tray-table-wont-stay-up | 飞机小桌板扣不上，怎么告诉乘务员 | Reporting a tray table that won't stay up | 用英语描述小桌板扣不上的情况，在推离登机口前请乘务员检查。
++ won't stay up | 合起来但固定不住
++ the latch won't catch | 卡扣扣不上
++ keep your bag under the seat | 把包放稳在座位下方
++ a seat across the aisle | 过道另一边的座位
+> Excuse me, this tray table won't stay up. I push it back in, but when I let go, it drops open again.
+< Thanks for telling me. Can I have a look at the latch? We're still at the gate, so there's time to check it before we move.
+> Here you go. The little handle turns, but it doesn't seem to catch. I haven't put anything heavy on the tray.
+< I can see it. Please don't hold it shut yourself for takeoff. I'll check if the seat across the aisle is empty.
+> Can I leave my coat in this overhead bin if I move? My small bag can go under the seat, but the coat's already up there.
+< That's fine. Keep the bag with you and leave your coat where it is. I'll let you know as soon as I see the final seat list.
+> My cousin is next to me. If there are two free seats together, it'd be nice not to split up, but we can if we have to.
+< I've found one free seat across the aisle. You can still talk to each other. It's twenty-two C; please move over before we close the doors.
+? What's wrong with the tray table? | The latch doesn't keep it shut.
+? Where will the traveler move? | Across the aisle to twenty-two C.
+! Report that the latch turns but doesn't hold the tray up. | The little handle turns, but the tray won't stay up. Could you take a look?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-cafe-espresso-top-up-separate-hot-water | 拿到小杯咖啡，怎么要一小壶热水 | Asking for hot water on the side with coffee | 点错浓缩咖啡时，问能不能加水自调，不把它错当成续杯。
++ a small jug of hot water | 一小壶热水
++ make it less strong | 把它调淡一点
++ a cup with more room | 容量更大的杯子
++ no extra charge | 不另外收费
+> I ordered a black coffee, but this is a tiny cup. Is it a plain espresso, or is there another drink still coming?
+< That's the coffee you ordered. Here, a short black means an espresso. The long black comes in a bigger cup with hot water.
+> I see what I ordered now. Could I have a small jug of hot water to make it less strong without ordering a second coffee?
+< Of course. I'll bring a cup with more room as well. This one is too small to add more than a spoonful of water.
+> Do I need to carry this to the counter, or will you bring the water here? I'm waiting for my toast at this table.
+< Stay here. The water and the bigger cup will come with the toast. There's no extra charge for either of them.
+> Thanks. Could you leave the water separate rather than pouring it in? I might only want a little.
+< Sure. We'll leave the espresso as it is. The jug has a handle, and I'll set it beside the empty cup.
+? Why will the server bring a larger cup? | The espresso cup has very little room for water.
+? Will the hot water cost more? | No, there's no extra charge.
+! Ask for hot water on the side so you can adjust the strength yourself. | Could I have some hot water on the side? I'd like to add it myself.
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-market-try-ceramic-mug-dishwasher | 买手工杯子，能进洗碗机吗 | Checking care instructions for a handmade mug | 分清可以进洗碗机和建议手洗，问是否有便于送礼的说明。
++ put it in the dishwasher | 放进洗碗机
++ wash it by hand | 用手洗
++ the gold rim | 金色杯沿
++ a little care card | 一张保养说明卡
+> I like this handmade mug, but it's a gift for someone who puts nearly everything in the dishwasher. Will this one be all right?
+< The plain blue mug can go in the dishwasher. This one with the gold rim is better washed by hand.
+> Is the gold just for decoration? I thought the two cups used the same glaze apart from that little line.
+< The blue glaze is the same. The gold was added later and can wear off with repeated machine washing. It's also best not to put that one in the microwave.
+> Then I'll get the plain blue. Does it come with a little care card? I'd rather give them instructions than try to remember this later.
+< It does. I'll tick the dishwasher line on the card and put it inside the box. If they want to ask about the glaze, my email is at the bottom.
+> I have to pack it in my suitcase. Could you keep the handle from pressing straight against the side of the box?
+< Sure. I'll put a paper pad around the handle and leave the mug upright, then you can tuck clothes around the outside of the box.
+? Which mug can go in the dishwasher? | The plain blue one.
+? What's inside the box besides the mug? | A care card with the dishwasher line ticked.
+! Ask whether a mug with a gold rim should be washed by hand. | Can this gold-rimmed mug go in the dishwasher, or should it be washed by hand?
+
+# transit | Getting around | 城市交通
+@ transit-route-sign-temporary-busbay-letter | 临时上车点不是原站台，字母怎么看 | Reading a temporary bus bay notice | 听清同名临时站摆在哪侧，以及只看线路号码为什么不够。
++ temporary bus bay | 临时公交停靠位
++ use the side entrance | 从侧入口走
++ before the roundabout | 进入环岛之前
++ a black letter on white | 白底黑字的字母
+> Is this where bus 18 leaves for the university? The board says temporary boarding in bay F. I can see a painted F on the ground here.
+< This painted F is normally right, but it's closed today. The temporary bays have letters on folding signs, not letters on the pavement.
+> Do I go back through the main hall to get there? The screen doesn't show an arrow.
+< No, use the side entrance by the coffee kiosk. Once you're outside, walk along the fence and stop before the roundabout.
+> There are three buses showing eighteen in their windows. Are they all going to the main university entrance? I need the science building, not the sports field.
+< Wait at the white sign with a black F. Make sure the front of the bus says University Main Gate. The other buses turn off at the sports field.
+> Have I still got time for the next one? It took me almost five minutes to figure out where this was.
+< Yes, the next one pulls in at twelve past, then leaves two minutes later. It won't board at the old painted F even if it runs late.
+? What kind of sign marks the correct temporary bay? | A white folding sign with a black F.
+? What destination should the front of the bus show? | University Main Gate.
+! Ask if the painted bay is in use or whether you need to use a temporary stop. | Is this painted bay still in use, or should I go to a temporary stop?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-botanic-return-path-one-way | 植物园单行步道，错过花房怎么绕回来 | Reaching a greenhouse on a one-way trail | 读懂箭头方向和回接路线，避免逆着狭窄的步道走。
++ a one-way path | 单行步道
++ loop back past | 绕回来经过
++ a path through the lawn | 穿草坪的那条小径
++ allow another fifteen minutes | 额外留十五分钟
+> We walked past the orchid house because we thought the path looped back past it. Can we turn round and go back this way?
+< This bit is a one-way path. It's narrow, and we don't want people meeting head on. Keep going until you reach the pond.
+> At the pond there are arrows for the cafe and the gift shop. Which way takes us back to the orchid house?
+< Follow the cafe sign, then take the path through the lawn before you reach the cafe. It joins the main path just before the orchid house.
+> Does that mean we need to show our garden tickets again? The person with the tickets is already at the gift shop.
+< No. That route stays inside the garden the whole time. Allow another fifteen minutes if you want to get back to the gift shop afterwards.
+> We don't want to miss the greenhouse again. What's on the door? The sign I saw just had a plant name on it.
+< Look for a green door with a purple flower above it. The entrance is on the path side; don't follow the nursery signs into the service yard.
+? Where should visitors go before taking the lawn path? | Follow the cafe sign from the pond.
+? What identifies the greenhouse door? | A green door with a purple flower above it.
+! Ask how to reach an exhibit you passed without walking against the arrows. | We walked past the orchid house. Is there a way back without going against the arrows?
+
+# devices | Devices | 网络与设备
+@ devices-map-orientation-north-up | 地图一直转，怎样让北方固定在上面 | Keeping north at the top of a map | 分清蓝点方向和地图朝向，把画面固定后再看懂街名。
++ the map keeps spinning | 地图一直转动
++ north stays at the top | 北方一直显示在上面
++ face the same way | 朝同一个方向
++ watch for the street name | 留意街名
+> Can you help me with this map? Every time I turn to look at the street, the whole map spins, and I lose the bakery I was using as a landmark.
+< Do you see a little compass in the corner? Tap it once so north stays at the top. Then the streets won't move when you turn.
+> The street is still there now. The blue arrow coming out of my location points down, though. Does that mean I should walk down the screen?
+< It shows which way your phone is facing. We're going to Pine Street, which is uphill. Hold your phone level and look up at the street, too.
+> I can see a road going up next to the bakery, and one going up by the park. Which one do we want?
+< Take the one by the bakery. Watch for the street name on the wall: it changes to Pine Street after the little bridge, not before it.
+> If I start voice directions later, can I let the map turn again? I only need it fixed while we're working out where we are.
+< Yes, tap the compass again if you prefer that view. But leave it fixed until we've crossed the bridge; then we know we're on the right street.
+? What does the arrow near the blue dot show? | Which way the phone is facing.
+? When does the road become Pine Street? | After the little bridge.
+! Ask someone to stop the map from turning while you check a street. | Could you help me keep north at the top while I check this street?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-wet-swimsuit-bag-before-checkout | 退房了，湿泳衣怎么带走 | Packing a wet swimsuit before checking out | 找能装湿衣物的袋子，把泳衣和干衣物分开，不错拿酒店洗衣袋。
++ wring it out | 把水拧掉
++ a leakproof bag | 不漏水的袋子
++ keep it away from the dry clothes | 和干衣物分开
++ hang it up when you arrive | 到了以后挂起来晾
+> Have you got a bag I can put a wet swimsuit in? We're checking out now, and everything else in my suitcase is dry.
+< There's a thin laundry bag in the room, but I wouldn't use that. It has air holes, so water could leak out.
+> I can wring the swimsuit out again, but we won't get to the next hotel for about four hours. Is there a bag that seals?
+< We have sealable bags for wet towels by the pool desk. Ask for a small one. They're separate from the bags the staff uses for laundry.
+> The pool desk wasn't open when I walked past. Is there anyone else who can get one? Our ride is due in ten minutes.
+< I'll ring the porter. He can bring a bag here. You can wait at this end of the desk, beside the smaller luggage trolley.
+> Should I just seal it and put it in my case, or is there something else I should do before the ride?
+< Press out most of the air first, and keep the bag away from the dry clothes if you can. Hang the swimsuit up as soon as you get to the next place.
+? Why isn't the thin room laundry bag a good choice? | It has air holes that water could leak through.
+? Who will bring a bag to reception? | The porter.
+! Ask for a sealable bag to keep a wet swimsuit separate from dry clothes. | Do you have a bag that seals? I'd like to keep this wet swimsuit away from my dry clothes.
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-local-parade-practice-not-today | 听见鼓队排练，游行不是今天吗 | Asking when a local parade actually starts | 从街上的鼓声搭话，分清彩排和正式游行，记下观看地点。
++ a run-through | 一次完整的彩排
++ set off from the square | 从广场出发
++ a good spot to watch | 一个适合观看的位置
++ join the crowd | 跟人群一起去看
+> Is that the start of the parade? I heard drums from the next street and came out to see, but there aren't many people watching.
+< It's just a run-through. The parade isn't until tomorrow. They always practice the first corner without the big floats.
+> Oh, I'm here tomorrow morning too. What time do they set off? I'd love to see the whole thing rather than two minutes from a distance.
+< They set off from the square at eleven, then go past the fountain. If you stand by the post office, you'll see them come out into the wide street.
+> Does it get very crowded by the post office? I'm not bothered about being right at the front, as long as I can see.
+< It gets busy closer to eleven. Come by half past ten if you want a good spot to watch. The steps beside it are a bit higher than the street.
+> My friend might be coming from the station. Can she cross the wide street once the parade starts, or should we meet before?
+< Meet on this side before it starts, if you can. Once the drums go past, she'll have to wait for a gap before she can cross.
+? What did the visitor hear today? | A run-through, not the actual parade.
+? Where should the visitor go for a good view? | By the post office.
+! Ask whether the music is the real parade or a rehearsal. | Are the drums part of the parade, or are they doing a run-through?
+
+# rental | Rental cars | 租车自驾
+@ rental-trip-odometer-reset-before-drive | 想记录自驾里程，别认错两个数字 | Finding the trip meter in a rental car | 分清总里程和可重置的短途里程，在停车状态下记录一天开多远。
++ trip meter | 短途里程表
++ the car's total mileage | 车的总里程
++ hold the button down | 长按按钮
++ set it back to zero | 归零
+> We're planning to record how far we drive each day. Which number on the dashboard is for this trip, the small one or the big one?
+< The large number is the car's total mileage. The small number with a decimal point is the trip meter. You can reset that one.
+> I see Trip A and Trip B on two screens. Can we use one for today and the other for the whole holiday?
+< Yes. Pick A for the day and B for the whole trip. Then clear only A each morning. That keeps B running across the days.
+> How do I set A back to zero without resetting B? We're still in your lot, so I can try it now.
+< When Trip A is on the screen, hold the little button down until it shows zero. A short press just changes the screen.
+> Good. And if I write down both numbers when I bring the car back, which one goes on the return form?
+< Write the large total mileage on the form, not your Trip A or B reading. The form has a space marked Odometer.
+? Which meter can be cleared each morning without losing the whole-trip reading? | Trip A, if B is used for the whole trip.
+? Which number belongs on the return form? | The car's total mileage.
+! Ask how to reset a trip meter without touching total mileage. | Which number is the trip meter? I'd like to set it to zero before we leave.
+
+# access | Accessibility | 无障碍出行
+@ access-museum-no-scent-room-route | 香味展区不想进，能绕过吗 | Finding a route that avoids a scented exhibit | 先说明需要避开香味，再问同一楼层如何绕路去下一展厅。
++ strong scents | 浓烈的香味
++ bypass that room | 绕过那个房间
++ not connected to that gallery | 不和那间展厅相通
++ rejoin your group | 回去跟同行的人会合
+> The sign says the next room has a fragrance display. Strong scents give me a headache. Is there a way to see the rest without walking through it?
+< Yes. Instead of turning into that room, stay in this hall and take the glass door just past the stairs. It leads to a plain corridor.
+> Will that go into the same ventilation system? I was hoping to avoid the smell, not just look at the exhibit from outside.
+< That corridor isn't connected to the fragrance gallery. You might notice the smell for a moment here in the hall, but the glass door takes you away from it.
+> Where does the corridor come out? I'm with two friends, and they still want to spend a few minutes in the scented room.
+< You'll see a wall with large landscape paintings. Wait by the bench there, and your friends can rejoin you from the next doorway.
+> That's great. Do I need the lift or stairs to reach the bench? I don't want the rest of the group looking on another floor.
+< No, it's all on this floor. Look for the green wall sign if you want to rejoin the main route after that.
+? Which door leads to the alternate corridor? | The glass door just past the stairs.
+? Where can the group meet again? | By the bench at the wall of landscape paintings.
+! Ask how to skip a scented display while seeing the rest of the museum. | Is there a way to bypass the scented room and join the route after it?
