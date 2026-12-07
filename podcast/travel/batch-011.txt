@@ -1,0 +1,136 @@
+# airport | Air travel | 机场与航班
+@ airport-terminal-shuttle-security | 转航站楼要不要再安检 | A shuttle between terminals | 听清换航站楼时的路线和行李安排。
++ airside shuttle | 安检区内的接驳车
++ departures level | 出发层
++ through-checked | 已直挂到最终目的地
++ runs every ten minutes | 每十分钟一班
+> My boarding pass says Terminal Three, but I just arrived in Terminal One. Do I have to leave security to get there?
+< No. Take the airside shuttle. Follow the blue signs for connections, not the yellow signs for baggage claim.
+> Is the shuttle upstairs? I see stairs here, but I'm traveling with a heavy carry-on.
+< It's one floor down. There's a lift behind the coffee shop. The shuttle runs every ten minutes and the ride takes about six.
+> My checked suitcase has a tag all the way to Porto. Do I need to collect it before I switch terminals?
+< If it's through-checked to Porto, leave it with the airline. When you get off, take the escalator to the departures level.
+> I still have forty-five minutes before boarding starts. I'll take the lift and head straight there.
+< Good idea. Check the departure screen when you arrive. Gate numbers can change even when the terminal stays the same.
+? Which signs should the traveler follow? | The blue signs for connections.
+? When should the traveler check the departure screen? | After arriving at Terminal Three.
+! Ask how to get to the shuttle without using stairs. | Is there a lift I can take down to the shuttle?
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-breakfast-box-before-opening | 提前出门，早餐能打包吗 | A breakfast box before opening | 练习协调早餐领取时间和食物要求。
++ breakfast box | 打包早餐盒
++ front desk | 前台
++ I'll put in a request | 我来帮你提交申请
++ no spread | 不加涂抹酱
+> We have a taxi at six fifteen tomorrow. Is there any way to have breakfast before the dining room opens?
+< The dining room opens at seven, but we can make breakfast boxes. You can pick them up at the front desk from six.
+> That works. Could we get two boxes? One of us can't have dairy, so no butter or cheese in that one, please.
+< Yes. I can request a plain roll with no spread, a banana and a sealed juice for the dairy-free box.
+> Great. Do we need to pay for the boxes separately, or are they covered by the breakfast on our booking?
+< They're included. I just need your room number, and we have to send the request to the kitchen by nine tonight.
+> We're in room two oh eight. Can you also label which box is dairy-free so we don't mix them up in the taxi?
+< Of course. I'll put in a request now and mark that box with a green sticker.
+? When can the guests collect the boxes? | From six in the morning.
+? How will staff label the special box? | With a green sticker.
+! Request one box and ask whether it costs extra. | Could I get one breakfast box? Is it included in my booking?
+# trains | Rail travel | 铁路与长途
+@ trains-return-ticket-change-date | 返程火车票改到周四 | Changing the return date | 练习问清改签、原车票和座位安排。
++ outbound journey | 去程
++ return leg | 返程段
++ change fee | 改签费
++ reissue | 重新出票
+> I bought a return ticket to Bath for Wednesday, but I'd like to come back on Thursday instead. Can I change just the return leg?
+< Yes. Your outbound journey stays as it is. Can I see the booking number rather than the seat number?
+> Here it is. I'd prefer something after four because I'm meeting a friend for lunch. Do you have anything that afternoon?
+< There's a four twenty-five and a five ten. The later train costs six pounds more, but there's no change fee for either one.
+> I'll take the four twenty-five. Can I keep the window seat I chose on the old return ticket?
+< No, that reservation belongs to Wednesday's train. I can give you a new window seat in coach D on Thursday.
+> Perfect. Do I need to show both return tickets when I get on, or only the new one?
+< Only the new one. I'll reissue the return ticket now. Keep the original outbound ticket for Wednesday.
+? What time does the traveler choose? | The four twenty-five on Thursday.
+? What happens to the outbound ticket? | It remains valid for Wednesday.
+! Ask if an aisle seat is available on the new train. | Is there an aisle seat available on the new train?
+# shopping | Shopping | 购物与付款
+@ shopping-guitar-strap-small-frame | 选一条能调得够短的吉他背带 | A shorter guitar strap | 在琴行试背带，说明长度、材质和预算。
++ strap button | 背带钉
++ shortest setting | 最短档
++ sits too low | 挂得太低
++ fabric strap | 布质背带
+> I'm looking for a guitar strap. Even at the shortest setting, my current strap sits too low when I stand up to play.
+< Let's try this fabric strap. It adjusts to eighty centimeters, about fifteen centimeters shorter than the standard one.
+> Can I try it with that acoustic guitar on the wall? Mine has two strap buttons, one at each end of the body.
+< Sure. That guitar has two buttons as well. Keep one hand under the body while I clip the ends on.
+> This length feels better. Do you have it in a softer material? The edge rubs against my neck a little.
+< The cotton one is softer and goes just as short. It comes in black or olive. It's twenty-four euros.
+> I'll take the olive one. Could you leave it adjusted to this length so I can use it at my lesson tonight?
+< Absolutely. I'll match the length before I bag it. Keep the tag until you've tried it on your own guitar.
+? How short can the fabric strap go? | It can go down to eighty centimeters.
+? Which color does the customer choose? | Olive.
+! Tell the shop assistant you need a soft strap that can be adjusted shorter. | I need a softer strap that I can adjust a bit shorter.
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-refill-water-bottle | 景区哪里能接饮用水 | Finding Drinking Water at a Visitor Center | 问清哪台能接饮用水、走之前去哪边补水。
++ a refill station | 饮用水补充点
++ safe to drink | 可以饮用
++ a separate button | 单独的按钮
++ back the same way | 原路返回
+> Before we start the river walk, is there anywhere to refill a water bottle? I saw an outdoor tap next to the bike rack.
+< Don't use that tap. It's for cleaning bikes. The refill station inside the visitor center is safe to drink from.
+> Which way is the station? I just walked past the gift shop and the big trail map.
+< Go back past the map, turn left at the restrooms, and look for a bottle symbol. It's on the wall beside the lift.
+> Does it only work with your own bottle? My friend has a paper cup and just wants a little water.
+< There's a separate button for cups. Use the lower spout. The bottle sensor won't see a cup that small.
+> Thanks. Do we refill there on the way back too, or is there another spot near the far end of the trail?
+< Fill up now. There isn't another station on the walk, and the visitor center closes at five. After that, come back the same way to reach the entrance.
+? What is the outdoor tap for? | It's for cleaning bikes.
+? Which spout should the friend use? | The lower spout.
+! Ask if there is somewhere to refill before a long walk. | Is there a place to fill my bottle before I start the walk?
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-laundry-machine-payment-stopped | 自助洗衣机扣了款，却没启动 | When a Laundromat Machine Won't Start | 用机器编号和支付时间处理重复扣款风险。
++ charged my card | 从卡上扣了钱
++ a pending payment | 待处理的交易
++ move the payment over | 把这笔付款转到另一台
++ out of order | 故障，暂停使用
+> I tapped my card on washer number six. It charged my card, but the door never locked and the cycle didn't start.
+< Please don't tap it again. What time did you try to pay? I can check the machine number and the transaction together.
+> It was ten forty-two. My banking app shows a pending payment for four euros. Do you need to see it?
+< That's enough. Washer six is out of order. I'll cancel that charge here and start washer eight for you at the same price.
+> Should I move all my clothes first? I used a detergent pod, and it's already sitting in the drum.
+< Yes, move the clothes and the pod together. Number eight can take the same load. Then press the green button when I tell you.
+> Thanks. Will the first payment disappear immediately, or should I keep a record of it?
+< Keep this receipt until the pending charge disappears. If it's still on your account in two days, call the number on the receipt.
+? Which washer can the traveler use instead? | Washer number eight.
+? What should the traveler keep? | The receipt.
+! Tell the attendant you paid, but the dryer hasn't started. | I paid for this dryer, but it hasn't started. Could you check the payment?
+# food | Restaurants | 餐厅与咖啡店
+@ food-request-takeout-leftovers-separate | 剩下的菜打包，酱汁分开放 | Packing Leftovers with Sauce on the Side | 练习说明要打包什么、怎么装、多久才吃。
++ pack the rest to go | 把剩下的打包
++ on the side | 分开放
++ get soggy | 变软、变湿
++ keep it chilled | 冷藏保存
+> Could you pack the rest to go? I'd like to take the chicken and rice, but not the salad.
+< Sure. Would you like the sauce in the same box, or should I put it on the side?
+> On the side, please. I've got a long walk back, and I'd rather the chicken didn't get soggy.
+< I'll put the sauce in a small cup with a lid. The chicken and rice can go together if that's all right.
+> That's fine. The table next to us has the same boxes. Could you write my name on the lid so I don't grab the wrong order?
+< Of course. I'll write Sam on it and bring it back here. Are you going to eat it straight away?
+> Not until tonight. There's a fridge in my room, so I'll put it in there when I get back.
+< Good. Keep it chilled when you get back, and carry the bag upright so the sauce doesn't leak.
+? What doesn't the guest want to take? | The salad.
+? Where will staff write the name? | On the lid.
+! Request two boxes and ask that the sauce be packed separately. | Could I have two boxes, please? And could you put the sauce in a separate cup?
+# social | Small talk | 旅行中的日常闲聊
+@ social-acoustic-jam-signup | 在异地报名参加木吉他即兴小聚 | Joining an Acoustic Jam Night | 问清候场、借琴和上台前怎么对拍。
++ sign-up sheet | 报名表
++ sit in for one tune | 加入演奏一首曲子
++ count us in | 给大家数预备拍
++ pass the guitar around | 轮流传着用吉他
+> Is this the acoustic jam night? I'm visiting for the weekend and I'd like to sit in for one tune, if that's okay.
+< You're in the right place. Put your name on the sign-up sheet by the stage, and tell me whether you brought a guitar.
+> I didn't bring mine. Is there a guitar here I could borrow? I play right-handed and mostly use fingerstyle.
+< Yes, we pass the guitar around. The one on the stand is right-handed. Wait until we finish the song before you take it.
+> Thanks. Could I start with a slow blues in A? I don't know the other players yet, so something simple would help.
+< That works. Tell the group it's twelve bars before you start, and I'll count us in at the speed you tap.
+> Great. Should I go on now, or is someone already next on the list?
+< Maya's next. After her, I'll call your name. Stay near the front so you can hear me over the crowd.
+? Where should the traveler put their name? | On the sign-up sheet by the stage.
+? Who plays before the traveler? | Maya.
+! Ask the group to try the tune slightly slower. | Could we try it a little slower? I'll tap the tempo before we start.
