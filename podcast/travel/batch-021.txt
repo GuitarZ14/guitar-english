@@ -1,0 +1,215 @@
+# airport | Air travel | 机场与航班
+@ airport-meet-at-arrivals-exit | 到达厅在哪个出口碰面 | Where to Meet at Arrivals | 接机的人到了，却站在另一层楼。
++ arrivals level | 到达层
++ meeting point | 约定碰面的地方
++ right outside customs | 就在过海关出来的地方
++ circle back | 开车绕一圈再回来
+> My ride says she's outside Door Four, but I just walked past every door I can see. None of them has a number. Am I on the wrong floor?
+< You're on the arrivals level. The numbers on the doors are outside. If your ride saw a big blue sign for Door Four, she's probably upstairs on the departures level.
+> That sounds right. She sent me a picture with a line of people checking in behind her. Do you want me to go upstairs with both of my suitcases?
+< It's easier to meet down here. Tell her to follow the green signs for Arrivals and circle back. Cars can't wait upstairs for more than a minute or two anyway.
+> Okay, and what should I tell her to look for when she comes down? I don't want us to end up on opposite sides of the road again.
+< The easiest meeting point is beside the coffee shop, right outside customs. Wait inside until she calls, then walk out through Door Two.
+> I'll text her that. There's still an elevator near the coffee shop in case she needs to come in and help me, right?
+< Yes. The one beside the information desk is working. The one by the restrooms is closed today.
+? Where is the ride most likely waiting now? | She's probably upstairs on the departures level.
+? Which door should the traveler go out through once the ride calls? | The traveler should go out through Door Two.
+! Tell a friend where to pick you up at this airport. | Follow the green signs for Arrivals. I'll wait inside by the coffee shop and come out through Door Two when you call.
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-laundry-bag-versus-self-service | 酒店洗衣袋不是自助洗衣 | The Laundry Bag and the Washer | 想今晚洗一件衬衫，先弄清两种洗衣方式。
++ laundry bag | 酒店送洗袋
++ price per item | 按件计价
++ a load of laundry | 一桶衣服
++ take card payments | 可以刷卡付款
+> I found a laundry bag in my room, but I only need to wash this shirt. Do I leave the bag outside my door, or is there a machine I can use myself?
+< That bag is for our pickup service. The price is per item. If you hand it in now, the shirt won't be back until tomorrow afternoon.
+> I've got an early breakfast meeting, so tomorrow afternoon won't work. I don't mind doing a small load of laundry myself. Where's the guest washer?
+< By the ice machine on the second floor. The washer is free for guests, but you need coins for the dryer. You can't pay for the dryer by card.
+> I only have a card. Is the front desk able to give me change, or should I just hang the shirt up in my room tonight?
+< I can add the dryer charge to your room and give you the coins. A paper packet of detergent is beside each washer, so there's no need to buy a bottle.
+> That's great. Is there a time I need to finish by? I don't want to annoy people who are trying to sleep upstairs.
+< The laundry room closes at ten. Start the wash before nine and you should have enough time to dry the shirt.
+? When would the pickup service return the shirt? | It would come back tomorrow afternoon.
+? How can the guest get coins for the dryer? | The desk can add the dryer charge to the room and give them the coins.
+! Explain that you need to wash a shirt tonight without using the pickup service. | I need this shirt for an early meeting. Is there a washer I can use myself, and can I get coins for the dryer here?
+
+# transit | Getting around | 城市交通
+@ transit-tram-short-turn-on-display | 同一路有轨电车只开到中途 | When a Tram Ends Early | 车号一样，终点显示却不同。
++ destination display | 终点显示屏
++ turn back | 掉头返回
++ all the way to | 一直开到
++ a through tram | 开完全程的电车
+> Is this the number six? My map says to take it to the library, but the sign on the front says Market Square. I'm not sure which sign I should trust.
+< It's a number six, but this one turns back at Market Square. Look at the destination display, not just the route number. You want the one that says North Library.
+> Oh, thanks. The small screen here says the next tram is three minutes away. Is that the one I need, or does it end at the square too?
+< That screen only counts down to the next tram of any kind. The timetable on the big board shows a through tram in nine minutes. It'll stop here as well.
+> Could I take this one to Market Square and board the other one there? It's cold out, so I'm tempted to get on whatever comes first.
+< You could, but the platform at the square isn't covered. This shelter is warmer, and you won't have to worry about finding the right side of the tracks there.
+> Fair point. I'll wait here. Do I tap my ticket now, or once the right tram arrives?
+< Tap at the blue reader on board, not the yellow machine here. The yellow one just sells tickets.
+? How can the passenger tell which number six goes to the library? | Its destination display says North Library.
+? Why does the other person suggest waiting at this stop? | This stop has a shelter, while the Market Square platform isn't covered.
+! Ask whether a tram with the right route number goes all the way to your stop. | Does this number six go all the way to North Library, or does it turn back at Market Square?
+
+# trains | Rail travel | 铁路与长途
+@ trains-seat-no-shared-table | 火车座位有桌子吗 | Which Seat Has a Table? | 想在路上办公，先问清共享桌和折叠板的区别。
++ fold-down tray | 下翻托板
++ face forwards | 面朝行车方向坐
++ across the aisle | 过道对面
++ seat reservation | 座位预订
+> I'm hoping to work for most of this trip. The seat map showed a little rectangle in front of my seat. Does that mean there's a full table?
+< For seat twelve, that's a fold-down tray. It can hold a drink or a phone, but it isn't wide enough for most laptops. The shared tables are shown with seats on both sides.
+> I see. The only open table seat on my screen faces backwards. That's hard for me for a long trip. Is there anywhere else I could look?
+< Try coach D instead of C. Seat thirty-one faces forwards. It's on the aisle, across from another pair of seats with a table.
+> Does thirty-one itself have a table, or would I need to reach across the aisle to use the one on the other side?
+< It has its own shared table. Just be aware that one table seats four people, and there's only one power outlet on each side.
+> That's fine. I charged my laptop this morning, so I just need somewhere to set it down. Can you make that change without reissuing my whole ticket?
+< Yes. Keep your original ticket. I'll email a new seat reservation for coach D, and you'll show both if you're asked.
+? What does the little rectangle at seat twelve mean? | It means there's a fold-down tray, not a full table.
+? Does the passenger need to give up their original ticket? | No. They keep it and get a new seat reservation by email.
+! Ask for a forward-facing table seat for your laptop. | Could you check if there's a seat facing forwards with a full table? I need room for a laptop, not just a fold-down tray.
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-booking-deposit-off-final-bill | 订位押金怎么抵餐费 | Does the Deposit Come Off the Bill? | 四个人订位，先弄明白押金怎么结算。
++ put a deposit down | 先交一笔押金
++ come off the bill | 从账单里抵扣
++ count towards the deposit | 算进已付押金里
++ split the rest | 把剩下的金额分开付
+> Hi, I booked under Lin for four people. We paid a deposit online, and my friends want to know whether that money is gone or whether it comes off the bill.
+< It comes off the final food and drinks bill. It's not a separate booking fee. You'll see the deposit as a separate line near the bottom before you pay.
+> Good. I paid ten for each of us, but one friend may get here fifteen minutes late. Does her ten still count if the rest of us start ordering without her?
+< Yes. She's still coming, and we'll keep the fourth seat. Just let the server know you want to wait before ordering her main course.
+> I was the one who put the whole deposit down. Could I use the whole amount for my share, and then let everyone else pay for what they ordered?
+< We can split the rest across cards, but the deposit has to come off the table's total first. Your friends can pay you back for their share directly if that's easier.
+> That works. Could you show us the full bill before we decide how to split it? I don't want to guess the amounts at the table.
+< Of course. Ask for the itemized bill before we bring the card reader. We can give you a few minutes to look it over.
+? Is the deposit a separate booking fee? | No, it comes off the final food and drinks bill.
+? What will happen to the deposit for the friend who's running late? | It still counts because she's coming and the fourth seat will be kept.
+! Ask to see your deposit and check the rest before splitting a bill. | Could we see the itemized bill first, including the deposit? Then we'll tell you how we want to split the rest.
+
+# shopping | Shopping | 购物与付款
+@ shopping-use-gift-card-then-bank-card | 礼品卡不够可以补差价吗 | Paying the Rest by Card | 礼品卡余额不明，想先用完再刷银行卡。
++ check the balance | 查余额
++ cover the whole amount | 付清全款
++ pay the difference | 补差价
++ leave a balance on it | 卡里留一点余额
+> I got this gift card as a present and I've used it once. I don't know what's left. Can you check the balance before you ring up the scarf?
+< Sure. It has eighteen left. The scarf is twenty-seven, so the gift card won't cover the whole amount.
+> All right. Can I use the eighteen first and pay the difference with my bank card? The website wouldn't let me enter both cards when I tried yesterday.
+< We can do that at the counter. I'll take the eighteen from the gift card, then the card machine will ask you for the remaining nine.
+> I may need to return the scarf if the color isn't right. Would the whole refund go to my bank card, or would some of it go to the gift card?
+< It goes back the way you paid. Keep the gift card even once it's empty, because the eighteen would go back on it if you return the scarf.
+> I'll do that. Is there any reason to leave a balance on it today, or is it fine to use every last bit?
+< Use it all if you like. Your receipt will show zero left on the gift card and nine from the other card, so you can check both payments.
+? How much money is left on the gift card at the start? | There is eighteen left on it.
+? Why should the shopper keep the empty gift card? | The gift card part of a refund would go back on that card.
+! Ask to use a gift card first and pay the difference another way. | Could you use the balance on this gift card first? I'll pay whatever is left with my bank card.
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-same-tour-separate-bookings | 分开买票想进同一个导览小组 | Joining the Same Tour Group | 同一场次可能分组，两张订单也能提前说明。
++ under different names | 用不同的名字订的
++ group assignment | 分组安排
++ the later slot | 较晚的场次
++ check in together | 一起签到
+> My friend and I both booked the ten o'clock tour, but we paid separately and used different names. Are we definitely going to be walking with the same guide?
+< Not necessarily. There are two guides at ten because the rooms are small. We assign one group to each guide when people check in.
+> She's still on the bus and should be here in five minutes. Can I check in for both of us if she sends me a picture of her booking?
+< I can put a note next to your name, but she needs to check in when she arrives. Ask her to come straight to this desk rather than line up at the ticket window.
+> If both groups are almost full by then, is there a later slot we could switch to? We'd rather stay together than go right at ten.
+< There's room for two on the eleven o'clock tour. It's the same route, but it finishes just after noon. You can switch both bookings at no extra cost before ten.
+> Let's see if she makes it first. Where should I wait so I can find her without blocking the people coming in?
+< There's a bench across from this desk. When she's here, bring both booking numbers and check in together.
+? Why might two ten o'clock bookings end up in separate groups? | There are two guides at ten, and groups are assigned at check-in.
+? What is the backup plan if the pair cannot join the same ten o'clock group? | They can move both bookings to eleven before ten at no extra cost.
+! Ask to check in together for bookings under different names. | These bookings are under different names, but we're here together. Can we check in as a pair and join the same guide?
+
+# rental | Rental cars | 租车自驾
+@ rental-change-return-branch-after-pickup | 租车后还能改还车地点吗 | Changing the Return Branch | 行程变了，别直接把车开到新门店。
++ return branch | 还车门店
++ drop-off charge | 异店还车费
++ quote the difference | 报出差价
++ confirm the change | 确认这项更改
+> I picked up the car here yesterday, but my train home now leaves from the city center. Can I return it near the station instead of driving back to the airport?
+< It may be possible. The station branch and the airport branch have different return prices. If you show me your booking number, I can quote the difference before changing anything.
+> Here it is. I'd still return it at four on Sunday. I'm not adding another day, just trying to avoid an extra trip out here and back.
+< The station branch closes at three on Sundays. If you can get there before then, it's available for thirty extra. The branch by the river stays open until five and costs twenty extra.
+> The river branch actually sounds better. Is that twenty on top of what I've already paid, or does the change replace part of my original rental charge?
+< It's twenty on top for that return branch, with the rest of your booking unchanged. Don't just leave the car there without changing the booking, even if the gate is open.
+> I'll check where the river branch is before deciding. Can you send me the options without finalizing the change?
+< I can print them out for you now. Your current booking will still say airport until you confirm the change.
+? Which branch can accept a return at four on Sunday? | The river branch is open until five.
+? Has the booking been changed at the end of the conversation? | No. It still says airport until the customer confirms the change.
+! Ask for the exact price before changing your return location. | Could you tell me the extra charge for returning at the river branch? Please don't change the booking until I confirm.
+
+# devices | Devices | 网络与设备
+@ devices-seatback-audio-headphone-adapter | 飞机屏幕怎么接自己的耳机 | Connecting Headphones to the Seat Screen | 蓝牙、方口和圆口的作用不一样。
++ pair with wireless headphones | 配对无线耳机
++ the headphone jack | 耳机插孔
++ a headphone splitter | 耳机分线器
++ volume on the screen | 屏幕里的音量设置
+> I can see the movie on the seat screen, but it isn't playing through my earbuds. I turned Bluetooth on in my phone settings. Am I missing another step?
+< This screen doesn't pair with wireless headphones. Your phone's Bluetooth setting won't change that. Do you have a pair with a cable in your bag?
+> I do, but my cable has a flat plug. There's a flat socket next to the screen, so I plugged it in. The movie stays silent, even if I turn it up.
+< The flat socket is just for charging. The little round headphone jack is under the armrest. I can give you a headset that fits it.
+> Thanks. My daughter wants to hear it too. Is there a second jack, or can we share this one without having to pass the headphones back and forth?
+< There's only one jack at each seat, but I have a splitter in my cart. Plug that into the jack, then connect the two headsets to either side.
+> Great. Can she turn hers down on the headset, or does the same volume go to both of us?
+< These headsets don't have separate controls. Use the volume on the screen and start low before either of you puts them on.
+? What is the flat socket used for? | It's used for charging, not for sound.
+? How can both people hear the same seat screen? | Use a splitter in the round headphone jack, then connect two headsets.
+! Ask for a headset that works with the seat's audio connection. | My wireless earbuds won't pair with this screen. Could I have a wired headset that fits the round jack?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-dry-cleaner-matching-coat-tag | 取衣时怎么确认哪件是自己的 | Picking Up the Right Coat | 两件外套很相像，核对取衣号比认颜色可靠。
++ claim ticket | 取衣凭条
++ the tag number | 衣服吊牌编号
++ inside pocket | 内侧口袋
++ pick it up later | 晚一点来取
+> I dropped off a dark coat on Monday and I'm here to pick it up. The picture of the receipt on my phone is a bit blurry. Is that good enough?
+< I can read the first three numbers. Could you tell me the last name on the booking? We cleaned two very similar coats with almost the same tag number.
+> It should be Chen. Mine has a shiny black button on the inside pocket. The front buttons are plain, so you probably won't see anything special at first glance.
+< That helps, but let me check the tags first. The coat ending in eight belongs to Chen. The other ends in three and belongs to a different customer.
+> I can see the button in this one. There was also a loose belt around it when I brought it in. Is that here too, or did I leave it in the hotel?
+< We took it off before cleaning and put it in this little paper bag. Its label matches the coat tag. You can check the number before taking it.
+> Perfect. I have a meeting now and don't really want to carry it with me. Could I pick everything up later with the same photo?
+< Yes, we'll keep the belt with the coat until you come back. We're here until six, but the back door closes at five, so use the street entrance after that.
+? What detail on the coat does the traveler recognize? | There's a shiny black button on the inside pocket.
+? What should the traveler do if they come after five? | They should use the street entrance.
+! Tell the cleaner a distinguishing detail and ask whether an accessory is included. | My coat has a shiny black button inside. Could you check whether the matching belt is here as well?
+
+# access | Accessibility | 无障碍出行
+@ access-flat-entry-stadium-ticket-gate | 体育场哪道闸门不用走台阶 | Finding a Step-Free Stadium Gate | 门票上写了一个门号，另一个入口才方便通行。
++ step-free entrance | 无台阶入口
++ turnstile | 旋转闸机
++ stay on this level | 留在当前楼层
++ the wide gate | 宽通道闸门
+> Our tickets say Gate B, but I can't manage stairs today. The ramp in front of us looks like it goes up to the same gate. Is that the way in?
+< That ramp goes to the upper seats, so it won't help with your tickets. You need the step-free entrance at Gate C. Stay on this level and follow the wall to your left.
+> Does a Gate B ticket work there? I don't want to wait in another line and be told to come right back here with everyone else.
+< It works at Gate C if you use the wide gate on the right. Don't line up at the turnstile. A staff member will scan both tickets by hand.
+> Good. Can my friend come with me through the wide gate, or will one of us have to use the turnstile and meet the other inside?
+< You can go in together. Once you're through, tell the staff member your row number. There are two lifts, but only the one beside the snack stand goes down to your section.
+> Thanks. So I shouldn't follow the crowd up the ramp. We stay here, go left, and find that wide gate.
+< Exactly. If you're at Gate C and you see a blue sign for the first-aid room, you've gone just a few steps too far.
+? Why isn't the ramp by Gate B the right option? | It goes to the upper seats, not to their section.
+? Can the two ticket holders use the wide gate together? | Yes, staff can scan both tickets there.
+! Ask whether your assigned gate has a step-free alternative. | Our tickets say Gate B. Is there a way to enter and reach our seats without taking stairs? We're happy to go to another gate.
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-pottery-makers-stamp | 瓷杯底下的印记是什么意思 | Asking About a Potter's Mark | 在市集从一枚印记聊到是谁做的杯子。
++ maker's mark | 制作者的印记
++ on the underside | 在底面
++ shaped by hand | 手工塑形的
++ in the same workshop | 在同一家工坊
+> I like this blue mug. I noticed there's a little bird on the underside, and the green cups have a leaf instead. Do those marks mean different sizes?
+< They're maker's marks. My sister uses the bird, and I use the leaf. We make the cups in the same workshop, but we each stamp our own pieces.
+> That's a nice way to tell them apart. I just picked up two blue ones, and one feels a little heavier. Are they meant to be exactly the same?
+< No, they're shaped by hand. The heavier one has a wider handle, which my sister made for people who like to hold a mug with three fingers.
+> That explains why it feels good in my hand. Do you mind if I take a picture of the stamp? My aunt makes pots back home, and she'd love this.
+< Please do. Turn it over on this soft mat so it doesn't knock against the other cups. If you're sending the photo to your aunt, tell her the bird is based on a sketch from our garden.
+> I will. Is the workshop nearby, or is the market the only place I could see more of your work before I leave town?
+< It's across from the old post office. The shop at the front is open on Saturday mornings, but the workshop itself is closed to visitors.
+? What does the bird on the bottom tell the shopper? | It means the mug was made by the seller's sister.
+? When and where can the shopper see more of their work? | On Saturday morning at the shop across from the old post office.
+! Ask a market seller about the mark on a handmade item. | I noticed this mark on the bottom. Is it the maker's mark? I'd love to know what the picture means.
