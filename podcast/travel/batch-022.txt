@@ -1,0 +1,215 @@
+# airport | Air travel | 机场与航班
+@ airport-written-proof-of-flight-delay | 要一份航班晚点的书面证明 | Asking for Written Proof of a Flight Delay | 改签短信不一定包含原航班，先核对书面记录写了什么。
++ written confirmation | 书面确认
++ the original flight number | 原航班号
++ scheduled arrival time | 计划到达时间
++ add a note to the record | 在记录里补一条备注
+> My first flight was delayed and I arrived this morning instead of last night. I need to explain what happened to my host. Could I get written confirmation of the delay?
+< Yes. I can send a delay letter to the email on your booking. Do you want it for the original flight, or for the flight you eventually took?
+> The original one, please. The text message only shows my new flight number. Can the letter include when I was originally meant to arrive?
+< Yes, it lists the original flight number and the scheduled arrival time. It won't list the actual arrival time of the replacement flight unless I add a note to the record.
+> Could you add that note, please? I'd like both times in one place so my host doesn't have to look through two separate messages.
+< Of course. It says the original flight was due in at eleven at night, and the replacement arrived at eight twenty this morning. Please check the dates as well.
+> Those are right. I can't open email without Wi-Fi at the moment. Could I get one printed copy now and still receive the email?
+< Yes. I'll print it here and send the same copy by email. Put the letter with your original boarding pass so the two flight numbers aren't mixed up.
+? Which flight should the letter be about? | It should be about the original flight.
+? How can the passenger get a copy before connecting to Wi-Fi? | The agent can print a copy while still sending it by email.
+! Ask for a letter that includes both the planned and actual arrival times. | Could you give me written confirmation with my original flight number and scheduled arrival time? Can you also include when I actually arrived?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-two-rooms-one-invoice-split-breakfast | 两间房的发票怎么开 | Getting the Right Hotel Invoice | 房费和早餐分开，需要分别开具凭证。
++ itemized invoice | 列有收费明细的发票
++ under one name | 记在同一个人名下
++ room charges | 房费
++ a separate receipt | 另开一张收据
+> I booked two rooms under one name, but only my own room is for work. Could I get an invoice that doesn't show the other room on it?
+< Yes. I can split the room charges because each room has its own number. Which one should appear on the work invoice, room twenty-four or twenty-six?
+> Twenty-four, please. We both had breakfast this morning, but I paid for both meals together. It would be easier if breakfast was on a separate receipt.
+< That's already separate because you paid the café directly. You won't see either breakfast on the room invoice, just the room rate and its tax.
+> Great. Can you email that invoice to me? The company name has a middle initial, so could I check the spelling before you send it?
+< I'll turn the screen around first. It says North E Studio at the moment. Tell me if the middle letter needs a period after it.
+> No period, that's exactly right. Who do I ask if I need the café's breakfast receipt as well? I didn't pick it up this morning.
+< The café can print it. Take your payment card or show them the time of the charge so they can find both meals on the same receipt.
+? Which room should be on the work invoice? | Room twenty-four should be on the work invoice.
+? Why will breakfast not appear on the room invoice? | The traveler paid for breakfast directly at the café.
+! Ask to separate your business room charge from another room and breakfast. | Could I get an invoice for room twenty-four only? I'd like a separate receipt for breakfast if possible.
+
+# transit | Getting around | 城市交通
+@ transit-call-button-request-ferry-pier | 小码头的渡船需要按铃吗 | Calling a Ferry to a Small Pier | 弄清码头按钮在叫哪一艘船。
++ request a pickup | 通知对方来接
++ sail past | 开船经过但不停
++ you don't need to touch it again | 不用再按
++ the return crossing | 回程的摆渡
+> I'm trying to get across the river, but the ferry sailed past a few minutes ago. The sign says this is a stop. Did I stand in the wrong place?
+< You're in the right place. It only stops at this small pier when someone requests a pickup. The button is on the post by the ramp, not on the timetable board.
+> The light beside the button is already orange. I don't want to call a second boat if somebody has pressed it. What does that light mean?
+< Orange means a pickup has already been requested. You don't need to touch it again. The next boat with a white flag will come in on this side.
+> Good. The map shows two routes leaving this pier. I need the market side, not the island. Should I still look for that white flag?
+< Yes. The white flag is for the market. The island boat has a blue flag, and it only stops here on weekends.
+> Do I need to do this again for the return crossing, or can I just wait at the other side after shopping?
+< Just wait there. The market pier is the main stop, so the ferry pulls in there even if nobody presses anything.
+? What does the orange light by the button mean? | Somebody has already requested a pickup.
+? Is the call button needed for the trip back from the market? | No, the ferry always stops at the main market pier.
+! Ask how to signal a ferry and identify the right route. | Do I need to press a button for the ferry to stop? How can I tell the market ferry from the island boat?
+
+# trains | Rail travel | 铁路与长途
+@ trains-request-held-connection-realistic | 火车晚点，接续车会等吗 | Will My Connecting Train Wait? | 不只问能不能等，还要知道错过该怎么办。
++ make the connection | 赶上接续的车
++ hold the train | 让接续列车晚点发车等人
++ the last service | 末班车
++ keep the original ticket | 留好原车票
+> We're twenty minutes late, and my next train leaves seven minutes after we're meant to arrive. It's the last service to Brookton. Is there still a chance I'll make the connection?
+< We've asked the station if they can hold the train, but they haven't confirmed. Please don't count on it waiting. Do you need to get all the way to Brookton tonight?
+> Yes. My host is picking me up there, but she can drive to another town if that's the only way. What's the best backup plan?
+< If the train is gone, go to the travel desk on platform one. There's a coach to Westfield at nine forty. Tell the desk where you were meant to change before you buy anything.
+> Should I book the coach on my phone now? I don't want the seats to sell out if the station waits until we arrive to tell us.
+< Wait for our announcement. Keep the original ticket handy, because the desk will want to see the full journey. You don't need to get off before this station.
+> I'll tell my host I might arrive at Westfield. Do you know if the coach stops at the train station there or at a bus station across town?
+< It stops outside the railway station. If our connection is held, we'll announce the platform and give you time to get there.
+? Is the connecting train definitely waiting? | No, the station hasn't confirmed that it can hold the train.
+? Where should the traveler go if the connection is missed? | To the travel desk on platform one.
+! Ask for help with a delayed train and a last connection. | Our train is late, and my last connection may leave without me. Is it being held, or should I ask the travel desk for another route?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-set-lunch-rice-replacement | 套餐里的配菜可以换吗 | Swapping a Side in a Set Lunch | 问清免费换菜和加点的区别。
++ a side dish | 配菜
++ swap it for | 把它换成另一样
++ regular menu price | 单点的原价
++ comes with the set | 套餐里本来就包含
+> I'd like the set lunch with chicken. I saw that it comes with rice, but I'm not very hungry. Can I swap the rice for the cucumber salad?
+< The cucumber salad is on the regular menu, so it isn't one of the sides you can swap in. You can choose steamed vegetables or a small soup at no extra cost.
+> I'd rather have vegetables, thanks. Does that come instead of the rice, or do you bring both? I won't be able to finish both.
+< We bring the vegetables instead of the rice. The small soup is the other choice, not a second side that comes with the set.
+> Okay. My friend really wants the cucumber salad. Can we order one for the table and keep my vegetable side as it is?
+< Sure. I'll add the salad at the regular menu price. The chicken set with vegetables stays the same price as it says here.
+> That's fine. Could you bring the salad first, while we're waiting for our main dishes? We can share it between us.
+< Yes, I'll ask the kitchen to send the salad out first. The hot dishes will come together when both are ready.
+? What can replace the rice at no extra cost? | Steamed vegetables or a small soup can replace it.
+? How will the cucumber salad be charged? | It will be added at the regular menu price.
+! Ask whether you can swap a set lunch side without adding a second side. | Could I have steamed vegetables instead of the rice? I just want to swap the side, not add another one.
+
+# shopping | Shopping | 购物与付款
+@ shopping-display-item-new-stock-sealed | 买展示款还是拿未开封的 | A Display Item or a Sealed Box | 确认展示品和库存新品有什么区别。
++ the display model | 店里摆着的展示品
++ a sealed box | 没拆封的盒子
++ check the stockroom | 去库房看库存
++ keep the receipt | 保留小票
+> This portable lamp looks like the right size. Is this the last one, or do you have another in a sealed box? I'm taking it home as a gift.
+< That's the display model. I can check the stockroom. The white version might still be in stock, but the green one is usually the first to sell out.
+> I'd prefer green. If this really is the last green one, does it come with everything that would be inside a new box?
+< The lamp and cable are here. The display model doesn't have the carrying pouch, though. I'd take ten off the price if you decide to buy it.
+> Thanks for checking. I'd rather have the pouch, even if that means changing the color. Is the white one the same size and brightness?
+< Yes, it's the same model in a different color. I found one sealed white box in the stockroom. There should be a pouch and a cable inside.
+> I'll take the white one, then. If the pouch turns out to be missing, do I need the original box to bring it back?
+< Keep the box and the receipt until you've checked what is inside. You don't have to open it here if you'd rather leave it sealed for the gift.
+? Why doesn't the shopper buy the green display model? | It doesn't include the carrying pouch, which the shopper wants.
+? What should the shopper keep until the contents are checked? | Both the box and the receipt.
+! Ask whether a display item includes the same accessories as a new one. | Is there a sealed box, or is this display model the last one? Does it still include the cable and the carrying pouch?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-animal-feeding-viewing-deck | 看动物喂食去哪边等 | Where to Watch the Feeding | 听清饲养员从哪边出来，以及雨天在哪里看。
++ feeding time | 喂食时间
++ viewing deck | 观景台
++ line up along the rail | 沿栏杆排队
++ move it indoors | 改到室内进行
+> The sign says the otter feeding is at two. We can see a little pool from here and a much bigger one around the corner. Where should we wait?
+< Normally you'd wait beside the big pool, but they're cleaning that area today. For this feeding, stay near the small pool and use the viewing deck behind it.
+> The deck has stairs up from here. Is that the only way to get there? One of us is pushing a stroller and doesn't want to leave it.
+< Follow the curved path beside the fish sign. It takes you to the same deck without steps. Once you're there, keep the walkway clear and line up along the rail.
+> We've got about fifteen minutes. Do you think they'll move it indoors if it starts raining? It looks like the clouds are coming in fast.
+< A light shower won't change it. If they do move it, the sign by the deck will show a red arrow pointing to the glass room.
+> All right. Can we stay in the same spot after the feeding to take a few pictures, or do the staff ask everyone to leave right away?
+< You can stay for photos. Just don't use the flash while the otters are close to the glass.
+? Which pool will be used for today's feeding? | Today's feeding is by the small pool.
+? What should visitors look for if the feeding moves indoors? | A red arrow by the deck will point to the glass room.
+! Ask for the feeding location and a route without steps. | Is the feeding by the small pool today? We're pushing a stroller, so which path gets us there without stairs?
+
+# rental | Rental cars | 租车自驾
+@ rental-extra-two-hours-return | 想晚两小时还车，怎么问 | Returning a Rental Two Hours Later | 延时不一定多租整天，先把新时间和费用核对清楚。
++ extend the rental | 延长租用时间
++ past the return time | 超过约定还车时间
++ an hourly rate | 按小时收费
++ the new return time | 改完以后约定的还车时间
+> I have the rental until noon tomorrow. My plans changed and I need it until two in the afternoon. Do I have to extend the rental for a whole day?
+< This booking can be extended by the hour if you ask before the return time. I can check two hours for you now without making the change.
+> Thanks. Is that the same as the grace period? Someone told me I could arrive up to half an hour late and not pay any more.
+< The grace period on this booking is only fifteen minutes. Two hours is a paid extension, not a late return we can ignore. It would be sixteen extra in total.
+> That works. Can I return it to the same parking area? It was almost full when I picked the car up, so I want to be sure I can still get in at two.
+< Yes. Use the marked rental return lane, not the public spaces beside it. If that lane is full, the attendant will point you to an overflow space.
+> Okay, please change the return time to two. Is a new email enough to confirm it, or do I need to come back and sign another form today?
+< The new email is enough. Keep it with your rental agreement. Before you leave tomorrow, check that the return time says two in the afternoon.
+? Can the customer extend this booking for just two hours? | Yes, because they asked before the original return time.
+? Is a new signature required to confirm the extension? | No. The new email is enough.
+! Ask to extend a rental by two hours and check the total fee first. | Could I extend the rental from noon to two? Please let me know the full extra cost before you change the booking.
+
+# devices | Devices | 网络与设备
+@ devices-camera-translate-menu-offline-language | 拍菜单翻译，为什么离线打不开 | Translating a Menu Without Wi-Fi | 离线翻译要先下载语言包，不是把原菜单拍下来就行。
++ point the camera at | 把镜头对准
++ download the language | 下载对应语言包
++ work offline | 在没网时也能用
++ type it in | 手动输入
+> I couldn't read the specials board, so I opened my translation app. It asked to go online as soon as I pointed the camera at the menu. Is there a way around that?
+< You can download languages in that app. Open its list and see if the little arrow is still next to Spanish. The menu here is in Spanish, not Portuguese.
+> There is an arrow. I thought the app came with every language because I could use it at home without paying anything extra.
+< The arrow means it's not downloaded to your phone. Use the café's guest Wi-Fi now. You'll need both Spanish and English if you want to translate between them offline.
+> The downloads are done. When I try again, the app reads the printed lunch menu, but it keeps skipping the handwritten dishes on the board.
+< If it can't read the handwriting, type it in. I can spell today's soup for you. The printed menu has most of the same dishes, but the soup changes every day.
+> That would help. Before I leave, can I check that the languages were saved? I won't have Wi-Fi at the little market this afternoon.
+< Turn Wi-Fi off for a moment and try a short line from the printed menu. You'll know it worked if the app translates that line without asking to connect.
+? Which language is used on the menu? | The menu is in Spanish.
+? What can the traveler do if the app cannot read the handwritten dishes? | They can type the words in manually.
+! Ask someone to spell a handwritten menu item so you can look it up. | Could you spell the name of this soup for me? My camera can't read the handwriting, but I can type it in.
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-loose-glasses-screw-optician | 眼镜腿松了，附近能修吗 | Getting a Loose Glasses Screw Fixed | 别以为要换整副镜框，先问能否拧紧一颗螺丝。
++ a loose screw | 松动的螺丝
++ the arm of my glasses | 我的眼镜腿
++ tighten it | 把它拧紧
++ while you wait | 当场等一下就能好
+> The arm of my glasses keeps moving when I take them off. I thought the frame might be broken, but I can still see a tiny screw at the hinge. Can you take a look?
+< Sure. The frame isn't cracked, and the screw is still there. It just needs to be tightened. Please don't try to force the arm back into place.
+> That's a relief. I'm leaving the area after lunch. Will I need to leave the glasses with you until tomorrow, or is it something you can do while I wait?
+< You can wait here. This should take about five minutes. I'll check the other arm too, because one loose screw can make the glasses sit unevenly.
+> Thanks. Can you tell me the cost before you do anything? I bought these glasses at a different store and I don't have a service plan here.
+< We don't charge for a quick tightening. If I find a part that needs replacing, I'll show you what's wrong and ask first.
+> Perfect. Should I leave the case with you too, or just the glasses?
+< Just the glasses. Hold on to the case. After I finish, put the glasses on before you go so we can check that both arms sit comfortably.
+? Do the glasses need a new frame? | No. The frame isn't cracked; a screw needs tightening.
+? How much will the simple tightening cost? | The store doesn't charge for a quick tightening.
+! Explain the problem and ask if the optician can do it while you wait. | The arm of my glasses is loose near the hinge. Could you check the screw while I wait? I'm leaving after lunch.
+
+# access | Accessibility | 无障碍出行
+@ access-film-closed-captions-device | 有字幕的场次还是单独字幕屏 | Choosing Captions at a Small Cinema | 先听清字幕怎么显示，再决定换不换场。
++ open captions | 所有人都看得见的字幕
++ a caption device | 个人字幕显示器
++ clip it to the holder | 把它夹在支架上
++ check it before the film | 开场前先试一下
+> I'd like to see the film at seven, but I miss a lot of dialogue in a big room. The listing says captions are available. Are they on the screen for everyone?
+< At seven, the captions are on a small device you borrow here. There's a different showing at eight thirty with open captions on the main screen.
+> I'd rather stay with the seven o'clock time because my friend has to catch a bus afterward. How does the little device fit in the seat?
+< You can clip it to the cup holder and tilt it towards you. It doesn't need your phone. The words appear as the film plays.
+> Can I check it before the film? I've never used one, and I don't want to spend the first scene trying to get the angle right.
+< Yes. Ask the usher to turn on a test message. Come ten minutes early if you can. A seat with a cup holder on the right is available in row G.
+> That sounds good. Do I leave the device at the seat afterward, or bring it back to this counter?
+< Bring it back here when you leave. The counter will still be open after the seven o'clock film ends.
+? Which showing has captions on the main screen? | The eight-thirty showing has open captions.
+? How does the personal caption device attach to the seat? | It clips to the cup holder and tilts towards the viewer.
+! Ask for a caption device and test it before the show. | Could I borrow a caption device for the seven o'clock film? I'd like to see a test message before it starts.
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-ask-before-petting-market-dog | 在市集遇到小狗，怎么礼貌打招呼 | Asking Before Saying Hello to a Dog | 先问能不能靠近，再跟主人聊两句。
++ is it okay to say hello | 可以跟它打个招呼吗
++ let him come to you | 让它自己走过来
++ give him a little space | 和它保持一点距离
++ used to the noise | 已经习惯这些声音
+> Your dog is lovely. Is it okay to say hello, or would you rather I didn't? I don't want to surprise him while he's sitting under the table.
+< He's usually friendly, but let him come to you. He gets nervous if someone reaches under the table, especially when there are loud carts going by.
+> Of course. I'll give him a little space. What's his name? My dog back home would have left me long ago if there were this many food stalls.
+< His name's Milo. He's used to the noise by now. I sell bread here on Sundays, so he's heard these carts pass the same table for years.
+> He's coming out now. Can I give him a tiny piece of bread, or is there something he shouldn't eat?
+< Please don't feed him, thanks. He has his own treats in my bag. You can hold out your hand for him to sniff if he stops next to you.
+> Hi, Milo. He's just standing there and looking at me. I think he's more interested in your bag than in making a new friend.
+< I think you're right. He's probably waiting for me to finish setting up so we can go for a short walk before the market gets busy.
+? How should the traveler approach Milo? | They should give him space and let him come to them.
+? Is the traveler allowed to give Milo some bread? | No. The owner asks them not to feed him.
+! Ask politely before you move closer to a dog at a market. | Is it okay to say hello to your dog? I can stay here and let him come to me if he's comfortable.
