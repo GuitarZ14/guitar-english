@@ -1,0 +1,204 @@
+# airport | Air travel | 机场与航班
+@ airport-checked-bag-liquids-shift | 安检前发现大瓶洗发水，放哪儿？ | Moving a Large Bottle Before Security | 问清能否改放托运行李，别把登机口和安检入口弄混。
++ hand luggage | 随身行李
++ put it in my checked bag | 放进我的托运行李
++ before the bag goes down | 行李送上传送带之前
++ close the case firmly | 把箱子关牢
+> I just noticed this large bottle in my hand luggage. Can I move it to my checked bag before it goes down?
+< Yes, the suitcase is still here. Is the bottle shampoo or something that needs special handling?
+> It's shampoo. The cap is firm, but I have a spare bag so it won't spill over my clothes.
+< Put it in the bag first, then close the case firmly. I'll need to weigh the suitcase again.
+> Does that mean I might have to pay more? The bottle isn't very heavy, but the case was close to the limit.
+< You're still under the limit. Leave the case on the scale and I'll send it through.
+> Thanks. Should I keep the same baggage receipt now, or will you give me a new one?
+< Keep the same one. The tag on the case hasn't changed.
+? What is the bottle filled with? | Shampoo.
+? Why does the clerk weigh the case again? | The traveler added the bottle before it was checked.
+! Ask if you can move a bottle into a suitcase that hasn't been sent away yet. | My suitcase is still here. May I put this bottle inside before you send it through?
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-extra-pillow-delivery | 睡不惯枕头，能请前台送一个吗？ | Asking for a Firmer Pillow | 说清软硬偏好、送达方式和大约等待时间。
++ a firmer pillow | 硬一些的枕头
++ a spare blanket | 一条备用毯子
++ leave it at the door | 放在房门口
++ in about ten minutes | 大约十分钟后
+> Hello, this is room two eighty. Do you have a firmer pillow? The two in my room are both quite soft.
+< I can send up one firmer pillow. Would you like a spare blanket as well? It gets cool in that part of the building.
+> No blanket, thanks. My friend is asleep already, so could you leave the pillow at the door instead of knocking?
+< Of course. It will be in a clean bag. I'll message you through the hotel chat when it's outside.
+> Great. Do I need to put one of these soft pillows out there for you to collect?
+< No, keep them for tonight. You can leave all three in the room when you check out.
+> Thanks. About how long will it take? I'd like to wait up until it arrives.
+< About ten minutes. If you don't get a message after fifteen, give us another call.
+? Why should the staff not knock? | The guest's friend is already asleep.
+? How will the guest know it has arrived? | The hotel will send a message in its chat.
+! Ask for a spare blanket and ask the staff not to knock. | Could you leave a spare blanket outside the door without knocking?
+# transit | Getting around | 城市交通
+@ transit-tram-request-stop-button | 电车站点快到了，要提前按铃吗？ | Asking How to Request a Tram Stop | 核对车内按键、提前量和下车车门。
++ a request stop | 需要按铃才停的站
++ press the blue button | 按蓝色按钮
++ the stop has been requested | 已有人按铃
++ use the rear doors | 从后门下车
+> Does this tram stop at the Botanic Garden automatically? I can't tell what the little symbol on the map means.
+< That one is a request stop. Press the blue button on the pole after we leave the hospital.
+> Do I need to stand near the driver, or can I press it from this seat?
+< There's a button just beside you. When it works, the display over the door will say that the stop has been requested.
+> The screen is already showing that. Did someone else press it, or is it just telling us the stop is next?
+< Someone has pressed it. You don't need to push it again. We'll pull in on the right.
+> Good. Do the doors open by themselves? I don't want to miss it with my bags.
+< Use the rear doors. Press the round button on the door once the tram has stopped.
+? When should a rider press the blue button? | After leaving the hospital.
+? Which doors should the traveler use? | The rear doors.
+! Ask how to request a stop at the market and which door to use. | How do I ask the tram to stop at the market, and which door should I use?
+# trains | Rail travel | 铁路与长途
+@ trains-ticket-child-adult-seat | 给孩子买火车票，座位怎么算？ | Buying a Train Seat for a Young Child | 区分免费乘车与单独占座、去程与返程座位。
++ sit on my lap | 坐在我腿上
++ a seat of his own | 他自己的座位
++ sit side by side | 并排坐
++ reserve the return as well | 把回程座位也订好
+> I'd like a return for me and my four-year-old son. The website says young children can travel free. Does that include a seat?
+< On this service he can travel free on your lap. To reserve a seat of his own, choose a child seat ticket.
+> It's a two-hour trip, so I'd rather have him sit next to me. Are there any pairs left in the same row?
+< I have two on the way out, both facing forward. On the return there are two across the aisle.
+> Could you check a later return with seats side by side? We can spend another hour in town.
+< The five-forty service has a pair by the window. That one adds half an hour to your day.
+> We'll take that. When I get the tickets, how can I tell which seats are for each direction?
+< Each ticket lists the train time and then the seats. I'll circle the return times to make them easier to find.
+? When is it free for the son to travel in this case? | When he sits on the parent's lap.
+? Which return train has two seats together? | The five-forty service.
+! Ask for two seats together on both legs of a return journey. | Could you find us seats side by side on the outward and return trains?
+# food | Restaurants | 餐厅与咖啡店
+@ food-no-reservation-waitlist | 没预约，餐厅可以排队等位吗？ | Joining a Restaurant Waitlist | 问清大概等多久、是否必须在附近和过号规则。
++ put my name on the list | 把我的名字登记在等位名单上
++ about twenty minutes | 大概二十分钟
++ wait nearby | 在附近等
++ keep the table for five minutes | 保留桌位五分钟
+> Hello, do you have a table for two? We don't have a reservation, but we're happy to wait if it's not too long.
+< The main room is full. I can put your name on the list for inside, or take you out to the terrace now.
+> We'd prefer inside because it's cold. Do you have an idea how long it might take?
+< About twenty minutes. Leave a phone number and we'll send a message. You don't need to stand at the door.
+> Can we wait in the bookshop across the street? I don't get app notifications when my phone is on silent.
+< We send a regular text. Come back within five minutes of getting it, or we'll offer the table to the next people.
+> That works. The name is Lin. Would you tell me if the table is by the door or farther in?
+< I'll add a note that you'd prefer farther in. It may mean waiting a little longer.
+? Why does the traveler prefer to wait for an inside table? | It is cold on the terrace.
+? How soon must they return after the message? | Within five minutes.
+! Ask whether you can wait nearby when there are no tables. | Could you put us on the list? Is it okay to wait nearby until you text us?
+# shopping | Shopping | 购物与付款
+@ shopping-sugar-free-gift-label | 买零食送人，怎么核对有没有加糖？ | Checking Added Sugar on a Gift Snack | 区分没有添加糖与完全没有糖，不用猜包装正面。
++ no added sugar | 不加糖
++ naturally sweet | 食材本身有甜味
++ the ingredients list | 配料表
++ a smaller pack | 小包装
+> I'm buying a snack for a friend. She likes dried fruit, but she's looking for something without added sugar. Does this one fit?
+< This mango has sugar added. The other bag says no added sugar. Check the ingredients list on the back to be sure.
+> The second bag just says mango. So it can still taste sweet, even though nothing was added?
+< Yes, the fruit is naturally sweet. No added sugar doesn't mean the fruit has no sugar of its own.
+> Thanks. Is there a smaller pack of the same thing? I want to give her a little selection rather than one big bag.
+< There are small bags on the shelf below. Look for the yellow label. The large blue bag is the one with added sugar.
+> I'll take two small yellow ones. Can I use this basket while I pick a few other snacks?
+< Yes, take it with you and bring everything to this counter when you're ready.
+? What does the ingredient list on the second bag say? | Just mango.
+? Which label should the customer look for on the small packs? | The yellow label.
+! Ask whether a dried-fruit snack has sugar added and where to check the ingredients. | Does this dried fruit have added sugar? Could you show me the ingredients list?
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-reentry-ticket-lunch | 景区中途出去吃饭，还能再进吗？ | Asking About Same-Day Re-entry | 问清再入场的凭证和时间限制。
++ come back in later | 稍后再进去
++ same-day re-entry | 当天重新入场
++ show both at the gate | 在入口出示两样凭证
++ the last re-entry time | 最晚返回入场时间
+> We bought tickets this morning. Can we go out for lunch and come back in later? We've only seen the first floor.
+< Yes, you can leave once and return on the same day. Before you go, ask the attendant at the exit to give you a blue slip.
+> Do we need to keep the original tickets too? I thought the blue slip might take their place.
+< Keep them both, and show both at the entry gate. It helps us tell which booking the re-entry belongs to.
+> Is there a last re-entry time? We might walk through the park after lunch if the weather stays nice.
+< Come back by four. The main building closes at five, but the entrance stops letting people in an hour earlier.
+> That gives us enough time. Is it the same entrance we used this morning?
+< Yes. Go to the right side of the main entrance, where the sign says ticket holders.
+? What does the visitor need from the exit attendant? | A blue slip.
+? What is the latest time to return? | Four o'clock.
+! Ask whether you may leave for lunch and which ticket to show when you return. | If I go out for lunch, can I come back in? What do I need to show?
+# rental | Rental cars | 租车自驾
+@ rental-child-booster-seat | 租车带孩子，增高坐垫怎么加？ | Asking for a Booster Seat at Pickup | 告知孩子身高，问设备选配和安装责任。
++ a booster seat | 儿童增高坐垫
++ suit her height | 适合她的身高
++ the fitting guide | 安装说明
++ bring it back with the car | 随车一起归还
+> I didn't add a child seat when I booked. Do you have a booster seat available today? My daughter is one hundred and twenty centimeters tall.
+< We have two types. I'll show you the height range on each label so you can choose one that suits her.
+> Thank you. Is the seat charged once for the whole rental, or every day? We'll have the car for three days.
+< This agreement charges by the day. I'll show you the total before you add it. You can bring it back with the car.
+> Could someone show me where the fitting guide is? I haven't seen this particular seat before.
+< It's in the pocket at the back. We'll point out where the instructions are, but you should fit it following the seat and vehicle guides.
+> All right. Can I take it to the car and read the instructions before we drive away?
+< Yes. Use the pickup bay for that. Let us know before leaving if the seat isn't suitable.
+? How long will the customer rent the car? | Three days.
+? Where is the fitting guide? | In the pocket at the back of the seat.
+! Ask which booster suits a child and whether the fee is per day. | Which booster fits this height? Is the fee per day or for the whole rental?
+# devices | Devices | 网络与设备
+@ devices-phone-local-language-map | 地图都是本地语言，能只改导航语音吗？ | Changing Map Voice Without Changing the Phone | 分清应用里的语音设置和手机语言，先试听一小段。
++ voice directions | 语音导航
++ keep the map labels | 保留地图上的文字标注
++ preview the voice | 试听语音
++ without changing the phone language | 不改手机语言
+> The map is showing street names in the local language, which is useful. Can I hear the voice directions in English instead?
+< Yes. Open the map settings, then go to navigation. There should be a voice language option separate from the map labels.
+> I see two menus. One says display language and the other says voice language. I should leave the display as it is, right?
+< Right. Change only the voice language and use the preview button to hear a short direction before you start driving.
+> The preview works, but is it going to change the language everywhere on my phone?
+< No, this is a setting in the map app only. Your messages and other apps should stay as they were.
+> That's what I wanted. Is there a way to make the directions louder without turning up my music?
+< Check beneath the voice menu. This app has its own guidance volume slider next to the preview button.
+? Which setting should the traveler change? | The voice language, not the display language.
+? Where is the navigation volume control? | Beside the preview button under the voice menu.
+! Ask whether you can change only the spoken directions to English. | Can I make the spoken directions English without changing the map labels?
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-umbrella-repair-small-shop | 伞骨坏了，问修伞还是买新的 | Asking Whether an Umbrella Can Be Fixed | 先问哪里坏、多久能取，再决定修还是换。
++ one of the ribs is bent | 有一根伞骨弯了
++ fix it while I wait | 在我等的时候修好
++ a small repair | 一个小修理
++ pick it up after lunch | 午饭后取
+> Do you repair umbrellas here? One of the ribs is bent, and the cover won't stay flat when I open it.
+< Let me open it. The fabric is fine. This is a small repair, but I'll need to take the bent part out first.
+> Could you fix it while I wait, or should I buy another umbrella? I need to be outside again this afternoon.
+< I have the part, but there are two jobs ahead of yours. You can pick it up after lunch, around one thirty.
+> That would work. How much will the repair cost? I only bought this umbrella last week.
+< Six euros. A new one like this costs fifteen. I'll call you first if I find anything else broken.
+> Let's fix it, then. Do I need a ticket so you know which umbrella is mine?
+< Take this receipt. The number matches the label I'm putting on the handle.
+? Which part of the umbrella is bent? | One of the ribs.
+? What is the quoted repair price? | Six euros.
+! Ask whether something can be repaired before you leave in the afternoon. | Could you fix this before I leave this afternoon? How much would it cost?
+# access | Accessibility | 无障碍出行
+@ access-no-stairs-restaurant-table | 不方便下楼，餐厅能换到这一层吗？ | Asking for a Table Without Stairs | 说清不走台阶的需要，核对入口和洗手间路线。
++ a table on this floor | 这一层的桌子
++ no steps along the way | 路上没有台阶
++ near the accessible entrance | 靠近无障碍入口
++ keep the path clear | 留出通道
+> We booked a table for three. Is it downstairs? My mother can't manage steps today, so we'd need a table on this floor.
+< Your table is downstairs, but I can move you to one near the accessible entrance. It'll be ready in about five minutes.
+> Thanks. Can she get from the entrance to the table without going over a step?
+< No steps along the way if you use the side door. The front door has a shallow step, so come in from the lane on the left.
+> Is the restroom on the same level as that table?
+< Yes. It's past the bar. I'll move one of these chairs so we keep the path clear.
+> That would help. We can stay by the entrance until the table is ready.
+< Of course. I'll come and get you when the table is set.
+? Which door has no step along the route? | The side door reached from the lane on the left.
+? Is the restroom on the same level? | Yes, just past the bar.
+! Ask whether there is a step-free route to your table and the restroom. | Is there a way to reach the table and restroom without using steps?
+# social | Small talk | 旅行中的日常闲聊
+@ social-festival-local-custom | 在节庆现场，问问大家为什么挂灯 | Asking About a Local Festival Custom | 用开放问题聊布置和参加方式，不把旁观当误闯。
++ lanterns over the street | 挂在街道上方的灯笼
++ every year around this time | 每年这个时候
++ anyone can join | 谁都可以参加
++ a good place to stand | 适合站着看的地方
+> I noticed the lanterns over the street. Is there a special event tonight, or are they here all year?
+< It's for the town festival. We put them up around this time every year. The walk starts by the bridge after sunset.
+> I didn't know there was a walk. Can visitors join it, or is it mainly for people who live here?
+< Anyone can join at the back. The children carry the big lanterns in front, so leave some space around them.
+> That sounds lovely. Where would be a good place to stand if I only want to watch?
+< Stand by the bakery on the corner. The group slows down there before it turns into the square.
+> Thank you. Do people usually take pictures, or should I leave my phone in my pocket?
+< Pictures are fine from the side. Just don't step into the middle of the group to get one.
+? Where does the walk start? | By the bridge, after sunset.
+? Where should visitors join the group? | At the back, leaving space for children in front.
+! Ask if visitors can join the walk or where they should watch. | Can visitors join the walk? If not, where's a good place to watch?
