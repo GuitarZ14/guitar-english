@@ -1,0 +1,143 @@
+# airport | Air travel | 机场与航班
+@ airport-poster-tube-security-tray | 海报圆筒过安检怎么放 | The Poster Tube in the Tray | 海报筒比托盘长，先问怎么摆，别急着把海报抽出来。
++ sticks out at both ends | 两端都伸出来
++ put it diagonally | 斜着放
++ keep the cap on | 盖子先不要打开
++ wait at the end of the belt | 在传送带末端等
+> Excuse me, I've got a poster in a long cardboard tube. It sticks out at both ends of this tray. Do I have to take the poster out and put it in a bag?
+< Leave the poster in the tube. Take a larger tray from the stack on the left and put the tube in diagonally. It should fit that way.
+> Okay. Can I put my jacket in the tray with it, or should the tube go through on its own?
+< Put the jacket in the second tray. Keep the cap on the tube so the poster doesn't slide out when the belt moves.
+> I've set both trays down. Should I go to the end of the belt to pick them up after I walk through, or wait here until they go in?
+< Walk through when the light turns green. Then wait at the far end of the belt. Take the jacket and tube out before you move away.
+> One more thing. If the tray comes out but the tube isn't in it, should I look on the second belt?
+< Ask the person by the belt first. If the tube was set aside, they'll tell you where to collect it.
+? How should the traveler put the tube in the larger tray? | Put it in diagonally.
+? Where does the traveler wait after walking through? | At the far end of the belt.
+! Ask how to place an item that doesn't fit a tray. | This tube is longer than the tray. Should I use a larger tray?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-steam-iron-laundry-room-return | 客房借熨斗还是去洗衣房 | An Iron and a Board | 问清是否能把熨斗带回房，以及熨衣板应该去哪儿用。
++ iron out the creases | 把褶皱熨平
++ the board stays here | 熨衣板留在这里
++ an empty work surface | 空出来的操作台
++ let the iron cool down | 让熨斗先冷却
+> Is there an iron I can use? My shirt was folded in my suitcase for two days and I've got dinner in an hour. I only need to smooth out the front.
+< Yes. There's an iron and a proper board in the guest laundry, one floor down. The door is beside the lift. You can open it with your room card.
+> Can I take the iron upstairs and bring it back later? I wasn't sure if we're meant to use it right there.
+< Please use it in the laundry room. The large board stays there. It's on the right, behind the dryers, not in front of the washing machines.
+> All right. Do I need coins like for the washer? I only have a card and a few large notes.
+< No, the iron is free to use. When you're done, turn it off and leave it upright on the heatproof rest. Don't put it back in the cupboard while it's hot.
+> Got it. Is it likely to be busy at this time? If someone is using it, I can come back in twenty minutes.
+< A guest just finished in there. I'd try it now. Take your room card so you can get back upstairs as well.
+? Where is the iron? | In the guest laundry one floor down.
+? Does the traveler need coins? | No, the iron is free.
+! Ask whether you can borrow an iron for your room. | Can I take the iron upstairs, or should I use it here?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-ice-cream-two-flavors-one-scoop | 一球冰淇淋能选两种味吗 | Two Flavors in One Cup | 先分清选口味和选份量，再决定要杯装还是蛋筒。
++ half a scoop of each | 每种各半球
++ count as two scoops | 算作两球
++ in a cup, please | 麻烦用杯装
++ a clean spoon for a taste | 用干净的小勺试吃
+> Hi. I'd like lemon and chocolate, but I don't want much ice cream. Can I get half a scoop of each or would two flavors count as two full scoops?
+< Here we can make a mixed single scoop in a cup. We can't do it in a cone because the two little scoops tend to fall out.
+> A cup is fine. Is the lemon very sour? I like the sound of it, but I haven't tried lemon ice cream before.
+< It's a little sharp at first. Would you like a taste? Here, try it on a clean spoon so you can decide before I fill the cup.
+> That's nice. I'll go with lemon and chocolate. Could you keep the lemon on one side instead of mixing them together?
+< Sure, I'll put them side by side. Would you like a wafer on top? It doesn't cost extra.
+> No wafer, thanks. I'll take it outside, so just one spoon is enough.
+< Here you go, one cup with half a scoop of each. Pay at the register to your right before you head out.
+? Can the shop serve a mixed single scoop in a cone? | No, only in a cup.
+? Where does the traveler pay? | At the register on the right.
+! Ask for two flavors without ordering two whole scoops. | Could I get half a scoop of each in one cup?
+
+# transit | Getting around | 城市交通
+@ transit-ferry-deck-arrow-route-reentry | 渡轮箭头是单向还是指甲板 | An Arrow on the Ferry Floor | 看懂甲板引导线，确认露天座位和回船舱的路线。
++ follow the blue arrows | 跟着蓝箭头走
++ the open deck | 露天甲板
++ doesn't open from outside | 从外面打不开
++ come back the way you went out | 从出去的路线原路回来
+> I'd like to sit outside on the ferry. The blue arrows on the floor point toward the stairs, but is that where we get off too? I don't want to go into an exit-only area.
+< The blue arrows take you to the open deck. Get off through the wide doors on this floor when we arrive. Those have yellow signs above them.
+> If it gets windy, can I come back inside from the door at the far end? I saw a handle but couldn't open it earlier.
+< That door is for staff and it doesn't open from outside. Use the stairs you went up and push the blue door on the lower landing.
+> Okay. Is there somewhere outside to sit without being too close to the rail? I've got a paper map and it might blow away.
+< There are benches against the cabin wall. Sit on the left as you come up. It's less windy there this afternoon.
+> Thanks. Will we hear the arrival announcement up there, or should I watch the time on my phone?
+< You can hear the speakers on deck. When we announce the arrival, leave a few minutes to walk downstairs to the yellow doors.
+? Where do the blue arrows lead? | To the open deck.
+? Which doors are for getting off? | The wide doors with yellow signs.
+! Ask which route to take back inside the ferry. | Can I get back inside from here, or should I use the same stairs?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-art-room-photo-no-flash-symbols | 禁用闪光灯等于不能拍照吗 | A Camera With a Small Flash Symbol | 看清哪些房间禁闪光灯、哪些作品不能拍照。
++ turn the flash off | 关掉闪光灯
++ a line through the camera | 相机图标上有斜线
++ put the phone away | 把手机收起来
++ a wide shot of the room | 拍一张展厅全景
+> Excuse me. Is it okay to take a photo in this room? The sign shows a camera and a little lightning shape. I can't tell if it means no photos or just no flash.
+< In this room you can take photos with the flash off. The line goes through the little flash symbol, not through the whole camera.
+> I thought so. What about the drawings in the glass case? There's a small card next to them with a line through the camera itself.
+< Please don't photograph those drawings. You're welcome to take a wide shot facing the opposite wall, as long as the glass case isn't in the frame.
+> Okay. I'm using my phone, and the flash is set to auto. If I switch it to off, can I still take a photo from behind this floor line?
+< Yes. Stay behind the line so people can pass. If you want a close-up, use the zoom on your phone rather than stepping forward.
+> Thanks. I haven't gone into the next room yet. Is it the same there, or should I look for a new sign?
+< Check the sign at each doorway. The temporary show upstairs has a different rule and doesn't allow photos at all.
+? Can the visitor take a photo in this room? | Yes, with the flash off, except for the drawings.
+? What should the visitor use for a close-up? | The zoom on the phone.
+! Ask which room rule the sign means. | Does that mean no photos, or just no flash?
+
+# devices | Devices | 网络与设备
+@ devices-watch-travel-clock-home-and-local | 手表在显示家里的时间吗 | Two Times on One Watch | 区分手表的主时间和家乡小钟，在约时间前先看清标签。
++ the smaller dial | 小表盘
++ local time | 当地时间
++ the time back home | 家里那边的时间
++ switch the main display | 切换主显示
+> Can I check the time with you? My watch says six on the large display and ten on the small one. The clock above the hotel desk is at ten. I have a walking tour this morning.
+< It's ten here. Does the large display have a little house symbol next to it? That usually means the time back home, not the local time.
+> Yes, there is a house. So the small dial is right for the tour. It starts at ten thirty, but my ticket says to meet fifteen minutes before that.
+< Right, try to be at the meeting point at ten fifteen. Where does the ticket say to meet? If it's the city hall steps, they're right behind this block.
+> That's the place. Could I make local time the main display without changing the time back home? I want to be able to call my family later.
+< The watch only needs to swap which clock appears bigger. Look for something like swap clocks; avoid editing the actual hour by hand if both times are right.
+> There it is. Now ten is large and six is small. I'll leave for the city hall now and check the steps before I go in.
+< Good plan. The guide normally waits outside on the steps with a green folder, not in the building.
+? Which clock showed local time first? | The small dial.
+? When should the traveler meet the guide? | At ten fifteen.
+! Ask how to show local time as the large display. | Can I swap the clocks so local time is the big one?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-shoes-size-on-insole-or-box | 两只鞋装进了不同尺码 | Two Sizes in One Shoe Box | 买鞋前核对鞋身标签，发现纸盒标签对但左右鞋不成对。
++ the tag inside the tongue | 鞋舌里面的标签
++ a matching pair | 左右尺码配成一对
++ one size larger | 大一码
++ check both shoes | 两只鞋都查看
+> I like these walking shoes, but the right one feels fine and the left one is loose. The box says size thirty-eight. Is that normal for a new pair?
+< People's feet can be a little different, but let's check both shoes. There's a tag inside each tongue. What number does the left one show?
+> It says thirty-nine. The other one says thirty-eight, so they aren't a pair. I didn't notice because the color and the box were right.
+< Someone may have tried on two sizes and put one back in the wrong box. I'll bring a matching pair from the shelf behind the counter.
+> Thanks. Can I try both of the new ones before I pay? These socks are the same thickness as the ones I'll wear on the trip.
+< Of course. Walk to the mirror and back. Make sure your heel doesn't lift much in either shoe, and let me know if a toe touches the front.
+> The second pair fits both feet. Let's just check the tags once more before you pack them.
+< Both say thirty-eight. I'll put this pair in a clean box with the same size marked on the end.
+? What was wrong with the first pair? | The two shoes were different sizes.
+? What size is on both tags of the second pair? | Thirty-eight.
+! Ask to check both tags before packing the shoes. | Could we check the sizes on both shoes before you put them in the box?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-capo-spring-pressure-check | 变调夹夹上以后音怎么变高了 | A Capo With Less Pressure | 在琴行试两种变调夹，听清音偏高时先检查夹的位置和压力。
++ right behind the fret | 紧挨着品丝后侧
++ squeeze the strings too hard | 把弦压得太紧
++ a screw to adjust the pressure | 调夹力的小螺丝
++ check it with a tuner | 用调音器核对
+> Can I ask about these two guitar capos? When I use the spring one on my guitar, a few notes sound sharp. Is it because it's the wrong size?
+< It might be the pressure. Try putting the capo right behind the fret first, not halfway back toward the last one. Check the notes again before changing anything else.
+> That helped the top strings. The thickest string still sounds a little high. Can I try the one with the screw so I don't squeeze the strings as hard?
+< Yes. Start with the pressure low, then turn the screw a little until all six strings ring clearly. You don't need to turn it any farther than that.
+> Good. Can we check it with a tuner? The room is a bit noisy and I don't trust my ears right now.
+< Sure. Keep that capo on the second fret for this check. First play the thick string on its own, then try the others one at a time.
+> They're closer now. I think I'll get the screw one. Will it fit in this little pocket on the outside of my case?
+< It should, but loosen the screw first so the rubber isn't pressed while you carry it. Try sliding it in before you buy it.
+? Which strings improved first? | The top strings.
+? Which fret do they use to test with the tuner? | The second fret.
+! Ask to try a capo with adjustable pressure. | Could I try the capo with the screw? This one seems to press too hard.
