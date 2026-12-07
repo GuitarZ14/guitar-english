@@ -1,0 +1,215 @@
+# airport | Air travel | 机场与航班
+@ airport-wheelchair-meet-aircraft-door | 下飞机前，怎么请求等轮椅 | Waiting for an airport wheelchair after landing | 到站后先留在机上，听清地面工作人员在哪儿接。
++ wheelchair assistance | 轮椅协助
++ at the aircraft door | 在飞机舱门口
++ stay in your seat | 留在座位上
++ a change of terminal | 换航站楼
+> I booked wheelchair assistance for my mother. We're about to land. Where will someone meet her?
+< A member of the airport team will meet her at the aircraft door. The chair isn't on board.
+> Should we move to the front as soon as we stop? We're twenty rows back and have a small bag.
+< Stay in your seats for now. I'll tell you when most passengers have left and the aisle is clear.
+> We have a connection in another terminal. Does the assistance end as soon as we leave the plane?
+< No, the team can take her to the transfer desk. Show them both boarding passes, not just this one.
+> Can I go with her? I've got her phone and her other documents in my bag.
+< Yes, one person can go with her. Just tell the team you'll be traveling together before they set off.
+? Where will the airport team meet the passenger? | At the aircraft door.
+? Which passes should the family show? | Both boarding passes.
+! Ask a flight attendant when to leave your seat if you've booked help to get off. | We've booked wheelchair assistance. Should we stay seated until the aisle is clear?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-booking-crosses-midnight | 凌晨到酒店，房间算哪一晚 | Booking the right night for a late arrival | 到店时间跨过午夜，订房时别只看日历上的日期。
++ after midnight | 午夜之后
++ the night before | 前一晚
++ hold the room | 保留客房
++ after-hours entrance | 夜间入口
+> My flight lands late on Friday. I'll arrive at the hotel around one on Saturday morning. Which night do I book?
+< Book Friday night. A Saturday booking normally starts in the afternoon, so it won't cover Saturday at one in the morning.
+> If I book Friday, will you give the room away when I'm not here by midnight?
+< Not if you tell us in advance. I can put a note on the booking to hold the room until two in the morning.
+> What should I do if the flight runs late and I can't get here by two?
+< Call the night desk once you land. The direct number is in the message we'll send you this afternoon.
+> Will the main lobby door be open when I get here, or do I need to go somewhere else?
+< Use the side entrance on King Street. Ring the bell next to the glass door and give the booking name.
+? Which night should the traveler book? | Friday night.
+? What if they won't make it by two? | Call the night desk once they land.
+! Tell a hotel you're landing late and ask them to keep your room. | I'll arrive after midnight. Can you note that on my booking and hold the room?
+
+# transit | Getting around | 城市交通
+@ transit-bus-station-bay-number | 同一客运站，找对上车口 | Finding the bus bay, not the street stop | 同一个车站名可能对应站外公交和站内长途车，先认清发车口。
++ bus bay | 客运站发车口
++ street stop | 路边公交站
++ departure board | 发车信息屏
++ announced over the speakers | 通过广播通知
+> My ticket says Bay Twelve, but outside I can only find a stop marked Twelve. Are they the same place?
+< No, that outside stop is for local buses. Your coach leaves from a bay inside the station building.
+> I came through the doors next to the coffee stand, but there were only bays one through eight in that hall.
+< Keep walking past the ticket machines. Bays nine to fifteen are in the next hall, on the same level.
+> Will the bay number stay the same if my coach is running late? The app doesn't show a bay anymore.
+< It might change. Check the departure board for the coach number, not just the name of the town.
+> So if I see two buses to Hilltown, I should look for number seven oh three on the board?
+< Exactly. If your bay moves, it'll also be announced over the speakers. Stay inside where you can hear it.
+? What are the stops outside used for? | Local buses.
+? What should the traveler use to tell two coaches apart? | The coach number on the departure board.
+! Ask how to find an indoor coach bay if the street stop uses the same number. | My ticket says Bay Twelve. Is that inside, or right here at the street stop?
+
+# trains | Rail travel | 铁路与长途
+@ trains-ticket-without-working-screen | 手机没电，怎么出示火车票 | Showing your train ticket when your battery dies | 能否在服务台凭姓名和订单号打印，别等到检票口才想办法。
++ battery has died | 电池没电了
++ booking reference | 预订编号
++ print a duplicate | 补打一份
++ keep the paper copy | 保留纸质票
+> My train leaves in twenty minutes, but my phone just died and the ticket is on it. Can you help?
+< If you booked with us, I can look it up. Do you have the booking reference written down anywhere?
+> Yes, I wrote it in my notebook. It starts with two letters, then it has four numbers.
+< Great. I'll also need the name on the ticket. I can print a duplicate at this desk, at no charge.
+> Do I have to go to a different ticket gate with the paper copy? I use my phone most of the time.
+< Go to the regular gate and scan the square code. Show it to a member of staff if it doesn't read.
+> Will the same paper ticket get me out at the other end, or does the gate keep it here?
+< Keep it with you until you leave the station at your destination. You'll need to scan it again on the way out.
+? What two details are needed to retrieve the ticket? | The booking reference and the name on the ticket.
+? What should the traveler do if the code fails at the gate? | Show the paper ticket to staff.
+! Ask if you can get a paper ticket using your booking details. | My phone has died. Can you print my ticket if I give you the booking reference?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-market-soup-dine-in-bowl | 市集喝汤，要还碗才能退押金 | Returning a reusable bowl at a food market | 看清碗的押金不是餐费，问清在哪还和用什么方式退。
++ a bowl deposit | 碗的押金
++ reusable bowl | 可重复使用的碗
++ return station | 回收点
++ original payment method | 原付款方式
+> The soup is six euros on the sign, but the till shows eight. Is there an extra charge for eating here?
+< The extra two euros are a deposit for the reusable bowl. You'll get the money back when you return it.
+> Do I bring the bowl back to your stall? We're going to sit near the other end of the market.
+< You can take it to the return station by either exit. Look for the green sign with a picture of a bowl.
+> I paid by card. Will the return station give me coins, or does it go back to my card?
+< They'll refund it to the original card. Keep the receipt, because they'll scan the deposit line on it.
+> Do I need to wash the bowl first? I don't see a sink anywhere near the tables.
+< No, just empty any leftover soup into the marked bin next to the return station, not into the regular trash.
+? How much of the total is a deposit? | Two euros.
+? What does the return station need to scan? | The deposit line on the receipt.
+! Ask how to get a deposit back after eating at a market. | Where do I return this bowl, and do I need my receipt to get the deposit back?
+
+# shopping | Shopping | 购物与付款
+@ shopping-two-discount-labels-one-item | 两张折扣标签，能不能叠加 | Can I use both discounts? | 认清特价贴纸和满额券的范围，刷卡前先问清楚。
++ marked down | 已降价
++ apply to full-price items | 只适用于原价商品
++ combine offers | 叠加优惠
++ before you pay | 付款前
+> This cap has a sale sticker, and I have a voucher from the information desk. Can I use both today?
+< The voucher only applies to full-price items. The cap is already marked down from twenty to fourteen.
+> My friend is buying a full-price scarf. Can we use the voucher on that if we pay for both together?
+< Yes, if the scarf itself is at least thirty. The sale cap doesn't count toward that minimum.
+> The scarf is thirty-two. Could you scan the voucher and show me the updated price before I pay?
+< Sure. The voucher takes five off the scarf, so that's twenty-seven for the scarf and fourteen for the cap.
+> That works. Can we still get two separate receipts, or do both items have to stay on the same receipt?
+< I can put them on separate receipts. I'll scan the voucher on the scarf purchase and ring up the cap afterward.
+? Which item qualifies for the voucher? | The full-price scarf.
+? How much is the scarf after the discount? | Twenty-seven.
+! Ask to check an offer and see the final amount before tapping your card. | Does this voucher work with the sale price? Could I see the total before I pay?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-tide-path-next-crossing | 海边步道涨潮了，什么时候能走 | Waiting to cross a tidal footpath | 找工作人员问今天可通行的窗口，别跟着不熟悉路况的人硬走。
++ tidal footpath | 受潮汐影响的步道
++ the tide is coming in | 正在涨潮
++ a safe crossing window | 可以安全通过的时段
++ follow the signs | 按标志走
+> Is the path to the little island open now? We saw two people coming back, but the sign says wait.
+< No, the tide is coming in. Those people were the last group back. Please don't go past the barrier.
+> When's the next safe crossing window? We have a lunch booking at twelve in the village.
+< Today it's from half past two to four. Check the sign again when you come back, because that can change.
+> Does that mean we can start walking at four, or do we have to be back on this side by then?
+< Be back here by four. Allow twenty minutes each way, even if it looks close from the shore.
+> Is there somewhere nearby to wait without losing our lunch booking?
+< There's a cafe by the village square. Follow the signs from here, and you'll be there in five minutes.
+? What is today's crossing window according to the current sign? | From half past two to four.
+? What does the four o'clock cutoff mean? | They need to be back on this side by four.
+! Ask an attendant if the time on the sign is the deadline to return. | Does this mean we have to be back by four, or can we still leave at four?
+
+# rental | Rental cars | 租车自驾
+@ rental-night-return-key-drop | 租车店下班了，怎么交钥匙 | Returning a rental after the desk closes | 先认车位和钥匙投递箱，留好还车时间的凭据。
++ after-hours return | 非营业时间还车
++ designated parking spaces | 指定停车位
++ key drop box | 钥匙投递箱
++ keep a timestamped photo | 保留带时间的照片
+> Our return time is nine tonight, but the rental desk closes at six. Can we still drop the car off?
+< Yes, this booking allows an after-hours return. Use one of our numbered spaces on level two of the garage.
+> Are those the spaces directly by the hotel lift, or should we follow the rental signs past it?
+< Go past the lift. Our bays are from twenty to twenty-five, across from the red pedestrian door.
+> The confirmation says to leave the key in a box. Is that in the garage or at the counter?
+< The drop box is just outside our closed counter on the ground floor. Please lock the car before you drop the key.
+> Is there a way to show what time I got back? I want to make sure the return isn't marked late.
+< Take a photo of the parked car and its bay number before you leave. You'll get a return email in the morning.
+? Which numbered spaces can the customer use? | Bays twenty to twenty-five.
+? Where is the drop box for the key? | Outside the rental counter on the ground floor.
+! Ask where to park and return the key when the rental desk is closed. | Where should I park after hours, and where do I leave the key?
+
+# devices | Devices | 网络与设备
+@ devices-camera-setting-time-zone | 相机照片时间错了 | Fixing a camera clock while abroad | 设对相机时区，再试拍一张核对；旧照片时间不会跟着变。
++ time zone setting | 时区设置
++ set the clock | 设置时钟
++ files already on the card | 卡上已有的文件
++ take a test shot | 拍一张测试照片
+> I took these photos this morning, but my camera says they were taken last night. The phone clock is right.
+< The camera may still be set to your home time. Check the time zone setting first, not the date on each photo.
+> I've found a menu with a little globe. Should I choose the city we're in, or just change the hour?
+< Choose the closest city in this time zone. Then compare the camera clock with your phone before you close the menu.
+> Will changing that setting make the photos I already took show the new time too?
+< No, this setting is for new photos. For the older ones, you can add a note when you organize them later.
+> I'll take a test shot, then. Where do I see the time without connecting the camera to a computer?
+< Open the photo on the camera and press Info twice. It shows the date and time underneath the image.
+? What should the traveler check first? | The camera's time zone setting.
+? Does the change update the older photos automatically? | No, it affects new photos only.
+! Ask someone how to see when a photo was taken on the camera. | How can I check the time of this photo without connecting the camera to a computer?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-hotel-cannot-find-lens-case | 隐形眼镜盒丢了，怎么在店里买 | Asking for a contact lens case | 分开问镜盒和护理液，不把普通眼药水当护理液。
++ a contact lens case | 隐形眼镜盒
++ a sealed bottle | 一瓶未开封的
++ lens solution | 隐形眼镜护理液
++ sold separately | 单独出售
+> Hi, I left my contact lens case at the hotel. Do you sell a clean case on its own?
+< Yes, we have sealed cases behind the counter. There's also a travel kit with a case and a small bottle of solution.
+> I already have the right solution in my bag. I think I just need the case. Where's the price marked?
+< The case is three euros on its own. The price on that shelf label is for the whole kit.
+> Can I get one with a clear left and right mark? The lenses for my eyes aren't the same.
+< This one has a raised L and R on the lids. You can feel which side is which without your glasses.
+> That's useful. The ones by the door say eye drops, not lens solution. Are they a different product?
+< Yes, they're different products. Since you already have your own solution, just take the sealed case today.
+? What is included in the travel kit? | A case and a small bottle of solution.
+? Why does the customer want clear left and right marks? | Their lenses aren't the same for both eyes.
+! Ask for a sealed case without buying a second bottle of solution. | Do you have a sealed lens case on its own? I already have my own solution.
+
+# access | Accessibility | 无障碍出行
+@ access-hotel-shower-chair-availability | 酒店淋浴能放洗澡椅吗 | Asking for a shower chair at a hotel | 把淋浴间台阶和洗澡椅分开问，确认椅子什么时候送到。
++ shower chair | 洗澡椅
++ step into the shower | 跨进淋浴间
++ a fixed grab rail | 固定扶手
++ bring it up to the room | 送到楼上客房
+> My partner can walk into the bathroom, but can't stand for a whole shower. Do you have a shower chair?
+< Yes, we have one to lend. Are you in room two fourteen, or did the desk move you this morning?
+> We're still in two fourteen. Is there a step into that shower? I haven't seen the bathroom yet.
+< There's a small lip at the entrance. Room two sixteen has a level shower entrance and a fixed grab rail.
+> Could we move to two sixteen, then? We haven't unpacked yet, and we can wait while you check.
+< It's ready now. I'll change the room cards and ask housekeeping to bring the chair up in about fifteen minutes.
+> Please bring it after we get to the room. I'd like to check that it fits through the shower door.
+< Of course. They can bring it in when you answer the door, then you can check the fit together.
+? Which room has a level shower entrance? | Room two sixteen.
+? About how long will the chair take to arrive? | About fifteen minutes.
+! Ask whether a shower has a step and if a chair will fit. | Is there a step into the shower, and do you know if a shower chair will fit?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-trail-register-date-note | 山顶的留言本该怎么写 | Signing a visitor book on a hike | 先问留言习惯，不把行程或联系方式留在公开本子上。
++ a visitor book | 游客留言本
++ leave a short note | 留一句简短的话
++ the trail you took | 你走的路线
++ leave it blank | 留空
+> Hi, is this book on the bench for visitors to sign, or is it only for people with a hiking permit?
+< Anyone can sign it. Most people write the date, where they came from, and one thing they liked about the walk.
+> I came up the river trail. Would it be useful to mention that the middle section was muddy this morning?
+< Yes, that's a nice detail. Just put the date beside it, so nobody thinks it's always muddy there.
+> There's a space marked contact. Do I need to fill that in for my note to count?
+< No, leave it blank. It's a public book, and a first name or a nickname is plenty.
+> I only have a marker in my bag. Is there a pen here? I don't want the ink to go through.
+< There's a ballpoint in the blue box under the bench. Put it back there afterward, so it doesn't roll away.
+? Why should the date go next to the note about mud? | Because the path isn't necessarily muddy all the time.
+? Is contact information required? | No, visitors can leave that space blank.
+! You want to leave a short trail tip. Ask where to add it. | Can I leave a short note about the trail here? Should I put the date beside it?
