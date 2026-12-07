@@ -1,0 +1,215 @@
+# airport | Air travel | 机场与航班
+@ airport-overhead-reading-light | 夜航关灯后想看书 | A reading light on a night flight | 机舱调暗后，找对头顶照明按钮，别误按呼叫铃。
++ dim the cabin lights | 调暗客舱灯
++ on the overhead panel | 在头顶的面板上
++ light bulb icon | 灯泡图标
++ call button | 呼叫乘务员的按钮
+> Excuse me, will you dim the cabin lights soon? I'd like to finish a chapter without bothering my neighbor.
+< Yes, right after we clear the dinner trays. You can leave your own reading light on after that.
+> I thought the switch was on my armrest, but all I see there are the controls for the screen.
+< Look on the overhead panel. The middle button, with a light bulb icon, is the one for your seat.
+> I see another button with a picture of a person. Is that for my neighbor's reading light?
+< That's the call button. If you hit it by mistake, press the same button again to cancel the call.
+> Good to know. Can I angle the little beam down a bit so it's just on the page?
+< Yes, gently turn the rim around the light. The beam can point at your lap instead of straight ahead.
+? When will the cabin lights be dimmed? | Right after the crew collects the dinner trays.
+? How do you cancel an accidental call? | Press the same call button again.
+! Ask how to read without shining light into the next seat. | Can I turn the reading light toward my lap so it doesn't shine on the next seat?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-room-safe-wont-open | 保险箱输错密码打不开 | The room safe won't open | 弄清临时锁定时间，以及前台能在什么条件下协助开箱。
++ enter the wrong code | 输错密码
++ wait out the lockout | 等临时锁定结束
++ stay in the room | 留在房间里
++ proof of identity | 身份证明
+> Hi, my room safe won't open. I tried an old code three times, and now the screen says, wait.
+< If it says wait, don't press any more keys. This model locks the keypad for ten minutes after several wrong guesses.
+> All right. Will it erase what's inside or reset my code when the ten minutes are up?
+< No, it'll just let you try your code again. If you still can't remember it, we can send someone up.
+> I have to leave for a tour in half an hour. Could your colleague come up while I get ready?
+< Yes, but please stay in the room. We can't open the safe unless the registered guest is there with identification.
+> My passport is inside the safe. I have a photo ID on my phone, though. Will that be enough?
+< For this stay, we'll check it against the copy we took at check-in. Keep your room card handy as well.
+? How long is the keypad locked for? | It's locked for ten minutes.
+? What else should the guest have handy? | Their room card.
+! Your passport is locked in the safe, so ask whether a photo ID will do. | My passport's in the safe. Can you use this photo of my ID to verify who I am?
+
+# transit | Getting around | 城市交通
+@ transit-day-pass-boat-pier | 日票坐船能不能用 | Does my day pass cover the ferry? | 分清同一码头的公共轮渡和观光船，别排错队。
++ covered by the pass | 已包含在通票里
++ public ferry | 公共轮渡
++ sightseeing boat | 观光船
++ tap in | 进站刷卡
+> I've used this day pass on the tram. Does it cover the ferry to the island as well?
+< It covers the public ferry. The sightseeing boat leaves from the same pier, but that's a separate ticket.
+> There are two lines outside. Do I need the one by the blue sign or the one by the ticket booth?
+< Follow the blue sign marked F Two. The ticket booth line is for people booking the guided boat tour.
+> Do I still have to tap in at the pier even though I've already activated the pass on the tram?
+< Yes, tap on the yellow reader before boarding. It records your ride, but it won't charge you another fare.
+> Good. I'll take the ferry back this evening. Is it still running when the museums on the island close?
+< Yes. The last boat back leaves at eight, about two hours after the museums close.
+? Which line goes to the public ferry? | The line by the blue F Two sign.
+? Will tapping in charge a second fare? | No, it only records the ride.
+! Ask which boat is already included in your transit pass. | Is the public ferry included, or do I need to buy a separate ticket?
+
+# trains | Rail travel | 铁路与长途
+@ trains-seat-facing-forward | 想换到面朝前的座位 | A seat facing forward | 容易晕车时，先问哪节车厢可以挑座，以及经过中途站后方向会不会变。
++ face the direction of travel | 面朝列车行驶的方向
++ unreserved coach | 不指定座位的车厢
++ reverse direction | 调转行驶方向
++ swap seats | 交换座位
+> I'm in seat sixteen, but it's facing backwards. I get a bit sick when I sit that way. Can I move?
+< You can use the unreserved coach at the front. Coach B has a few free seats on both sides.
+> How do I tell which way we'll face once we leave this station? We're not moving yet.
+< For now, choose a seat that faces the luggage rack at the front. That'll be forward until Riverside.
+> Does it change direction at that stop? I get off an hour later.
+< It does, so if the coach isn't full, you can move to a seat facing the other way after that stop.
+> Should I leave my bag next to the new seat so I can switch quickly when we get there?
+< Keep it with you for now. People getting on at Riverside get first choice of any empty seat.
+? Where can the passenger look for an unreserved seat? | In coach B at the front.
+? At which stop does the train reverse direction? | At Riverside.
+! You feel sick facing backwards, so ask where you may sit facing forward. | Is there an unreserved seat facing forward? I feel a bit sick sitting backwards.
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-iced-tea-unsweetened | 冰茶怎样点成无糖 | An iced tea without sugar | 瓶装和现泡的糖不一样，问清楚再选。
++ already sweetened | 已事先加糖
++ brewed to order | 现点现泡
++ syrup on the side | 糖浆另放
++ a slice of lemon | 一片柠檬
+> Could I have an iced tea without any sugar? I see peach tea and black tea on the menu.
+< The peach tea comes in a bottle and is already sweetened. The black tea is brewed to order.
+> I'll have the black tea then. Do you add syrup before pouring it over the ice?
+< We normally put in two pumps. I can leave them out, or bring some syrup on the side.
+> Please leave it out. I'd like a slice of lemon instead, if that doesn't come with sugar.
+< The fresh lemon is plain. It'll take about five minutes because I have to cool the tea first.
+> No problem. Could you put it in a takeaway cup? I've got a bus to catch after this.
+< Sure. The lid will be tight, and the lemon can go inside so you don't need another container.
+? Which tea is already sweetened? | The bottled peach tea.
+? Why will the black tea take about five minutes? | It has to cool before it goes over ice.
+! Order fresh iced tea without syrup and ask for lemon instead. | Could I have the fresh iced tea with no syrup, and a slice of lemon instead?
+
+# shopping | Shopping | 购物与付款
+@ shopping-fabric-by-the-meter | 纪念布料是按米卖的 | Buying fabric by the meter | 问清价格单位、最低起购量和裁剪后能不能退。
++ sold by the meter | 按米出售
++ cut a piece | 裁一段
++ the minimum cut | 最短起裁长度
++ return cut fabric | 退已裁剪的布料
+> I like this print. The tag says twelve euros. Is that the price for this whole roll or just one meter?
+< It's sold by the meter. The roll is one hundred and forty centimeters wide, so you only choose the length.
+> I just want enough for two small cushion covers. Can you cut a piece that's forty centimeters long?
+< The minimum cut is half a meter. That'll cost six euros, and you'll have a little extra for the seams.
+> That sounds good. Could you check the edge first? I noticed a small stain near the end of the roll.
+< Yes, I'll cut past that spot so you won't pay for the stained part. Please check the piece before I cut.
+> Sure. If I change my mind when I get back to the hotel, can I bring it back?
+< Not for a change of mind after we've cut it. If you find a flaw we missed, bring the receipt.
+? What's the shortest piece the shop will cut? | Half a meter.
+? What will the assistant do about the stain? | Cut past it so the customer doesn't pay for it.
+! Ask for half a meter and say you want to check for marks before cutting. | Half a meter, please. Could we check for any marks before you cut it?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-phone-left-in-charging-locker | 手机忘在景区充电柜 | A phone left in a charging locker | 记住柜号和取件步骤，别在关门后自己绕回去。
++ charging locker | 充电柜
++ locker number | 储物柜编号
++ describe the case | 描述手机壳
++ collect it in person | 本人来领取
+> I left my phone charging in a locker by the museum cafe. I only noticed when the cafe doors closed.
+< The cafe is closed, but the museum is still open. We can ask a security guard to go with you.
+> I don't have the little receipt because the code was sent to my phone. I think the locker was number eighteen.
+< Tell me what the phone looks like. A locker number helps, but we need more than that before we open it.
+> It's black, with a clear case and a small blue sticker near the bottom that looks like a fish.
+< That's helpful. The guard will ask you to unlock the phone once it's out, just to confirm it's yours.
+> Where should I wait? The door I came in through has a closed sign on it now.
+< Stay at this information desk. The guard will meet you here, and we'll use the side entrance together.
+? What identifying mark is on the case? | A small blue fish sticker.
+? Where should the visitor wait? | At the information desk.
+! You left a device in a locked cabinet and can describe its case. Ask for help. | I left my phone in locker eighteen. It has a clear case with a blue sticker. Could someone help me get it?
+
+# rental | Rental cars | 租车自驾
+@ rental-tire-pressure-warning | 租车胎压灯一直亮 | A tire pressure warning in a rental car | 胎压告警先安全停车，再问租车方怎样安排救援。
++ tire pressure warning | 胎压警告
++ pull over somewhere safe | 在安全处停车
++ looks low | 看着有点瘪
++ roadside assistance | 道路救援
+> Hi, I'm calling about my rental car. A yellow tire pressure warning came on about ten minutes after I left.
+< Have you pulled over somewhere safe? Please don't try to check the tires while you're still on the road.
+> Yes, I'm in a service station parking lot. The front right tire looks lower than the other three.
+< In that case, don't drive back to us. I'll arrange roadside assistance so they can look at it where you are.
+> The rental paperwork is in the glove box. Do you need my booking number or the license plate?
+< The plate is enough, along with the name of the service station and the row where you're parked.
+> It's Pine Service Station, row D. Should I wait in the car or go inside for a coffee?
+< Wait inside if you like. Keep your phone on. The technician will call you when they're about to arrive.
+? Which tire looks low? | The front right tire.
+? What will the technician do before arriving? | Call the driver.
+! Call about a warning light and tell the rental agent you are parked safely. | The tire pressure light is on. I've pulled into a service station. Can you arrange roadside assistance?
+
+# devices | Devices | 网络与设备
+@ devices-photo-kiosk-prints-cropped | 自助冲印把照片裁掉了 | Keeping the whole photo at a print kiosk | 分清裁到满版和保留整张照片的选项。
++ fill the frame | 铺满画面
++ crop the edges | 裁掉边缘
++ fit the whole image | 保留整张图
++ white borders | 白边
+> I uploaded a picture to this kiosk, but the preview cuts off the top of my friend's head.
+< It's set to fill the frame. That fills the paper, but it crops the edges when the proportions don't match.
+> Is there a way to keep everyone's face without choosing a bigger size? The small print fits my travel journal.
+< Tap Fit under the preview. It keeps the whole image, but you'll see a white border on each side.
+> That's fine. Will the white strips be printed, or is that just showing the empty area on the screen?
+< They'll be on the paper. You can trim them later, or keep them to write the date on the print.
+> I'll keep them. Could I print just one first and check it before I order three more copies?
+< Sure. Choose one copy and pay at the kiosk. The first print should come out in about a minute.
+? What does the Fit setting keep? | The whole image.
+? How many copies will the traveler print to test it? | One copy.
+! Ask how to print the entire photo even if there is a border. | Can I keep the whole photo? I don't mind a white border.
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-trouser-hemming-same-day | 裤脚太长，今天能改吗 | Getting trousers hemmed today | 带上实际要穿的鞋，先别剪，确认两条裤脚长度再留下。
++ have them hemmed | 把裤脚改短并缝好
++ pin the hem | 用别针固定裤脚长度
++ the shoes you'll wear | 实际要搭配的鞋
++ pick them up | 取回裤子
+> I bought these trousers yesterday. Could I have them hemmed today? I need them for dinner at seven.
+< I can have them ready by five if you try them on before noon. Did you bring the shoes you'll wear?
+> Yes, they're in my bag. The trousers drag on the ground in these shoes, so I'd like them slightly shorter.
+< Put both shoes on when you try them. I'll pin each leg separately because they don't always hang the same way.
+> Before you cut anything, could I walk a few steps with the pins in place to see how they look?
+< Of course, just take slow steps in front of the mirror. I won't cut the fabric until you've checked both sides.
+> Thank you. Can I pay when I pick them up? I left my wallet in my hotel room this morning.
+< That's fine. Take this slip and show it when you come back. It says five o'clock and the price.
+? When should the customer try on the trousers for a five o'clock pickup? | Before noon.
+? When can the customer pay? | When they pick up the trousers.
+! Ask to see the new length in a mirror before anything is cut. | Could you pin both legs first, so I can check the length in the mirror before you cut?
+
+# access | Accessibility | 无障碍出行
+@ access-zoo-rest-bench-route | 逛动物园，哪条路线方便随时坐下 | Finding a zoo route with places to rest | 从地图上辨认缓坡、休息长椅和有顶的停靠点。
++ need to sit down | 需要坐下来休息
++ a steep section | 一段陡坡
++ benches along the path | 沿路的长椅
++ under a shelter | 在遮棚下
+> My dad can walk around the zoo, but he needs to sit down every ten minutes or so. Which route would you suggest?
+< Take the green path by the lake. It's a little longer than the red path, but it avoids the steep section.
+> Are there benches along the green path, or only at the start and the end?
+< There are three on the way to the bird house. The second one is under a shelter, next to the ducks.
+> Good. The map also shows a cafe. Can he sit outside it without buying anything?
+< Yes, the wooden benches are for everyone. The small round tables by the door are for cafe customers.
+> If he's tired by the bird house, is there a shorter way back to this entrance?
+< Use the path behind the cafe. It takes about six minutes back, and there's no hill on that stretch.
+? Which path avoids the steep section? | The green path by the lake.
+? How long is the shortcut back from the bird house? | About six minutes.
+! Ask for a route with seats because someone needs frequent breaks. | Is there a route with benches along the way? My dad needs to stop and sit down quite often.
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-busker-song-name | 路边听到好听的曲子，怎么问歌名 | Asking a street musician about a tune | 等一首弹完再搭话，问曲名、演奏版本和哪里能再听到。
++ wait until the song ends | 等这首弹完
++ play an arrangement | 演奏改编版本
++ play it in a different key | 换一个调来弹
++ find a recording | 找到录音
+> Hi, I really liked the tune you just played. I waited until you finished because I didn't want to interrupt.
+< Thanks for waiting. That one was called, Harbor Lights. It's a tune my uncle used to play on the guitar.
+> I think I've heard it with a singer. Is this the same song, or just something with a similar name?
+< It's the same song. I play my own arrangement, in a lower key and without the last verse.
+> Where can I hear your version again? I'd like to work out the chords when I get home.
+< The card by my guitar case has my name. Search for the tune with my name and the words, live session.
+> Great. Are you playing here again tomorrow? I'd like to bring a friend who plays guitar.
+< I'll be at the north entrance tomorrow, around four. It's a bit quieter there, so you'll hear the guitar better.
+? What did the musician leave out of this arrangement? | The last verse.
+? Where will the musician play tomorrow? | At the north entrance.
+! Ask the player what a tune is called and whether their version is online. | I loved that tune. What's it called, and is there a recording of your version online?
