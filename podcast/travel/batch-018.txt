@@ -1,0 +1,215 @@
+# airport | Air travel | 机场与航班
+@ airport-bag-tag-final-city | 转机时托运行李到底送到哪里 | Reading the destination on a bag tag | 别凭第一个机场的代码猜，问清在哪里取箱子。
++ the final destination | 最终目的地
++ collect it in transit | 在转机时取行李
++ check it through | 直挂到底
++ keep the claim receipt | 留好行李凭条
+> The tag on my suitcase shows two airport codes. Do I collect the bag when I change planes, or at the final airport?
+< For these flights, it's checked through. The large code at the bottom is where you'll collect it. The smaller code is your connection.
+> Good. Both flights are on one booking. Will it still go through if my second boarding pass isn't ready yet?
+< Yes. Ask for the second pass at the transfer desk. They don't need to print a new tag for the suitcase.
+> Which sticker should I keep in case the bag doesn't arrive? There are two little stickers on this page.
+< Keep the long strip with the bag number. The small square is just an extra sticker we use here.
+> Can I take a photo of the strip? I'd like a copy if I lose the paper.
+< Yes. Make sure the digits and the final airport code are clear in the photo.
+? Where does the large airport code point to? | The airport where the bag will be collected.
+? Which strip should the traveler keep? | The long one with the bag number.
+! Ask whether you can check a bag through even if you don't have the second pass. | My second pass isn't ready yet. Can you still check my bag through to the final airport?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-breakfast-not-in-room-rate | 房价不含早餐，能当天决定吗 | Breakfast on a room-only booking | 先分清套餐和当天单买，再问加到房账还是现场付。
++ a room-only rate | 仅含住宿的价格
++ add breakfast | 加购早餐
++ charge it to the room | 记入房账
++ breakfast ends at ten | 早餐十点结束
+> My booking says room only. Does that mean I can't use the breakfast room, or just that breakfast isn't included?
+< You can still eat there. It's twelve euros if you add it now, or fifteen if you pay at the door.
+> I'm staying two nights, but I only want breakfast on my last morning. Can I book it for just that day?
+< Yes. I'll mark Thursday only. You can pay now or have us put Thursday's breakfast on your room bill.
+> Put it on the bill, please. Will I need a paper ticket when I walk into the breakfast room?
+< No. Give your room number at the entrance. The host will see one breakfast beside it for Thursday.
+> My train leaves at ten forty. If I go down at nine thirty, will I still have time to eat?
+< Yes, breakfast ends at ten. The cooked dishes stop coming out at a quarter to ten.
+? What does room only mean in this booking? | Breakfast is not included.
+? What does the guest need to give at the entrance? | The room number.
+! Ask if you can add breakfast for one day rather than for the whole stay. | Can I add breakfast for Thursday only and put it on my room bill?
+
+# transit | Getting around | 城市交通
+@ transit-transfer-fare-outside-gate | 换地铁要出站，算不算重新进站 | Transferring between stations outside the gates | 分清出闸步行换乘和结束行程，留意时间和纸票盖章要求。
++ an out-of-station transfer | 出站换乘
++ within twenty minutes | 二十分钟以内
++ a transfer stamp | 换乘章
++ a separate fare | 另计一段车费
+> The map says I should change here, but the other line isn't on the signs inside. Do I need to leave the station?
+< Yes. Leave through the west exit and cross the street. The other line has a separate entrance by the clock.
+> If I leave the gates here and go in over there, will I pay twice? I only have a paper ticket.
+< This transfer counts as one journey if the attendant stamps your paper ticket, and you go in within twenty minutes.
+> Where do I get the stamp? I walked past the ticket machines, but there was nobody beside them.
+< Go to the staffed gate by the exit. Tell them you're changing lines, and show them the ticket before you leave.
+> How long does it take to get from this exit to the other entrance? I have a suitcase with me.
+< About five minutes. Use the crossing by the clock instead of the footbridge. That way you won't need the stairs.
+? Where is the second station's entrance? | Across the street by the clock.
+? Where should they get the stamp? | At the staffed gate by the exit.
+! Ask if walking to the next station counts as part of the same journey. | If I walk to the other entrance, can I use this same paper ticket?
+
+# trains | Rail travel | 铁路与长途
+@ trains-flex-ticket-earlier-peak | 想坐早一班，先确认是不是高峰票 | Taking an earlier train on an off-peak ticket | 分清能改车次和能乘高峰班次不是一回事。
++ an off-peak ticket | 非高峰时段车票
++ the first valid train | 第一班可乘的车
++ pay the difference | 补差价
++ keep the same route | 走原路线
+> I bought a return for this afternoon. My meeting finished early. Can I take the train that leaves at four forty?
+< Your ticket isn't tied to one train, but it's off-peak. The four-forty service is during the evening peak here.
+> When is the first train I'm allowed to take without paying anything extra? I can wait a bit if I need to.
+< The first one is at six fifteen. It goes straight through on the same route as the train you planned to take.
+> What if I buy an upgrade just to take the four forty? Do I need to pay the full price again?
+< No. At this counter you can pay the difference. It'll be eight pounds today, and you'll keep the original ticket with it.
+> I'll wait for six fifteen. Does the seat number on my old reservation move to the earlier train?
+< No, seat reservations stay with the train they were made for. Look for an unreserved seat when you get on.
+? Why isn't the four-forty train covered by the ticket? | It runs during the evening peak.
+? What should the traveler do about a seat on the six-fifteen train? | Look for an unreserved seat.
+! Ask which earlier departure is valid without an extra payment. | I have an off-peak return. What's the earliest train I can take without paying the difference?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-cafe-cake-brought-from-outside | 自带生日蛋糕能在餐厅切吗 | Bringing a birthday cake to a restaurant | 把托管、切分服务费、提前交给服务员的时间问清楚。
++ bring a cake from outside | 自带蛋糕
++ a cake-cutting fee | 切蛋糕服务费
++ keep it in the fridge | 放冰箱冷藏
++ bring it out after dinner | 晚餐后端上来
+> We have a table for six tonight. Can I bring a small birthday cake, or do we have to order your dessert?
+< You can bring it. There's a flat cake-cutting fee of eight euros for the table, not eight euros per person.
+> That's fine. We want it to be a surprise. Can I leave it somewhere before the other guests arrive?
+< Bring it to the front desk after five. We'll put your booking name on the box and keep it in the fridge.
+> We have candles in the box. Can you bring the cake out after we finish the main course?
+< Yes. Give the server a little nod when you're ready. We won't bring it out before that.
+> And if there's any left, could I take it away in the same box? The box has a handle that makes it easy to carry.
+< Sure. I'll ask the kitchen to keep the box after cutting it rather than throwing it out.
+? Is the cutting fee per person or per table? | It's per table.
+? What should the guest do to signal that the cake is ready to come out? | Give the server a little nod.
+! Ask if you can drop off a cake early so it stays a surprise. | Can I leave the cake with you before my guests arrive? It's a surprise.
+
+# shopping | Shopping | 购物与付款
+@ shopping-return-to-other-branch | 连锁店买的衣服，能在另一家店退吗 | Returning a purchase at another branch | 区分品牌一样与门店规则一样，先确认收据、标签和原付款卡。
++ another branch | 另一家分店
++ original receipt | 原始购物小票
++ tags still attached | 标签还挂着
++ refund to the same card | 退回同一张卡
+> I bought this sweater at your airport shop yesterday. Can I return it here, or do I have to go back there?
+< We can take returns from most branches. Does your receipt say City Knit, or does it say the name of the airport shop operator?
+> It says City Knit across the top. The size doesn't fit, but I haven't worn it outside.
+< That's fine. We just need the original receipt and the tags still attached. I'll check the tags before we start.
+> I paid with my card. Can you give me cash instead? I won't be using that card again on this trip.
+< We have to refund it to the same card. It may take a few working days to show up in the account.
+> I'll use the card, then. Do you keep my first receipt, or can I have a record of the return?
+< I'll give you a new receipt showing the refund. Keep it until you see the money on your statement.
+? Which two things does the shop need to accept the return? | The original receipt and the tags still attached.
+? How will the money be refunded? | To the card originally used.
+! Ask if a purchase made at an airport branch can be returned in town. | I bought this at your airport branch. Can I return it at this store?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-ticket-folding-seat-backpack | 户外演出能不能带折叠凳 | Bringing a folding stool to an outdoor show | 先问尺寸限制和坐的区域，再确认不用带也能租座垫。
++ a folding stool | 折叠凳
++ block someone's view | 挡住别人的视线
++ a seated area | 可坐着看的区域
++ rent a seat pad | 租坐垫
+> I have a tiny folding stool in my backpack. Can I use it to watch the outdoor show tonight?
+< You can use a low stool in the marked area at the back. In front, everyone sits on the grass.
+> Is there a height limit? Mine comes up to about my knee when it's open.
+< It needs to be under thirty centimeters. There is a sample mark on this post if you'd like to compare.
+> It looks a bit taller than the mark. Can I leave it here instead of taking it back to the hotel?
+< Use the bag check by the entrance. It's free, but make sure you collect it before nine thirty.
+> Is there something I can use on the grass? I don't want to sit directly on the wet ground.
+< Rent a foam seat pad at the blue tent for one euro. It won't block the view behind you.
+? Where can visitors use an allowed low stool? | In the marked area at the back.
+? What can the visitor rent instead of using the stool? | A foam seat pad.
+! Ask whether you can bring a seat and where you may sit without blocking the view. | Are folding stools allowed? Where can I sit without blocking anyone's view?
+
+# rental | Rental cars | 租车自驾
+@ rental-return-wrong-airport-location | 同一座机场，租车到底还哪个入口 | Finding the correct airport rental return | 分清柜台地址和停车还车地址，跟正确的标志走。
++ rental return entrance | 租车归还入口
++ follow the overhead signs | 跟着头顶的标志走
++ the drop-off location | 还车地点
++ a short walk to the terminal | 步行一小段就到航站楼
+> My rental has to be back at the airport. The map shows your counter in the terminal, but where do I actually drive?
+< Use the rental return entrance on the airport ring road. Don't follow signs for the main terminal drop-off.
+> I see two rental signs on the map, one near the bridge and one near the petrol station. Which one is ours?
+< Ours is the one after the petrol station. The one by the bridge is for companies based outside the airport.
+> Once I enter, do I park anywhere or look for a space with your company name on it?
+< Follow the overhead signs to lane C. Stay in the car until a worker waves you into a space.
+> Will I need a shuttle from there? I have two bags and my flight leaves in a couple of hours.
+< No, there is a covered walkway to the terminal entrance. It takes about six minutes.
+? Which landmark comes just before the right entrance? | The petrol station.
+? How long is the walk to the terminal? | About six minutes.
+! Confirm that a map pin points to the car return rather than the customer counter. | Is this the driving entrance for the rental return, or just the address of your counter?
+
+# devices | Devices | 网络与设备
+@ devices-photo-transfer-usb-permission | 连接相机只充电，怎么传照片 | Getting a camera to transfer files over USB | 先试传输模式，再分辨只充电的数据线。
++ a data cable | 能传数据的线
++ charging only | 仅充电
++ file transfer | 文件传输
++ copy, not move | 复制，不是移动
+> My camera is plugged into this laptop. The battery icon is on, but I can't see any pictures.
+< Open the connection menu on the camera. If it says charging only, choose file transfer and wait a few seconds.
+> I tried that, but the laptop still doesn't show a new drive. Could this cable be the problem?
+< It might be. Some cables only carry power. Try the shorter cable from the camera box.
+> That's worked. There are two folders, Photos and Settings. Which one should I open to copy today's pictures?
+< Open Photos and sort by date. Copy the files to a new folder on the laptop. Don't choose Move.
+> Can I unplug it as soon as the last file appears in the new folder?
+< Wait until the copy finishes, then use Eject before you unplug it. Open one copied photo to check it.
+? Why might the first cable not show the camera's files? | It might carry power only.
+? Which folder should the traveler open? | The Photos folder.
+! Ask how to copy photos while keeping the originals on the camera. | How can I copy these photos to the laptop without removing them from the camera?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-laundry-shrink-care-label | 自助洗衣怕缩水，怎么辨认低温烘干 | Finding the low-heat dryer setting | 看懂低温标志和可追加时间，避免把羊毛衫直接烘热。
++ the care label | 洗护标签
++ tumble dry on low | 低温滚筒烘干
++ the single-dot symbol | 单点符号
++ add another cycle | 再加一轮
+> I've washed these shirts and one wool sweater. I'm not sure which dryer setting is safe for them.
+< Check each care label first. This sweater's tag has a crossed-out dryer symbol. Leave it out of the dryer.
+> The shirts show a square with a circle and one dot. Which button matches that?
+< Choose Low Heat, next to the blue button. The one dot means you can tumble dry these on low.
+> How long is the shortest run? I don't want to put the shirts in for an hour by mistake.
+< The first setting is fifteen minutes. Check the shirts after that. If they're damp, you can add another short cycle.
+> And what should I do with the wet sweater while the shirts are drying?
+< Take it back in your spare bag. The label says dry flat, so lay it flat when you get to your room.
+? Which item should stay out of the dryer? | The wool sweater.
+? How long is the shortest dryer cycle? | Fifteen minutes.
+! Ask someone to check a label and point out the matching dryer setting. | This tag has one dot. Could you show me which setting is low heat?
+
+# access | Accessibility | 无障碍出行
+@ access-venue-companion-seat-booking | 两张票怎么选到相邻的轮椅位和陪同位 | Booking an accessible seat and a companion seat | 下单前确认座位是否相邻，以及从哪个入口进场。
++ a wheelchair space | 轮椅席位
++ a companion seat | 陪同座位
++ side by side | 并排
++ a step-free entrance | 无台阶入口
+> I'm booking for a concert. I need a wheelchair space and a seat for my sister next to it.
+< In rows A and B, the companion seats are alongside the wheelchair spaces. Which row do you prefer?
+> Row B, near the aisle. The ticket map shows an empty square with no seat number. Is that the wheelchair space?
+< Yes. When you select it, the seat immediately to its left will show as a companion seat.
+> I see it. Does my sister need to book separately, or should I put both in the same order?
+< Put both in the same order. That way the confirmation shows the wheelchair bay and the companion seat together.
+> Which door has no steps? I've only used the front steps at this venue before.
+< Use the side entrance on Oak Street. Tell the staff you have row B tickets, and they'll point out the ramp.
+? Which side is the companion seat on when the wheelchair space is selected? | Immediately to its left.
+? Where is the step-free door? | At the side entrance on Oak Street.
+! Ask whether an accessible space and a companion seat are next to each other. | Are this wheelchair space and the companion seat next to each other?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-cooking-class-spice-smell | 烹饪课闻到香料，怎么问它叫什么 | Asking about a spice in a cooking class | 用气味与外观描述，再问粉末和整粒什么时候用。
++ smell a bit like lemon | 闻起来有点像柠檬
++ crush the seeds | 把籽压碎
++ ground coriander | 芫荽粉
++ add it near the end | 快做好时再加
+> This smells a little like lemon, but it looks like tiny brown seeds. What is it called?
+< Those are coriander seeds. Crush a few with the back of the spoon and smell them again.
+> That's much stronger. Is the powder in the bowl made from the same seeds or from the leaves?
+< It's ground from the seeds. The fresh leaves are on the plate next to the tomatoes.
+> When would you add the leaves? I saw you put the powder in before the onions were soft.
+< Add the leaves near the end so they stay fresh. The powder goes in early enough to cook with the onions.
+> If I buy a small bag in the market, what should I ask for to get seeds and not leaves?
+< Ask for whole coriander seeds. If you say just coriander, the seller may point you to the fresh herbs.
+? What is the powder made from? | The seeds, not the fresh leaves.
+? What phrase should the traveler use at the market? | Whole coriander seeds.
+! Ask what a spice is and when to add it. | What are these seeds called, and do you add them at the start or near the end?
