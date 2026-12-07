@@ -1,0 +1,215 @@
+# airport | Air travel | 机场与航班
+@ airport-preboarding-group-number | 登机时我是几组，该什么时候排队 | Waiting for your boarding group | 登机口有人排队不等于轮到你，先核对组号和登机屏。
++ boarding group | 登机组别
++ preboarding | 优先提前登机
++ call your group | 叫到你的登机组
++ stay near the gate | 留在登机口附近
+> There is already a line at the gate. My boarding pass says group four. Should I join now?
+< Not yet. That line is for preboarding. We'll call the numbered groups after those passengers have gone through.
+> The big number on the screen is five. Does that mean you called group five before group four?
+< That's the gate number. The boarding group appears in a small box underneath the flight number.
+> My friend's pass says group three, and we are traveling together. Can she wait and board with me?
+< Yes, she can wait for your group. You can't use her earlier group unless the gate staff tell you to.
+> Can I get a drink while we wait? The cafe is just around the corner.
+< Stay near the gate now. We'll start calling the groups in about five minutes.
+? Why are people lining up already? | They're in preboarding.
+? Where is the current group displayed? | Below the flight number.
+! Ask whether your friend can board later with you. | My friend is in an earlier group. Can they wait and board with me?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-room-fridge-medicine-space | 房间没有冰箱，怎么问代冷藏 | Asking a hotel for refrigerated storage | 先说明要冷藏，再问存放条件、领取地点和时间。
++ keep this refrigerated | 把它冷藏
++ a staff refrigerator | 员工区冰箱
++ label it with my name | 标上我的名字
++ collect it at the desk | 到服务台领取
+> I don't see a fridge in my room. I have a sealed item that needs to stay refrigerated. Can you help?
+< We have a staff refrigerator at reception. Is it okay to store it upright in a small paper bag?
+> Yes, upright is fine. Can I leave it in the original box? The instructions are printed on the side.
+< Keep the box closed and write your name on the bag. I'll put it on the shelf marked for guests.
+> I'll be leaving before breakfast tomorrow. Can I collect it at six in the morning?
+< Yes. The night receptionist is here until seven. Keep the receipt so they can match it to the bag.
+> Good. Is it definitely in a refrigerator, not a freezer? It mustn't be frozen.
+< It's a refrigerator. We don't keep guest items in the freezer. I'll write that on the receipt too.
+? Where will the staff put the bag? | On the shelf for guest items.
+? When does the night receptionist finish work? | At seven in the morning.
+! Ask whether the hotel can refrigerate something until early morning. | Can you keep this in the refrigerator until six tomorrow morning?
+
+# transit | Getting around | 城市交通
+@ transit-city-bus-wheelchair-fold-seat | 公交的无障碍区座位能不能翻起来 | Making room by the folding bus seats | 看清折叠座和通行空间，问司机在哪里上下车方便。
++ fold the seat up | 把座位翻起来
++ a shared space | 共用区域
++ leave room to turn | 留出转身空间
++ the middle door | 中门
+> There are folding seats by the middle door. Can I use one, or is that whole area reserved all the time?
+< You can sit there when the space isn't needed. Please fold it up if someone comes on in a wheelchair.
+> How do I fold it? I pulled the top, but it didn't move.
+< Pull the small handle under the seat. Lift the seat gently until it clicks into place.
+> Should I move my bag as well? It's on the floor next to the yellow line.
+< Yes. Put it under a regular seat so there's room for someone to turn by the door.
+> When we stop at the station, should people who need that space get off at the front?
+< They can use the middle door. I'll wait until it's clear before I close it.
+? When should the folding seat be put up? | When the space is needed by a wheelchair user.
+? Where can a passenger put a bag to clear the space? | Under a regular seat.
+! Ask how to make space when you are seated in the folding area. | Do you need this space? I can fold the seat up and move my bag.
+
+# trains | Rail travel | 铁路与长途
+@ trains-overhead-luggage-rack-full | 行李架满了，箱子该放哪里 | Stowing a case on a crowded train | 别挡过道，也别把别人的包擅自移开。
++ overhead rack | 头顶行李架
++ the rack at the end | 车厢尽头的行李架
++ keep the aisle clear | 留出过道
++ slide the bag underneath | 把包推进下方
+> The rack above my seat is full. Can I leave this small case in the aisle until the train gets quieter?
+< The aisle needs to stay clear. Try the larger rack at the far end of this coach, by the exit.
+> There is room on its bottom shelf, but somebody left a jacket there. Can I move it out of the way?
+< Leave the jacket where it is. The top shelf has space if your case is light enough to lift safely.
+> It's heavy. Could it fit between those two rows of seats that face away from each other?
+< Yes, there's a gap there. Slide it underneath so the handle doesn't stick out. Ask before moving anyone else's bags.
+> I'll put it there. Should I take my laptop out since the case will be a few seats away?
+< Keep the laptop and other valuables with you. You can leave the case in the gap until your stop.
+? Why isn't the aisle a good place for the case? | It has to stay clear.
+? What should the traveler keep with them? | The laptop and other valuables.
+! Ask where a heavy case can go without using the upper shelf. | This case is too heavy to lift. Is there a place I can slide it in without blocking the aisle?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-takeaway-counter-order-number | 外带叫号没听清，怎么确认是哪一份 | Checking a takeaway order at pickup | 先用小票核对号码和菜，不拿错同名订单。
++ the pickup number | 取餐号
++ read the receipt | 核对小票
++ the same name | 同名
++ that one is still being made | 那一份还在做
+> Did you call out sixty, or sixteen? I have a small takeaway order, but I didn't catch the number.
+< I called sixty. Can I see the top of your receipt? The number on your payment card isn't the pickup number.
+> Mine says sixteen. There's a bag here with my name on it, though. Could that be mine?
+< Two people gave the same name today. This bag has noodles. Your receipt says soup and a bread roll.
+> That's right. Is the soup ready, or should I come back in a few minutes?
+< It's still being made. Wait by the blue shelf. The screen will show sixteen when the bag is ready.
+> Can I have a spoon in the bag? I'm taking it to the park, so I won't have any cutlery.
+< Sure, I'll put one in beside the bread. You'll get a separate cup for the soup.
+? What is the customer's pickup number? | Sixteen.
+? Where should the customer wait? | By the blue shelf.
+! Ask a clerk to check which order is yours when the name on two bags is the same. | Could you check the number on my receipt? Those two bags have the same name.
+
+# shopping | Shopping | 购物与付款
+@ shopping-secondhand-lens-tested-condition | 买二手镜头能先在自己相机上试吗 | Trying a used lens before buying | 核对镜头卡口、试拍范围与退换条件，不只看外观。
++ a used lens | 二手镜头
++ the lens mount | 镜头卡口
++ take a test photo | 试拍一张
++ the return window | 可退换的期限
+> I saw this used lens in the window. Will it fit my camera, or is it for a different mount?
+< It fits this body. We have two that look alike, so check the mount letter on the price tag.
+> Could I put it on my camera and take a couple of test photos before I pay?
+< Yes, try it at the counter. Point it at the sign across the shop, then try something close.
+> I see a mark on the outside. Is it just on the metal, or is the front glass scratched too?
+< It's on the metal ring. The glass is clear. You can open your test photos and zoom in to check.
+> If there's a focusing problem later, do I need to come back today? I leave town in three days.
+< Bring it back with the receipt within seven days. Keep the little rear cap as well.
+? What should the customer compare on the price tag? | The lens mount letter.
+? Where is the mark? | On the metal ring, not on the glass.
+! Ask whether you can test a used lens yourself before buying it. | Can I put this on my camera and take a test photo before I pay?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-aquarium-last-entry-vs-close | 景区六点关门，不等于六点还能进 | Asking about last entry and closing time | 问清购票截止、最晚入场和会提前关的区域。
++ last entry | 最晚入场时间
++ close to visitors | 停止接待游客
++ the final ticket sale | 最晚售票
++ plenty of time for the main room | 看主展厅的时间还够
+> Your website says the aquarium closes at six. If I get there at five twenty, can I still buy a ticket?
+< Yes. The last ticket sale is at five thirty, and the doors stop admitting visitors at five forty.
+> My friend bought an online ticket this morning. Can she come straight in at five thirty-five?
+< Yes, if she arrives before the entry cutoff. She doesn't have to join the ticket line.
+> Do all the rooms stay open until six? We mainly want to see the big tunnel tank.
+< The tunnel stays open. The touch pool closes at five fifteen because the keepers need to clear it first.
+> If we go straight to the tunnel, about how long does it take from the entrance?
+< About four minutes. Follow the blue floor line instead of turning toward the shop.
+? What is the difference between last sale and last entry? | Last sale is at five thirty, last entry is at five forty.
+? What closes before the rest of the aquarium? | The touch pool.
+! Ask if there's time to see one exhibit before closing. | Can I still get in at five thirty-five and see the tunnel tank before closing?
+
+# rental | Rental cars | 租车自驾
+@ rental-mirror-adjust-before-leaving | 后视镜按键在哪，停着先调好 | Adjusting rental car mirrors before driving | 分清左镜右镜和折叠按钮，出发前调好。
++ side mirror | 侧后视镜
++ folding the mirrors | 折叠后视镜
++ the selector switch | 左右镜选择开关
++ adjust them before you leave | 出发前调好
+> I haven't left the rental lot yet. How do I adjust the side mirrors? The button on the door just folds them in.
+< Open them again. Look for the small round control in front of the window switches. That's the adjuster.
+> There's an L and an R, and a small dot in the middle. Do I leave it on the dot to move both mirrors?
+< No. Turn to L for the left mirror, or R for the right. The center position stops either mirror from moving.
+> I turned it to L, but moving my hand around the edge doesn't change the angle. How should I press it?
+< Push the round control in the direction you want the mirror to move. Turn it back to the center afterward.
+> Good. If I can't remember later, can I find these controls in the car's handbook?
+< Yes, the handbook is in the glove box. Look for Mirrors in the index.
+? Where is the round control? | In front of the window switches.
+? Which setting stops either mirror from moving? | The center position.
+! Ask someone to show you mirror adjustment before you drive away. | Could you show me which control adjusts the side mirrors before I leave?
+
+# devices | Devices | 网络与设备
+@ devices-power-bank-port-in-and-out | 充电宝有两个口，哪个给手机充电 | Checking the input and output on a power bank | 辨认充电宝的充入口和给设备供电的口，不盲目换线。
++ power bank | 充电宝
++ an input port | 输入接口
++ an output port | 输出接口
++ press the power button once | 按一下电源键
+> My phone won't charge from this power bank. The lights show that it's half full. Which socket should I use?
+< The small port on the left is marked input. That's for charging the power bank itself.
+> I have the wide cable from the box. Does it go in the port on the right?
+< Yes, that's the output port. Plug it into the bank first, then connect the other end to the phone.
+> The phone still doesn't show a lightning symbol. Is the video I'm playing using up the power too quickly?
+< Press the power button once. This model doesn't always start automatically when you connect a device.
+> Now the symbol is there. When I unplug the phone, does the bank turn itself off?
+< Yes, it goes to sleep after a short while. Keep the cable with it, so you don't mix it up with the input cable later.
+? Which port charges the power bank itself? | The small input port on the left.
+? What made the phone start charging? | Pressing the power button once.
+! Ask which cable and port you need to charge a phone. | Which port sends power to my phone, and which cable goes in it?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-umbrella-lost-property-bus-depot | 伞落公交车上，该查哪一趟 | Calling a bus depot about a forgotten umbrella | 用线路、方向、约到站时间和外观定位失物。
++ lost property | 失物招领
++ which direction it was going | 车往哪个方向开
++ the driver turns it in | 司机把它交到失物处
++ describe the handle | 描述伞柄
+> I left my umbrella on the bus this morning. Is this the number for lost property?
+< Yes. Tell me the route number and which way the bus was going. If you know when you got off, that helps.
+> It was the number nine toward the harbor. I got off at the museum at about ten twenty.
+< That bus is due back at the depot at noon. If the driver finds it, it will come to this office first.
+> My umbrella is dark green, with a wooden hook handle. Should I come over now and wait?
+< Call again after twelve thirty. Give us that description so we don't hand you somebody else's umbrella.
+> If it's there, how late can I pick it up? I'm in a museum tour until four.
+< We're open until five. Use the blue door at the side of the depot, not the bus entrance.
+? When is the bus due back at the depot? | At noon.
+? What feature distinguishes the umbrella? | A wooden hook handle.
+! Report a lost item with a route, direction and time. | I left an umbrella on the number nine toward the harbor around ten twenty.
+
+# access | Accessibility | 无障碍出行
+@ access-museum-magnifier-print-display | 展品的字太小，能用放大镜吗 | Borrowing a magnifier at an exhibition | 询问展签大字本和放大镜是两个不同选项。
++ small print on the labels | 展签上的小字
++ a handheld magnifier | 手持放大镜
++ a large-print guide | 大字版指南
++ return it at the desk | 还到服务台
+> I can see the objects, but the labels are too small for me to read. Do you have a different version?
+< We have a large-print guide for most rooms. There's also a handheld magnifier you can borrow.
+> Could I try both? I mainly want to read the details on some old letters behind glass.
+< Take the guide for the labels. The glass is too far from the letters for this small magnifier to work well.
+> Are the letters copied into the guide, or does it just tell me who wrote them?
+< The guide has the names. Tap the large blue button on the gallery tablet to see a clear copy of each letter.
+> That sounds useful. Where do I leave the printed guide before I go upstairs?
+< Keep it for the upstairs rooms too. Return it to this desk when you finish the whole visit.
+? Which aid helps read a copy of each old letter? | The gallery tablet.
+? When should the guide be returned? | At the end of the whole visit.
+! Ask where you can read a larger version of text you can't see behind glass. | Is there a larger copy of this letter I can read somewhere?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-hikers-weather-viewpoint | 徒步遇到下山的人，怎么问山顶还看得见吗 | Asking hikers about the view ahead | 用刚才他们看见的路况判断要不要继续，不只看天气 App。
++ clear up | 云雾散开
++ the lower viewpoint | 位置较低的观景台
++ the path gets slippery | 路会变滑
++ worth the extra walk | 值得多走一段
+> Hi, did you come from the viewpoint? The path splits here and I can't see the top through the cloud.
+< We came from the lower viewpoint. The upper one was covered in cloud when we started walking down.
+> Did you get a view from the lower one, or was the whole valley hidden?
+< We could see the lake for a few minutes. The sign for that viewpoint is just after the wooden bridge.
+> I'm wearing trainers. Has the path been slippery since the rain? I don't want to go up the steep side if it is.
+< The stones on the upper path are slippery. The lower path has gravel and is easier to walk on today.
+> Thanks. I'll go low and see what it's like. Is there a bench where I can wait for the cloud to clear?
+< There's one facing the lake. It's just left of the sign, behind a short fence.
+? What could the hikers see for a few minutes? | The lake.
+? Which path is easier today? | The lower gravel path.
+! Ask someone who just came down for a nearby viewpoint with an easier path. | Is the lower viewpoint easier to reach today? Were you able to see the lake from there?
