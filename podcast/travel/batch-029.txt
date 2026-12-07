@@ -1,0 +1,143 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-do-not-disturb-light-and-cleaning | 房门上的勿扰灯怎么关 | The Red Light Outside the Room | 想请客房清洁时，弄清勿扰灯和其他开关的区别。
++ do not disturb | 请勿打扰
++ switch it back off | 再把它关掉
++ knock before coming in | 进门前先敲门
++ leave fresh towels | 留下干净毛巾
+> Hi, could someone clean my room this afternoon? Yesterday I came back and the bed hadn't been made. The cleaner left a note saying there was a red light by the door.
+< The red light means do not disturb. There's a panel inside your room by the entrance. The top button turns the red light on and off.
+> I've noticed two buttons. I pressed the bottom one last night because I thought it turned off all the lights. Does it do something different?
+< The bottom button turns on a green light to ask for cleaning. You don't need to turn it on unless you'd like to leave a request when you're out.
+> I'll be out between two and four. Could they just empty the bin and leave fresh towels? I don't need anyone to change the sheets.
+< Sure. I'll write that down. Please check that the red light is off before you leave. We won't open the door if it's still on.
+> What if I come back early and the cleaner is there? Do I have to wait downstairs?
+< No. Let them know you're back. They can leave the towels and finish the rest another time.
+? Why did the cleaner skip the room? | The red do-not-disturb light was on.
+? What two things does the traveler want done? | Empty the bin and leave fresh towels.
+! Ask for towels without a full clean. | Could you just leave fresh towels and skip the full clean today?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-soup-rice-on-board-two-sizes | 黑板上的粥为什么有两个价格 | Two Sizes on the Lunch Board | 看懂并排的价格是份量不同，而不是套餐或加配料。
++ the smaller bowl | 小碗
++ enough for a light lunch | 当一顿简餐够吃
++ plain on its own | 本身就是原味
++ put a little on the side | 在旁边另放一点
+> Could you tell me what the two numbers next to the rice porridge mean? Is the higher one a set with a drink, or is it just a bigger bowl?
+< It's just a bigger bowl. We usually sell the small one as a snack. If you're also getting the bun, that might be enough for a light lunch.
+> I'll get a small bowl and a bun, then. Is the porridge sweet already? The photo shows something brown on top, and I can't tell what it is.
+< It's plain on its own. The brown topping is fried onion. We normally sprinkle it on just before serving, but we can leave it off.
+> Could you put a little on the side? I'd like to taste the porridge first and see whether I want to add it.
+< Sure. Are you eating here or taking it away? If you're staying, I'll give you a bowl instead of a paper cup.
+> Here, please. The table near the window looks free. Should I pay here before I sit down?
+< Yes. After you pay, keep the little number that comes with the receipt. I'll call it when the food is ready.
+? What does the higher price mean? | It is for a larger bowl.
+? What is the brown topping? | Fried onion.
+! Ask what the two prices on a menu mean. | Are those two sizes, or does one of them come with a drink?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-beach-wooden-walkway-dune | 海边栈道到哪里才下沙滩 | Stay on the Boardwalk | 路过沙丘时区别观景支路和真正能下到沙滩的路。
++ leads down to the beach | 通往沙滩
++ stay on the boards | 留在木栈道上
++ look for the sloping path | 找那段斜坡
++ cuts across the dune | 从沙丘抄过去
+> Is this the way down to the beach? My map shows a line through the sand here, but the path in front of me ends at a low rope.
+< That's an old shortcut. The rope keeps people off the dune. Stay on the wooden boardwalk and go past the first viewing platform.
+> The first platform is the one with two benches, right? There was a little sign by it, but I only saw a picture of a bird.
+< That's the one. The branch beside the benches is just for looking out at the water. Keep straight for another minute until you see a ramp on your right.
+> Is the ramp still on the wood, or do I have to cross sand before I reach it? I've got a small cart, so steps aren't ideal.
+< It's wooden all the way down to the hard part of the sand. The other beach entrance near the café has steps, so don't head that way with the cart.
+> Great. Is the return route the same? I'd rather not guess where to get back onto the boards once I'm on the beach.
+< Use the same ramp. There's a blue sign at the bottom facing the water, so you'll be able to find it on the way back.
+? Why is there a rope across the old shortcut? | To keep people off the dune.
+? Where is the ramp? | A little past the first viewing platform, on the right.
+! Ask for the way down without any steps. | Which way can I take a small cart down to the beach?
+
+# trains | Rail travel | 铁路与长途
+@ trains-seat-number-two-labels-one-row | 座椅上方两个号码怎么认 | Two Numbers Over the Seats | 看窗户与过道的小图标，不只按行李架上的号码猜。
++ on the aisle | 靠过道的
++ right above the row | 就在这一排正上方
++ the little window symbol | 小窗户标志
++ one row farther back | 再往后面一排
+> Sorry, I think this might be my seat, but I can't tell which number goes with which chair. There are two numbers on the same strip over this row. My ticket says thirty-two.
+< Look at the symbols next to the numbers. Thirty-two has a little window beside it, so it's the seat by the glass. Thirty-one is on the aisle.
+> That makes sense. Is this strip for the row right below it? It looks a little closer to the row in front from where I'm standing.
+< Yes, the strip belongs to this row. The front row is twenty-nine and thirty. You can also check the small label on the side of the window seat.
+> I see thirty-two there. My friend has thirty-four, so are we on opposite sides of the same aisle?
+< On this carriage, no. Thirty-four is one row farther back on this same side. The row across the aisle has numbers in the forties.
+> Fine. We'll sit where the tickets say. Can I put my small bag in the rack above our seats while I get my book out?
+< Of course. Just step into the row while you open the bag so people can get past on the aisle.
+? Which number is by the window? | Thirty-two.
+? Where is seat thirty-four from seat thirty-two? | One row back on the same side.
+! Ask how to tell which of the two numbers is your seat. | Which of these two numbers is for the window seat?
+
+# access | Accessibility | 无障碍出行
+@ access-front-desk-silent-vibrating-pager | 等候叫号能用震动提醒吗 | A Pager Instead of a Loud Call | 在嘈杂服务大厅领取震动叫号器，并确认震动后去哪个窗口。
++ hear my number called | 听见有人叫我的号
++ a vibrating pager | 震动叫号器
++ keep it on the table | 把它放在桌上
++ when it goes off | 它一响或一震时
+> I'm waiting to pick up my museum pass, but it's so loud in here that I might not hear my number called. Is there another way to know when it's my turn?
+< We have a vibrating pager. You can take one and sit in the quieter nook by the coat rack. It still works there.
+> Thanks. Will it only vibrate, or will it light up too? My friend is going to wait on the other side of the table.
+< It does both. Keep it on the table where you can see it, not at the bottom of your bag. The lights will flash three times.
+> When it goes off, do I come back here to this desk? I don't want to join the wrong line at the counter.
+< Go straight to Window Two. You don't have to wait in the ticket line. There'll be a small label on the counter that says pass collection.
+> Do I leave the pager at the window when I get the pass, or should I bring it back to the coat rack?
+< Give it to the person who hands you the pass. They'll switch it off. Keep your paper number in case you need to show it.
+? Where can the traveler wait with the pager? | In the quiet nook by the coat rack.
+? Where does the traveler go when the pager goes off? | Straight to Window Two.
+! Ask for a vibration alert because the room is loud. | It's hard to hear in here. Do you have a pager that vibrates?
+
+# devices | Devices | 网络与设备
+@ devices-remote-volume-external-speaker | 电视有画面却调不了声音 | The Volume Is on the Other Remote | 找到外接音箱的音量键，不用在电视菜单里反复找。
++ an external speaker | 外接音箱
++ turn the volume down | 把音量调小
++ the smaller remote | 小一点的遥控器
++ one step at a time | 一格一格地调
+> The picture on the TV is fine, but the volume buttons don't do anything. A little symbol comes up and shows a line through a speaker. Is it still muted?
+< That symbol means the TV's own speaker isn't being used. This room gets its sound through the small bar directly below the screen.
+> That explains why I can still hear it. I need to turn it down a little. Do I press a button on the bar itself?
+< You can, but there's a smaller remote next to the larger TV remote. It only changes the speaker. Try the minus button once and wait a second.
+> The number on the bar went down, and now it's quieter. Is it normal that the number on the TV didn't change?
+< Yes. Use the number on the bar to check the level. Change it one step at a time, especially if you're testing it late at night.
+> Thanks. Can I still use the larger remote to change channels without changing anything on the speaker?
+< Yes. Keep the bar on while you watch. If you turn it off by mistake, use the power button on the smaller remote to bring the sound back.
+? Where does the room's TV sound come from? | The bar below the screen.
+? Which remote changes the channels? | The larger TV remote.
+! Say you can hear the TV but can't lower the volume. | I can hear the TV, but the volume buttons aren't doing anything.
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-folded-postcard-envelope-size | 折叠卡配的信封怎么找 | An Envelope for the Folded Card | 买可邮寄的卡片时分清单张明信片和带信封的折叠卡。
++ a folded card | 对折卡片
++ comes with an envelope | 自带信封
++ write the address on the outside | 在外面写地址
++ make sure it fits | 确认装得下
+> Excuse me. I've picked a card with a painting on the front, but there's no space for an address on the back. Is it still a postcard, or do I need an envelope?
+< That one's a folded card. You write the message inside and put it in an envelope. The postcards are flat, on the rack on your left.
+> I'd rather keep this painting. Does the price include an envelope, or should I look for one in the stationery section?
+< It comes with an envelope. Look behind the card, inside the clear wrapper. If there isn't one there, I can get the right size from the drawer.
+> There it is. I want to put a printed photo in too. It's just a bit shorter than the card. Is it okay to check how it fits before I pay?
+< I'll get a sample envelope so you don't have to open the wrapper. Try sliding the photo in behind the folded card. Make sure you can close the flap without bending the photo.
+> It fits. I'll take the card. I'll write the address on the envelope, not on the back of the card, right?
+< That's right. Keep the card and the picture inside the envelope, and put the address on the front of the envelope.
+? How can the traveler tell it isn't a flat postcard? | It folds and has no address space on the back.
+? Where is the envelope in the pack? | Behind the card in the clear wrapper.
+! Ask whether a card includes an envelope. | Does this card come with an envelope that fits?
+
+# transit | Getting around | 城市交通
+@ transit-bike-hire-saddle-quick-release | 租来的自行车座怎么降 | Lowering the Bike Seat | 出发前调整座高，先确认该拨哪个把手和怎么固定。
++ quick-release lever | 快拆拨杆
++ slide the seat down | 把座椅往下滑
++ close the lever firmly | 把拨杆扣紧
++ try it with the bike held still | 扶住车先试一下
+> Could you help me with the seat on this rental bike? I haven't taken it out yet. I can get on, but I have to lean really far over to get a foot down when I stop.
+< Sure. We can lower it a bit. See the small lever just below the seat? That's the quick release. The one on the handlebar is for the bell.
+> I see it. When I open the lever, does the seat come right out? I'd rather not pull it out of the frame by mistake.
+< Just open the lever and slide the seat down a little. Don't pull up on it. Then close the lever firmly and check that the seat doesn't twist when you hold it.
+> It doesn't move now. Can I try sitting on it here before I ride away? I'd like to make sure the height feels right.
+< Yes. I'll hold the bike still while you try it. Put one foot on a pedal and use the other to check how easily you can touch the ground.
+> That's better. If it feels too low after a minute, can I bring it back and have you raise it a little?
+< Of course. There's an open area just outside where you can try it first, before you head out onto the main path.
+? Where is the lever that lowers the seat? | Directly below the seat.
+? What should the traveler check after closing it? | That the seat doesn't twist.
+! Ask the shop to lower your rental bike seat. | Could you lower the seat a little before I take the bike out?
