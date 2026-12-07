@@ -1,0 +1,204 @@
+# airport | Air travel | 机场与航班
+@ airport-oversize-bag-separate-belt | 大件托运行李不在普通转盘 | Finding the Oversize Baggage Belt | 根据行李条和大件柜台标志，找到没有上普通转盘的行李。
++ oversize baggage | 超规大件行李
++ the regular belt | 普通行李转盘
++ a separate belt | 单独的转盘
++ the claim stub | 取行李凭条
+> My suitcase came out on belt five, but the long sports bag didn't. Both bags were checked in at the same time.
+< Is the sports bag longer than a regular suitcase? If so, look at your claim stub for the word oversize.
+> Yes, it says oversize, but it also says belt five on the arrival screen. Do I wait here a little longer?
+< Belt five is for the regular bags. The separate oversize belt is behind the glass wall, at the far end of the hall.
+> Is that before the exit? I don't want to go out and find I can't get back in with my suitcase.
+< Yes, keep inside the baggage hall. Show the claim stub to the attendant if the bag comes out without its name tag.
+> Thanks. It has two orange handles. I'll look there before I report it missing.
+< Good. If it's still not there after ten minutes, come back here with both claim stubs.
+? Where is the oversize belt? | Behind the glass wall at the far end of the hall.
+? What color are the bag's handles? | They are orange.
+! Ask where an oversize bag will arrive and whether you need to pass the exit. | Where does oversize baggage come out? Is it before the exit?
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-towels-no-housekeeping-door | 不打扫房间，也能要新毛巾 | Asking for Fresh Towels Without Housekeeping | 明确不需要打扫，约好把毛巾放在哪儿、怎么通知。
++ fresh towels | 干净的毛巾
++ skip housekeeping | 不需要客房打扫
++ leave them outside | 把它们放在门外
++ a sealed bag | 封好的袋子
+> Could I get two fresh towels? We put the do-not-disturb sign out because I'm going to be on a work call.
+< Certainly. Do you want us to skip housekeeping today, or come back later after the call?
+> Skip it today, please. Can you leave the towels outside the door without knocking?
+< Yes. I'll have them put in a sealed bag on the little shelf beside your door. What room are you in?
+> Room four oh six. I have two used towels as well. Should I leave those in the hall for you?
+< Please keep the used ones inside. We'll pick them up the next time we clean, so nothing blocks the hallway.
+> That suits me. Could reception send a message when the bag is there? I may not hear anyone walk past.
+< Yes. I'll send a note through the hotel app when they're delivered. You don't need to take the sign down.
+? Where will the clean towels be left? | On the small shelf by the room door.
+? Should the guest leave the used towels in the hall? | No, keep them inside the room.
+! Ask for another towel without having the room cleaned. | Could I have another towel? We don't need the room cleaned today.
+# transit | Getting around | 城市交通
+@ transit-express-bus-skips-local-stop | 同一路线的快车会跳站 | Choosing Between the Local and Express Bus | 核对车前标记，避免只看车号坐错车。
++ the express bus | 快线公交
++ stops along the way | 沿途停靠
++ the E after the number | 车号后面的 E
++ the regular service | 普通班次
+> This bus says sixteen, but there's a little E after the number. Does it still stop by the public library?
+< No, that's the express. It stops at the university and the hospital, then goes straight to the station.
+> I need the library, not the station. Does the regular sixteen leave from here too?
+< Yes. Wait at the same stop. The regular one is due in seven minutes, and it doesn't have an E on the front.
+> Good. If I take the express now, would it be quicker to walk back from the university instead?
+< No, it's a long walk around the park. On the regular bus, the library is the stop after the swimming pool.
+> I'll wait then. Will the screen inside say Library, or should I tell the driver where I'm going?
+< It says Library Road. If you're unsure, ask the driver before you tap on.
+? What does the E mean? | It is the express bus.
+? What stop comes just before the library? | The swimming pool stop.
+! Ask whether the bus stops at the market or skips it. | Does this bus stop at the market, or does the express skip it?
+# trains | Rail travel | 铁路与长途
+@ trains-short-transfer-platform-same-level | 换乘只有六分钟，先找对站台 | Planning a Short Train Transfer with Luggage | 问清下一站台是否同层、走哪条通道、晚点时找谁。
++ a tight connection | 时间很紧的换乘
++ the footbridge | 人行天桥
++ the underpass | 地下通道
++ the front of the train | 列车前部
+> I change trains at Oakbridge, and there are only six minutes between them. Which platform am I arriving at?
+< We're due on platform two. Your next train normally uses platform four, which is across the tracks.
+> Is there a lift? I have a case with a bad wheel, so carrying it over stairs would take me longer.
+< Use the underpass near the front of this train. There's a lift at each end. The footbridge at the back only has stairs.
+> Would it help if I move closer to the front before we get there, or should I stay in this coach?
+< Move up one coach when the aisle is clear. Check the platform screen as soon as you arrive, in case your next train moves.
+> All right. If we arrive late and I miss it, where should I ask about the next departure?
+< Go to the information window by the main exit. Keep the tickets for both trains ready so staff can see the whole journey.
+? Which platform does the second train normally use? | Platform four.
+? How can the traveler avoid stairs when changing platforms? | Use the underpass with lifts.
+! Ask which route has a lift when your connection is short. | I've got a tight connection and a heavy case. Which route to the next platform has a lift?
+# food | Restaurants | 餐厅与咖啡店
+@ food-lunch-set-menu-course-supplement | 午餐套餐哪些菜要加钱 | Checking What's Included in a Set Lunch | 看懂两道菜、套餐选择和加价标记。
++ a set lunch | 午餐套餐
++ a starter and a main | 一道前菜加一道主菜
++ a small supplement | 一点额外费用
++ either one | 两者任选其一
+> The board says two courses for sixteen euros. Does that mean a starter and a main, or can I choose a main and dessert?
+< You can choose either one, as long as one course is a main. The dishes on this sheet are all part of the set lunch.
+> There's a little star next to the fish. Is it today's special, or does that mean it costs more?
+< It has a three-euro supplement. The vegetable pie and roast chicken are both included at the regular price.
+> I'll take the vegetable pie and the lemon tart, then. Does the price include the coffee on the last line?
+< Coffee is separate. You'll see its price next to the drinks. Tap water is free if you'd rather have that.
+> Water is fine. Please bring the tart once I've finished the pie. I'm not in a rush today.
+< No problem. I'll put the two choices on one order and tell the kitchen to hold the dessert.
+? What does the star by the fish mean? | It costs three euros more.
+? Which drink is free? | Tap water.
+! Ask whether you can choose a main and dessert on a two-course set. | Can I choose a main and dessert for the two-course price?
+# shopping | Shopping | 购物与付款
+@ shopping-market-price-tag-per-pair | 两只耳环的标价，是一对还是单只 | Checking Whether a Price Is for One or a Pair | 先确认计价单位，再问能不能选不同颜色配成一对。
++ priced as a pair | 按一对标价
++ a single earring | 一只耳环
++ mix and match | 自由搭配
++ a small backing | 小耳堵
+> I like these little earrings, but each one has a price tag. Is that price for one earring or for a pair?
+< That's for one. They're sold separately so people can mix and match. Two from this tray would be fourteen euros.
+> Could I have one blue one and one silver one? I don't want both ears to look exactly the same.
+< Of course, just choose from the same tray. The silver ones in the case behind me are larger and cost two euros more each.
+> These smaller ones will do. Do they come with the little backings? One on the display seems to be missing.
+< The new ones have backings. I can include a spare pair in the bag if you're taking them on a trip.
+> That would help. Could you wrap the blue one separately so it doesn't rub against the silver one?
+< Yes. I'll put each in its own paper pouch, then put both pouches and the spare backs in one bag.
+? How much are two earrings from the same tray? | Fourteen euros.
+? What can the seller include as a spare? | A pair of earring backings.
+! Ask whether you can buy two different colors for the same price. | Can I choose two different colors and still pay the same price?
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-guided-walk-meeting-place-statue | 徒步导览集合点有两个相似雕像 | Finding the Correct Meeting Point for a Walk | 结合导览标识和地标找到领队，避免在相似地点干等。
++ the meeting point | 集合点
++ the guide's badge | 导游的胸牌
++ across the square | 在广场对面
++ check in with the guide | 到导游那里签到
+> Our walking tour starts at ten. The ticket says the statue in Market Square, but I can see two statues from here.
+< Is it the old town walk? That group meets by the statue of the woman holding a book, across from the clock tower.
+> That's the tall statue across the square, not the small one near the fountain, right?
+< Right. The guide wears a green badge. They usually wait on the side facing the bakery, where the pavement is wider.
+> Our tickets are on two different phones. Should we go straight to the guide or line up at the kiosk first?
+< Go straight to the guide. Show both codes there. The kiosk is only for people who haven't bought tickets yet.
+> Thanks. If we get there a little late, will the guide still be at the statue?
+< They leave at ten. If you miss the group, go back to the kiosk and ask if you can meet them at the first stop.
+? Which statue is the meeting point? | The woman holding a book.
+? What color is the guide's badge? | It is green.
+! Ask where to join the tour if you miss the meeting time. | If I miss the meeting time, where can I catch up with the group?
+# rental | Rental cars | 租车自驾
+@ rental-muddy-floor-return-cleaning-expectations | 下雨踩了一车泥，还车前要洗车吗 | Checking Cleaning Expectations Before Returning a Car | 区分普通使用痕迹和额外清洁，问清自助吸尘的位置。
++ muddy footprints | 泥脚印
++ the floor mats | 脚垫
++ a cleaning charge | 清洁费
++ a self-service vacuum | 自助吸尘器
+> We're returning the car this evening. It rained on our hike, and there are muddy footprints on the mats. Do we need to have it washed?
+< A little dirt on the floor mats is normal. We don't expect you to wash the outside, unless you can't see the lights or the plates.
+> The outside is fine. There are a few clumps of mud inside. I can shake the mats out, but I'm not sure where to do that.
+< The fuel station next door has a self-service vacuum and a mat area. You can use them before entering the return lot.
+> Will the branch charge a cleaning fee for just those marks if we don't have time to stop?
+< Not for ordinary footprints. We'd only assess extra cleaning if, for example, there's a stain on a seat or a strong smell inside.
+> Good to know. Will anyone still be at the desk at six fifteen to look at the car with me?
+< Yes, until six thirty. Pull into a marked return space and ask the attendant to check it while you're there.
+? Where is the self-service vacuum? | At the fuel station next door.
+? Until when will somebody be at the desk? | Until six thirty.
+! Ask if normal footprints will result in a cleaning charge. | There are ordinary footprints on the mats. Will I be charged for cleaning?
+# devices | Devices | 网络与设备
+@ devices-hotel-guest-wifi-file-upload | 酒店客用网传不了大文件 | Finding a Place to Upload a Large File | 问网络是否限速、哪里能用电脑完成大的传输。
++ a large upload | 上传大文件
++ a wired connection | 有线网络连接
++ the business corner | 商务电脑区
++ start it again | 重新开始
+> I'm trying to upload a large video to send home. The guest Wi-Fi works for messages, but this upload keeps stopping.
+< The guest network can be slower at this hour. Are you using a phone, or do you have a laptop with an Ethernet port?
+> My laptop has a port. Is there a wired connection in the room somewhere? I didn't see a network cable.
+< There isn't one in the room. The business corner downstairs has a wired desk. We can lend you a cable at reception.
+> Is the desk free now? I need about twenty minutes, and I'd rather not start it again right before the room closes.
+< It's free. The room closes at ten, so you have an hour. Ask for the desk marked two, not the public computer in the corner.
+> Great. I'll use my own laptop and be back with the cable when the upload finishes.
+< That's fine. Just bring the cable back to the front desk before closing. You don't need to book the desk for tomorrow.
+? Where can the traveler borrow a cable? | At reception.
+? Which desk should the traveler use? | Desk number two.
+! Ask if there's a wired connection you can use for one large upload. | Is there a wired connection I can use to upload one large file?
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-broken-luggage-wheel-repair-time | 行李箱轮子坏了，能先换一只吗 | Getting a Suitcase Wheel Replaced Before Leaving | 说清轮子有什么故障，问是否有匹配零件及取件时间。
++ a loose wheel | 松动的轮子
++ a matching part | 匹配的零件
++ fix it while you wait | 当场修好
++ the lining | 行李箱内衬
+> One wheel on my suitcase keeps coming loose. Can you replace just that wheel, or does the whole set have to come off?
+< Let's turn it over. The other wheels look all right. If I have a matching part, I only need to replace this one.
+> I'm leaving at four this afternoon. Would this be something you can fix while I wait?
+< I have a spare the same size. It takes about twenty minutes, but I need to reach the screws under the lining.
+> Do I need to take everything out? I can move the clothes into my backpack if that makes it easier.
+< Just clear the bottom corner above the wheel. Keep the rest where it is. The repair is eighteen euros including the part.
+> That's fine. Can I test it with the case packed before I pay? It's much heavier than it looks.
+< Of course. Try it across the floor after I tighten it, and let me know if it pulls to one side.
+? How long should the repair take? | About twenty minutes.
+? Does the customer need to empty the whole suitcase? | No, just clear the corner above the wheel.
+! Ask whether one wheel can be replaced before you leave at three. | Could you replace one wheel on my suitcase before I leave at three?
+# access | Accessibility | 无障碍出行
+@ access-pool-step-free-entry-ramp | 游泳池能不用梯子下水吗 | Finding a Step-Free Way into a Pool | 区分到得了池边和真的能方便下水。
++ step-free access | 无台阶通行
++ a shallow ramp | 缓坡入水坡道
++ the changing rooms | 更衣室
++ the pool attendant | 泳池工作人员
+> Is there a step-free way into the pool itself? My mother can walk to the poolside, but a ladder would be difficult for her.
+< The large pool only has ladders. The smaller pool has a shallow ramp with rails on both sides.
+> Is the small pool open to hotel guests this morning? I saw a sign for swimming lessons when I came in.
+< The lesson ends at ten thirty. After that the ramp stays open until noon, when we close the small pool for cleaning.
+> Great. Do we need to go back upstairs to change, or is there a changing room on the same level?
+< There's a changing room beside the towel desk. Take the wide hallway, not the shortcut with two steps.
+> Thanks. If the ramp is busy, is there someone we can let know we need a little time to get in?
+< Tell the pool attendant by the ramp. They'll help keep the entrance clear while your mother gets in.
+? Which pool has a ramp? | The smaller pool.
+? When is the small pool closed for cleaning? | At noon.
+! Ask if the route from the changing room has any steps. | Are there any steps between the changing room and the pool ramp?
+# social | Small talk | 旅行中的日常闲聊
+@ social-hostel-book-exchange-one-in-one-out | 青旅书架上的书可以带走吗 | Using a Book Exchange at a Hostel | 问清交换架和公共借阅架的区别，顺便聊两句阅读偏好。
++ a book exchange | 书籍交换处
++ a shelf you can borrow from | 可以借书的书架
++ leave one and take one | 留一本，拿一本
++ light reading | 轻松的读物
+> I noticed the books in the common room. Are they for guests to read here, or can you take one when you leave?
+< The top shelf is a book exchange. Leave one and take one. The bottom shelf belongs to the hostel and stays here.
+> I've got a short novel I've already finished. Would it be all right to leave it even though it's not in English?
+< Of course. We have books in several languages. Put it on the top shelf and choose one that you'd enjoy on your train.
+> I'm looking for light reading, nothing too long. Have you read either of these two travel books?
+< The thinner one is a collection of short stories. You can read one or two without having to finish the whole book.
+> That sounds perfect. Do you want me to write the date and my name in the book I'm leaving?
+< No, leave it as it is. Some guests put in a scrap of paper with a recommendation, but that's up to you.
+? Which shelf is for book exchanges? | The top shelf.
+? What does the thinner book contain? | A collection of short stories.
+! Ask if you can exchange a book written in your own language. | Is it okay to exchange a book that's written in my own language?
