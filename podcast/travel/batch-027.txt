@@ -1,0 +1,143 @@
+# airport | Air travel | 机场与航班
+@ airport-bag-on-belt-wet-who-to-tell | 行李箱到手时湿透，应该先找谁 | Reporting a wet suitcase at baggage claim | 取到行李后先说明箱子为什么异常，问机场工作人员在哪里记录情况。
++ came off the belt wet | 从行李转盘上拿下来时是湿的
++ soaked through | 水已经渗透
++ keep the baggage tag attached | 先别撕行李条
++ make a note before you leave | 出去之前先登记
+> This suitcase came off the belt wet. It isn't just a few drops. I can feel water round the zipper, and I'm worried my clothes are wet too.
+< Is anything broken on the case, or is it mostly wet? We need to know where the water is before you wipe it off.
+> I can't see a crack. The top is wet and the bottom seems dry. Should I open it here to see whether it has soaked through?
+< Bring it round to the baggage help desk first. There is a low table there if you want to open it out of the way of the belt.
+> Do you need the tag that's still on the handle? I usually pull it off as soon as I've found my bag.
+< Keep the baggage tag attached and have your boarding pass ready. We'll take the details and make a note before you leave the hall.
+> My ride is already waiting outside. Is that desk before the exit, or can I meet the driver first and come back?
+< It's inside the baggage hall, by exit two. Let the driver know you'll be a few minutes; don't leave the hall before we've checked the bag.
+? What should stay on the suitcase? | Its baggage tag.
+? Where is the baggage help desk? | Inside the hall, by exit two.
+! Tell baggage staff your bag was wet as soon as it came off the belt. | My suitcase was already wet when I took it off the belt. Could you look at it before I leave?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-portable-fan-fixed-oscillation | 酒店风扇怎么停掉摇头 | Asking how to stop a room fan from turning | 房间不想吹到床头，在不关风的情况下问清怎样固定送风方向。
++ stop it swinging | 让它停止左右摆动
++ keep it running | 让它继续运转
++ the pin on the back | 后面的提拉钮
++ point it away from the bed | 把风口转离床铺
+> There is a fan in my room, but it keeps turning from side to side. My partner doesn't like it blowing across the bed. Can I make it face one way?
+< Yes, you can stop it swinging and keep it running. Is it the tall fan with the wooden base, or the small one on the desk?
+> It's the small one, with three speed buttons along the bottom. I've turned the speed down, but it still swings.
+< The speed buttons won't change the direction. Feel for the little round pin on the back. Pull it up to stop the fan turning.
+> I found it. Should I move the head with my hand while it's running? It's stopped, but it's still pointed right at the pillows.
+< Switch it off first and turn the whole base toward the door. Then switch it back on. That way you're not pushing against the part that turns.
+> That sounds simple enough. Do you want me to leave it where I found it before we check out tomorrow?
+< No need to move it back. Just leave it switched off, and don't put the cord where people walk past the bed.
+? Which control stops the fan from swinging? | The small round pin on the back.
+? Where does the staff member suggest aiming it? | Toward the door, away from the pillows.
+! Ask to keep the room fan running without it moving from side to side. | Can I stop this fan swinging without switching it off?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-choose-warm-dessert-now-or-with-coffee | 点了热甜点，能跟咖啡一起上吗 | Timing a warm dessert and coffee | 冰淇淋配热甜点时，说明想什么时候送，不把出餐等待误当催单。
++ takes a little longer | 要多等一会儿
++ bring them together | 同时端上来
++ a scoop on the side | 旁边配一球冰淇淋
++ start it now | 现在就开始做
+> How long does the warm apple tart take? I'd like one, but my friend is still finishing her main course, and we don't want the coffee sitting here getting cold.
+< The tart takes a little longer, about twelve minutes. I can start it now and ask the bar to make your coffees when the tart is ready.
+> Does it come with ice cream already on top? My friend might only want a spoonful, not the whole thing covered in it.
+< We send a scoop on the side, so you can add as much as you want. I can ask for an extra spoon if you're sharing.
+> That would be great. Can you bring the coffee and dessert together, even if the tray has to sit for another minute?
+< I'll bring them together, but I won't leave the tart waiting in the kitchen. I'll tell the coffee station when it's two minutes from coming out.
+> And if my friend hasn't finished by then, could you leave her main plate on the table and make room for the dessert here?
+< Sure. I'll set the tart in the middle and leave her plate where it is. Would you like both coffees black?
+? How long does the hot tart normally take? | About twelve minutes.
+? Does the ice cream go on top? | No, the scoop comes on the side.
+! Order coffee and warm dessert to arrive at the same time. | Could you bring the coffee with the hot dessert, rather than bringing it first?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-market-by-weight-without-pot | 市集买橄榄，按斤称会算上盒子吗 | Checking the weight of food without its container | 看懂每百克和净重的报价，说清想买多少，别把盒子重量也算进去。
++ sold by weight | 按重量卖
++ a hundred grams | 一百克
++ zero the scales | 让电子秤归零
++ leave out the liquid | 不把汤汁装进去
+> Are these olives sold by weight, or is the price on the little sign for a whole tub? I only want a small amount for lunch.
+< It's the price for a hundred grams. The larger tubs on the shelf are already filled and have their own prices on the lids.
+> Could I have about a hundred and fifty grams of the green ones? The little tub feels heavy on its own. Does the box count as part of the weight?
+< No. I'll put the empty tub on first and zero the scales. Then the number you see is the weight of the olives I add.
+> Thanks. Could you leave out the liquid? I'll be carrying them in my bag for a while, and I don't want the lid to leak.
+< No problem. I'll lift them out with this spoon with holes in it. The lid still needs to sit flat, so don't turn the tub on its side.
+> It's a picnic for two. Can I get a second empty tub so we don't need to put the whole order down on a bench?
+< I can split it into two tubs now. I'll weigh both empty tubs first so the labels show only what you've bought.
+? What does the price on the small sign refer to? | One hundred grams.
+? Why does the traveler ask to leave out the liquid? | They will be carrying it in their bag and are worried about leaks.
+! Ask for a small amount by weight and check that the tub isn't counted. | Could I have a hundred and fifty grams? Is that without counting the tub?
+
+# transit | Getting around | 城市交通
+@ transit-fare-ticket-printed-with-two-zones | 票上有两个区域，是只能坐这两站吗 | Reading two zone numbers on a transit ticket | 分清区域号码不是站台号，也不代表只能坐两个站。
++ the zones it covers | 票覆盖的区域
++ travel within those zones | 在这些区域里乘车
++ change at the boundary | 在区域交界处换乘
++ buy an extension first | 先补买延伸区间票
+> My tram ticket says Zone One and Zone Two. Are those platform numbers, or does it mean I can only get off at one of two stops?
+< Neither. They are the two areas the ticket covers. You can travel within those zones while this ticket is still valid.
+> I want the science centre. It's next to a stop called Birch Road, but the map uses colours and I don't see any zone number by the name.
+< The pale green area is Zone Two, and Birch Road is inside it. The orange area starts one stop farther on. That's Zone Three.
+> I'll stop at the science centre this morning. Later I might visit the market in the orange area. Can I use the same ticket all the way there?
+< Not for the orange area. If your original ticket is still valid, you can buy an extension at the ticket machine before you travel past Zone Two.
+> Is the ticket machine at Birch Road on the platform? I'd like to buy the extra bit when I leave the museum rather than guessing now.
+< It's inside the street entrance, before the steps down. Check the printed expiry time on your ticket first; if it has passed, buy a new one instead.
+? Which zone contains Birch Road? | Zone Two.
+? What should the traveler check before buying an extension? | Whether the original ticket is still valid.
+! Ask if your ticket covers the stop you need by naming the stop. | Does this ticket cover Birch Road, or do I need another zone?
+
+# trains | Rail travel | 铁路与长途
+@ trains-platform-train-number-not-destination | 同一站台两列车都去一个城市，核对哪个号 | Checking the service number when destinations match | 终点相同也可能是不同班次，用车次和停靠站找到正确的一列。
++ the service number | 车次号
++ same final destination | 相同的终点
++ runs straight through | 直接开过去，不在中途站停
++ on the small screen by the door | 在车门边的小屏上
+> Which of these two trains is mine? They both say Eastport on the front. I'm getting off one stop before that, at Alder Junction.
+< Do you have a service number on the ticket? One of these runs straight through to Eastport. The other one also stops at Alder Junction.
+> My ticket says R sixty-four. The sign above the platform shows Eastport twice, but one is leaving five minutes earlier.
+< R sixty-four is the later one, at twenty past. The earlier train is R forty-six. It goes to the same city but doesn't stop where you need.
+> One train is at the far end and the other is closer to us. How do I check the service number on the train itself?
+< It's on the small screen by the door, underneath the destination. Walk to the farther train and make sure it reads R sixty-four before you board.
+> My ticket says carriage B. Will all the doors open at Alder Junction, or should I choose a carriage nearer the front?
+< All doors can open at that stop. Stay with the carriage on your ticket. They announce Alder Junction after the bridge, just before it comes in.
+? Which service stops at Alder Junction? | R sixty-four, the later train.
+? Where can you see the service number on the train? | On the small screen beside the door.
+! Ask which train makes your intermediate stop, not just which one goes to the last station. | Both trains say Eastport. Which one stops at Alder Junction?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-pottery-studio-viewing-kiln-cold | 烧窑演示今天没火，还能看什么 | Checking what a pottery demonstration includes | 搞清挂牌上的演示是现场拉坯还是正式点窑，决定等待哪一场。
++ a throwing demonstration | 拉坯演示
++ load the kiln | 往窑里装坯
++ actually fire it | 真正开窑烧制
++ watch from behind the rail | 站在护栏后观看
+> The board says pottery demonstration at two. Is the potter actually going to fire the pieces today, or are we just going to see them made?
+< At two, it's a throwing demonstration. You'll see the potter make a bowl on the wheel. We won't fire the kiln today.
+> I can see some bowls on a shelf next to the kiln. Is there any chance we can watch her put those inside? My friend is curious about how they fit.
+< You can see that at half past three. She will show how to load the kiln, but it will be cold when she does it.
+> Would we need to buy a second ticket if we stay for both? We bought the tickets for the two o'clock demo at the front desk.
+< Keep that ticket. It covers both demonstrations, but the room will close for half an hour between them. You can wait in the courtyard.
+> Do we both need to stay behind the rail for the kiln part? My friend is short and couldn't see much at the last workshop we visited.
+< Yes, behind the rail. Ask for a place at the left end when you come back, where the view inside the kiln is clearer.
+? What will the potter do at two? | Make a bowl on a wheel.
+? What happens to the room between the two demonstrations? | It closes for half an hour.
+! Ask whether a demonstration shows a hot kiln or only how to load it. | Will the kiln actually be fired, or are you just showing how to load it?
+
+# devices | Devices | 网络与设备
+@ devices-photo-sync-on-metered-hotspot | 手机一连热点就传照片，怎样暂停 | Pausing a photo backup on a mobile hotspot | 区分暂停照片备份和删除照片，留出网络给下一步查车。
++ eating up my data | 正在大量消耗我的流量
++ pause the backup | 暂停备份
++ keep the photos on the phone | 照片继续留在手机里
++ let it resume later | 晚些再让它继续
+> Can you help me check why my hotspot is so slow? My phone's photo app says it's uploading sixty pictures. I only wanted to look up the next train.
+< That could be eating up your data. Open the photo app and look for the upload status near your profile icon. There may be a pause button there.
+> I see Pause until tonight and Delete backup. I still want all the photos. Which is the one to choose?
+< Choose Pause until tonight. That stops the transfer for now and keeps the photos on the phone. Don't choose Delete backup for this.
+> We're not back at the hotel until nearly ten o'clock. What if it tries to start again while I'm still on your hotspot?
+< Disconnect from my hotspot once you have the train time. Back at the hotel, connect to the hotel Wi-Fi and let the backup resume later.
+> Do I need to keep the app open for the train search to work? The upload status now says paused.
+< No. Close the photo app and open the train app. As long as you're still connected to the hotspot, it should be able to look up the times.
+? Which option keeps all the photos while stopping the upload? | Pause until tonight.
+? When should the photo backup resume? | Once connected to the hotel's Wi-Fi.
+! Ask how to temporarily stop uploading pictures without deleting them. | How can I pause the photo backup without deleting the pictures from my phone?
