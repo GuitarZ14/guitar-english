@@ -1,0 +1,143 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-joined-twin-bed-gap | 两张单人床并起来 | Joining two twin beds | 房间还算宽敞，但两张床中间有条缝。
++ push the beds together | 把两张床推到一起
++ the gap in the middle | 中间那条缝
++ hold them in place | 把它们固定住
++ while we're out | 趁我们出门时
+> We booked a double room, but there are two single beds. Can someone push them together? We'd like one big bed if that's possible.
+< They can. This room can be set up either way. Please don't move the beds yourselves. One of the wheels is locked, so the frame won't move easily.
+> Will there still be a gap in the middle? The last time we tried this at a hotel, I kept sliding into the space between the beds.
+< Housekeeping uses a strap to hold the beds in place and puts a wide pad over the gap. That makes the middle feel much flatter.
+> That's good. Could we keep two separate blankets, though? My partner likes a thick one, and I usually get too warm.
+< Of course. I'll ask for one light blanket and one thick one. We can do the room at three, while you're out, if you tell me when you're leaving.
+> We're going to the museum after lunch, so three works. I'll take the bags off the beds and leave them next to the desk.
+< Thanks. You can leave your room key with you. If you come back and the gap still bothers you, please call the desk before we close at ten.
+? Why shouldn't they move the beds themselves? | One wheel is locked.
+? Where will the bags be? | Next to the desk.
+! Ask housekeeping to join two beds and keep two blankets. | Could you push the beds together and leave two separate blankets, please?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-picnic-ripeness-peaches | 水蜜桃今天吃还是明天吃 | Picking peaches for a picnic | 买水果时告诉店员什么时候吃，挑硬度才不会挑错。
++ ripe enough to eat | 熟到可以吃
++ give a little | 按下去稍微有弹性
++ bruise easily | 容易碰伤
++ on top of everything | 放在所有东西最上面
+> I'm buying peaches for a picnic tomorrow. Are these ripe enough to eat, or should I take the softer ones over there?
+< Take these ones for tomorrow. They give a little near the stem but aren't very soft. The other basket is better if you want to eat them this afternoon.
+> We'll have a long bus ride first. Should I leave them in the paper bag, or put them in a box with the sandwiches?
+< Keep them in the paper bag tonight. Tomorrow, put the bag on top of everything else in your picnic basket. They bruise easily under a drink bottle.
+> I need five medium ones. Could you pick four for tomorrow and one for me to eat on my way back to the hotel?
+< Sure. I'll put the softer one in a small bag on its own. I'll mark it with a blue sticker, so you don't have to squeeze all five to find it.
+> Do I pay for the two bags separately? I can put them on the scale together if that's easier.
+< Put them on together. They're the same price per kilo. I'll take the bags off once the weight is on the screen.
+? Which peach should the customer eat today? | The one marked with a blue sticker.
+? Where should the peaches go in the picnic basket? | On top of the other things.
+! Tell a fruit seller you need four peaches for tomorrow and one today. | Could you pick four for tomorrow and one that's soft enough to eat today?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-watermill-demo-wheel-view | 看水磨转动的站位 | Watching a watermill start | 到了旧水磨，先弄清楚哪里能看齿轮、哪里能看水轮。
++ working watermill | 还能运转的水磨
++ see the wheel start turning | 看见水轮开始转动
++ behind the yellow line | 在黄线后
++ catch the next one | 赶下一场
+> Is this a working watermill? I can hear water outside, but the big wheel hasn't moved since we got here.
+< Yes. We let water through for short demonstrations. The next one starts at twenty past two. The wheel turns for about three minutes.
+> Can I see it from this window? My son is pretty short, and all he can see from here is the wall across the stream.
+< Go out the side door and follow the rail to the footbridge. Stand behind the yellow line. That's the best place to see the wheel start turning.
+> And where do we see the gears? He wants to know how the wheel turns the stones on the floor above us.
+< The gears are inside this room, behind the glass on the left. You can't see both at once. I suggest watching the wheel first and then coming back to catch the next one inside.
+> When is the one after this? We have a bus at three and don't want to miss it.
+< The last show is at twenty to three. The bus stop is only a five-minute walk, so you'll have time if you leave as soon as the demonstration ends.
+? When does the next demonstration start? | At twenty past two.
+? Where are the gears? | Behind the glass on the left.
+! Ask where a child can see a water wheel clearly. | Where should we stand so my son can see the wheel start turning?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-hostel-board-game-missing-pieces | 桌游缺棋子，能不能借替代的 | Finding pieces for a hostel board game | 公共活动室想借用桌游，发现少了两枚棋子。
++ a piece is missing | 少了一枚棋子
++ use something else | 用别的东西替代
++ write it down | 记下来
++ put everything back | 把东西都放回去
+> Are the board games on this shelf for guests? We wanted to play this one, but before we start, can you tell me if it should have six pieces?
+< That one comes with six, but we know two are missing: the red piece and the yellow one. There should still be six cards and one die.
+> There are five of us. Can we use one of the little buttons from the next game, or would that make it harder for you to keep track of the sets?
+< Better not mix two games. There are spare plastic counters in the clear jar next to the lamp. Use one of those, and then put it back in the jar.
+> All right. Does the sticker under the box mean we have to sign it out? We're just staying in the lounge, not taking it upstairs.
+< You only have to write it down if the box leaves the room. If you want to check the rules, there's a paper copy inside the lid.
+> Great. We'll wipe the table and put everything back before dinner. If we find another missing piece, where should I tell you?
+< Please tell the person at reception. If nobody is there, write the game name and the missing part on the whiteboard by the door.
+? Which colors are missing? | Red and yellow.
+? When do guests need to sign a game out? | Only if the box leaves the room.
+! Ask for a spare counter without borrowing from another game. | One piece is missing. Do you have a spare counter we can use?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-eyewear-fogged-camera-lens | 从冷气房出来镜头起雾 | Waiting for a fogged camera lens | 从空调房走到湿热街上，镜头立刻变得雾蒙蒙。
++ the lens fogged up | 镜头起雾了
++ let it warm up | 让它慢慢回温
++ a clean lens cloth | 干净的镜头布
++ wait in the shade | 在阴凉处等
+> Excuse me, do you have a cloth I can borrow? I just came out of the air-conditioned lobby and the whole front of my camera lens fogged up.
+< I have a clean cloth, but first wait a little. The camera is still cold and the air outside is very damp. If you wipe it now, the fog may just come back.
+> I thought it had rained on the camera, but it was dry when I put it into my bag. Can I put it down somewhere while it clears?
+< Put the bag on that bench in the shade. Keep the camera out of direct sun. Give it ten minutes to warm up and check if the glass is clear.
+> Our walking tour begins here in five minutes. Do I have to leave the camera with you until the glass clears?
+< No, carry it with you. The first stop is the stone arch across the street. By the time you get there, you can check it again without holding up the group.
+> Good. I'll keep it in the bag for the first part, and use my phone if the guide stops for a quick picture before then.
+< That works. Don't use your shirt to rub the glass. Once it clears, a clean lens cloth is fine if there's still a mark on the outside.
+? Why did the lens fog up? | The camera was cold and the air outside was damp.
+? What will the traveler use for an early photo? | A phone.
+! Ask where to wait while a camera warms up. | Is there somewhere in the shade where I can wait while my camera warms up?
+
+# transit | Getting around | 城市交通
+@ transit-rental-bike-pedal-heel | 租自行车时脚跟老碰脚撑 | Checking heel clearance on a rental bike | 有时不是脚法问题，是尺寸或位置不合适，租车试骑当场核对。
++ my heel catches | 我的脚跟会碰到
++ the kickstand | 自行车脚撑
++ a short test ride | 短距离试骑
++ a marked loop | 画了标记的试骑道
+> May I take a short test ride before we leave? On this bike my left heel catches something when I pedal near the back of the circle.
+< It's probably the kickstand. Let's check it while the bike is still. Please hold the handlebar, and turn the left pedal slowly with your foot.
+> Yes, I can touch the side of the stand even when it's folded up. I don't notice it if I move my foot forward, but that feels awkward.
+< Then don't force your foot into a different position. Try this other bike. The stand on that one sits closer to the back wheel and farther from your heel.
+> This feels better. Is the small lane behind the shop a good place to ride a few meters without getting in people's way?
+< Please use the marked loop in the yard instead. That lane is where the delivery van comes in. There's a short line painted on the ground just past the door.
+> I'll try the second bike there. If it feels fine, will I need to come back to change the number on my rental slip?
+< Yes. Bring the slip here after your test ride so I can write in the second bike's number before you set off.
+? What does the traveler's heel hit? | The kickstand.
+? Where should they test the second bike? | On the marked loop in the yard.
+! Tell a rental clerk what you feel when pedaling. | My left heel catches the stand when I pedal. Could I try another bike?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-bottle-deposit-crate-at-shop | 一箱瓶子退瓶费怎么算 | Returning a bottle crate and its bottles | 退饮料瓶时，分清塑料箱和单个瓶子的押金。
++ the bottle deposit | 瓶子押金
++ count the bottles | 数瓶子
++ the crate itself | 箱子本身
++ a separate deposit | 单独的押金
+> I brought back this crate from the drinks shop. There were twelve bottles in it yesterday, but I've only got ten here. Can I still return it?
+< Yes. We'll count the bottles you bring and pay those deposits back. The crate itself has a separate deposit. It doesn't have to be full.
+> The machine near the door has a small round opening. Do I put the bottles in one by one and leave the crate with you?
+< For a crate, use the wide opening below the round one. Set the whole crate there with the logo facing out. It will read the bottles and the crate together.
+> There's a bottle from another shop in one of the spaces. It isn't this brand. Should I take it out before I put the crate in?
+< Take it out for now. You can try it on its own afterward. If it isn't accepted, the machine will return it instead of adding it to the slip.
+> Okay. Once the slip prints, can I use it to pay for a sandwich, or do I have to buy more drinks?
+< A sandwich is fine. Just give the slip to the cashier before you pay, so they can take the amount off your bill.
+? Does the crate have to be full? | No, the crate has a separate deposit.
+? Which opening takes the crate? | The wide opening below the round one.
+! Ask how to return a half-empty drinks crate. | Can I return this crate even though some bottles are missing?
+
+# airport | Air travel | 机场与航班
+@ airport-suitcase-measuring-handles | 箱子带轮子能不能放进量箱架 | Measuring a carry-on with its wheels | 到柜台前先量登机箱，问清轮子和伸出的提手怎么算。
++ the baggage sizer | 行李尺寸量架
++ including the wheels | 连轮子也算
++ fold the top handle down | 把顶部提手折下
++ slide in without pushing hard | 不用使劲推就能滑进去
+> Is this frame the baggage sizer for our flight? My suitcase looks small enough, but the wheels stick out a little.
+< Yes, use the frame with your airline's name. The whole case has to fit, including the wheels. Fold the top handle down first if it's still up.
+> It's in with the wheels first, but the soft front pocket bulges out. I put a jacket and a book in there this morning.
+< Try the case again after you take the jacket out. It needs to slide in without pushing hard. The book can stay if the pocket lies flat.
+> Now it slides in. Do I need a sticker to show I checked it, or can I go straight to security with my boarding pass?
+< For this flight, have the counter agent put the blue cabin bag tag on the handle. The blue tag is for the carry-on, not for bags you hand over.
+> I'll do that. Could I leave the jacket over my arm when I go through security, or does it need to go back in the bag?
+< Keep it out and follow the instructions at security. They'll tell you whether to put the jacket in a separate tray when you get there.
+? Do the wheels count when measuring the suitcase? | Yes, the whole case must fit, including its wheels.
+? Which tag will the agent put on the handle? | A blue cabin bag tag.
+! Ask the airline worker if the wheels and handles count in the size. | Does this size limit include the wheels and the handles?
