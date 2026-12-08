@@ -1,0 +1,143 @@
+# airport | Air travel | 机场与航班
+@ airport-instant-film-hand-check | 安检前问能否手检拍立得相纸 | Asking for an instant film hand check | 没拆封的相纸先拿在手上，说明盒子里是什么，再确认能不能手检
++ instant film | 拍立得相纸
++ unopened packs | 没拆封的包装
++ check these by hand | 用手工方式检查这些
++ run it through the scanner | 送进扫描机
+> Excuse me, I have two unopened packs of instant film for my camera. Should I hand them to you here or take them out when I get to the trays?
+< Keep them in your hand for now. Your bag can go on the belt with everything else that needs to be screened.
+> Is it possible to check these by hand? I want to ask before they end up in the scanner.
+< I can ask the officer at the next station. Show her both boxes so she knows exactly what you are carrying.
+> Do I need to open either pack first? The paper inside has not been used yet, and I would rather leave the packs closed if possible.
+< Wait for the officer to tell you what she needs. For now, put the camera itself in your tray and keep the two boxes separate.
+> All right. After the check, do I come back here to pick up the film, or can I collect it on the other side?
+< Collect it on the other side at the end of this belt. The officer will tell you if a hand check is possible before the film goes anywhere.
+? How many packs of film does the traveler have? | Two unopened packs.
+? What can go in the tray while the film stays separate? | The camera itself.
+! You are carrying film and have reached the security trays. Ask before putting it on the belt. | These packs contain unused instant film. Is a hand check possible?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-two-single-duvets | 一张双人床换成两床被子 | Asking for separate duvets on a double bed | 不换房、不拆床，让酒店送两床单人被
++ keep the same room | 还是住这间房
++ separate duvets | 各盖各的被子
++ a fitted sheet | 床笠
++ leave them at the door | 放在房门口
+> We are fine with the double bed, but we keep pulling the same blanket away from each other. Could we get two smaller duvets without changing rooms?
+< Yes. I can send up two single duvets. Do you want the housekeeper to take away the large one, or would you prefer to keep it as a spare?
+> Please leave it as a spare. We also do not need the bed made again. The fitted sheet and the pillows are both fine.
+< Would you like thin ones or warm ones? We have two thin duvets ready now. The warmer ones are in a different cupboard.
+> One thin and one warm would be perfect. We are going out for dinner, so there is no hurry as long as they arrive before nine.
+< In that case I can send them around eight. Shall we leave them inside the room or keep them here until you get back?
+> Inside the room is fine. We will take the sign off the door when we leave so the housekeeper can get in.
+< Great, I have noted one of each, and we will leave your original duvet where it is.
+? Are the guests asking for a different room? | No, they just want separate duvets.
+? What will they do with the sign on the door? | Take it off before they go out.
+! You share a bed but want your own duvet. Ask without requesting a room change. | Can we keep the same room and have two single duvets?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-loose-pears-scale-button | 散装梨要自己称重贴签吗 | Weighing loose pears before checkout | 有两种梨长得差不多，先核对果品编号再贴标签
++ loose fruit | 散装水果
++ the number on the shelf sign | 货架牌上的编号
++ print a label | 打印标签
++ weigh them separately | 分开称重
+> Sorry, do I weigh these pears at the checkout? I put them in a bag, but I do not see a price on the bag itself.
+< Use the little scale beside the apples first. It prints the label, and the cashier scans that label rather than weighing the fruit again.
+> There are two pictures of pears on the screen, and I cannot tell which one matches mine. The fruit looks almost the same in both pictures.
+< Use the number on the shelf sign. The pears in the green crate are number forty-two. The bigger ones next to them are number forty-seven.
+> Mine are all from the green crate, except for this one big pear that I added later. Does that mean I need two labels?
+< Yes, weigh the big one on its own. Use a second bag and put the labels on the outside where the cashier can see them.
+> If I press the wrong number, can I just print the right one and cover the first label?
+< Bring the bag to me if that happens. It is better to remove the first sticker so there is only one barcode to scan.
+? What number is used for pears from the green crate? | Number forty-two.
+? Why should the first sticker come off if it was wrong? | So there is only one barcode to scan.
+! Ask for help choosing the right number for a loose fruit. | I have pears from this crate. Which number should I choose on the scale?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-insulated-sleeve-chocolate-transport | 买巧克力前先问怎么带回酒店 | Keeping a box of chocolates cool on the way back | 分清短途携带的冰袋和到酒店后的保存方式
++ keep them cool | 让它们保持凉爽
++ insulated sleeve | 保温袋
++ out of direct sun | 避免阳光直晒
++ let the box warm up unopened | 让盒子保持密封、慢慢回温
+> I would like this box as a gift, but we are not going straight back to the hotel. We are walking around for about an hour. Will the chocolates be all right?
+< For that long, I would use an insulated sleeve. I can put a small cold pack next to the box, with a layer of paper between them.
+> Would it stay cooler in the front pocket of my backpack? I can get to that pocket without taking everything out.
+< The middle of the bag is better, as long as nothing heavy sits on top of the box. Keep the whole bag out of direct sun when you stop.
+> Our room has a small fridge. Do I put the box in there as soon as I arrive, or can it sit out until tomorrow?
+< If the room is cool, a cupboard away from the window will do. If it is hot in the room, use the fridge and leave the box closed while it warms up before serving.
+> In that case, could you add the sleeve now? I will take the cold pack out when we get back to the room.
+< Of course. I will mark which side the pack is on so you can lift it out without opening the gift box.
+? What separates the cold pack from the gift box? | A layer of paper.
+? Where is a good place in a cool hotel room? | A cupboard away from the window.
+! You need to carry chocolate for an hour. Ask the shop to help keep it cool. | I will be walking for about an hour. Can you pack this so it stays cool?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-phonograph-horn-listening-demo | 听老式留声机，声音从哪里出来 | Listening to a hand-cranked phonograph | 问清老机器不用插电的原因，也知道站在哪里听最清楚
++ hand-cranked | 手摇上弦的
++ the horn | 喇叭筒
++ wind it up | 给它上弦
++ stand a step to the left | 往左挪一步
+> Is this the old record player that you use in the demonstrations? I heard music from this room earlier, but I cannot see a plug behind it.
+< Yes. I wind it up with this handle. The spring turns the record, and the sound comes out of the horn at the front.
+> I am standing by the glass case and it sounds a little quiet here. Is it louder on the other side of the case?
+< Come one step to your left, so you are in front of the horn. You can stay behind the line and still hear it much more clearly.
+> That is much better. Are you going to play a whole side, or is this just a short clip for the demonstration?
+< Just the first thirty seconds. We stop there because this particular record is fragile and it gets played several times during the day.
+> Could I turn the handle on this one after you finish? I have never felt what it is like to wind up a machine this old.
+< Not on this one. There is a working copy on the next table, and you can try its handle once the demonstration ends.
+? How is the record player powered? | By a spring the guide winds up by hand.
+? Which handle can the visitor try? | The handle on the working copy.
+! The sound is too quiet from where you stand. Ask where to move. | I can barely hear it here. Is there a better place to stand without crossing the line?
+
+# rental | Rental cars | 租车自驾
+@ rental-refuel-flap-driver-door | 租车油箱盖打不开，先开哪道锁 | Opening the fuel door on a rental car | 先确认是外盖还是内盖打不开，再问解锁按钮在哪里
++ the fuel flap | 油箱外盖
++ unlock all the doors | 解锁所有车门
++ press the back edge | 按外盖后边缘
++ the fuel cap | 里面的油箱盖
+> Hello, I have your rental car at a petrol station. I know it takes petrol, but the little fuel door will not open when I press on it.
+< Do you mean the flap on the outside, or the round cap inside it? They open in different ways.
+> The flap on the outside. I have turned off the engine and opened the driver's door. I do not see a lever near my feet.
+< On this car, there is no lever for the flap. Try the unlock button on the key twice. The first press may only unlock the driver's door.
+> I heard another click on the second press. Do I pull the flap out with my fingers now or push the whole thing in?
+< Press gently near the back edge, then let go. It should spring open enough for you to lift it. Do not try to pry it open.
+> That opened it. I can see the round cap now. Should the flap click when I close it after filling up?
+< Yes, it should sit flat and click when it shuts. Double-check it before you drive off.
+? What might the first press of the unlock button open? | Only the driver's door.
+? Where should the traveler press on the flap? | Near the back edge.
+! The outer fuel flap will not open. Call the rental desk and explain the problem. | The outer fuel flap will not open. I have turned off the engine. How do I release it?
+
+# transit | Getting around | 城市交通
+@ transit-funicular-flat-platform-entrance | 斜坡缆车上车，哪扇门不用跨台阶 | Finding the level entrance to a funicular | 车厢顺着山坡排成几层，先找齐平入口，再问山顶从哪门出
++ that car is stepped inside | 车厢里分好几级台阶
++ level with the platform | 和站台一样高
++ the lowest compartment | 车厢最下面一格
++ wheel the case straight in | 把拉杆箱直接推进去
+> I am taking the little railway up the hill. I can lift my suitcase one step, but I cannot carry it up a long set of stairs. Is there an easier door?
+< Yes, the lowest compartment has a door level with the platform here. The doors in the middle are reached by steps because the whole car sits on the slope.
+> So I should walk down to the end of the platform first, even though the train is going uphill?
+< Exactly. Follow the blue rail down the side ramp. At the bottom, wait by the white square until the attendant opens that door.
+> When I get to the top, will I have to pull the case up through the inside of the car to get out? The compartments look closed off from each other.
+< No, stay in your compartment. There is a level exit for it at the upper station too. Just wait for the doors on the opposite side to open.
+> Good to know. Does the suitcase need to go into a separate luggage section, or can I keep it beside me?
+< You can keep it with you. Put it in the marked space next to the bench and keep hold of it so it cannot roll.
+? Which part of the car is level with the platform here? | The lowest compartment.
+? Will the traveler need to move through the car to leave at the top? | No, the other side of the same compartment opens.
+! You have a rolling suitcase and want to avoid stairs. Ask where to wait. | Which door can I get to without using the stairs, and where should I wait for it?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-wind-laundry-line-clips | 公用晾衣绳怎么留位置 | Sharing a windy outdoor clothesline | 风大时借夹子，避开住客预留的位置，离开前收好衣物
++ shared clothesline | 公用晾衣绳
++ spare pegs | 多余的衣夹
++ leave a gap | 留一点空隙
++ take it down before dark | 天黑前收下来
+> Hi, is this clothesline shared by everyone in the guesthouse? I washed two shirts in the sink and want to hang them up before we head out.
+< Yes, use the part between the red post and the wall. The other end is where we hang the towels for the guest rooms.
+> There are only two pegs on that part. Is there a place I can borrow a couple more? It feels windy enough to blow the shirts right off.
+< There is a tin of spare pegs under the bench. Use two per shirt, and leave a little gap between yours and the blue shirt already there.
+> Got it. We might not be back until late. Should I leave the shirts here overnight if they are still damp?
+< We ask people to take things down before dark. If you are out late, use the rack inside the laundry room instead. It has a small fan.
+> I will use the indoor rack then. Do I need to switch on the fan myself or is it already running?
+< It is on a timer. Just spread the shirts out, and make sure they are over the tray so they do not drip on the floor.
+? Where are the spare pegs? | In a tin under the bench.
+? Why should the shirts be over the tray? | So they do not drip on the floor.
+! You will be back after dark. Ask for a place to dry your clothes indoors. | I may be out until late. Is there a drying rack I can use inside?
