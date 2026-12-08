@@ -1,0 +1,143 @@
+# trains | Rail travel | 铁路与长途
+@ trains-rotatable-seat-facing-direction | 火车座椅可以掉头吗 | Turning a Train Seat to Face Forward | 看清是哪一整排座能转，先确认旁边的人也同意。
++ face forward | 面向列车前进方向
++ rotate the seat | 把座椅转过去
++ the foot pedal | 脚踏板
++ keep the aisle clear | 保持走道畅通
+> My seat faces backward, and I'd rather face forward for the long ride. The seat across the aisle seems to turn. Does this one turn too?
+< Yes, both seats in the pair rotate together. The person in the window seat is in the café car. Wait until they're back so you can ask before moving their seat.
+> Thanks. Is there a lever under the armrest, or do I need you to do it? I don't want to pull on the wrong thing.
+< This train has a foot pedal at the base. Both seats need to be empty. I can show you when your neighbor comes back, and we'll keep the aisle clear.
+> My small bag is under the window seat. Will it get in the way when the chairs swing around?
+< Yes, lift it onto the luggage shelf for now. Move the bottle off the tray too. Once the seats click in, you can put the bag back under your own seat.
+> If the other passenger wants to keep facing backward, is there a spare forward seat I can move to instead?
+< Ask me after the next stop. There may be one in this carriage once the next group has got on, but it's too early to know.
+? Who needs to agree before the seats are turned? | The passenger in the other seat.
+? Where is the pedal? | At the base of the seats.
+! Ask a conductor whether both seats can be turned around. | Can this pair of seats turn around? I'd like to face forward if my neighbor agrees.
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-pizza-cut-wedges-or-squares | 一张大比萨能切成小方块吗 | Asking for Square Pieces of Pizza | 分享大比萨前，先说想切小方块还是大三角，保留脆边。
++ cut into squares | 切成方块
++ the crust edge | 饼边
++ a wheel cutter | 滚轮刀
++ without moving the toppings | 不把馅料带乱
+> We're sharing this large pizza with six people. Can you cut it into small squares rather than big wedges? We want to try it with the two salads.
+< We can do that. The middle pieces don't all get a crust edge. If everyone wants a piece with crust, take one from the outside first.
+> Half of it has mushrooms and the other half has peppers. When you cut it, will there be a few squares with both toppings?
+< I can cut right along the middle first, then cut each side into squares. That will keep most of the toppings on their own side.
+> Good. Is it easier to cut before you bring it out? If we need more cuts at the table, we only have small knives.
+< I'll use a wheel cutter in the kitchen. It can cut through the base without moving the toppings much. Tell me now how small you'd like the pieces.
+> Small enough to pick up in one hand, please. Could we have two extra plates for the people at the far end of the table?
+< Sure. I'll bring two plates with the pizza. You can keep the salads where they are, so everyone can reach both kinds.
+? What shape of pieces do they want? | Small squares.
+? What tool will the server use? | A wheel cutter in the kitchen.
+! Ask a kitchen to cut a shared pizza into squares before bringing it out. | Could you cut the pizza into small squares before you bring it out?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-travel-jacket-sew-on-patch | 外套破了，补丁是熨上去还是缝上去 | Buying a Sew-On Patch for a Travel Jacket | 先看衣标，不好熨烫时挑能缝的补丁。
++ iron-on patch | 熨烫贴
++ sew-on patch | 缝制补丁
++ the care label | 洗护标签
++ cover the tear | 盖住裂口
+> I caught my travel jacket on a fence yesterday. I want a patch to cover the tear. Do these patches go on with an iron or with thread?
+< The ones in the yellow packets are iron-on patches. The blue packets have sew-on patches. What does the care label on your jacket say about ironing?
+> The label has an iron with a line through it. I don't think I'm supposed to iron it. Would the blue one work better for me?
+< A sew-on patch would avoid using an iron. That small one may not cover the whole tear. Try holding the wider patch against the jacket here.
+> This leaves a bit of extra cloth on both sides. Could I buy the dark green one in the same size? I don't want the patch to stand out much.
+< The dark green is in the top drawer. You can check it by the window if you want. It looks darker than this one under the shop lights.
+> I'll take it. Do you sell a travel sewing kit, or should I ask the hotel for a needle and thread?
+< We have a small kit by the till, with two needles and three thread colors. For a green patch, the dark thread will be less obvious.
+? Which packets contain patches that don't need an iron? | The blue packets.
+? Where is the small sewing kit? | By the till.
+! Ask for a patch you can sew on because you can't iron the jacket. | My jacket can't be ironed. Do you have a patch I can sew on?
+
+# access | Accessibility | 无障碍出行
+@ access-outdoor-show-caption-board-seat-angle | 露天演出的字幕屏从哪排看得清 | Choosing a Seat with a View of the Caption Board | 看舞台清楚不等于能看字幕，先确认字幕屏位置和座位角度。
++ caption board | 字幕屏
++ a clear view of both | 两边都看得清
++ off to one side | 偏在一边
++ reserve two nearby seats | 订相邻的两个座位
+> Does the outdoor play have captions tonight? I can hear the music, but I often miss what the actors say when there is wind.
+< Yes, the caption board is to the left of the stage. It's off to one side, so a seat right in front of the stage isn't always the best.
+> My ticket says second row on the right. Would I need to keep looking all the way across to read the words?
+< You'd have to turn a long way left. The fifth row in the middle has a clear view of both the board and the actors. I can check if two are free.
+> Yes, please. My partner would rather sit next to me, even if the seats aren't quite as close. Are there two together there?
+< Seats eleven and twelve are free. They cost the same as yours. I can swap your original tickets here before you enter.
+> I'll take them. Do the captions show anything during the show if nobody is speaking, or will the board just go blank?
+< It shows a few important sound cues, like a door closing. If there isn't a cue, the board goes blank until the next line.
+? Where is the caption board? | To the left of the stage.
+? Which seats can they swap to? | Seats eleven and twelve in the fifth row.
+! Ask for two seats with a clear view of the stage and the captions. | Could we move to two seats together where we can see both the stage and the captions?
+
+# rental | Rental cars | 租车自驾
+@ rental-nav-voice-volume-separate-radio | 导航和收音机的音量能分开调吗 | Turning Up Directions Without Turning Up the Radio | 出发前试播一条导航提示，调到语音音量而不是音乐音量。
++ voice directions | 导航语音
++ lower the radio | 把收音机调小
++ while it is speaking | 在它播报时
++ a test prompt | 一条测试提示
+> Before I leave, can you show me how to make the voice directions louder? I can hear the radio fine, but the sample direction was very quiet.
+< This model keeps separate volumes. Use that same knob while the voice is speaking. If the radio is playing by itself, the knob only changes the radio.
+> I don't want to wait for a real turn on the road to try this. Is there a test prompt I can play here while we're parked?
+< Yes. Open Voice Settings, then tap Play Sample. You'll hear a short sentence. Turn the knob up a little before that sentence ends.
+> It says Guidance Volume now. That's better. When the radio comes back, will it also be louder than it was before?
+< No, it returns to the radio volume you had. You can check both now. If the voice interrupts the radio, the display shows Guidance again.
+> Thanks. Do I need to do this again if I choose a different voice, or should I leave the settings here as they are?
+< It should keep that volume on this system. If a new voice sounds much softer, use Play Sample again before setting off.
+? When should the traveler turn the knob for guidance? | While the voice is speaking.
+? What does the display say when guidance volume is being adjusted? | Guidance Volume.
+! Ask how to turn the navigation voice up without making the radio louder. | Can I turn up the directions without making the radio louder?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-temple-shoe-shelf-token | 寺庙鞋架的号码牌要带走吗 | Keeping the Right Shoe Shelf Token | 认清两片成对的号码牌，出来后按号码找鞋。
++ shoe shelf | 放鞋架
++ the matching token | 对应的号码牌
++ keep it with you | 把它带在身上
++ return it to the bowl | 把它放回碗里
+> I see the sign to take off shoes before going inside. Do I leave mine on any shelf, or does each ticket have a shoe number?
+< Use any empty space on this shelf. Take one of the paired wooden tokens. Leave the first half with your shoes and keep the matching token with you.
+> This pair shows number seventeen on both pieces. There are four of us, and two pairs of shoes look almost alike. Should we all use the same number?
+< One number for each pair of shoes is easier. There are more tokens in the bowl by the doorway. Keep the top shelf for shoes that need more space.
+> I'll put my sandals on a lower shelf. Do I need the token just to come back out, or only to find the right spot on the way back?
+< It's only to help you find the shoes. When you come back, match the two numbers before putting your shoes on. People sometimes move a pair to make space.
+> If I can't find number seventeen when we're done, should I check a different shelf or ask you first?
+< Check the neighboring space first. If you still can't see it, tell the desk. Once you've found your shoes, put both pieces back in the bowl.
+? Which copy of the token should you carry? | One with the same number as the one by your shoes.
+? Where do the two tokens go when you leave? | Back in the bowl.
+! Ask how to leave shoes on a marked shelf and find them later. | How do I use these tokens so I can find my shoes after the visit?
+
+# transit | Getting around | 城市交通
+@ transit-moving-walkway-trolley-sign | 手推车能不能上站内自动步道 | Taking the Level Route with a Trolley | 对照站内标志，找带推车或行李的人可以用的平路。
++ moving walkway | 自动步道
++ the level path | 平路
++ push the trolley | 推手推车
++ meet on the other side | 在另一头会合
+> Can I take this luggage trolley on the moving walkway to the long-distance trains? The sign above points both ways.
+< Not on this walkway. With a trolley, take the level path on the right. It's the same corridor, and both routes end by the red ticket machines.
+> Will there be stairs at the end of the level path? I've got two cases on the trolley, so I'd rather stay on an even floor.
+< No stairs in this corridor. The lift to the trains is past the last machine, on the right. Don't follow the escalator signs if you still have the trolley.
+> My friend only has a backpack. Can she take the walkway and meet me on the other side rather than walking by the trolley?
+< Yes. Agree to meet by the first red machine, not up on the train level. Otherwise you might take different lifts and miss each other.
+> Should I keep this trolley until we reach the train door, or are there places to put it back before the lift?
+< Return it to the rack beside the lift here. The platform is too narrow for this station's big trolleys. Your friend can help carry the second case.
+? Which route should someone with a trolley take? | The level path on the right.
+? Where should they return the trolley? | To the rack beside the lift.
+! Ask which route is level all the way to the lift. | Which way can I go with this trolley without using stairs?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-bathroom-mirror-magnifying-side | 浴室的小圆镜为什么一边放大 | Using the Two Sides of a Hotel Mirror | 分清普通镜面与放大镜面，问清镜面怎么转和灯怎么开。
++ magnifying mirror | 放大镜
++ the plain side | 普通镜面
++ swing it closer | 把它拉近
++ a separate switch | 单独的开关
+> There's a little round mirror beside the bathroom sink. Everything looks huge in it. Is there a normal side, or do I have to use the big wall mirror?
+< There are two sides. The side facing you now is the magnifying mirror. Hold the metal rim and turn it halfway to see the plain side.
+> The arm seems to come out from the wall. Can I swing it closer, or should I just lean toward the sink?
+< Swing it closer by the lower arm, not by the glass. It only comes out to about the middle of the sink. Stop if you feel it catch.
+> I can see my face well now, but the ring around it isn't lit. I turned on the main bathroom light already.
+< The ring has a separate switch on the underside of the wall mount. It won't come on when you press the switch by the bathroom door.
+> Found it. I get up before my partner, so I'd like just that light on tomorrow. Can I turn it off with the same switch?
+< Yes. When you're done, press it again and fold the mirror arm back toward the wall, so the next person has room at the sink.
+? How do you see the plain side? | Hold the rim and turn the mirror halfway around.
+? Where is the ring-light switch? | Under the wall mount.
+! Ask how to turn the small mirror to its non-magnifying side. | Can I turn this mirror around to use the plain side?
