@@ -1,0 +1,143 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-ground-floor-number-elevator | 酒店一层是 G 还是 1 | Finding the right floor in a hotel lift | 用客房门牌和电梯按键确认实际楼层，别把地面入口当一楼客房层。
++ ground floor | 地面入口所在的一层
++ one level above | 比这里高一层
++ lift button | 电梯按键
++ follow the room numbers | 顺着门牌号找
+> My key envelope says room one oh eight. I thought that was on this floor, but all I can see down here are the lobby and the breakfast room.
+< You're on the ground floor, which is G on the lift panel. Room one oh eight is on level one, one level above the lobby.
+> Okay, where I'm from we'd sometimes call this the first floor. Do I have to tap my room key to get the lift to stop upstairs?
+< During the day, just press one. After ten tonight, tap the card on the reader beside the buttons before you choose your floor.
+> I'll be back after dinner then. What happens if I accidentally press B? I saw it under the G button and thought it might mean breakfast.
+< B is the basement car park. Breakfast is here on G, behind those glass doors. You don't need the lift for breakfast tomorrow.
+> Great. Once I get to one, is room one oh eight on the same side as the lift doors, or do I cross to the other corridor?
+< Turn left as you get out. Follow the even door numbers. One oh eight is just past the water station, opposite the stairs.
+? Which button takes the guest to room one oh eight? | One.
+? What does B stand for here? | The basement car park.
+! You see G and one on the lift panel. Ask which one is reception. | Is reception on G or on level one?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-breakfast-egg-fried-yolk-set | 点煎蛋，不要流心怎么说 | Asking for a fried egg with a fully set yolk | 分清单面煎和蛋黄熟度，点一份蛋黄凝固的煎蛋。
++ fried egg | 煎蛋
++ runny yolk | 会流出来的蛋黄
++ set all the way through | 从里到外都凝固
++ cook it a little longer | 再多煎一会儿
+> I'd like the breakfast plate, please. The picture shows a fried egg with a runny yolk. Could I have mine cooked a bit longer?
+< Sure. Do you want the yolk just a little soft in the middle, or set all the way through so it doesn't run when you cut it?
+> Set all the way through, please. I don't mind if the cook flips the egg. I just don't want liquid yolk on my toast.
+< I'll ask for it fried on both sides until the yolk sets. It'll take a couple of minutes longer than the usual plate.
+> That's fine. My friend would like the normal fried egg from the picture. Can we tell them apart when the plates arrive?
+< I'll tell you which plate is yours. Your friend's egg will be sunny-side up, so it stays yolk-side up and doesn't get flipped.
+> Great. Could I have the toast served next to the egg rather than underneath it? I like the toast to stay crisp.
+< No problem. I'll leave the toast on the side of your plate and bring both breakfasts together.
+? How does the first customer want the yolk? | Set all the way through.
+? Where would the first customer like the toast? | Next to the egg.
+! You want a fried egg but don't want a runny yolk. Order it politely. | Could I have a fried egg with the yolk fully set, please? It's fine to cook it on both sides.
+
+# trains | Rail travel | 铁路与长途
+@ trains-sleeper-top-bunk-ladder-clip | 夜车上铺的梯子收在哪里 | Finding the ladder for a sleeper train's top bunk | 确认梯子在哪、该请谁安装、上下铺的人怎么配合。
++ top bunk | 上铺
++ folded flat | 折叠收平
++ hook it into place | 把它挂牢到位
++ keep the floor clear | 地上不要放杂物
+> This is my first time in a sleeper compartment. My ticket says top bunk, but I don't see a ladder anywhere in the room.
+< It's folded flat against the wall behind the door. Don't pull it out yet. I'll come by and hook it into place for you.
+> Thanks. The person in the lower bunk has gone to get water. Do we need to move their shoes before you put it up?
+< Just keep the floor by the door clear. The ladder rests there when it's open, and we need room for the bottom to sit flat.
+> Can I leave my overnight bag on the upper bed now? I'll only need it to get a book and my earplugs later.
+< Wait until the ladder is set up. For now, slide the bag under the window seat, where it won't get in the way.
+> Will the ladder stay out all night? I don't want to wake the person below if I need to get back down.
+< Yes. I'll knock in about ten minutes. Once I've fitted it, leave it where it is until we come to put the bunks away in the morning.
+? Where is the folded ladder? | Against the wall behind the door.
+? Where can the traveler leave the bag for now? | Under the window seat.
+! You can't find the ladder for the upper berth. Ask the attendant for help. | I'm in the top bunk, but I can't find the ladder. Could you show me where it is and help set it up?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-library-public-piano-headphones | 图书馆的公共电钢琴可以戴耳机练吗 | Trying a library piano without disturbing readers | 问谁能使用、耳机怎么借、到时间后如何让给别人。
++ digital piano | 电钢琴
++ headphones are available | 可以借到耳机
++ book a slot | 预约一个时段
++ hand them back | 把它们还回去
+> Is the digital piano in the corner for anyone to use? I saw it through the glass and thought I might try a short piece.
+< Visitors can use it. Since the room is right beside the reading area, we ask everyone to use headphones even if nobody else is inside.
+> I only have wireless earbuds. Can I borrow a pair that plugs straight into the piano?
+< Yes. I'll lend you wired ones here at the desk. Plug them into the socket under the left side of the keyboard before you start.
+> Do I need to book, or can I use it while that room is empty? I only want to play for around ten minutes.
+< The next booking is at half past three. You can use it until then. Please be ready to leave when the person who booked arrives.
+> Okay. Is it all right to take a photo of the sheet music I'm using, without any people in the shot?
+< If it's your own sheet, that's fine. Please turn the bench back toward the keyboard and hand the headphones back at this desk when you finish.
+? What kind of headphones can the visitor borrow? | Wired headphones.
+? When is the next booking? | At half past three.
+! The practice room is empty and you want to play quietly for ten minutes. Ask at the desk. | Is the piano free for the next ten minutes? Could I borrow a pair of headphones?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-left-handed-guitar-try-before-buying | 左手弹吉他，能在店里试左手款吗 | Trying a left-handed guitar in a music shop | 说明看见的是右手款，问清左手款是否能拿出来试弹。
++ left-handed model | 左手款
++ on display | 摆在外面展示
++ the thicker strings | 较粗的几根弦
++ try it out | 试弹看看
+> I've been looking at the guitars on display. I play left-handed, and I can't tell if the one by the window is made for me.
+< That one is right-handed. We do have a left-handed version in the back, though. It isn't out on the stand today.
+> Is it the same shape and size? I tried a full-size one at home and found it hard to get my arm around the body.
+< The left-handed one in the back has a smaller body. The thicker strings will be by your right thumb when you hold it to play.
+> That sounds better. Would it be okay to sit with it for a minute and try a few simple chords before I look at the price?
+< Sure. I'll bring it to the stool by the mirror. The one by the door is for waiting customers, not for trying instruments.
+> I don't have a pick on me. Could I borrow a thin one? That's what I normally use when I play at home.
+< I'll get you a thin pick and tune the guitar first. Take your time, and just wave if you want us to compare it with another guitar.
+? Where is the left-handed model? | In the back of the shop.
+? Where should the customer sit to try it? | On the stool by the mirror.
+! You play left-handed and want a smaller guitar. Ask to try one before buying. | Do you have a smaller left-handed guitar? Could I try a few chords on it?
+
+# devices | Devices | 网络与设备
+@ devices-ereader-offline-library-book-download | 出门前先确认电子书真的下载了 | Checking that an e-book opens offline | 分清书架上出现封面和已经存到设备，离开网络前试开一页。
++ show up on the shelf | 显示在电子书架上
++ download a copy | 下载一份到设备
++ switch off Wi-Fi | 关闭无线网络
++ open where you left off | 打开后回到上次读到的位置
+> I'm taking the bus into the mountains tomorrow. This library book shows up on my e-reader, but how do I know it's actually on the device?
+< Look for the little cloud next to the cover. On that reader, it means the book is in your account but the file isn't stored here yet.
+> I do see the cloud. I borrowed the book this morning. Do I need to go through the borrowing step all over again to get the file?
+< No. With Wi-Fi on, tap the cover once to download it. Wait for the cloud to disappear before you put the reader in your bag.
+> It disappeared, and I can see the first page now. Can I make sure it'll open tomorrow even if the bus doesn't have any internet?
+< Switch off Wi-Fi, close the book, then reopen it and move forward a page. If that works, you know the file is already on here.
+> It works. The loan says it ends next Tuesday. Will the bus ride affect that date at all, now that a copy is here?
+< No, the download doesn't extend the loan. If you need more time, check the renewal option when you're back on Wi-Fi.
+? What does the small cloud mean on this reader? | The file hasn't been stored on the device yet.
+? How can the traveler test offline reading? | Turn Wi-Fi off and reopen the book.
+! You see the book cover but aren't sure you can read on a plane. Ask how to download it. | The cover is on the shelf already. How do I download the book so I can open it on the plane?
+
+# airport | Air travel | 机场与航班
+@ airport-pickup-point-night-bus-letter-board | 午夜机场找接机车，站牌字母比号码重要 | Finding an airport pickup bay by its letter | 区分机场建筑外的门号和接机车辆等候的车道字母。
++ pickup bay | 接客车位
++ across the first lane | 穿过第一条车道
++ airport shuttle signs | 机场接驳车指示牌
++ stay by the sign | 留在牌子旁等
+> I'm outside the terminal by door four. I can see city buses, but nobody is stopping for the airport hotel on my booking.
+< We do stop near door four, but only at pickup bay C. The number above the terminal door isn't the same as the letter on our bay.
+> I see an A sign next to the taxis. Should I walk along this side to find C, or is it on the island in the road?
+< Use the marked crossing across the first lane. You'll see the purple airport shuttle signs on the island. Bay C is the last one on that side.
+> Okay, I'm at the purple signs. Is your van the white one parked here, or do I need to wait for a different one?
+< Ours is silver and has a green hotel name on the side. The white van belongs to the airport car park. Don't get in that one.
+> Thanks. A couple with the same hotel address just asked me where to go. Can we stand together at the last purple sign?
+< Yes. I'll be there in about seven minutes. If the bay is full of vans, stay by the sign so I can find you without you stepping into the road.
+? Where should the traveler wait? | At pickup bay C on the island.
+? What color is the hotel's van? | Silver, with the hotel name in green.
+! You're at door two and only see taxis. Ask which shuttle bay to go to. | I'm outside door two and only see taxis. Which pickup bay do you use, and is it across the road?
+
+# rental | Rental cars | 租车自驾
+@ rental-hatch-low-garage-open-outside | 车库太矮，后备箱怎么安全打开 | Opening a rental hatch away from a low ceiling | 先确认尾门上掀还是横开，再选宽敞处停车卸行李。
++ rear hatch | 掀背车的后尾门
++ swings upward | 往上掀开
++ low ceiling | 低顶棚
++ pull into the loading area | 把车开进装卸区
+> I'm in the hotel's underground garage. There's a low pipe right behind the car, and I need to get a large bag out of the back.
+< Does your car have the one big hatch at the back, or does it have two smaller doors? Let me check which model you picked up.
+> It's one large hatch. I haven't opened it yet. I don't know whether it moves up or just swings out to one side.
+< That's the model with a hatch that swings upward. Don't open it under the pipe. Move the car to a spot with more space above and behind it.
+> There isn't an empty bay nearby. Could I pull into the loading area outside the hotel and unload there instead?
+< Yes, if the hotel allows it. Use a marked bay, park fully, and make sure nobody is standing right behind the hatch when you open it.
+> I'll ask reception. If the loading area is busy, I can take my smaller backpack through the rear passenger door for now.
+< That works if it's within reach. Leave the big bag until you've parked somewhere suitable rather than trying to squeeze it past the seats.
+? Which way does the hatch open? | It swings upward.
+? What bag can the driver take out for now? | The smaller backpack.
+! You see a low ceiling over a rental car. Ask the company which way the hatch opens. | There's a low ceiling above the car. Does this model's rear hatch lift up or open to the side?
