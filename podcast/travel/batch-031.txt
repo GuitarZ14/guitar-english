@@ -1,0 +1,143 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-wardrobe-removable-hangers | 酒店衣架为什么拔不下来 | The Hangers With No Hooks | 分清固定防丢衣架和可移动衣架，找地方挂一件湿外套。
++ slide it out of the ring | 从挂环里滑出来
++ a regular hook | 普通挂钩
++ hang it over the bath | 挂到浴缸上方
++ leave it to drip | 让滴水自然往下流
+> Hi, my coat got wet in the rain. I'd like to hang it over the bathtub, but I can't get any of the hangers out of the closet. Am I missing something?
+< Those hangers have a little peg on top instead of a hook. The peg slides out of the ring, but then there isn't a hook to hang it elsewhere.
+> That explains it. I tried pulling the whole metal ring down, but it felt stuck, so I stopped. Do you have a normal hanger with a hook?
+< Yes, I can lend you a plastic one. Don't pull on the metal rings in the closet. They're designed to stay on the rail.
+> Thanks. Is there a hook in the bathroom where the coat can drip into the bath? I saw one behind the door, but that's over the floor.
+< In your room, there’s a folding rail over the bath. Lift the little tab on the right to bring it down, then use the hanger there.
+> I see. When I check out tomorrow morning, do I bring the plastic hanger back here, or leave it in the room?
+< Leave it on the bathroom rail if it's dry. I'll make a note so housekeeping can collect it with the other borrowed items.
+? Why are the closet hangers hard to use elsewhere? | They have a peg, not a regular hook.
+? Where can the traveler hang the coat? | On the folding rail over the bath.
+! Ask for a hanger that you can move into the bathroom. | Could I borrow a regular hanger to dry a wet coat over the bath?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-bakery-slice-loaf-half-and-half | 一条面包可以切两种厚度吗 | Slicing a Loaf Two Ways | 想一半做三明治、一半配汤时，说明要切几片以及如何分装。
++ slice the thick half by hand | 厚片那一半手切
++ keep half of it whole | 留一半不切
++ thick enough for dipping | 厚到适合蘸汤
++ put the pieces in separate bags | 两部分分袋装
+> Could you slice this loaf for me? I want some thin pieces for sandwiches tomorrow, but tonight we'll have soup and I want thicker pieces to dip in it.
+< The machine slices everything the same thickness. I could cut the loaf in half and run just one half through it. Then I'll leave the other half whole.
+> That works for the sandwiches. I'm staying somewhere without a decent knife, though. Could you cut two thick pieces by hand from the other half?
+< Sure. I'll cut two thick pieces and keep the small end piece with them. The rest of that half can stay in one piece so it doesn't dry out as quickly.
+> Thanks. Could you put the thin slices in a separate bag? I'll take those with me in the morning and leave the rest at the apartment.
+< Yes. I'll mark the bag with the thin slices. Wait to close the bags all the way for a few minutes, because the loaf is still a little warm.
+> Good to know. Is there butter in the bag already, or should I buy some if I want it with the soup?
+< The bag only has the bread. Small packs of butter are in the fridge by the register. Pick up one there if you'd like it.
+? Why do they want thicker slices? | To dip in soup.
+? Why should the bags stay partly open for a few minutes? | The bread is still warm.
+! Ask a baker to slice only half a loaf. | Could you slice just one half and leave the other half whole?
+
+# trains | Rail travel | 铁路与长途
+@ trains-ticket-validator-not-barcode-gate | 纸票是先盖印还是直接进站 | Stamp the Paper Ticket First | 认出站台前的验票机，并确认折好的票要用哪一面。
++ stamp the ticket | 在车票上打上时间
++ the blank end | 空白的那一端
++ time and date printed | 印上日期和时间
++ don't stamp it twice | 不用再印一次
+> This is my first time using one of these paper train tickets. It has a number on the front but no square code. Do I just show it to the person at the platform?
+< Use the little blue machine beside the stairs first. For this kind of ticket, it prints the time and date. It doesn't read a code like the large gates do.
+> My ticket's folded in half. Does it matter which end goes in, or will the machine take it either way?
+< Open it flat and feed the blank end into the slot, printed side up. Keep hold of it lightly until you hear a short click.
+> I heard the click. There are small numbers along the blank edge now. Does that mean it's done?
+< Yes, those show the time and date. You don't need to do it twice. Keep the ticket so the conductor can see the stamp on the train.
+> Good. The platform sign says four, but I can only see stairs marked one and two. Do I use a different set of stairs?
+< Yes, walk past the blue machine to the next stairs. Platform four is on the other side of the passage.
+? What does the blue machine do? | It prints the time and date on the ticket.
+? Which end goes into the slot? | The blank end.
+! Ask whether a paper ticket needs to be stamped. | Should I stamp this paper ticket before I get on the train?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-pencil-sketch-small-pad-only | 博物馆可以用铅笔临摹吗 | A Small Sketch Pad in the Gallery | 问清临摹能带哪些材料、坐在哪里不挡路。
++ a small pad of paper | 小速写本
++ pencil only | 只能用铅笔
++ sit out of the way | 坐在不挡路的地方
++ keep the walkway clear | 不要挡过道
+> Excuse me. I was hoping to make a quick sketch of that sculpture. I've got a small pad and a pen in my bag. Is it all right to draw in this room?
+< You can sketch with pencil, but please don't use a pen here. There's a cup of loan pencils at the desk by the door if you didn't bring one.
+> Great. Am I allowed to sit on the low block beside the sculpture? I saw someone put their bag on it, but I can't tell if it's part of the display.
+< Please leave that block clear. There's a bench by the wall to your left. You can see the side of the sculpture from there without blocking the walkway.
+> That's fine. I only need ten minutes. Can I stay there if a guided group comes in, or is the front bench part of their route?
+< Sit at the end closest to the doorway. That leaves the middle of the bench open for the group to gather behind.
+> Thanks. Do I bring the borrowed pencil back to the door, or leave it on the bench for the next person?
+< Please drop it back in the cup by the door. That's how we keep track of which ones are still here.
+? What kind of tool can the visitor draw with? | A pencil, not a pen.
+? What should the visitor do with the pencil afterward? | Put it back in the cup by the door.
+! Ask where you can sit to sketch without getting in the way. | Is there somewhere I can sit to sketch without blocking the walkway?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-umbrella-rain-sleeve-not-trash | 折叠伞外面的布袋不是包装垃圾 | Keep the Umbrella Sleeve | 买折叠伞时确认布套和一次性塑料袋的区别。
++ a reusable sleeve | 可重复用的伞套
++ let it dry open | 撑开晾干
++ shake off the water | 甩掉伞上的水
++ keep the wet umbrella separate | 把湿伞跟其他东西分开
+> I'll take this small umbrella. Can you take the plastic off so I can use it now? It's already raining outside, and my hands are full.
+< Of course. I'll take off the clear wrapper, but keep this dark cloth sleeve. It goes back over the folded umbrella after you use it.
+> Oh, I thought the sleeve was part of the packaging. Is it waterproof? I'd like to put the wet umbrella in my bag when I get on the train.
+< It helps catch drips for a short time, but it isn't waterproof. Shake off as much water as you can first, and keep it away from books in your bag.
+> Fine. Does the sleeve have a strap so I can carry it on the outside of my backpack? I can clip it on if there's a loop.
+< The loop is on the umbrella handle, not on the sleeve. A small clip can go through the loop once you've folded it.
+> Good to know. When I get back to the hotel, can I just leave it in the sleeve overnight if the outside feels only a little damp?
+< Better to take it out and let it dry open. Let the sleeve dry separately before you put it back on.
+? Which part should the traveler keep? | The dark cloth sleeve.
+? Is the sleeve waterproof? | No, it only catches drips briefly.
+! Ask whether a sleeve can go in a bag with a wet umbrella. | Will this sleeve keep my bag dry if the umbrella is wet?
+
+# devices | Devices | 网络与设备
+@ devices-phone-qr-scan-own-screen | 别人发来的二维码就在这台手机上 | A QR Code on the Same Phone | 学会从图片识别二维码，不需要借第二台手机来拍屏。
++ take a screenshot | 截图
++ select the image from Photos | 从照片里选图片
++ the camera can't see itself | 相机拍不到自己的屏幕
++ check the preview first | 先检查预览
+> My tour guide sent me a picture with a QR code for the group map. It's on this phone, so I can't point the same phone's camera at it. Do I need to borrow another phone?
+< Probably not. Save the picture to Photos or take a screenshot. Then use the scanner inside your map app and look for a small photo icon beside the camera view.
+> The tour chat lets me save the original. Is that better than taking a screenshot? The code in the chat looks a little small.
+< Save the original if you can. It's clearer, especially if the screenshot would cut off any of the edges of the code.
+> I found the photo icon. Now it shows the pictures on my phone. Should I choose the one with the blue logo above the code?
+< Yes, that's the map the guide sent. Once the preview opens, check that the title says morning walk. We don't need to join the afternoon group.
+> The title is right. I won't close the original message yet. Can I keep the map open even if I switch back to the chat for a moment?
+< It should stay in the app. If you can't find it when you switch back, open the photo again rather than asking the guide for a new code.
+? Does the traveler need another phone? | No, scan the saved picture from the app.
+? What map title should the traveler check for? | Morning walk.
+! Ask how to scan a code you received as a picture. | Can I scan a QR code from a saved photo instead of using my camera?
+
+# rental | Rental cars | 租车自驾
+@ rental-paper-parking-disc-half-hour | 车窗上的转盘是给谁看的 | Set the Parking Disc | 看停车牌上的说明，分辨纸停车盘与缴费凭条。
++ a parking disc | 停车时间盘
++ point the arrow at the time | 让箭头指向时间
++ place it face up | 正面朝上放
++ visible through the windshield | 从挡风玻璃外看得见
+> There's a round paper clock in the glove box of this rental car. Is that for parking? The sign at this lot shows a little blue clock as well.
+< Yes, it's a parking disc. The notice here asks drivers to show when they arrived. For this lot, set the arrow to the next half hour, as it says on the sign.
+> So if it's ten twenty now, I set it to ten thirty? I thought I should set it to the time I plan to leave.
+< That's right, ten thirty here. It's for arrival, not departure. Leave it face up on the dashboard where it's visible through the windshield.
+> Is there also a machine I need to pay at? I don't see anything near this parking space except the little clock sign.
+< The board says this section is free for a short stay with a disc. The spaces across the street have a payment sign, so that's a different section.
+> Okay, I'll take a picture of this sign so I don't mix up how long I can stay. I only need to pick up a bag from the bakery.
+< Good idea. If you move to a different lot later, read its sign before using the same setting. The rules might not match this one.
+? Does the disc show arrival or departure? | The arrival time for this lot's instructions.
+? Where should the disc go? | Face up on the dashboard.
+! Ask which time to set on the disc. | Do I set this for when I arrived, or when I plan to leave?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-open-street-piano-turn-taking | 街角钢琴能试弹几分钟吗 | A Few Minutes at the Public Piano | 向旁边的人问清公共钢琴是否开放、目前有没有人排队。
++ is the piano free to use | 可以弹这台钢琴吗
++ wait until this song is over | 等这首弹完
++ keep the lid as it is | 琴盖保持原样
++ take turns if people are waiting | 有人等就轮流弹
+> Hi. Is that piano free to use? I saw a man playing a moment ago, and now the seat is empty. I don't want to touch it if it's part of a display.
+< It's a public piano. You can play it in the afternoon. The man went to get his bag, so check with the woman in the blue coat to see if she's waiting first.
+> I'll ask. The sign mentions a limit, but I can't read the small print from here. Does it mean one song or a number of minutes?
+< If anyone's waiting, keep it to five minutes. If nobody's there, you can play a little longer, but leave room for other people to come over.
+> Fine. I'd like to play a quiet piece. Should I move the piano lid down so it doesn't carry too far across the room?
+< Leave the lid as it is. Just play a bit more softly. If you need to move the bench, put it back before you leave.
+> Thanks. I'll wait here until the woman has finished if she's next, and then I'll play one short piece.
+< That works. Don't leave your bag beside the keys. Put it under the bench so the next player can get in comfortably.
+? Who should the traveler ask about the queue? | The woman in the blue coat.
+? How long should someone play when others are waiting? | No more than five minutes.
+! Ask politely whether anyone is waiting to use the piano. | Are you waiting to play, or is it free for a few minutes?
