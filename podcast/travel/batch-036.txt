@@ -1,0 +1,143 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-door-bolt-after-closing | 酒店门关上后还要扣锁吗 | Locking a hotel door from inside | 分清门卡自动锁和房内反锁。
++ latch automatically | 自动扣上
++ turn the bolt | 拧上门栓
++ from the inside | 从里面
++ swing back | 回弹
+> The door clicked when I came in, but the handle still moves from this side. Did I actually lock it, or was that just the door closing?
+< The outside handle stays locked as soon as the door latches. The inside handle still opens it so you can get out without your card.
+> There is also a small knob above the handle. I turned it before the door shut, and then the door bounced back open.
+< Turn that knob only after the door closes. It slides a separate bolt into the frame.
+> I still need to collect a towel from the hall. I guess I shouldn't leave the bolt sticking out to hold the door for me.
+< Use your room card instead. If you want to check how the door latches, I can stand in the hall while you try it.
+> That would help. I also thought the little chain might do the same job as the knob, but it looks like I could still open the door a crack.
+< Right. For tonight, shut the door fully and turn the knob. I can show you how it feels when the bolt seats properly.
+? When should you turn the knob? | After the door closes.
+? What should you take to get back in? | The room card.
+! Ask whether the click means the door is locked from the hall. | Does that click mean the door is locked from the outside?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-audio-tour-single-ear | 导览耳机只戴一边 | A one-ear headset for the guided tour | 区分导览频道和音量，两次活动之间不必交还耳机。
++ single earpiece | 单耳耳机
++ tune to channel four | 调到四频道
++ reception desk | 接待台
++ hang on to it | 先留着
+> The guide has already started talking, but all I hear is a little hiss. I turned the volume up and it just got louder.
+< The dial you turned is the volume. Use the two buttons under the screen to set the channel to four.
+> I see a four now, and I can hear her. There is only one earpiece in the bag, though. Is the other one missing?
+< It comes with one. The guide will ask you to cross a small service lane later, so keep your other ear free.
+> I'm booked for the tower tour after this one. Should I hand my headset in before I go upstairs?
+< Hang on to it. The tower guide uses channel seven, but the same receiver will work.
+> The clip is a bit loose on my shirt. Can I carry the receiver in my coat pocket, or will that block the signal?
+< A pocket is fine. Just bring it back to this desk after the tower tour, rather than leaving it at the tower exit.
+? Which channel does the first guide use? | Channel four.
+? Do you need a new receiver for the tower? | No, use the same one on channel seven.
+! Tell staff you can hear hiss but not the guide. | I can hear a hiss, but I can't hear the guide. Which channel should I use?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-oyster-shell-side-bowl | 吃完的贝壳放在哪里 | Where to put the empty shells | 识别公用空碗的用途，避免把新鲜贝肉和空壳放混。
++ empty shells | 空贝壳
++ side bowl | 小碗
++ leave the pot on the table | 把锅留在桌上
++ take the bowl away | 撤掉碗
+> We got a pot of mussels and an empty bowl. Is the empty one for the broth? I'd like to dip some bread in it.
+< The empty bowl is for the shells. I can bring a small clean dish if you want to share the broth.
+> That would be good. I was about to tip the pot, but its handle feels much hotter than the plate.
+< Please leave the pot on the table. I'll bring a ladle with the dish, so you can take just a little at a time.
+> There are three of us. We can share the shell bowl if we move it to the middle, but would that get in your way?
+< The middle is fine. Keep it away from the brim of the hot pot, and I'll swap it when it fills up.
+> Thanks. We have two mussels left and the bowl is already full. Please don't clear the whole pot yet.
+< Of course. I'll take the shell bowl and leave the pot and the bread right here.
+? What is the empty bowl for? | The shells.
+? What will the server bring with the clean dish? | A ladle.
+! Ask for a clean dish to share the broth. | Could we get a clean dish for the broth, please?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-olive-oil-seal-bottle-neck | 买橄榄油前看看瓶口的封膜 | Checking the seal on a bottle of olive oil | 分清外纸带和瓶内防漏封口，不拆待售商品。
++ paper band | 纸封条
++ bottle neck | 瓶颈
++ seal under the cap | 瓶盖下的封膜
++ wrap it upright | 竖着包好
+> I'd like to take this oil home in my checked luggage. The paper band near the top has a tear. Does that mean someone opened it?
+< That paper band is a label, not the seal. The real seal is under the cap. Please leave the cap on while you're choosing a bottle.
+> Can you tell from the outside which bottle probably hasn't been opened? I'd rather pick a different one than open this.
+< Take this one from the back. You can see that the ring at the bottom of its cap is still attached all the way around.
+> Great. I don't need a gift box, but something to catch a leak would make me feel better.
+< I can put it in a sealed bag and wrap the bottle in paper. Keep it upright if you can when you pack.
+> I was going to fit it near the edge of the case with my shoes. I'll put it between my clothes instead.
+< That's better for glass. Leave a little padding below the base too, so it doesn't sit right against the bottom of the case.
+? Is the torn paper band the actual seal? | No, it is a label.
+? Where will the traveler place the bottle? | Between the clothes.
+! Ask the shop to put a bottle in a sealed bag. | Could you put the bottle in a sealed bag before wrapping it?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-laundry-bag-unattended-dryer | 自助洗衣结束后衣物去哪了 | Finding clothes moved from a finished dryer | 分清烘干机、待领篮和取衣方式。
++ finished its cycle | 已结束这一轮
++ numbered basket | 有编号的篮子
++ the folding table | 叠衣台
++ check the label | 看标签
+> I came back for my clothes and the dryer is empty. I'm sure I used number six. Did someone take my laundry?
+< When a dryer has been finished for a while, we put the clothes in a numbered basket to free up the machine. Look under the folding table.
+> There are three baskets. The one marked six has a white towel on top, but all I washed was shirts and socks.
+< Check the small card tied to the handle. The big number is the basket number. The card says which dryer the load came from.
+> This other basket says dryer six and has my blue shirt in it. Do I need to show my receipt before I take it?
+< Not for a basket on this shelf. Just check you've got all your items, then leave the empty basket on the table.
+> That clears it up. One sock is still damp. Can I run a short cycle without starting over on a full one?
+< Dryer two has a ten-minute option. Select that before paying, so you don't get charged for the full cycle.
+? Where should the traveler first look for the laundry? | Under the folding table.
+? What tells you which dryer the clothes came from? | The card tied to the handle.
+! Ask whether you need a receipt to pick up your clothes. | Do I need to show my receipt to take my clothes from this basket?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-postcard-group-photo-timer | 请路人用计时器拍合照 | Taking a group photo with a timer | 说清取景范围和备用照片怎么拍。
++ prop the phone up | 把手机支起来
++ set a timer | 设定倒计时
++ keep the sign in the frame | 把牌子拍进去
++ move a little closer together | 站得再靠近一点
+> Could you help us with a group photo? I tried to prop my phone against the rail, but it keeps sliding forward.
+< Sure, I'll hold it. Do you want me to frame just the group, or should the station sign be in the picture too?
+> Please keep the sign. My friend is walking over from the ticket machine, so could you set a short timer once she's here?
+< Yes. After she joins you, I'll start the three-second timer. You might all want to move a little closer together.
+> We're ready. Oh, the man with the big backpack is about to pass behind us. Let's wait a second.
+< He's out of the frame now. I'll take one landscape photo with the whole sign first.
+> Nice. Could you take a second one vertically? It's fine if the ends of the sign are cut off in that one.
+< Of course. Here's your phone back. Check both photos before you leave; I can take another if anyone blinked.
+? What background detail should appear in the first photo? | The whole station sign.
+? How should the second photo be framed? | Vertically.
+! Ask someone to include the whole sign in a group photo. | Could you take a group photo for us and keep the whole sign in the frame?
+
+# transit | Getting around | 城市交通
+@ transit-passenger-ferry-low-tide-ramp-slope | 低潮时这条船的登船坡道能走吗 | Boarding a harbor boat at low tide | 分清码头浮台和船上坡道，问清哪一班能从较平的跳板上船。
++ at low tide | 低潮时
++ floating dock | 浮动码头
++ boarding ramp | 登船坡道
++ step across | 跨过去
+> Is that steep ramp the only way to get onto the harbor boat? My father can walk, but long slopes are difficult for him.
+< The long ramp goes down to a floating dock. It's steeper at low tide because the dock is lower.
+> Once we get down there, is it flat from the dock into the boat? He can manage a small step if there's a rail.
+< On the next boat there are two steps and a gap. The eleven thirty boat has a wider boarding ramp with rails on both sides.
+> We have tickets for eleven. Is it possible to change them here, or do I need to walk back to the main office?
+< I can change them at this booth. Wait in the covered area here, rather than going down to the floating dock early.
+> All right. By eleven thirty, will the long ramp be completely flat too? I want to know what to tell him.
+< It will still slope, though a little less. I'll point out the resting area halfway down when you head over.
+? Why is the long ramp steeper now? | It is low tide and the floating dock is lower.
+? Which departure has a wider ramp with rails? | The eleven thirty boat.
+! Ask whether there are any steps between the dock and the boat. | Are there any steps between the dock and the boat?
+
+# devices | Devices | 网络与设备
+@ devices-hotel-hdmi-input-not-found | 酒店电视选了信号源却仍然没图像 | Finding the right HDMI input on a hotel TV | 看机身接口的编号，区分信号源不对和电脑没打开。
++ input menu | 信号源菜单
++ port on the side | 侧面的接口
++ no signal | 无信号
++ wake the laptop | 唤醒笔记本
+> I'm trying to watch my own video on the room TV. The cable is in, but the screen still shows the hotel welcome page.
+< Use the input button on the small remote. Don't pick the video app on the welcome page; that won't switch to your laptop.
+> I selected HDMI one. The welcome page went away, but now there's a box that says no signal.
+< See which number is printed beside the port you used. The port on the side of this TV is usually HDMI two.
+> It does say two. I changed it, and for a second I saw the picture. Then my laptop screen went dark and the TV lost it again.
+< Wake the laptop and leave the lid open. The TV can only show a picture while the laptop is sending one.
+> Now both screens show the video. If I turn the TV off later, do I need to switch it back to the hotel input first?
+< Not for this set. Just unplug your cable when you're done. The welcome page will come back the next time the TV is turned on.
+? What button switches away from the hotel's welcome page? | The input button on the small remote.
+? What should you check before picking HDMI one or two? | The number printed by the port.
+! Tell reception your laptop is connected but the TV says no signal. | My laptop is plugged in, but the TV says no signal. Which input should I choose?
