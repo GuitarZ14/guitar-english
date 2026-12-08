@@ -1,0 +1,143 @@
+# airport | Air travel | 机场与航班
+@ airport-fragile-sticker-not-special-belt | 易碎贴纸会改变行李领取地点吗 | Checking what a fragile baggage sticker means | 贴易碎标签前先确认它是否影响托运路线和提取位置。
++ a fragile sticker | 易碎品贴纸
++ keep it upright | 让它保持竖放
++ the regular carousel | 普通行李转盘
++ oversized baggage | 超大件行李
+> This case has two small ceramics inside, with padding around them. Could I get a fragile sticker before I send it down the belt?
+< Yes. I'll put a sticker next to the baggage tag, but it doesn't mean the case will stay upright or travel on a separate belt.
+> I see. My friend once had to collect a large box from the oversized baggage area. Will this case go there because of the sticker?
+< This case isn't oversized, so look at the regular carousel for your flight first. The screen in the baggage hall will tell you which one.
+> I'll check the screen. Would you write fragile on my receipt, too, or is it just the sticker that goes on the case?
+< The sticker goes on the case. Keep this receipt with the matching tag number so staff can look up your bag if it doesn't come out.
+> Thanks. I'll move the loose strap into the outer pocket before you take it. The bag is already packed so it can lie flat.
+< Good. Once the strap is tucked away, put the case on the scale with the handle facing you and we'll weigh it before sending it through.
+? Does the fragile sticker guarantee the bag stays upright? | No, it doesn't.
+? Which belt should the traveler check first after landing? | The regular carousel for the flight.
+! Ask whether your small bag with a fragile label uses the ordinary carousel. | Will this bag still go to the regular carousel with a fragile sticker on it?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-minibar-free-water-two-shelves | 酒店两处都有瓶装水，哪瓶免费 | Telling complimentary water from the minibar bottles | 看清摆放位置、标签和补水方式，结账时不混淆免费和收费的水。
++ complimentary water | 免费提供的水
++ the minibar shelf | 迷你吧货架
++ a room charge | 记到房账上的费用
++ top up your own bottle | 给自己的水壶补水
+> There are two glass bottles by the kettle and two smaller ones in the fridge. Are any of those included with the room, or are they all on the minibar list?
+< The two glass bottles by the kettle are complimentary. The small bottles in the fridge are on the minibar shelf and have a price next to them.
+> Okay, the fridge water is colder, but I don't need it. We've already opened one glass bottle. Will housekeeping replace that at some point today?
+< They'll leave new glass bottles with the morning clean tomorrow. If you need more water this evening, there's a refill station beside the lift on your floor.
+> We have our own bottles, so that works. Is the refill station the thing with the two buttons, or is that just the ice machine?
+< It's the smaller unit beside the ice machine. There are separate buttons for room-temperature and cold water. Neither one goes on the bill.
+> Thanks. Should I bring those empty glass bottles down when we check out, or leave them in the room by the kettle?
+< Leave them by the kettle. We collect them after checkout, so you don't have to carry them to reception with your bags.
+? Which bottles are complimentary? | The glass bottles by the kettle.
+? Where can the guest refill a personal bottle? | Beside the lift, at the smaller unit next to the ice machine.
+! Ask whether the bottles in your fridge cost extra. | Are the bottles in the fridge complimentary, or would they go on my room bill?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-small-plates-together-not-as-ready | 小盘菜能一起上吗，别一道接一道来 | Asking for small plates to arrive together | 听清区分前菜、共享小盘菜和餐厅按出锅顺序上菜。
++ small plates to share | 分着吃的小盘菜
++ come out as they're ready | 做好一道上一道
++ bring them together | 一起端上来
++ hold the order | 暂缓下单或出餐
+> We're ordering four small plates to share. One person is running a little late. Will the food come out one dish at a time as it's ready?
+< That's our usual way of serving small plates. If you prefer, I can ask the kitchen to bring them together, but it may take a little longer.
+> Together would be better. Our friend texted that she's ten minutes away. Could you leave the food order until she gets here and bring the drinks now?
+< Yes. I'll put the drinks through now and hold the food order. Which dishes are you planning to share, so I can tell you if one takes longer?
+> The fried potatoes, mushrooms, a bean salad and the little grilled cheese. Which of those is the slow one?
+< The mushrooms take the longest. Once your friend arrives, I'll get those started first. The salad can wait until the hot dishes are nearly done.
+> That sounds good. If there's a long wait after she's seated, could you tell us before bringing the salad by itself?
+< Of course. I'll check in with you if the kitchen needs extra time. The drinks will be out before your friend arrives.
+? How are the small plates usually served? | They come out as they're ready.
+? Which dish takes the longest? | The mushrooms.
+! A friend is late. Order drinks now and ask to wait on food. | Could we get the drinks now and hold the food order until our friend gets here?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-ice-rink-wristband-session-color | 冰场手环换颜色，是不是要下场了 | Knowing when your ice rink session ends | 核对手环颜色和本场结束广播，分清补送时间和整个场馆关门时间。
++ the color on your wristband | 手环的颜色
++ clear the ice | 清空冰面、请大家下场
++ the next session | 下一场
++ the final announcement | 最后的广播提示
+> I have a yellow wristband, but people coming in now have green ones. Does that mean my time has finished, or can I stay on the ice a bit longer?
+< Yellow is the two o'clock session. You've got about fifteen minutes left. The green group is getting their skates on for the next session.
+> Okay. There was an announcement while I was near the music speaker, and I couldn't hear it. Do you call out the color when it's time to get off?
+< Yes. We'll announce yellow wristbands when it's time to clear the ice. We give a warning first, then ask everyone from that group to leave.
+> I want to give myself time to get to the gate. Can I take a short break off the ice now and come back in on the same band?
+< Yes, step off by the bench and use the entrance gate when you're ready. After the final announcement your yellow band won't get you back on.
+> Understood. Do I need to keep the wristband to return the skates, or can I take it off when I leave the ice?
+< Keep it on until you hand the skates back. The rental desk uses the color to see which group is returning equipment.
+? What color is the current group's wristband? | Yellow.
+? When should the visitor remove the wristband? | After returning the skates.
+! You missed the announcement. Ask if your wristband group still has time. | I missed the announcement. Do yellow wristbands still have time on the ice?
+
+# trains | Rail travel | 铁路与长途
+@ trains-coach-connecting-door-green-button | 火车车厢之间那扇门怎么打开 | Using the door between train coaches | 区分车厢连接门和下车门，找对内门按键。
++ the door between coaches | 两节车厢之间的门
++ press the green button | 按绿色按钮
++ the inner door | 车厢里面那道门
++ wait for it to slide open | 等门滑开
+> I'm in coach two and my friend is in coach three. I've come to the glass door at the end of this coach, but it didn't open when I stood in front of it.
+< That inner door isn't automatic. Look to the left of the glass for a round green button. It should light up when the connecting passage is open.
+> I saw a button by the outside door when I boarded, too. I want to make sure I don't touch the one for getting off the train.
+< Use the button on the wall next to this glass door. There's a small sign above it that says next coach. The outside doors are farther back.
+> The green light is on. Do I need to hold it down while the door slides, or is one press enough?
+< One press is enough. Stand back until the glass door has opened all the way. Don't try to pull it by hand if it stays closed.
+> Thanks. I only need to hand my friend a book. Should I come back through this door the same way when I'm done?
+< Yes. There's a green button on the far side as well. If a staff member has closed the passage, wait in the coach and tell us what you need.
+? Which coach is the friend in? | Coach three.
+? Is one press enough to open the connecting door? | Yes, then wait for it to open all the way.
+! Ask a conductor to point out the coach door button because you don't want the exit. | Which button opens the door to the next coach? I don't want to use the exit door.
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-compression-packing-cube-no-vacuum | 压缩收纳包有两条拉链，哪条先拉 | Using a two-zip compression packing cube | 认出装衣开口和压缩拉链，别误以为得用吸尘器抽气。
++ packing cube | 行李用的衣物收纳包
++ the zipper around the middle | 绕包中部的那条拉链
++ tuck the fabric in | 把多出的布料塞好
++ don't force the zip | 拉链拉不动时不要硬拽
+> I bought this packing cube for a small suitcase. It has two zippers, and my shirts still take up the same amount of space after I shut it.
+< The zipper by the top flap shuts the opening. The second one runs around the middle, and that's the one that makes the packed cube thinner.
+> I see. Do I squeeze the air out with a vacuum like those big bags people use for blankets, or does it work differently?
+< No vacuum. Lay it flat, close the top first, then pull the middle zip. It brings the upper and lower parts of the cube closer together.
+> The middle zip worked halfway, but now there's a corner of a shirt sticking close to the track. Should I pull a little harder?
+< Don't force it. Back the zipper up a little, tuck the fabric in, and try again. If the cube is still too full, take one shirt out.
+> That saved a bit of room. Will it make the suitcase weigh less as well? The airline has a small allowance for this trip.
+< It only saves space; the clothes weigh the same. Weigh the suitcase separately if you're close to the limit.
+? Which zipper goes first? | The top zipper that shuts the opening.
+? Does the cube reduce the weight of the clothes? | No, it only saves space.
+! Your packing cube has two zips. Ask the clerk how to use the second one. | Which zip compresses the cube, and do I close the top first?
+
+# rental | Rental cars | 租车自驾
+@ rental-auto-headlights-dark-tunnel-symbol | 租车进隧道前，怎么确认不是只亮日行灯 | Checking the headlight setting before a tunnel | 停车时请工作人员示范近光和自动挡位，不只凭仪表亮了来判断。
++ daytime running lights | 日间行车灯
++ dipped headlights | 近光灯
++ headlight dial | 车灯旋钮
++ leave it in Auto | 留在自动挡位
+> This is my first time driving this model. My route goes through a long tunnel, so before I leave the lot, can you show me where to turn the headlights on?
+< Yes. We're parked, so let's look now. The rotating knob to the left of the wheel is the headlight dial on this car.
+> It's on Auto. When I started the car, I saw lights reflected in the window. Does that mean the dipped headlights are already on?
+< Not necessarily. In daylight you could be seeing the daytime running lights. Let me show you where the dipped headlight symbol is, so you're sure.
+> I see the one with the lines pointing down. If we turn to that now, can we check the lights while the car is still parked here?
+< Yes. Turn to that symbol and I'll check from outside. Don't use the high beams for this. Those have a separate blue indicator.
+> Thanks. At the far end of my trip, I'm leaving the car outside overnight. Should I check the dial when I take the key out?
+< Yes. Switch off or put it back in Auto as the rental guide shows, then check that the lights have gone out before you walk away.
+? Where is the headlight dial on this car? | To the left of the steering wheel.
+? What may be on in daylight even without the dipped headlights? | The daytime running lights.
+! Ask a rental worker to show you the dipped headlight position while parked. | Could you show me where to switch on the dipped headlights before I drive out?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-used-vinyl-cover-vs-record-condition | 二手唱片标了两种成色，哪个是唱片本身 | Reading separate grades on a used record | 分清封套磨损和唱片本身的成色，问能不能在店里试听。
++ the sleeve | 唱片封套
++ the record itself | 唱片本身
++ surface noise | 唱片底噪
++ skip on the first track | 播第一首时跳针
+> I'm thinking of buying this used record. The price sticker says very good next to one letter and good next to another. What are the two grades for?
+< The one marked R is for the record itself, and S is for the sleeve. On this copy, the record is in better shape than the cardboard sleeve.
+> The corners are worn, but I'm buying it to listen to it, not to display it. Has anyone played the first track to check whether it skips?
+< The note inside says we played both sides yesterday. There's a little surface noise before the music starts, but it didn't skip on the first track.
+> Could I listen for a minute anyway? The first song has a quiet guitar part I like, and I want to check how much noise I can hear over it.
+< Sure. I'll put it on the player behind the counter and hand you the headphones. We keep the volume fairly low until you're ready.
+> Thanks. If I decide to take it home, could I get a fresh inner sleeve? The thin paper one has a long tear on the side.
+< We can put it in a clean inner sleeve and keep the original cardboard cover. I won't swap the outer sleeve unless you ask.
+? Which grade describes the cardboard sleeve? | The one marked S.
+? What did the staff hear before the music started? | A little surface noise.
+! Ask to listen to the quiet opening before paying for a used record. | Could I listen to the first minute before I buy it? I'd like to check for surface noise.
