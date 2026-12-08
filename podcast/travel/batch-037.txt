@@ -1,0 +1,143 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-curtain-overlap-center-hook | 遮光帘中间漏光怎么合严 | Closing the gap in a blackout curtain | 看清双层窗帘和中间挂钩，夜班后能安心睡觉。
++ blackout curtain | 遮光帘
++ sheer curtain | 纱帘
++ pull one side over the other | 把一侧拉过来压住另一侧
++ small hook | 小挂钩
+> I work at night and need to sleep this morning. I pulled both curtains shut, but there's still a bright strip down the middle.
+< Is it the thin curtain or the thick one? The thin one is for privacy in the daytime. It isn't meant to make the room dark.
+> It's the thick one. The left side seems to stop short even though I can still slide the right side farther.
+< That's how this track works. Slide the right side over the left side. There's a small hook to hold the two edges together.
+> I thought that hook was for tying the curtain back. It's a little above my shoulder, right on the inside edge.
+< That's the one. Don't pull the fabric down to reach it. I'll come up and show you if it's too high.
+> I got it to close. There is a little light under the curtain, but the strip by the bed is gone. That's what was bothering me.
+< Good. I'll also note that you don't want housekeeping to knock this morning. You can call after you wake up if you need anything.
+? What is the thin curtain for? | Daytime privacy.
+? Which side goes over the other? | The right side goes over the left.
+! Ask reception how to stop light coming through the middle of the curtains. | How can I close the gap in the middle of the blackout curtains?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-security-tag-shoe-shop-exit | 买完鞋出门却响警报 | When the shoe shop alarm goes off | 带收据回柜台，检查漏拆的防盗扣。
++ security tag | 防盗扣
++ keep the receipt handy | 把收据拿在手边
++ paid for it | 已经付过钱
++ set off the alarm | 触发警报
+> The alarm went off as I walked out. I just paid for these walking shoes, and I've got the paper receipt right here.
+< Thanks for coming back. Let's look inside the box together at the counter. A tag sometimes stays clipped to the extra laces.
+> I can see a white plastic clip on the little bag. The shoes themselves don't have a clip on either one.
+< That clip is the tag. I'll take it off with the tool here. Please don't try to pull it off yourself; it could damage the laces.
+> I was going to wear the shoes straight away and leave the box. Do I need to carry the box out to check that it doesn't beep again?
+< You can leave the box. Take the shoes and the extra laces through the gate, and keep the receipt handy until you're outdoors.
+> That worked. Will the shop still accept a return if I don't take the box? I haven't worn them outside yet.
+< For this pair, we need the box for a return. If you want to keep that option, I'd take it with you.
+? What was the tag clipped to? | The bag of extra laces.
+? What does this shop require for a return? | The original shoe box.
+! Tell the cashier you paid, but the alarm went off at the door. | I paid for these shoes, but the alarm went off at the door. Could you check the tag?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-museum-3d-glasses-over-prescription | 眼镜外面还能戴 3D 眼镜吗 | Wearing 3D glasses over prescription glasses | 选戴法、辨别两种眼镜及归还位置。
++ prescription glasses | 有度数的眼镜
++ fit over | 套在外面
++ wider frame | 宽镜框
++ return tray | 回收托盘
+> Do I need to take off my own glasses for the film? I can see the screen without them, but the subtitles will be too blurry.
+< Keep your glasses on. These wider 3D frames fit over most pairs. Try them here before you go inside.
+> The wider pair fits me. My daughter has a smaller face though, and hers keeps sliding down when she looks at her seat number.
+< I have a children's pair at this desk. Hers goes on by itself, since she isn't wearing another pair underneath.
+> The film isn't starting for another few minutes. Should we wear them while we watch the safety message or wait for the main film?
+< Wait for the picture to tell you to put them on. The safety message is in two dimensions, so you can read it without them.
+> And when we're done, there are two trays by the exit, one on either side. Are they for different sizes?
+< No. The blue tray is for the 3D glasses, and the black one is for the plastic cups. Both sizes go into the blue one.
+? Why does the traveler want to keep their own glasses on? | To read the subtitles clearly.
+? Where do both sizes of 3D glasses go? | In the blue tray at the exit.
+! Ask for a wider pair that fits over your own glasses. | Do you have a wider pair that I can wear over my own glasses?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-buffet-turn-card-more-or-stop | 桌上翻牌是继续上菜还是结账 | Turning the table card at a buffet | 学会用双面牌控制上菜，结账要另外确认。
++ flip the card over | 把牌子翻面
++ hold off for now | 暂时别上
++ bring another round | 再上一轮
++ ask for the bill | 请人结账
+> We've got enough hot food for now. I see a card on the table with a green side and a red side, but I don't know which way it goes.
+< Green side up means we'll offer you more from the grill. Red side up tells us to hold off while you eat.
+> So if I turn it to red, that doesn't mean we're finished with the meal? We might want a little more later.
+< Right. Turn it back to green whenever you're ready. You can still pick up salad and bread from the buffet while the card is red.
+> One person hasn't arrived yet. When he comes in, can I leave the card on red and just ask for one serving for him?
+< Yes, just tell me what he'd like. I can bring one plate without starting another round for the whole table.
+> When we're actually ready to pay, should I put the card upright or leave it flat?
+< Leave it flat. The card is only for food. Wave me over and ask for the bill whenever you're done.
+? What does the red side mean? | Stop offering grill food for now.
+? Can you still get bread when the card is red? | Yes, from the buffet.
+! Tell the server you want to pause the food, not pay yet. | We're still eating. Could you hold off on more food for now?
+
+# airport | Air travel | 机场与航班
+@ airport-trolley-handle-brake-release | 行李推车有刹车，怎么才能推动 | Releasing an airport trolley brake | 学会松开推车的自动刹车，离开行李厅时找还车点。
++ squeeze the handle | 捏住把手
++ release the brake | 松开刹车
++ hold it down | 一直按住
++ trolley return | 推车归还点
+> I pulled this trolley out of the line, but the wheels barely move. Is it stuck, or did I miss a button?
+< Squeeze the metal bar under the handle. That releases the brake. The wheels lock again when you let go.
+> I pressed it and then let go, like a switch. So I need to keep it squeezed all the way across the hall?
+< Yes. Put both hands on the handle when the trolley is loaded. If you stop to check a sign, you can let the bar go.
+> I've got a soft bag and a large case. Is it okay to put the soft bag on the little tray next to the handle?
+< Put the case on the bottom and the soft bag above it if it fits. Just don't hang the bag from the brake bar.
+> My ride is waiting across the road. Can I take the trolley out to the parking garage and leave it there?
+< Yes, there's a marked trolley return by the parking lifts. Put it in the return lane, not beside a parked car.
+? What releases the brake? | Squeezing the metal bar under the handle.
+? Where is the trolley return? | By the parking lifts.
+! Ask why the wheels stop when you let go of the handle. | Why do the wheels stop when I let go of the handle?
+
+# trains | Rail travel | 铁路与长途
+@ trains-luggage-rack-strap-handle-stow | 行李放上架后背带垂在过道 | Tucking a strap into a train luggage rack | 分清能扶行李的边和不能绑行李的扶手。
++ tuck the strap in | 把背带塞进去
++ luggage rack | 行李架
++ luggage handle | 行李提手
++ clear the aisle | 保持过道畅通
+> I can lift this bag onto the rack above my seat, but its shoulder strap hangs over the aisle. Should I clip it around the rail?
+< Please don't tie anything to the rail. Tuck the strap underneath the bag and turn the bag so it sits longways along the rack.
+> If I turn it like that, the handle faces the window. I won't be able to reach it when I need to get off.
+< Turn it end for end. You can have the handle at the aisle edge without leaving the strap hanging down.
+> There's also a water bottle in the outside pocket. It feels loose when I slide the bag along the rack.
+< Take the bottle out before you lift the bag. Keep it at your seat, under the seat in front, or in the bottle holder.
+> Thanks. I've got the strap tucked in, but the bag is sitting right on the edge. I'd rather put it lower down. Is there another place for it?
+< Not in the aisle. There is a floor rack beside the carriage door. I'll show you the one with a free space.
+? What should you do with the shoulder strap? | Tuck it underneath the bag.
+? Where is the floor rack? | Beside the carriage door.
+! Ask how to put a bag on the rack without blocking the aisle. | How can I put this on the rack without leaving the strap in the aisle?
+
+# access | Accessibility | 无障碍出行
+@ access-pool-hair-dryer-wall-button | 游泳馆吹风机怎么开不起来 | Starting a wall-mounted dryer at a pool | 辨别触发方式、设备高度和冷风替代。
++ wall-mounted dryer | 壁挂式吹风机
++ press and release | 按一下再松开
++ automatic shutoff | 自动关闭
++ lower unit | 装得较低的那台
+> Is the hair dryer in the changing room broken? I stood under it for a while, but it never started.
+< It isn't a sensor like the hand dryer. Press the round button once and then let go. The air starts after you release it.
+> The dryer by the mirror is high. My son could reach the button, but the air barely reached the top of his head.
+< Use the lower unit nearer the bench. It is the same dryer, just mounted lower on the wall.
+> He doesn't like the hot air. Is there a temperature switch on either of the wall units?
+< They only blow warm air. I can lend you a handheld dryer with a cool setting from reception. Please use it in the dry area.
+> We'll use the handheld one, then. Should I switch off the one I already started before I come back to the desk?
+< No, it stops on its own after about a minute. Just bring the handheld one back here when you're finished.
+? What starts the wall unit? | Press the round button once and release it.
+? Where should you use the handheld dryer? | In the dry area.
+! Ask for a hair dryer with a cool setting. | Could I borrow a hair dryer with a cool setting, please?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-park-chess-clock-watch-only | 公园下棋可以围观吗 | Asking to watch a park chess game | 练习开口问能否旁观、什么时候提问，理解按钟的基本规则。
++ watch from here | 在这里看
++ press the clock | 按棋钟
++ whose turn it is | 轮到谁
++ between games | 两局之间
+> Hi, is it all right if I watch from here? I'm visiting for the day and haven't seen people play chess with a clock in the park before.
+< Of course. If you stand behind this bench, the players can still see the board and no one has to move their chairs.
+> Thanks. I noticed that every time someone moves a piece, they press a button. Does that add time to their own side?
+< In this game, it stops their clock and starts the other player's. You can tell whose turn it is by looking at which display is counting down.
+> I almost asked what that last move was. I'll keep quiet until they've finished so I don't give anyone an idea.
+< That's kind. They'll usually explain a move between games if you ask. This pair has only a minute left each, so it won't be long.
+> Is there a beginner table too? I know the rules, but I'd need a lot more than a minute to finish a game.
+< The table near the fountain usually plays without a clock. Ask them after this game if you want an easier start.
+? Where can you watch without getting in the way? | Behind the bench.
+? Which table usually plays without a clock? | The table near the fountain.
+! Ask if you can watch without interrupting the players. | Is it okay if I watch from behind the bench? I won't interrupt the game.
