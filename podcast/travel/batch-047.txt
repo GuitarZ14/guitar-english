@@ -1,0 +1,143 @@
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-mini-golf-skip-busy-hole | 迷你高尔夫遇上排队，能先打下一洞吗 | Skipping a busy hole at mini golf | 知道何时可以跳过一洞，怎样在计分卡上标记，避免漏打或重复计分。
++ play the next hole first | 先打下一洞
++ leave that box blank | 那一格先留空
++ start from the rubber mat | 从橡胶垫上开球
++ count each stroke | 每打一下就记一杆
+> There are two groups waiting at hole seven. Number eight looks empty from here. Can we play it first, or do we have to go in order?
+< You can play eight first if nobody is on it. Stay on the path between the holes, and go back to seven when the queue has cleared.
+> How should I mark seven on the scorecard? I don't want to put down a zero and forget that we haven't played it.
+< Leave that box blank for now. You can put a small circle around the hole number if it helps you remember to come back.
+> Thanks. At the next hole, the rubber mat is off to the left. The white line in the middle looks like a starting line too.
+< Start from the rubber mat. The white line tells the next group where to wait while you're putting. Everyone should stand behind it until you're done.
+> All right. If my ball hits the wall twice and ends up nearer the hole, do those rebounds add anything to my score?
+< No. Count each stroke, not each bounce. Even a tiny tap with the putter counts as a stroke, so write down how many times you hit the ball.
+? Which hole can the group play first? | Hole eight, if it's empty.
+? What should they count for the score? | Each stroke.
+! Ask whether your group can finish the next hole first and then come back. | Can we do hole five first and come back to this one when it's free?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-soda-dispenser-flat-sparkling-lever | 汽水机上，气泡水和普通水在哪里接 | Finding plain sparkling water at a soda dispenser | 不把气泡水和有味汽水混在一起，听懂杯型和续杯规则。
++ plain sparkling water | 无味气泡水
++ the small silver lever | 小银色压杆
++ let the bubbles settle | 等气泡消下去一点
++ free refills while you eat | 用餐时可免费续杯
+> I asked for plain sparkling water, but the drink machine only seems to show cola and flavored soda. Is there a separate button for water?
+< Look under the lemon soda label. There are two small levers, a silver one for sparkling water and a black one for still water.
+> So even though it's under the lemon label, the silver one won't add lemon syrup? I'd like it without any flavor or sugar.
+< That's right. The label belongs to the big button above the levers. The silver lever gives you carbonated water only. Try a little before filling your cup.
+> It tastes right now. I filled it too fast and it nearly came over the edge. Should I get another cup, or just wait a moment?
+< Keep that cup. Let the bubbles settle, then top it up slowly. With the blue cup you get free refills while you're eating here.
+> Great. I'm taking the second meal to go. Can I use the blue cup for that order too, or do you use a different one?
+< For a to-go order, ask me for a paper cup with a lid. You can fill it once before you leave. The reusable blue cups stay in the dining room.
+? Which lever gives plain sparkling water? | The small silver lever.
+? How many times can a to-go cup be filled? | Once before leaving.
+! Ask for unflavored sparkling water and check whether your cup can be refilled. | Where can I get plain sparkling water? Can I refill this cup?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-postcard-frame-opening-vs-outer-size | 买相框时看内圈，还是看外框尺寸 | Checking the visible opening of a postcard frame | 避免把外框尺寸当作能看见的画面大小，试摆后再买。
++ the opening in the mat | 卡纸内框的开口
++ covers the bottom edge | 遮住下边缘
++ take the mat out | 把卡纸内框取出来
++ stand it on a shelf | 摆在架子上
+> I bought this postcard at the gallery. I'd like a frame that shows the signature along the bottom. Is the size on this box the size of the opening?
+< That number is for the photo the frame holds. The opening in the mat is a little smaller, so it usually covers a narrow strip all the way around.
+> Could we test it with this card? The edge of the drawing can be covered, but the handwritten name is right next to the bottom edge.
+< Here, I'll lay the mat over it without taking the postcard out of its sleeve. See how the lower part of the name has disappeared?
+> I see. What if I take the mat out? I'd rather have a simple border than lose the name. The card doesn't need to fill the whole frame.
+< That will show the whole card. We can put it on this cream backing with corner tabs, so you won't have to put glue on the back of the card.
+> I'll go with that. One more thing: can I stand it on a shelf, or does it only have a hook for the wall?
+< The small one has both a folding stand and a hook. The larger frame beside it only hangs, so take the smaller one if you're putting it on a shelf.
+? What must not be covered? | The signature at the bottom.
+? How can the card be attached without glue on its back? | With corner tabs.
+! Ask whether a frame will show the whole ticket stub, including the date along the edge. | Will this frame show the whole ticket stub? I'd like the date on the edge to stay visible.
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-sort-room-bins-cup-vs-clean-paper | 酒店房间两个桶，咖啡纸杯应该扔哪个 | Sorting room rubbish at a small hotel | 看清桶上的图标，分清干净纸类和喝完的纸杯。
++ clean paper and cardboard | 干净的纸和纸板
++ the smaller grey bin | 小一点的灰色垃圾桶
++ empty any liquid first | 先倒掉剩下的液体
++ leave it on the desk | 放在桌上别扔
+> I have two bins in my room. One has a blue lid with a picture of a sheet of paper. Do empty coffee cups go in that one?
+< Not the lined ones we give out at breakfast. The blue bin here is only for clean paper and cardboard. Put our coffee cups in the smaller grey bin.
+> The cup still has a little coffee in it. Is it all right to throw it away like that if I put the lid back on?
+< Please empty any liquid into the bathroom sink first. A cup lid can come loose when the cleaner tips the bin, and the liquid can spill.
+> I also have a glass bottle from the shop. There isn't a glass symbol on either bin. Should I take it downstairs with me?
+< Yes, there's a separate glass bin beside the lift on the ground floor. It has a green sign and a round opening near the top.
+> Good to know. The paper map on the desk is still useful. If I leave it there, will the cleaner think I want it thrown away?
+< Leave it on the desk, not by the bins. Papers on the desk stay there unless you put them in the blue bin yourself.
+? Which bin takes a lined coffee cup? | The small grey bin.
+? Where is the glass bin? | By the lift on the ground floor.
+! Ask where to put an empty bottle when the hotel bin is for paper only. | This bin says paper only. Where can I put an empty glass bottle?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-street-mural-two-paint-layers | 老街壁画为什么留着褪色的一角 | Chatting about an older layer of a street mural | 看到颜色不一样时，用一句观察开启聊天，问清旧图和新图各画了什么。
++ the faded corner | 褪色的一角
++ paint over the whole wall | 把整面墙覆盖重画
++ leave a piece of the old mural | 留一小块旧壁画
++ look from across the street | 到街对面看
+> I like this wall. Most of it is brightly painted, but there's a faded corner near the drainpipe. Did the artist run out of time?
+< They left that bit on purpose. The corner is from the old mural. It shows a fish from the market that used to be on this street.
+> I thought it was a leaf until you said that. Why didn't they paint over the whole wall when they put up the new design?
+< A few people who worked at the old market asked to keep something they recognized. The new picture shows people at the bus stop, so you can see two different periods at once.
+> That's nice. From here I can make out the bags people are holding, but I can't tell what the line above their heads is meant to be.
+< Look from across the street, by the bakery window. From there you can see it's the roof of the bus shelter. Up close it doesn't look like much.
+> I'll have a look when I cross. Is there a little sign that says who painted it? I'd like to tell my friend which artist to look up.
+< The sign is just around the corner beside the drainpipe. Both artists are listed, not just the person who painted the new figures.
+? What is shown in the older corner? | A fish from the old market mural.
+? Where can you see the bus shelter roof clearly? | Across the street by the bakery window.
+! Make a casual comment about an old part of a painting and ask why it was kept. | That corner looks much older. Do you know why they left it that way?
+
+# rental | Rental cars | 租车自驾
+@ rental-boot-cover-roll-back-with-tab | 后备厢卷帘怎么收回去 | Rolling back a rental car's luggage cover | 搞清卷帘拉片和固定槽在哪儿，装箱时不压坏卷帘。
++ the luggage cover | 后备厢遮物帘
++ unhook it on both sides | 从两边的槽里松开
++ let it roll back slowly | 扶着让它慢慢卷回去
++ caught under the suitcase | 卡在行李箱下面
+> There's a black cover stretched across the back of my rental car. My suitcase is too tall to slide under it. Is the cover meant to come off?
+< You don't need to take it out. It's a roller cover. Hold the small tab in the middle and unhook the ends from the slots on both sides.
+> Should I just let go when it comes free? It feels like there's a spring pulling the cover toward the back seat.
+< Keep hold of the tab and let it roll back slowly. It should stop behind the rear seats. Then you'll have the full height of the boot.
+> That leaves just enough room if I put the suitcase flat. Is it okay to close the cover over it to keep the bag out of sight?
+< Yes, if the bag sits below the cover. Pull the tab toward you and hook both ends back in their slots. Don't leave one end caught under the suitcase.
+> It's flat now and both ends are in. When I return the car, do you want the cover rolled up or stretched out like this?
+< Leave it rolled up for the return check. Our staff can see the boot floor without moving it. Please don't remove the roller unit from the car.
+? What should the traveler hold while the cover rolls back? | The small tab in the middle.
+? How should the cover be left at return? | Rolled up.
+! Ask how to retract a cover because your bag is taller than the space underneath. | My bag won't fit under the cover. How do I roll it back?
+
+# devices | Devices | 网络与设备
+@ devices-shared-map-pin-wrong-bank-footbridge | 地图定位在河对面，找人时先核对桥 | Checking which side of the river a shared pin is on | 别只看直线距离，核对路名、桥的位置和附近地标。
++ the pin is across the river | 标记在河对岸
++ look at the street name under the pin | 看标记下方的街名
++ the pedestrian bridge | 步行桥
++ send a fresh pin from where you're standing | 从你站的位置重新发一个定位
+> I'm by the south entrance of the park, but the pin you sent looks like it's across the river. Are you on the north bank now?
+< No, I'm on Mill Lane, beside the flower stall. The map must have picked a place with a similar name when I searched for the park.
+> Let me check the street under the pin. It says Mill Road, not Mill Lane. That explains why the walking route wanted me to cross the bridge.
+< Don't cross the bridge. From the south entrance, turn right and stay on this side of the river. You'll pass a row of bikes before you reach the flower stall.
+> I see the bikes. There are two flower stalls ahead, though. One has a red roof and the other is under a white umbrella.
+< I'm at the white umbrella. I'll send a fresh pin from where I'm standing, without searching by name this time.
+> Got it. It puts you on this side now, about a minute away. I'll walk along the paved path instead of cutting across the wet grass.
+< Good plan. I'll wait on the park side of the stall, not at the road crossing. That should give us room to stop and talk.
+? Which street does the first pin show? | Mill Road.
+? Which stall should the traveler walk to? | The one under a white umbrella.
+! Your friend's pin is wrong. Ask for a fresh one and check which side of the river they're on. | Can you send your current location? Are you on this side of the river or across the bridge?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-tour-small-backpack-one-shoulder-strap-twist | 背包肩带拧了一圈，怎样跟领队说 | Getting help with a twisted strap on a borrowed daypack | 先指出肩带打扭而不是太短，再试空包和装水后的区别。
++ a twist in the left strap | 左肩带打了个扭
++ the flat side against your shoulder | 让平的那一面贴肩
++ feed the loose end through | 把松的一头穿过去
++ try it with your water bottle inside | 装上水瓶再试背
+> This little daypack from the tour desk fits on the right side, but something digs into my left shoulder. Can the left strap be made longer?
+< It can, but I think there's a twist in the left strap. Take the pack off so we can see whether the strap lies flat from top to bottom.
+> You're right. The padded part is facing out near the bottom. I had pulled the end tighter because I thought the pack was hanging too low.
+< I'll turn this end over and feed the loose end through the buckle the right way. The flat padded side should sit against your shoulder, not face away.
+> It feels better empty. Would you mind if I put my bottle and jacket in now? I want to check it before the group leaves.
+< Yes. Try it with your water bottle in the middle of the pack and the jacket around it. If you put both on one side, it may pull unevenly again.
+> That's comfortable now and the straps look even. Can I leave the fit as it is when I return it, or do you want it loosened?
+< Leave the straps as they are. Just empty both pockets and hang the pack from the top handle on the return rack.
+? What was wrong with the left strap? | It was twisted.
+? Where should the water bottle go for the fitting? | In the middle of the pack.
+! A borrowed bag digs into one shoulder. Ask if someone can check the strap. | This strap is digging into my left shoulder. Could you check whether the strap is twisted?
