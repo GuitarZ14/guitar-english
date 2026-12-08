@@ -1,0 +1,143 @@
+# shopping | Shopping and payment | 购物与付款
+@ shopping-gloves-phone-fingertips-touchscreen | 戴手套还能点手机地图吗 | Testing touchscreen gloves before buying | 试清楚哪些手指能用，买前用自己的手机点一下。
++ touchscreen gloves | 能操作触屏的手套
++ the index finger | 食指
++ swipe the map | 滑动地图
++ a snug fit | 戴着贴合不松
+> I'm after some warm gloves, but I need to look at maps on my phone while I walk. Can I use the screen without taking these off?
+< With that pair, yes. Feel for the patch on each thumb and index finger. The other fingers don't have the same material on them.
+> I see a patch. I usually pinch the map to zoom in. Can I try doing that with my own phone before deciding which size to buy?
+< Sure, go ahead. Start with one finger to swipe the map, then use your thumb and index finger together if that works.
+> The map moves, but when I tap a small button I hit the wrong one. There's a lot of empty space at the ends of these fingers.
+< Try the size down. The patch will sit closer to your fingertip, so you can see more clearly where you're touching the screen.
+> That feels better. The wrist fits, too. Are the gray ones next to these made the same way? I'd rather have a lighter color.
+< The gray ones with the blue tag are. Check for that tag, because the plain gray pair on the bottom shelf doesn't work on a touchscreen.
+? Which fingers work on the screen? | The thumbs and index fingers.
+? What color tag identifies the gray touchscreen pair? | Blue.
+! Ask to try the smaller pair on your phone. | Could I try the smaller pair and tap a few things on my phone?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-housekeeping-time-during-video-call | 要开视频会议，能晚点打扫房间吗 | Moving housekeeping around a video call | 听清清洁时段、会议期间的提示和万一赶不上后的安排。
++ push it back | 把时间往后推
++ in a video meeting | 正在开视频会议
++ put up the sign | 把提示牌挂起来
++ make a note for housekeeping | 给客房清洁留条备注
+> Do you know what time housekeeping usually comes around? I've got a video meeting from eleven to one today, and I'd rather not be interrupted.
+< Your floor is usually cleaned before noon, but I can ask them to push your room back. What time will you actually be out?
+> My call should finish at one. I'll take my things downstairs for lunch around a quarter past. Can someone come after that?
+< I'll make a note for housekeeping to come between half past one and two. They should have time before they move to the next floor.
+> Thanks. Should I put up the do-not-disturb sign during the call, or will the note be enough on its own?
+< Put it up during the call, just in case. Take it down when you leave for lunch, or the team will skip the room even if they're there at the right time.
+> If the meeting runs late, I won't take the sign down until I'm finished. Can I still ask for fresh towels when I come back tonight?
+< Yes, ask at the front desk when you get back. A full clean might have to wait until tomorrow, but we can get you towels tonight.
+? What time is the guest's video meeting? | From eleven to one.
+? When should the guest take down the sign? | On leaving for lunch.
+! You will be in an online meeting until three. Ask to move cleaning to a later time. | I have a call until three. Could you ask housekeeping to come after that?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-cold-tomato-soup-served-chilled | 番茄汤端来是凉的，是出错了吗 | Checking whether a tomato soup is meant to be cold | 学会先问菜本来怎么上，再决定要不要换成热汤。
++ served chilled | 冰凉上桌
++ at room temperature | 室温，不热也不冰
++ meant to be cold | 本来就是冷的
++ a cup rather than a bowl | 要一小杯，不要一大碗
+> Could I check something about the tomato soup? It's cold, but the toast on the plate is warm, so I wasn't sure if that was how it's usually served.
+< Yes, that one is meant to be cold. It's our chilled tomato soup. The toast comes warm so you can dip it in just before you eat.
+> I missed the word chilled on the menu. Do you have a different soup that's hot? I don't want to ask you to heat something that isn't meant to be heated.
+< Today's hot soup is carrot and ginger. We also have a plain vegetable broth, if you'd rather have something lighter.
+> I'll try the carrot one. Does it come in a smaller portion? I only wanted a little soup to go with the sandwich I've already ordered.
+< You can order a cup instead of a bowl. A cup doesn't come with a second piece of toast. You can keep the piece you have if you like.
+> I'll leave the toast here, thanks. Will the sandwich still arrive separately when it's ready? My friend hasn't ordered her main dish yet.
+< I'll bring your sandwich as soon as it's ready, then take your friend's order when I deliver the hot soup.
+? Is the tomato soup supposed to be hot? | No, it's served chilled.
+? What hot soup does the customer choose? | Carrot and ginger soup.
+! Check if a soup is served hot before placing an order. | Is this soup served hot or chilled? I'd like a small cup of something warm.
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-theater-cast-change-insert-program | 节目单说临时换演员，哪张纸为准 | Reading a cast change notice at the theater | 区分整季节目册和当天的演员更换说明，不误会是哪场或哪个角色。
++ cast list | 演员表
++ an insert in the program | 节目册夹页
++ playing the part of | 饰演某个角色
++ tonight's performance | 今晚这一场演出
+> I bought a program, and the little sheet inside lists a different performer from the one on the main page. Which one is actually on tonight?
+< Go by the loose sheet for tonight. It shows the cast changes for this performance. The printed program is used throughout the whole run.
+> The sheet says Mia is playing the part of the baker. Does that mean she's filling in for the lead, or just taking over that one role?
+< Just the baker. The character at the top of the regular cast list hasn't changed. The insert only lists the roles that are different tonight.
+> I came last weekend. I might have an older sheet in the program I took home. Is tonight's date printed somewhere so I don't mix them up?
+< It should be at the top right, above the little box that says evening performance. The afternoon show has its own sheet.
+> Got it. My friend would like to read it, too. Can I take the loose sheet out without tearing anything from the program?
+< Yes, it isn't stapled in. Just take it out and pass it over. We can give your friend another copy at the door if you'd both like to keep one.
+? Which list should the visitor use for tonight's cast changes? | The loose sheet inside the program.
+? Where is the date printed? | At the top right.
+! Ask whether the insert applies to the afternoon performance. | Does this cast change sheet apply to the afternoon show or tonight's performance?
+
+# transit | Getting around | 城市交通
+@ transit-city-bus-front-bike-rack-full | 公交前面的自行车架满了怎么办 | Waiting for a free bike rack on a city bus | 看清空槽和抬杆，先问司机能否放车，别把整车推进乘客通道。
++ front bike rack | 公交车前部的自行车架
++ an empty slot | 一个空车槽
++ full-size bike | 普通全尺寸自行车
++ wait for the next bus | 等下一趟公交
+> Hi. I'm trying to take my bicycle to the river path. The rack at the front of your bus has two bikes on it. Is there another place for mine?
+< No, both slots are taken. We can't bring a full-size bike inside this bus, even if there seems to be room near the back door.
+> Do I need to go back down the street to a different stop, or will the next bus on this route have a rack too?
+< Stay here for the next number twelve. The scheduled buses on this route have racks. The next one should be here in around eight minutes.
+> If it arrives with one slot free, should I just start loading, or do I need to let the driver know before I go in front of the bus?
+< Wait where the driver can see you and ask first. The driver will tell you when the bus is stopped and it's okay to use the rack.
+> All right. Will I need to buy another ticket for the bike, or is the fare just for me as usual?
+< On this route, there's no extra fare for the rack. Tell the next driver which stop you're getting off at too, so they know you'll be unloading there.
+? How many bikes are on this bus's rack? | Two.
+? Is bike rack use an extra fare on this route? | No.
+! The next bus seems to have space. Ask the driver before you load. | Is there a free slot for my bike, and is it okay to load it now?
+
+# rental | Rental cars | 租车自驾
+@ rental-hybrid-ready-light-quiet-start | 混动车启动没声音，怎么看是不是已启动 | Checking the READY light in a quiet rental hybrid | 不只靠引擎声判断，先在停车状态下向工作人员确认仪表提示。
++ the engine is quiet | 引擎没什么声音
++ a green READY light | 绿色 READY 指示
++ stay in Park | 保持在停车挡
++ walk you through the controls | 带你逐一看操作
+> I think I turned on the rental car, but I didn't hear the engine. The dashboard lit up for a moment. Is this normal for this car?
+< This one is a hybrid and can be very quiet when it first comes on. Keep it in Park while we check what the display is showing.
+> It's still in Park. I can see a battery picture and something green in the corner. What should the green letters actually say?
+< Look for the word READY, down by the gear indicator. On this car that tells you it's on, even if the gasoline engine hasn't kicked in.
+> Yes, it says READY. I won't keep pressing the start button, then. Could someone show me the parking controls before I leave?
+< Of course. Stay in your bay. I'll have an attendant walk you through those controls rather than trying to explain them while you're moving.
+> Thank you. I'm in bay twenty-two next to the row of blue cars. I can put the rental agreement on the passenger seat in case they need it.
+< That's fine. They'll come to bay twenty-two in a few minutes, and they can answer the rest of your questions before you pull out.
+? What kind of car is the traveler using? | A hybrid.
+? Which word is the traveler asked to look for? | READY.
+! You're still parked but don't hear the car. Ask the rental desk to check the display. | I'm still in Park. Could you confirm whether this green READY light means the car is on?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-old-town-wall-flood-height-mark | 老城墙上的年份和横线是什么意思 | Asking a local about flood height marks | 从墙上的刻线搭话，分清水位记号和房子的建成年份。
++ a mark on the wall | 墙上的刻痕或标记
++ how high the water reached | 当时水涨到多高
++ the year it was built | 建造的年份
++ just above the step | 就在台阶上方一点
+> Excuse me. I keep seeing dates with little lines on the walls along this street. Does each date show when that house was built?
+< Not on this row of houses. Those are flood marks. Each line shows how high the river reached in the year written next to it.
+> I see a higher line by the bakery window and a much lower one by its door. Are those from the same flood, just measured in different places?
+< They were different floods. The year beside the higher line is older. The low line just above the step is from the flood my family remembers.
+> That's why the numbers aren't in order as I walk along the street. Is there a sign that explains them together? I'd like to read a little more.
+< There's a small sign by the footbridge. It has a map with a few marks on it, so you can match the years to the buildings.
+> Thanks. Is it okay if I take a close photo of the mark on this wall? I won't get anyone's face or look through the shop window.
+< That's fine from the pavement. Stand back from the bakery door, though; people come out with trays and need room to pass.
+? What do the marks show? | How high the river rose in different years.
+? Where is the sign with a map? | By the footbridge.
+! You notice a date and line by a shop door. Ask what they mean without guessing. | Do you know what this date and little line on the wall are marking?
+
+# devices | Devices | 网络与设备
+@ devices-backup-phone-map-low-power-travel | 手机开省电后，为什么地图不亮着了 | Keeping the map visible on a phone during a walk | 区分省电设置、屏幕自动锁定和路线本身，出发前确认还能离线查看。
++ low power mode | 低电量省电模式
++ auto-lock | 屏幕自动锁定
++ stay on | 保持点亮
++ saved on the phone | 已存在手机里
+> My phone map keeps going dark while I'm following the walking route. It started after I turned on low power mode before we left the hotel.
+< Does the route disappear from the app, or is it just the screen locking? Try waking the phone while we're standing here.
+> The route's still there as soon as I unlock it. I'd like to see the next turn without unlocking it every time, but I don't want to keep touching the screen.
+< On this phone, low power mode has shortened the auto-lock time. If you turn it off, you can choose a slightly longer time in display settings.
+> I'll try two minutes. We still have a long way to go. Does leaving the screen on longer mean my offline map gets downloaded again?
+< No, that map is already saved on your phone. The longer display time uses more battery, so lock it yourself when there's a long straight stretch.
+> Makes sense. If I leave low power on and put the phone away, can I still look at the route again at the next junction?
+< Yes, just unlock it when you're stopped somewhere safe. You haven't removed the map or lost the route by locking the screen.
+? What returns as soon as the phone is unlocked? | The route.
+? What setting controls how long the screen stays on? | Auto-lock time.
+! You want to keep checking an offline route without wasting battery. Ask whether the route disappears when the phone locks. | If I lock the screen between turns, will the offline route still be there when I unlock it?
