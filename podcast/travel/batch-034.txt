@@ -1,0 +1,143 @@
+# shopping | Shopping and payment | 购物与付款
+@ shopping-fountain-pen-short-cartridge | 给旅行钢笔换墨囊，别买错长度 | Matching ink cartridges to a pocket pen | 带上旧墨囊对照，确认口径和长度，再选一小盒墨色
++ an ink cartridge | 墨囊
++ the short version | 短款
++ fit inside the barrel | 能装进笔杆
++ a sealed pack | 没拆封的一盒
+> My pen ran out this morning, and I would like to keep writing in my travel journal. Could you help me find a refill that fits this little fountain pen?
+< Did you bring the empty one with you? Some cartridges look alike from the outside, but the opening that connects to the pen can be different.
+> Yes, it is in this paper bag. The ones next to the cash register look about twice as long. Could I use those if the opening matches?
+< You need the short version for this pen. The long ones would connect, but then you would not be able to screw the barrel back on.
+> That explains it. I see black and blue on this shelf. Is this dark blue the same as the blue in the loose sample on the counter?
+< The loose one is a brighter blue. Try the tester pen on this scrap of paper before you decide. The sealed packs are six cartridges each.
+> I like the darker color, so a small pack of that is fine. Can I put one in myself at the side of the counter?
+< Sure. I will put down a piece of paper in case of drips. Give the new cartridge a minute after you fit it before you try writing.
+? Why will the long version not work? | The barrel will not screw back on.
+? Which color does the traveler choose? | The darker blue.
+! Your pen is too short for a refill you found. Ask for the shorter version. | The long one will not fit inside my pen. Do you have this cartridge in a shorter size?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-shower-diverter-handheld-or-overhead | 酒店花洒怎么从顶喷切到手持 | Switching from the overhead to the handheld shower | 区分切水口的小拨杆和调温旋钮，洗完记得把手持花洒挂回支架
++ the handheld shower | 手持花洒
++ the overhead shower | 头顶的固定花洒
++ the little lever | 小拨杆
++ switch it back | 切回去
+> Hi, could I ask a quick question about the shower in room twelve? There are two shower heads, but the water only comes out of the big one above me.
+< The handheld one works too. Below the large temperature knob, there is a small lever with a picture of a shower on each side.
+> I can see the little pictures now. Before I move the lever, do I need to turn the temperature down first, or are those controls separate?
+< They are separate. Turn the water flow down first so you do not get splashed. Then move the little lever toward the picture of the shower with the long hose.
+> I tried that and the water moved to the handheld head. Can I leave it in that setting until tomorrow, or does the shower always reset?
+< It stays where you set it. If the next person wants the overhead shower, they will have to move the lever back.
+> Great. The bracket seems a bit loose. Does it slide up the rail, or should I leave it at the height it is now?
+< Leave it at that height for now, and put the head back on the hook after use. We can check the bracket when the room is empty.
+? What does the little lever change? | Which shower head the water comes out of.
+? Will the lever reset by itself? | No, it stays in the selected position.
+! Ask the hotel how to make water come out of the handheld shower. | Only the overhead head is working. Which control switches the water to the handheld shower?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-teapot-removable-basket-second-steep | 壶里的茶叶要不要拿出来 | Taking out the tea basket before it gets bitter | 看清沙漏，第一次泡好把滤篮取出来，续泡时问店员需要等多久
++ the tea basket | 壶里的滤篮
++ turn the timer over | 把计时器翻过来
++ lift it out | 把它提出来
++ a second steep | 第二泡
+> I ordered the loose leaf tea. I got a pot, a little timer, and an empty dish. What is the empty dish for?
+< It is for the tea basket. When the sand has run through, lift the basket out of the pot and set it in the dish so it can drip there.
+> So I leave the tea in the pot for now? I usually pour a cup straight away, but I noticed the timer had not been turned over yet.
+< Yes, turn it over now. This one takes three minutes. If you prefer a lighter cup, take the basket out a little before the last of the sand drops.
+> If it gets too strong, should I ask for another pot, or can I leave the basket on the dish and add a little hot water to my cup?
+< You can add hot water to the cup. If you want a full second pot, ask me for water and put the basket back in, but give the second steep a little longer.
+> Good, we may share a second pot then. Should I pour all the tea out first, so the new water does not mix with what is left?
+< Yes, finish the first pot and I will bring fresh water when you are ready. There is no extra charge for that refill.
+? Where does the tea basket go after the first steep? | In the little dish.
+? Does the second steep take less time? | No, give it a little longer.
+! You prefer a lighter tea. Ask about taking the basket out early. | I like my tea light. Is it okay to take the basket out before the timer finishes?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-automaton-clock-on-the-hour | 老钟每刻都响，木偶什么时候出来 | Catching the clock figures, not just the chime | 区分刻钟报时和整点木偶表演，找能看见小门的位置
++ every quarter hour | 每隔一刻钟
++ on the hour | 整点
++ the figures come out | 小人会出来
++ the little doors | 那两扇小门
+> We heard the big clock ring a minute ago, but none of the figures came out. Did we stand in the wrong place, or did we miss the show?
+< You heard the quarter-hour chime. The figures only come out on the hour, so the next time you can see them is at three.
+> Does the little door next to the clock face open then? We were watching the clock hands because the picture in the guide is quite small.
+< Look below the face. There are two small doors under the numbers. The figures come out of the one on the left and go back through the one on the right.
+> We have about ten minutes. Can we go into the next room and come back, or do we have to line up right here to keep our place?
+< You can go next door. Come back a couple of minutes before three and stand behind the brass line in the middle of this room.
+> We will do that. Is it all right to record a short video if we hold the phone at chest height?
+< Yes, a short video from behind the line is fine. Please turn the flash off so it does not bother anyone watching next to you.
+? When do the figures next come out? | At three o'clock.
+? Which door do they come out of? | The small door on the left.
+! You heard the clock but saw nothing move. Ask about the next full show. | Was that just the chime? What time do the figures come out?
+
+# airport | Air travel | 机场与航班
+@ airport-middle-armrest-fixed-folding-tray | 飞机扶手能抬吗，桌板会从里面出来吗 | Checking a fixed armrest and its tray | 认清固定扶手里面收着餐桌板，不把它硬掰起来
++ the middle armrest | 中间那只扶手
++ it is fixed in place | 它是固定的
++ the tray folds out | 小桌板可以翻出来
++ tuck it away again | 再把它收回去
+> Excuse me, can this middle armrest lift up? My partner and I are sitting together, and the armrest feels quite different from the one by the aisle.
+< That middle one is fixed in this row. It is wider because the tray tables are stored inside the armrests, rather than on a seat in front of you.
+> I see a small flat cover near my elbow. Should I pull the silver tab under it, or is that the button for reclining the seat?
+< Wait until the seat belt sign is off, then lift that cover and take the tray out by its handle. The recline button is on the outside, lower down.
+> Is the whole tray meant to unfold, or can I use it halfway open if all I need is a place to hold a cup?
+< You can use the smaller half. Keep the extra panel folded unless you need room for the meal tray.
+> Thanks. When it is time to put it away, should the small half be on top before I lower it back in?
+< Yes. Fold both halves together, guide the tray straight back down, and close the cover. I can help if it does not slide in easily.
+? Why is the middle armrest wider than expected? | It houses the tray tables.
+? When should the traveler open the cover? | Once the seat belt sign goes off.
+! There is no table on the seat in front of you. Ask where to find it. | I cannot see a tray table on the seat back. Does it fold out of the armrest?
+
+# rental | Rental cars | 租车自驾
+@ rental-fold-one-rear-seat-long-suitcase | 长箱放不下，后排能只放倒一边吗 | Folding one rear seat instead of the whole row | 保留一个乘客座位，找独立拉手，复位后确认锁扣卡住
++ the split rear seat | 可分开折倒的后排座椅
++ fold one section down | 放倒其中一边
++ keep a seat free | 留一个座位
++ click back into place | 咔哒一声卡回原位
+> We have one passenger in the back and a long case that will not fit across the boot. Can I fold just part of the seat in this rental car?
+< Yes, the smaller part can fold down separately on the left. Then you can use the space on that side for the long case and keep the other seat free.
+> I see two handles at the top. I was about to pull both because the larger backrest would not move when I tried pressing it yesterday.
+< Pull the small handle above the narrow section only. Before you fold it, move the seat belt to the side so the belt does not get caught under the backrest.
+> Once it is down, I will put the case lengthwise. Does this car have a strap in the boot, or should I take one out of my own bag?
+< There is a luggage strap in the side pocket by the boot opening. Use it to keep the case from moving, and leave the passenger's seat and belt clear.
+> And when we take everything out later, do I have to pull the handle again to raise the seat back?
+< Lift the backrest until it clicks back into place. Give it a gentle pull after that to check it is locked before anyone sits there.
+? Which part of the seat can be folded separately? | The narrower part on the left.
+? Where is the luggage strap? | In a side pocket by the boot opening.
+! Ask to keep one back seat while making room for a long bag. | We need one rear seat. Can I fold just one section down for this long bag?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-backpack-rain-cover-bottom-pocket | 背包防雨罩在底部，不是另外买的 | Finding the built-in rain cover on a borrowed pack | 找到藏在底部的防雨罩，辨清绑带用途，晾干再收
++ the bottom zip pocket | 底部带拉链的小袋
++ a built-in rain cover | 自带的防雨罩
++ stretch it over the pack | 拉开套在包上
++ leave it out to dry | 拿出来晾干
+> I borrowed this daypack from the walking center. It started raining, and I have a paper map inside. Is there a cover I can borrow, or do I need to buy one?
+< This pack has its own cover. Feel under the base for a short zip. It is in the small pocket there, not in the larger pocket on the front.
+> Found it. There is a short strap attached to the cover. Do I undo that before I stretch the cover around the whole bag?
+< Leave it attached so the cover does not blow away. Stretch the edge around the top and sides, but keep the shoulder straps outside so you can still wear the pack.
+> The front is covered now. Can I trust the map to stay dry, or should I still put it in something else before we go?
+< Put it in a separate dry bag or plastic sleeve if you can. The cover helps with rain, but water can still get in around the back.
+> That makes sense. After the walk, shall I fold the cover right back into the pocket before I hand the pack in?
+< If it is still wet, leave it out and tell us. We will hang it up to dry before packing it away.
+? Where is the built-in cover stored? | In the bottom zip pocket.
+? What should be kept outside the cover? | The shoulder straps.
+! It has started raining and your backpack is borrowed. Ask whether it already has a cover. | Does this pack have a built-in rain cover? Where is the pocket for it?
+
+# transit | Getting around | 城市交通
+@ transit-escalator-paused-alternate-lift | 地铁口扶梯停着，是楼梯还是维修 | Asking whether a stopped escalator is open | 看清封条不是通行方向，找到入口外同一层的电梯
++ blocked off for maintenance | 因维修围起来了
++ a regular staircase | 普通楼梯
++ the glass lift | 玻璃电梯
++ across from the bakery | 在面包店对面
+> Excuse me, I need to get down to the station with this suitcase. The escalator is not moving, but does that mean I can use it as stairs?
+< Not this one. It is blocked off for maintenance. There is a regular staircase just past the sign, but I would use the lift with that suitcase.
+> I looked at the station map and only found a lift that goes from the gates to the platforms. I am still up here at street level.
+< You need the street-level lift first. Turn back toward the street and look across from the bakery. You will see a glass lift.
+> Does that take me as far as the ticket gates, or do I still have to go down another set of steps once I get out?
+< It goes right to the ticket hall. Leave through the door on your left when you get out, then use the wide gate with your suitcase.
+> And the lift behind the gates is the one I found earlier, right? I do not need to go back to the street for the second part.
+< Right. The two lifts cover different parts of the trip. Inside the gates, follow the lift sign marked Platforms.
+? Why is the escalator closed? | It is being maintained.
+? Where is the street-level lift? | Across from the bakery.
+! You are at street level with luggage and cannot take the stairs. Ask for the first lift. | Which lift gets me from the street down to the ticket hall?
