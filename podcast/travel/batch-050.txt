@@ -1,0 +1,142 @@
+# shopping | Shopping and payment | 购物与付款
+@ shopping-coffee-grind-stovetop-moka-pot | 买咖啡豆时怎么说用摩卡壶 | Getting coffee ground for a moka pot | 说清不是手冲也不是意式咖啡机，确认研磨和分袋。
++ grind it for you | 帮你把豆子磨成粉
++ stovetop pot | 炉子上用的咖啡壶
++ a little coarser | 稍微磨粗一点
++ leave it as whole beans | 留成整颗豆子，不磨
+> I'd like a bag of the house blend. Can you grind it here? The little pot where I'm staying goes straight on the stove.
+< Sure. Is it the metal pot with a bottom chamber that screws off? If so, that's called a moka pot.
+> That's the one. My host said not to use the very fine powder she buys for her espresso machine.
+< I'll set the grinder a little coarser than espresso. The bag comes with two hundred grams. Do you want all of it ground?
+> Could you grind half? My friend has a grinder at home, so I'd like to give her the rest as whole beans.
+< No problem. I'll put the ground coffee in the small brown bag and the whole beans in the white one.
+> Could you mark the brown one so my host knows which pot it's for? We have a couple of different ones in the kitchen.
+< I'll write moka on the label. Keep the bag closed until you use it, especially if you're carrying it around this afternoon.
+? How much coffee does the customer want ground? | Half the bag.
+? Which bag holds the whole beans? | The white bag.
+! You have a French press and want only half the bag ground. Ask about both things. | Could you grind half of this bag for a French press and leave the rest as whole beans?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-radiator-number-and-heat-schedule | 客房暖气阀拧高了怎么还是冷 | A radiator dial and the hotel's heating schedule | 区分房间暖气阀和整栋楼的供暖时间。
++ turn the dial up | 把旋钮调高
++ the main heating | 楼里的集中供暖
++ come back on | 恢复开启
++ give it a little time | 稍等一会儿看效果
+> The radiator in my room feels cold. I turned the dial from two to four after lunch, but I can't tell whether it did anything.
+< The dial only controls your room when the building's heating is running. The main heating is off in the middle of the day here.
+> Ah, I thought the higher number would make it start. Do I need to press anything else in the room to turn it on?
+< No. The main heating comes back on at five this afternoon. I'd put your dial back to three and see how that feels first.
+> I'll be back by dinner. If the radiator is still cold when I get in, should I come down and ask you to check it?
+< Give it until half past five. If it hasn't warmed up at all by then, ring the front desk from your room and we'll send someone up.
+> Got it. Is there an extra blanket I can use while I sit and read? I don't mind waiting for the whole room to warm up.
+< Yes. There's a folded one on the top shelf of the wardrobe. If yours is missing, just tell us your room number.
+? When will the building's heating come back on? | At five in the afternoon.
+? Where should the guest look for a spare blanket? | On the top shelf of the wardrobe.
+! Your room is still cold at six. Call reception to explain what you tried. | My radiator is still cold. I waited until six and the dial is set to three. Could someone take a look?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-observatory-red-light-eye-adjustment | 夜间看星星为什么要用红灯 | Using a red light on an observatory tour | 听清手机屏幕、路面灯光和观测排队的要求。
++ let your eyes adjust | 让眼睛适应光线
++ dim red light | 微弱的红光
++ point it at the ground | 把光照向地面
++ step out of the line | 暂时离开队伍
+> I've got my ticket on my phone. Should I keep the screen on until we get up to the telescope, or are you checking it here?
+< I'll check it right here at the gate. Once you're through, put the phone away so everyone's eyes have time to adjust to the dark.
+> What if I can't see the steps? I brought a small flashlight, but it only gives off white light.
+< You can borrow a red flashlight from the blue box by the gate. Use the dim setting, and point it at the ground as you walk.
+> Thanks. My sister might text to say she's arrived. Is there somewhere I can look at my phone without bothering people?
+< There's a lit bench just outside the gate. Tell the guide before you step out of the line so we don't think you've wandered off.
+> If I do that, should I wait for the next group or can I come back to this one?
+< Come back to this group. We'll spend ten minutes out on the deck before anyone looks through the telescope, so you'll have time.
+? Where are tickets checked? | At the gate.
+? Which way should visitors point the borrowed light? | At the ground.
+! You need a minute to read a message. Ask the guide where to go. | Could I step out to check a message? Is there a lit place where I won't bother anyone?
+
+# rental | Rental cars | 租车自驾
+@ rental-electric-car-charging-plug-release | 电动车充完电，车端的插头怎么拔 | Releasing the plug after charging a rental car | 分清结束充电和用钥匙解锁充电插头是两步。
++ unplug the car | 拔掉车端充电插头
++ the session has ended | 这次充电已经结束
++ key fob | 遥控车钥匙
++ give it a firm tug | 用力拉一下
+> Hi, I'm using one of your electric rental cars. The charger screen says the session has ended, but the plug won't come out of the car.
+< Thanks for calling before pulling harder. Is the car locked right now? Look at whether the side mirrors are folded in.
+> Yes, they're folded. I locked the car when I went to buy a snack, and I haven't unlocked it since I got back.
+< On this car, the plug can stay locked even after the charger stops. Press unlock on the key fob while you're standing next to the car.
+> The mirrors opened and I heard a click by the plug. Do I just pull it straight out now, or is there a button to hold?
+< That click is the lock releasing. Hold the handle, not the cable, and slide it straight out. If it still won't move, don't give it a firm tug.
+> It's free now. This cable belongs to the charger, so I'm putting the handle back into the holder on the station. Is that right?
+< Yes. Hang it back up, close the flap on the car, and check the dash for a cable warning before you drive off.
+? What did the driver do before coming back from the shop? | Locked the car.
+? What should the driver hold to remove the plug? | The handle, not the cable.
+! You've ended charging but the connector is still stuck. Call the rental company. | The charger says the session has ended, but I can't unplug the car. Could you tell me how this model releases the plug?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-noodle-sesame-topping-not-in-sauce | 面里不想放芝麻，怎么跟店员说 | Asking for noodles without the sesame topping | 先问芝麻是现撒的还是酱料里就有，再选自己喜欢的一碗。
++ sprinkled on top | 撒在表面
++ mixed into the sauce | 拌在酱汁里
++ leave the topping off | 不加表面的配料
++ go with that one | 就选那个
+> I'm trying to decide between these two cold noodle dishes. I don't like the taste of sesame. Is it just sprinkled on top of both?
+< On the cucumber noodles, yes. On the creamy noodles, we mix sesame paste into the sauce, so those have a stronger sesame flavor.
+> Then I'll go with the cucumber noodles. Can the kitchen leave the seeds off mine and keep everything else the same?
+< Yes. The cook adds the seeds right before the bowl comes out. I'll write no sesame topping on your order.
+> My friend wants the same noodles with the topping. We're sharing both dishes at the table, so can we tell the bowls apart by looking?
+< I'll have them put yours in a blue bowl. The regular one comes in a white bowl, and you should see the seeds over the cucumber.
+> Great. Is there chili in the cucumber noodles, or does the little red pot on the table have the chili?
+< We leave the noodles mild. That's chili oil in the red pot, so you can try a drop in your own bowl if you like.
+? Which dish has sesame mixed into its sauce? | The creamy noodles.
+? What color is the bowl without the topping? | Blue.
+! You dislike cilantro. Ask whether it is only on top or already mixed into the dressing. | Is the cilantro just sprinkled on top, or is it mixed into the dressing?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-pool-goggles-fog-rinse-no-wipe | 泳镜起雾，镜片内侧能用毛巾擦吗 | Rinsing fogged-up goggles at the pool | 问清镜片内外侧的清洁区别，别顺手用粗毛巾擦掉涂层。
++ fog up | 起雾
++ inside of the lens | 镜片内侧
++ anti-fog coating | 防雾涂层
++ rinse it off | 用清水冲掉
+> I bought these goggles here yesterday, and today they keep fogging up when I swim. Should I dry the inside with a towel between laps?
+< Not on the inside. That model has an anti-fog coating there, and rubbing it with a towel can wear it away.
+> I see. There's a little bit of pool water inside too. Would it help to rinse them at the tap near the showers?
+< Yes. Rinse them gently with fresh water from that tap. Let the drips fall off rather than rubbing the lens with your fingers.
+> My left lens also fills up faster than the right one. I think a strand of hair was caught under the edge.
+< Pull your hair clear and try the goggles again before tightening the strap. If they still leak, bring them over and we'll look at the fit.
+> Okay. When I'm finished, can I put them straight into the closed case? I'm heading back to the hotel on foot.
+< You can carry them in the case, but open it when you get back and let the goggles air-dry. Don't leave the wet case closed overnight.
+? Why shouldn't the swimmer rub the inside of the lens? | It could wear away the anti-fog coating.
+? What should the swimmer try before tightening the strap? | Move the hair away from the edge.
+! You tried moving your hair but water still gets in. Ask staff to check. | I pulled my hair away, but water still gets into the left side. Could you check how these fit?
+
+@ essentials-campsite-tent-pegs-gravel-lend | 营地是碎石地，普通帐篷钉打不进去 | Borrowing tent pegs for a gravel pitch | 说明地钉遇到的问题，确认营地能借什么、哪些地方要避开。
++ a gravel pitch | 铺碎石的帐篷位
++ the pegs keep bending | 地钉老是被打弯
++ a rubber mallet | 橡胶锤
++ mark the water line | 标记水管埋设位置
+> Hi. We're trying to put up our tent on pitch twelve, but the thin pegs keep bending. It's gravel with something harder just underneath.
+< That's one of our gravel pitches. We have a box of thicker pegs for those. How many corners do you need to pin down today?
+> Four corners. The other lines have pegs that are holding already. I brought a little metal hammer, but I don't want to damage your kit.
+< Take the rubber mallet with the red handle. It's in the same box, and you'll get a better grip with it when your hands are wet.
+> Thanks. There's a blue mark on one side of our pitch. Is that the edge of the space we're allowed to use?
+< The blue marks show where the water line runs. Put the tent on the gravel but keep the pegs away from that marked strip.
+> Got it. We're leaving before reception opens tomorrow. Do we need to bring the pegs back tonight?
+< Keep them until the tent comes down. There's a gray return tub by the noticeboard where you can leave the pegs and mallet in the morning.
+? Which color marks the water line? | Blue.
+? Where should they return the borrowed equipment? | In the gray tub by the noticeboard.
+! You've got hard ground and need the pegs until early morning. Ask reception. | Can we borrow four thicker pegs for the gravel? Where should we put them if we leave before you open?
+
+# trains | Rail travel | 铁路与长途
+@ trains-toilet-out-of-service-other-coach | 火车厕所坏了，应该往哪节车厢走 | Finding another toilet when one is out of service | 区分有人使用和停用，看懂车厢方向，确认要不要经过餐车。
++ out of service | 暂停使用
++ occupied | 里面有人
++ head toward the front | 往车头方向走
++ go through the next coach | 穿过下一节车厢
+> The toilet door here has a red light and a paper sign. Is someone in there, or is it closed for the rest of the trip?
+< The paper says out of service, so there's no point waiting here. You'll find a working one at the far end of coach six.
+> We're in coach four, aren't we? I always get turned around on trains with seats facing both ways. Which way should I go?
+< Head toward the front of the train, past the seats with the blue headrests. You'll go through coach five first.
+> Does that mean I have to go through the dining car? There was a line there when I got on.
+< No, that's the other way. In coach six, keep walking past the luggage rack and you'll see the toilet on your right.
+> Thanks. If that door has a red light too, how do I know it's just in use?
+< Look at the little sign just above the handle. If it says occupied and there's no paper notice, give it a minute.
+? Which coach has the working toilet? | Coach six.
+? Is the dining car on the way there? | No, it's in the other direction.
+! A door says out of service. Ask the conductor where the nearest working toilet is. | This toilet says out of service. Where's the nearest one I can use?
