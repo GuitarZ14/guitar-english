@@ -1,0 +1,143 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-bath-stopper-knob-drain | 浴缸的塞子到底怎么打开 | The Knob That Drains the Bath | 发现浴缸没有拉环时，辨认水龙头下面控制排水的旋钮。
++ drain the bath | 把浴缸的水放掉
++ the round knob | 圆形旋钮
++ turn it gently | 轻轻旋动
++ lift the stopper | 抬起缸塞
+> Hi, could you help me with the bathtub in my room? The water won't drain. I don't see a chain or anything I can pull, and I don't want to pry the stopper out.
+< Is there a round silver knob below the tap, higher than the bottom of the bath? On that tub, the knob controls the stopper.
+> Yes, I thought that was part of the overflow hole. Do I pull the knob toward me, or turn it like the tap?
+< Turn it gently to the left. Don't pull it. You should see the stopper lift slightly and hear the water start to go down.
+> It lifted and the water's going down now. Does the knob stay in that position if I want to take a shower in the bath later?
+< Yes, leave it open for the shower. Turn it back to the right only if you want to fill the bath again.
+> Great. The water is going down slowly but steadily. I'll give it a few minutes before I ring back.
+< Sounds good. If it stops going down altogether, call us with your room number so we can send someone to have a look.
+? Where is the knob? | Below the tap.
+? Which way should the traveler turn it to drain the tub? | Gently to the left.
+! Ask how to drain a tub with no visible plug chain. | I don't see a chain. How do I open the drain?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-coat-spare-button-inside-seam | 外套标签旁边的扣子别剪掉 | The Extra Button Inside the Coat | 检查新外套是否真的少了一颗扣子，并认识附在内缝上的备用扣。
++ a spare button | 备用扣子
++ stitched into the inside seam | 缝在内侧接缝上
++ button it all the way up | 把扣子一路扣到最上面
++ keep it with the coat | 让它继续留在外套上
+> I like this coat, but there are five holes and only four buttons on the front. I found another button inside near the label. Should that one be on the outside?
+< The one by the label is a spare. Let's check the fifth hole. Is it the little one near the top of the collar?
+> Yes, it's right up here. When I fold the collar down like in the window display, I can't see a button across from it.
+< Pull the other side of the collar up a little. There's a hidden button underneath the fold. It fastens there if you want to close the collar against the wind.
+> Now I see it. Could I try it fully buttoned before I buy it? I'll be wearing a sweater under it most days.
+< Of course. Keep the sweater on while you try it. If the collar pulls when you look over your shoulder, try the next size up.
+> This one still feels comfortable. Should I take the spare button off and keep it in my suitcase, or leave it exactly where it is?
+< Leave it stitched inside. That way, if you lose a button later, the matching spare is already with the coat.
+? What is the button by the label for? | It's a spare button.
+? Where is the fifth front button? | Hidden under the fold of the collar.
+! Ask to try a coat with every button fastened. | Can I try it buttoned all the way up with my sweater on?
+
+# transit | Getting around | 城市交通
+@ transit-crossing-button-lit-already | 过马路的按钮亮了还要再按吗 | The Crossing Has Your Request | 用英文确认按钮灯亮代表已经请求，而不是马上能走。
++ the button is already lit | 按钮已经亮了
++ the walk signal | 行人通行灯
++ wait for the next cycle | 等下一轮信号
++ cross to the island | 先过到中间的安全岛
+> Sorry, is this the button for crossing the street? The small light around it is on, but the red person is still showing across the road. I've pressed it twice.
+< Yes. The light on the button means your request has been registered. You don't need to press it again. Wait for the walk signal across the road.
+> I see two signals from here. One is at the island in the middle, and the other seems to be on the far sidewalk. Are they supposed to change together?
+< Not always. Go to the middle island when the first signal lets you cross. Then look for the second signal before you cross the next lane.
+> Okay. If the second signal is red when I reach the island, is there another button there or do I wait for it to change by itself?
+< There's a button next to the signpost. If it's lit already, wait. If it's not lit, press it once and stay inside the marked area.
+> Thanks. I'm going to the library on the opposite side, so I do need to cross both halves. I thought one press would start the whole crossing.
+< At this junction it's two separate crossings. Take them one at a time. There's no need to rush when you get to the island.
+? What does the lit button mean? | A crossing request has been registered.
+? What should the traveler check at the island? | The second walk signal.
+! Ask whether a lit crossing button needs another press. | The button is lit already. Should I press it again or just wait?
+
+# airport | Air travel | 机场与航班
+@ airport-overhead-air-vent-neighbor | 飞机座位上方出风口怎么关闭 | Is That Air Vent Mine? | 在一排几个喷口中找到吹向自己位置的那一个。
++ the round air vent | 圆形出风口
++ aim it away from you | 把它拨离自己
++ turn the ring until it closes | 转外圈直到关上
++ the reading light switch | 阅读灯按钮
+> Sorry, could you show me how to stop the cold air above my seat? I pressed a button on this panel and turned the light on instead.
+< That's the reading light button. For the air, use the round vent just behind it. Each seat in this row has its own one.
+> I see three vents close together. I’m in the middle. Should I turn the one directly over me, or the one that points toward my shoulder?
+< Start with the middle vent. Turn the outer ring gently to the right until it closes. You won't need to press the center.
+> Mine's closed now. There's still a little air, but it seems to be coming from the window seat. I don't want to change someone else's without asking.
+< Ask the person by the window if they can aim their vent more toward the glass. It can move a little without changing how much air comes out.
+> Thanks. I think I'll turn my reading light back off first. That won't open the air vent again, right?
+< Right. They're separate controls. The little lamp button has a light symbol on it, while the air vent is the part you turn by hand.
+? What did the traveler turn on by mistake? | The reading light.
+? How does the traveler close their vent? | Turn the outer ring to the right.
+! Ask a neighboring passenger to aim their vent away a little. | Would you mind pointing your vent a little more toward the window?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-breakfast-cereal-wheel-spills | 早餐的谷物分配器怎么用 | One Turn for a Bowl of Cereal | 认清早餐台的旋钮和接碗位置，不把食物撒到台面上。
++ hold the bowl underneath | 把碗接在下面
++ turn the wheel a quarter turn | 把旋钮转四分之一圈
++ the flakes come out slowly | 谷物片会慢慢出来
++ a small bowl is plenty | 一小碗就够了
+> Could you show me how to get cereal from this container? I pulled on the handle and the whole front moved. I don't want to spill it on the counter.
+< Don't pull it toward you. That's a wheel, not a door handle. Put a bowl under the opening and turn the wheel a quarter turn to the right.
+> I did that and only a few flakes came out. Do I need to keep turning, or wait for the first lot to finish falling?
+< Wait a second. The flakes come out slowly. If you want more, turn it a little farther after they stop. A full turn would be too much for that bowl.
+> That's enough. Which jug has plain milk? One label says oat, and the other is turned away from me.
+< The jug on the right has milk. The one on the left has the oat drink. You can pour at the little side table if more people are waiting here.
+> Thanks. I'll move over there. Should I put this spoon back by the bowls if I take a clean one from the side table?
+< If you've used it, keep it with your bowl. There are clean spoons in the top tray, but don't put a used one back there.
+? How do you dispense a small amount? | Turn the wheel a quarter turn to the right.
+? Which jug contains plain milk? | The one on the right.
+! Ask where to place the bowl before turning the wheel. | Should I hold the bowl under this opening first?
+
+# devices | Devices | 网络与设备
+@ devices-print-kiosk-photo-file-type | 自助洗照片选不到手机原图 | A Picture the Print Kiosk Can Read | 保留原图，另导出兼容格式的副本，在选照片界面里找新文件。
++ save a copy as a JPEG | 另存一张 JPEG 副本
++ leave the original untouched | 保持原照片不变
++ the preview comes up | 出现预览
++ open the folder again | 重新打开文件夹
+> This photo looks fine on my phone, but the print kiosk doesn't show it when I open the folder. I can see the other photos from the same trip.
+< Check the file name on the phone. Does it end in HEIC? This older kiosk only lists JPEG pictures in the picker.
+> It does. I don't want to replace the original or lose the photo. Is there a way just to make another copy for printing?
+< Yes, save a copy as a JPEG. Give it a different name you can recognize, like harbor-print, and leave the original where it is.
+> I've got the JPEG on my phone now. The screen on the kiosk still shows my old list. Do I have to unplug the phone?
+< Try going back one step and reopening the folder first. If that doesn't refresh it, then reconnect your phone and choose the new file.
+> There it is. The preview shows the boat, but the top of the lighthouse is cut off. Can I see the whole picture before I pay?
+< Choose the option that keeps the whole image. It may leave a thin border, but you can check that the lighthouse is back before you go ahead.
+? Why did the original picture not appear? | The kiosk only lists JPEG files.
+? How can the traveler keep the whole lighthouse in the print? | Choose the option that keeps the full image.
+! Ask how to print a copy without altering the original photo. | Can I make a JPEG copy for printing and keep the original?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-touch-replica-handle-at-exhibit | 看展哪里能摸，哪里不能摸 | The Copy You Can Touch | 区分展柜里的原件和供触摸比较纹理的样品。
++ a copy you can handle | 可以拿起来摸的复制品
++ the original stays in the case | 原件留在展柜里
++ feel the ridges | 摸表面的凸纹
++ put it back on its outline | 放回描了轮廓的位置
+> Excuse me. This little brass piece on the table looks like the one in the glass case. There's a hand symbol beside it. Does that mean we can touch this one?
+< Yes, the piece on the table is a copy you can handle. Please leave the original in the case alone. The copy shows the same ridges around the edge.
+> Can I lift it to look at the bottom, or should I just feel it without picking it up? I saw a circle printed under it.
+< Lift it with both hands and keep it over the table. There is a mark on the bottom you can compare with the photograph to the left.
+> I see the mark now. My friend is looking at the wooden piece next to it. Is that one a touch copy too, or does the hand symbol only apply here?
+< Only items on a mat with the hand symbol are for touching. The wooden piece has a printed label but no hand symbol, so please just look at that one.
+> Thanks. Do I put the brass copy back in that circle, with the mark underneath again?
+< Yes, exactly. That leaves space for the next visitor to pick it up without moving the other objects.
+? Which brass piece can the visitor handle? | The copy on the table.
+? Can visitors touch the wooden piece? | No, it has no hand symbol.
+! Ask whether an object is a touchable copy. | Is this a copy I can handle, or is it just for looking at?
+
+# rental | Rental cars | 租车自驾
+@ rental-cargo-cover-pull-tabs-two-sides | 后备厢遮物帘怎么拉上 | Covering the Bags in the Boot | 放下行李后找出遮物帘和两侧卡槽，不把它误当作安全固定带。
++ the cover rolls back in | 遮物帘会卷回去
++ fit the ends into the slots | 把两端卡进槽里
++ keep bags out of sight | 不让外面看见包
++ don't rest anything on top | 上面别放东西
+> Before I leave, could you show me this roll behind the back seats? I've got two small bags in the boot. I can see them through the rear window.
+< That's the luggage cover. Grab the flat handle in the middle and pull it toward you. The fabric will roll out over the bags.
+> I can pull it out, but when I let go it rolls back in. Do I hook the middle handle to the door or attach it somewhere lower down?
+< Neither. There are two slots on the sides, level with the top of the bags. Fit one end of the bar into each slot before you let go.
+> It stays across now. Can I lay my folded jacket on top instead of putting it with the bags? I might need it when we stop.
+< Keep the jacket underneath with the bags. The cover keeps things out of sight, but it isn't a shelf or a way to hold things down.
+> Thanks. If I need to take one bag out, can I let the cover go after I lift it out of the slots?
+< Keep a hand on the handle and let it roll back in slowly. Then it won't snap against the back seats.
+? What is the roll behind the seats? | A luggage cover.
+? Where do the ends of the bar go? | Into slots on the two sides.
+! Ask how to cover the bags so they aren't visible. | How do I pull this cover across so the bags aren't in sight?
