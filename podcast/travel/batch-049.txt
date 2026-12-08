@@ -1,0 +1,143 @@
+# airport | Air travel | 机场与航班
+@ airport-remove-old-checked-bag-barcode-stickers | 托运行李前，旧的条码小贴纸要撕吗 | Removing old airline barcode stickers from a bag | 区分上趟航班的条码贴纸、个人姓名牌和这次的行李凭证。
++ an old barcode sticker | 以前留下的条码贴纸
++ the name tag can stay | 姓名牌可以保留
++ look under the side handle | 看一下侧面提手底下
++ keep the claim receipt | 保管好行李凭证
+> I took the long airline tag off my suitcase after my last trip. There are still two little barcode stickers on the side. Should I take those off as well?
+< Yes, please remove the old airline stickers before we put the new tag on. You can leave your own name tag on the handle.
+> This one has a city code on it, but the other is mostly black lines. I can't remember if the second one came from the airline or from the luggage shop.
+< There's an airline name in tiny print by the barcode. Take that one off too. Also look under the side handle; there's another old sticker there.
+> Found it. I'll pull the sticker off, but I won't try to scrape away all the adhesive here. The handle is clear now.
+< That's fine. I'll attach today's long tag to the top handle. Here's the small claim receipt for this bag; keep it with your boarding pass until you collect the suitcase.
+> I have two boarding passes because I change planes. Does this sticker go with the second boarding pass, or can I put it in my wallet?
+< Your wallet is fine, as long as you can show it at the baggage desk if needed. It has the number for the suitcase, not your seat number.
+? What can stay on the handle? | The traveler's own name tag.
+? What does the small claim receipt identify? | The suitcase.
+! Ask if a barcode from an earlier flight needs to come off before checking your bag. | Do I need to remove this old airline barcode before you tag my bag?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-orange-juice-pulp-strain-without-ice | 点橙汁想少点果肉，怎么说 | Asking for orange juice with less pulp | 分清过滤果肉、加水和加冰，问清能否现做。
++ bits of pulp | 小块果肉
++ strain it through a fine sieve | 用细滤网过滤
++ don't water it down | 不要加水稀释
++ serve it without ice | 不加冰端上来
+> The menu says the orange juice is freshly squeezed. Does it have a lot of pulp? I like the flavor, but I don't like the little bits in the glass.
+< It normally has a bit of pulp. I can strain it through a fine sieve after we squeeze it. It won't be quite as clear as bottled juice.
+> That's fine. You don't need to add water to make it smoother. I'd rather have a smaller glass that still tastes strongly of orange.
+< We won't water it down. You can have the strained small juice without ice, if you prefer. For a large one we'd have to squeeze a few more oranges.
+> Small and no ice, please. Will the juice take longer than the toast? I have ten minutes before my bus and can take the drink with me.
+< The juice takes about three minutes. The toast should be ready first. I'll put the juice in a cup with a lid so you don't have to change containers later.
+> Perfect. My friend wants a bottled orange juice, which is already in the fridge. Could I pay for both at once after the fresh one comes out?
+< Yes. I'll bring both drinks to this end of the counter, next to the till. You can pay once when they're both ready.
+? How will the café remove most of the pulp? | With a fine sieve.
+? Which size and ice choice does the traveler make? | A small juice without ice.
+! Order a drink with less pulp without asking to change its flavor. | Could you strain out most of the pulp without adding water or ice?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-garden-plant-label-latin-vs-common-name | 植物牌上两行名字，哪一个在导览图上 | Matching a plant label to a garden map | 区分学名和常用名，借助花坛编号找到同一种植物。
++ the common name | 常用名
++ the scientific name in italics | 斜体印的学名
++ the bed number | 花坛编号
++ the side facing the path | 朝小路的那一侧
+> I'm following this garden trail, and it tells me to find a plant called lamb's ear. The sign here has two names. The one in italics doesn't look anything like the name on my map.
+< The map uses the common name. On the label, the italic line is the scientific name. Look just below it for the smaller words in plain print.
+> It does say lamb's ear at the bottom. My route sheet also says bed number five. I only see a little number four beside this path.
+< That four belongs to the bed across the path. You're looking at number five. Its number is on the low wooden corner, not on the plant label itself.
+> I found it. There are fluffy leaves on both sides of the bed. Is the guide talking about the bunch near the middle or the one nearest the path?
+< The one on the side facing the path. The other silver plant has thinner leaves. The trail asks you to sketch the wide, soft-looking leaf, without picking it.
+> Okay. I also see a seed picture on the next page. Does that mean we're supposed to spot seeds here at this time of year?
+< No, that's for the indoor display after the trail. You'll see a seed drawer in the visitor room. The outdoor task here is just the leaf.
+? Which name does the map use? | The common name.
+? What is the outdoor task at this bed? | Sketching the wide leaf without picking it.
+! Ask a guide which line on a plant label matches the name on your map. | Which line is the common name? I want to match it to my map.
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-wake-up-call-room-phone-local-time | 酒店叫醒电话用本地时间，打到房间座机 | Setting a hotel wake-up call before an early train | 用本地时间复述几点叫醒，并确认来电打到哪里、如何取消。
++ a wake-up call | 叫醒电话
++ seven fifteen in the morning, local time | 当地时间早上七点十五
++ ring on the room phone | 房间座机会响
++ cancel it the night before | 前一晚取消
+> Could you set a wake-up call for me tomorrow? My train leaves early, and I don't want to depend on my phone alone.
+< Certainly. What time would you like it? Tell me the time here, not the time in the city you flew from.
+> Seven fifteen in the morning, local time. I want to have breakfast before I check out. Does the call go to my mobile or to the room phone?
+< It will ring on the room phone. Pick up the handset when it rings. If you'd like to be extra sure, set your phone alarm for a few minutes earlier as well.
+> That works. I might move to a later train when I get the new schedule. Can I cancel the call tonight if I don't need it anymore?
+< Yes. Dial zero from your room and tell us to cancel it. You don't need to come back downstairs or leave a note at the desk.
+> Thanks. Just so I have it right, breakfast starts at half past six, doesn't it? That gives me time to eat before I leave.
+< It starts at six thirty in the dining room. If you decide to leave before that, ask about the takeaway breakfast at the desk tonight.
+? What time is the wake-up call? | Seven fifteen in the morning, local time.
+? How can the traveler cancel it from the room? | Dial zero and ask the desk to cancel it.
+! Request a wake-up call at six forty and confirm which phone will ring. | Could I have a wake-up call at six forty tomorrow morning? Will the room phone ring?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-post-office-bulky-light-parcel-box-size | 寄回家的东西很轻，为什么大纸箱更贵 | Comparing box sizes for a light parcel | 听懂包裹按重量还是尺寸报价，问明能否在柜台换箱。
++ the size of the box | 纸箱尺寸
++ the next size down | 小一号
++ leave room for padding | 留出放缓冲材料的空间
++ weigh it again after repacking | 换箱后再称一次
+> I'm sending two scarves home. The parcel barely weighs anything, but the rate on the screen is higher than I expected. Did I choose the wrong service?
+< The service is right. This box is large for what's inside. On this service the price can be based on the size of the box, even if it isn't heavy.
+> I used the box the scarves came in, with the tissue paper still inside. Could I use the next size down, or do you need the original box?
+< A smaller shipping box is fine. Don't squeeze the scarves against the edges. Leave a little room for padding if there's a buckle or anything that could press into the fabric.
+> They don't have buckles. Before I buy the smaller box, can you tell me if it would save more on postage than the new box costs?
+< Yes. That box costs two, and it brings the postage down by six. You'd save four in total if the scarves fit the way you've folded them.
+> I'll do that. Do you want me to move the address label from this box, or is it better to fill out a fresh one after we repack?
+< Fill out a fresh label so the barcode stays flat and easy to read. Bring both the parcel and the new label back here and I'll weigh it again.
+? Why can a light parcel cost more? | The service can charge by box size.
+? How much does the traveler save after buying the smaller box? | Four in total.
+! Ask if a smaller box would make a light parcel cheaper to send. | The parcel is light but the box is big. Would a smaller box bring the postage down?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-pocket-metronome-mute-screen-beat | 口袋节拍器能静音，只看拍点吗 | Trying a silent practice setting on a pocket metronome | 问清静音会关掉哪些提示，试用不同拍速并确认设置能否保留。
++ a visual beat | 看得见的拍点
++ mute the click | 关掉滴答声
++ set it to eighty | 调到八十
++ keep the last setting | 保留上次设置
+> I'm looking for a small metronome to take on this trip. I'd like to practice a little in my room, but the walls at the hotel are thin. Can this one work without a click?
+< Yes. Use the sound button to mute the click. The light still flashes on each beat, and the first beat of the bar is a different color.
+> Could you set it to eighty so I can see how it looks? I don't need it fast. I'm checking whether I can follow the light while looking down at my guitar.
+< Here it is at eighty. Put the unit on the flat stand rather than lying it down. The light is easier to see from your playing position that way.
+> That's clear enough. If I switch it off and back on tomorrow, will it remember both the tempo and that I've turned the sound off?
+< This one remembers the tempo, but it starts with the click on again. Press sound once before you hit start if you need it quiet.
+> Good to know. I can use the light here and the click later. Does the stand come with it, or is this stand only for the shop display?
+< It comes with the unit. It folds into the back, so you don't have to carry anything extra. I'll show you how to close it before we put it in the box.
+? What keeps working in silent mode? | The flashing beat light.
+? Which setting is remembered after switching off? | The tempo, but not the mute setting.
+! Ask to test a silent practice mode at a slower tempo. | Could I see the silent mode at sixty beats per minute? I'd like to try following just the light.
+
+# trains | Rail travel | 铁路与长途
+@ trains-platform-letter-board-coach-stop-zone | 车厢写着 D，站台上该站在哪个字母区 | Using the platform board to find where a coach stops | 区分车厢字母和站台分区，临时换编组时看哪个信息。
++ the coach letter | 车厢的字母
++ platform section | 站台分区
++ the little train diagram | 小小的列车示意图
++ check it again before boarding | 上车前再核对一次
+> My ticket says coach D, but I don't see a letter D on the platform. The big signs here say section A, section B, and section C. Am I on the wrong platform?
+< You're on the right platform. Those letters mark where to wait, not the names of the coaches. Check the little train diagram on the departure board.
+> I see a blue drawing next to the departure time. It has four boxes for coaches, with another row of letters above them. Which row do I use?
+< Find D in the row of coach boxes. The section above it is B, which means your door should stop near the big section B sign.
+> Good. I'm standing at A now with a heavy bag. Before I move, does anything on the board tell me if the train might arrive the other way round?
+< If the order changes, the diagram will update. For now, walk along the platform to B. When the train arrives, check the actual coach letter on the door before getting on.
+> Thanks. My friend is in coach C. The board puts both coaches in section B. Does that mean we should use the same door?
+< Not necessarily. One section is long enough for more than one door. Wait together by the B sign, then use the door with your own coach letter.
+? Is the letter on the platform the same as the coach letter? | No. It marks a waiting section.
+? Where should a passenger in coach D wait for now? | Section B.
+! Ask staff which station section to use if you have a ticket for coach G. | I'm in coach G. Which platform section should I wait in?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-jazz-set-applause-after-a-solo | 爵士现场独奏刚结束，为什么大家鼓掌 | Talking about applause between jazz solos | 听懂鼓掌是回应独奏还是整首曲子结束，学会在小场馆随现场反应。
++ applaud after a solo | 独奏结束后鼓掌
++ the band is still playing | 乐队还在演奏
++ take a short break between sets | 两组演出之间短休
++ keep the applause brief | 鼓掌简短一点
+> Is this your first time here? I thought the sax player had finished the song when people started clapping, but the drums and bass are still going.
+< I've been here a few times. They were clapping for the sax solo, not for the end of the whole tune. The pianist is about to take a turn.
+> I see the sax player stepping back now. At the last seated concert I went to, everybody waited for the complete piece to finish before making any sound.
+< It depends on the show. In this little jazz room, a short clap after a solo is common. Keep it brief so people can still hear the next player begin.
+> Thanks. The sign outside says two sets. Will the first set be over after the pianist, or will they announce when they're taking a break?
+< They'll announce it. Last time the singer thanked everyone and said there would be a short break. Until you hear something like that, stay if you want to catch the whole set.
+> I'll wait. Do people usually leave their coats here during the break, or should I take mine if I go out for some air?
+< I'd take it with you. You don't need to keep the seat with a coat; the room host remembers the two seats we were shown to.
+? What were people clapping for? | The saxophone solo.
+? What signals the band's break here? | An announcement from the stage.
+! Ask a neighbor whether the song is over or the band just finished a solo. | Is the song finished, or are they clapping for the solo?
