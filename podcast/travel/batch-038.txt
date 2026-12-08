@@ -1,0 +1,143 @@
+# rental | Rental cars | 租车自驾
+@ rental-child-lock-rear-door-inside | 租来的车后门怎么只能从外面开 | Checking the rear child lock at the rental desk | 找到后门儿童锁，辨别中央锁与后排独立锁。
++ open from the inside | 从里面打开
++ child lock | 儿童安全锁
++ edge of the door | 车门侧边
++ test it while parked | 停着车时试一下
+> My friend couldn't open the back door from inside. I opened it for her from the outside. Does that mean the handle is broken?
+< It sounds like the child lock is on. The central lock can be off and the rear door can still be locked from the inside.
+> I looked for a button by the window switches. The button there seems to stop the back windows from opening, not the doors.
+< That's the window lock. On this car the child lock is a little switch on the edge of each back door. You can see it when the door is open.
+> There it is. We don't have children with us. Does the other back door change too if you switch this one off?
+< No, these two are separate. I'll check both while we're parked and make sure each opens from the inside.
+> Thanks. I don't want my friend to find out only after we've pulled up somewhere and I'm already carrying the bags.
+< We'll try it now. Close this door, ask her to pull the inside handle once, then repeat on the other side.
+? Where is the child lock on this car? | On the edge of each back door.
+? Will changing one rear door also change the other? | No, they are separate.
+! Tell the rental desk the rear door opens only from outside. | The back door opens from outside, but not from inside. Could you check the child lock?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-coffee-stamp-card-same-branch | 咖啡盖章卡换一家店能用吗 | Using a stamp card at a coffee shop | 区分同品牌分店与同一门店，确认使用规则。
++ stamp card | 集章卡
++ count towards | 算作
++ this branch only | 仅限本店
++ redeem the card | 用卡兑换
+> I've got eight stamps on this card. I picked it up at a shop with your name on the sign, but it was across town. Can I use it here?
+< Let me check the back. This card says Riverside Branch Only, so you'll need to redeem it at the shop by the river.
+> I thought I could finish the card anywhere with the same sign. How many more stamps do I need before I can get a free coffee?
+< There are two empty spaces on this card. Once they're both filled, you can get a regular hot coffee.
+> I won't be back across town until Sunday. If I buy two coffees here, can the receipt count towards the card later?
+< Not on that card. You can start a separate card here if you like, but there's no need if you're just passing through.
+> I'll keep the old one and have one coffee today. I thought the number printed at the bottom was the date it expires.
+< That's the shop's phone number. The expiry date is beside the last stamp box. Your card is good until the end of the month.
+? Where can you redeem this card? | At the Riverside branch.
+? How many more stamps are needed? | Two.
+! Ask if a receipt from another branch can be added to the stamp card. | Can I use this receipt to add a stamp at the Riverside branch?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-water-brush-fill-handle | 买旅行水彩笔时分清储水笔和普通笔 | Choosing a water brush for a travel sketchbook | 请店员演示储水笔，确认笔头大小和收纳方式。
++ water brush | 储水画笔
++ fill the handle | 往笔杆里加水
++ a finer tip | 更细的笔头
++ put the cap back on | 把笔盖盖回去
+> I want to sketch outside without carrying a cup of water. Do both of these brushes hold water in the handle?
+< Only the clear one holds water. The wooden one is a regular brush. You have to dip that one in a cup.
+> The clear one has a large tip. Most of my sketches are small. Is there a finer one that still has the same kind of handle?
+< Yes. Here is the small round tip. Unscrew the handle to fill it, then press the sides gently to send water through the brush.
+> Could you show me how much to squeeze? I don't want a big drop on the page the first time I try.
+< Try one gentle squeeze over this scrap paper. When the tip is damp, wipe it once on a tissue before picking up color.
+> That's easy. After I finish a sketch, do I have to empty it before I put it into my bag for the walk back?
+< Put the cap back on first and carry it upright. I would empty it if you're going to pack it flat in your suitcase.
+? Which brush holds water? | The one with the clear handle.
+? Where should you try the first squeeze? | Over the scrap paper.
+! Ask for a fine water brush you can use away from a table. | Do you have a fine water brush I can fill for sketching outside?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-park-badminton-rotate-doubles | 公园有人打羽毛球，怎么问能不能加入 | Joining a casual doubles game | 问清怎么轮换、能否借拍、还有几分换人。
++ join the next round | 参加下一轮
++ rotate in | 轮换上场
++ spare racket | 备用球拍
++ a point to go | 还差一分
+> Are you playing a private game, or can someone visiting the park join in? I used to play doubles, but I didn't bring a racket today.
+< You can join the next round. We have a spare racket on the bench. It belongs to the group, so just put it back when you're done.
+> Thanks. I'm not sure which side is waiting to play. Are the two people by the tree in line ahead of me?
+< They're watching. The next player waiting is the woman in the blue cap. You can join her on the same side.
+> How long is a round here? We used to play to twenty-one, but I heard someone call out ten just now.
+< We play to eleven when other people are waiting. There's one point to go if the pair serving wins it. Then two players come off and two rotate in.
+> Got it. I'll wait off the court until they wave us in. Are you using a white shuttle or should I look for a yellow one?
+< We use the yellow one here because it stands out in the shade. Leave the white ones in the tube for the other court.
+? Who will be your partner? | The woman in the blue cap.
+? What score do they play to when people are waiting? | Eleven.
+! Ask to join the next doubles game and borrow a racket. | Could I join the next doubles game and borrow a spare racket?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-power-card-slot-spare-key | 拔房卡就断电，能换张取电卡吗 | Using the room power slot without losing a key | 区分取电卡和房门卡，问清离房后哪些插座仍有电。
++ card slot | 插卡槽
++ the power cuts out | 电源断掉
++ keep it plugged in | 保持插着
++ a card just for the slot | 专门插槽里用的卡
+> I pulled the room key out of the slot and the lights went off. Does that also stop my phone charging at the desk?
+< It stops most of the outlets in that room. The one by the fridge stays on, but the desk outlet doesn't.
+> My partner is in the room while I go downstairs. We only got one key, so I can't leave it in the slot and take it with me.
+< I can give you a separate card just for the slot. It won't open your door, so keep the marked room key with you.
+> Right. If we both go out for the afternoon, are we meant to leave that spare card in so the phone keeps charging?
+< Please take it out when the room is empty. You can move the charger to the outlet by the fridge, or take the phone with you.
+> Do I need to wait after pushing the slot card in? I thought it didn't work because the lights didn't immediately come back yesterday.
+< Push it in all the way, then give it a few seconds. If the lights still don't come back, give reception a call.
+? Which outlet stays on when you pull the card out? | The one by the fridge.
+? Can the separate slot card open the room door? | No, use the marked room key.
+! Ask for a separate card to keep the power on while someone is in the room. | Could I have a separate card for the power slot? My partner is staying in the room.
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-museum-wet-umbrella-token-same-rack | 博物馆湿伞挂架要拿号牌 | Leaving a wet umbrella at the museum entrance | 认清挂架号牌和出口位置，离开时拿回自己的伞。
++ umbrella rack | 雨伞架
++ take the number token | 拿走号牌
++ same number | 同一个号码
++ come back through the lobby | 回到大厅
+> My umbrella is still dripping. Can I take it into the gallery if I leave it folded, or do you have somewhere to put it?
+< Leave it in the stand by the door. Choose an empty slot and take the number token hanging on that slot.
+> The last time I used a stand like this, there was one big space for everyone. Do I need to put any money in this one?
+< No, it's free. The token is only so you can match it to your umbrella slot when you get back.
+> I have slot seventeen. The gallery map shows a different exit on the far side. Can I get back here without walking through all the rooms again?
+< Yes. At the last room, follow the signs for the shop, not the outside exit. The shop corridor brings you back to this lobby.
+> Great. I'll put the token in my zipped pocket. Should I hand it back to you after I collect the umbrella?
+< Just hang it on slot seventeen again. When the next person sees that the slot is empty and its token is there, they'll know they can use it.
+? Does this stand take money? | No, it is free.
+? Which signs lead back to the umbrella rack? | The signs for the shop.
+! Tell the attendant your umbrella is wet and ask where to leave it. | My umbrella is still wet. Where should I leave it before going in?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-borrow-walking-poles-rubber-tips | 借登山杖先问路面配哪种杖头 | Borrowing walking poles with the right tips | 问清橡胶套的用途和归还时怎么交接。
++ walking poles | 登山杖
++ rubber tips | 橡胶杖头套
++ paved path | 铺装小路
++ hand them back | 归还
+> Can I borrow a pair of walking poles for the lake path? The pair by the door has little rubber covers over both tips.
+< Yes. Leave the rubber tips on for the paved part. They are quieter on the paving and help protect the wooden bridge.
+> Is the whole route paved? The map makes the far end look like a trail through grass.
+< The loop by the water is paved. The shortcut over the hill is grass and dirt. If you're doing the loop, there is no need to take the covers off.
+> I'll stay by the water. The two poles look different lengths right now. Is that because they're meant for two different people?
+< No, the last person didn't reset them. I'll set them to the same length and ask you to try a few steps in the courtyard.
+> Thanks. If the path is wet when I come back, should I dry the poles in my room before I hand them back?
+< Bring them straight to this desk. Just tell us if a rubber cover is loose or has come off. We'll clean them here.
+? Which route stays on paved paths? | The loop by the water.
+? Should you dry the poles in your room first? | No, return them straight to the desk.
+! Ask whether to leave the rubber tips on for your route. | Should I leave the rubber tips on for the paved loop by the lake?
+
+# trains | Rail travel | 铁路与长途
+@ trains-platform-pass-assist-friend | 不坐车，只送人上站台怎么办 | Asking for a platform pass to help a friend | 分清站台通行凭证和乘车票，确认从同一闸机出来。
++ platform pass | 站台通行证
++ help with the bags | 帮忙拿行李
++ beyond the gates | 闸机里面
++ scan out | 扫码出站
+> My friend has a ticket, but I don't. I want to carry her bag as far as the platform, then come straight back out. Where should I ask?
+< This station can issue a platform pass at the staffed gate. You'll both enter there, but she uses her train ticket and you use the pass.
+> Can I apply at the machine instead? The queue at the staffed gate looks much longer.
+< The machine only sells train tickets. Go to the left end of the queue, where there is a sign for help and short visits.
+> Her train leaves in fifteen minutes. Can I step onto the train for a moment to put the bag inside, or is the pass just for the platform?
+< It's for the platform only. If she needs help getting the bag onto the train, ask the member of staff by the carriage door.
+> All right. When I come back, should I keep the pass or feed it into the exit machine like a normal ticket?
+< Come back through the same staffed gate and show it to the person there. They will scan you out.
+? Where can you get a platform pass? | At the staffed gate.
+? Can you get onto the train with the pass? | No, it is only for the platform.
+! Ask to accompany a friend to the platform without taking the train. | Can I get a platform pass to help my friend with her luggage? I'm not taking the train.
