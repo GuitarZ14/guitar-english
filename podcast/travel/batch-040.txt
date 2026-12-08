@@ -1,0 +1,143 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-slippers-room-only-pool-deck | 酒店纸拖鞋能穿去泳池吗 | Checking which slippers to wear to the pool | 问清房间拖鞋与泳池湿区的区别。
++ room slippers | 客房拖鞋
++ pool deck | 泳池池边
++ thin soles | 薄鞋底
++ change at the pool | 到泳池再换
+> I found a pair of slippers wrapped in paper in my room. Can I wear them downstairs to the pool, or are they only for the room?
+< Those are room slippers. They have thin soles and aren't meant for wet floors. Please wear your shoes down to the pool entrance.
+> I have a pair of rubber sandals in my bag. Can I change there, or is there a rule against taking outside shoes into the changing room?
+< Change on the bench just inside the entrance, before you cross the blue line. The lockers are on the dry side, next to that bench.
+> I'll bring a small bag for my shoes. Do I need to pay for a locker, or can I just use my room card?
+< Pool guests can borrow a locker key at the desk. Show your room card there, but don't leave it with us.
+> And after I swim, should I leave the sandals in the changing room when I go to the shower?
+< You can wear them in the shower area. Dry your feet before you put your regular shoes back on.
+? Which slippers are not meant for wet floors? | The thin room slippers.
+? Where do you borrow a locker key? | At the pool desk.
+! Ask where you should change into rubber sandals. | Where should I change into my rubber sandals for the pool?
+
+# rental | Rental cars | 租车自驾
+@ rental-passenger-seat-bag-chime | 副驾驶没人，安全带为什么一直响 | A bag triggering the passenger seat reminder | 停稳后把包换到安全位置，再确认提示是否解除。
++ seat belt reminder | 安全带提示
++ passenger seat | 副驾驶座
++ pull over safely | 安全靠边停
++ secure the bag | 把包放稳
+> A seat belt light came on while I was driving alone. I pulled over safely. My belt is still clicked in, but I've got a heavy bag on the other seat.
+< The passenger seat sensor may be picking up the bag. With the car parked, take the bag off the seat and put it somewhere it won't slide around.
+> The bag has my camera in it. I don't want it rolling around in the trunk. There is a storage net on the left side. Is that for holding bags still?
+< Yes. Use it if the bag fits, or put the bag flat against the side so it stays put. Keep the driver's footwell clear.
+> I moved it to the trunk and the passenger light is off now. I wasn't sure whether to buckle the belt around the bag instead.
+< Moving it was the better choice. Don't cover up the alert or turn it off. It still needs to work when someone sits there.
+> I'll leave the seat clear. If it comes back on when there's nothing on the seat, should I call you again?
+< Yes. Pull over somewhere safe first, then call. We'll check the car, rather than guessing why the alert came back.
+? What may have triggered the seat sensor? | A heavy bag on the passenger seat.
+? What should the driver do before calling if it happens again? | Pull over safely.
+! Tell the rental desk the seat belt reminder is on although you're driving alone. | I'm alone in the car, but the passenger seat belt light came on. I'm parked safely now.
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-takeaway-cups-mark-hot-and-decaf | 三杯外带咖啡怎么认哪杯是低因 | Checking labels on several takeaway cups | 认杯盖贴纸，不靠在杯托里的位置猜。
++ decaf | 低咖啡因咖啡
++ mark the lid | 在杯盖上作标记
++ cup carrier | 杯托
++ double-check the order | 再对一下订单
+> I ordered three coffees, and the cups look the same. One should be decaf and one should have oat milk. How can I tell them apart?
+< Look at the little stickers on the lids. The cup marked D is the decaf. The one marked O has oat milk.
+> The third lid has no sticker. Is that the regular coffee with milk, or is one of the labels missing?
+< It's the regular one with dairy milk. I can write “regular” on its lid so all three are marked.
+> Please do. I'm handing the drinks out at the station, and the cups will probably get moved around in the carrier on the way.
+< I'll also close the little openings with stoppers. You can take those out when you're ready to drink; the labels stay on the lids.
+> One more thing: the decaf was meant to be the small one. They look close in size from the top. Could you double-check?
+< Yes. The paper sleeve hides the bottom, but the D cup is the small size. I'll put it in the snug corner of the carrier.
+? What letter marks the oat-milk cup? | O.
+? Is the cup marked D the small size? | Yes, it is the small decaf.
+! Ask the barista to label the three lids. | Could you mark all three lids so I can tell the drinks apart?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-community-garden-herbs-ask-first | 社区花园的香草能摘一点吗 | Asking what visitors may pick in a community garden | 分清私人小块和共享香草，先问再动手。
++ community garden | 社区花园
++ shared planter | 共享种植箱
++ pick a few leaves | 摘几片叶子
++ leave the stems | 留下茎
+> This mint smells lovely. I see a board that says visitors are welcome, but I don't know if that means I can pick any.
+< The small plots with names are looked after by individual neighbors. The barrel by the gate is shared. Visitors can pick a few leaves from that one.
+> There are two barrels by the gate. One has mint and one has something that looks like parsley. Which one is the shared one?
+< The near one with the green sign is shared. The taller one belongs to the café next door, even though there is no fence between them.
+> I'd like just enough for a cup of tea back at the hostel. Should I take an entire stem or only a couple of leaves?
+< A few leaves are fine. Leave the stems so the plant can keep growing. If you want a bigger bunch, ask on Saturday when the gardeners are here.
+> Thanks. I'll take two leaves, and I'll leave the blue flowers alone. They look like they might be planted for the bees.
+< That's right. You can sit on the bench to smell them or take a photo without picking them.
+? Which planter is shared? | The nearer barrel with the green sign.
+? Should you pick a whole stem for one cup of tea? | No, take only a few leaves.
+! Ask whether a shared planter is open to visitors. | Is this the shared planter? May I pick just a few leaves?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-museum-stamp-trail-ink-dry | 博物馆集章册怎么印才不糊 | Using a museum stamp trail booklet | 找到适合盖章的纸面，问清未集齐能不能离馆。
++ stamp trail | 集章路线
++ ink pad | 印泥盒
++ let the ink dry | 等墨迹干
++ blank square | 空白方格
+> I picked up a stamp booklet at the entrance. The stamp by the model ship has a little ink pad beside it. Do I stamp the printed picture or the empty box?
+< Use the empty box with the number two. The picture tells you which stamp belongs on the page.
+> I pressed twice and got a darker mark, but some ink came through onto the opposite page when I closed the book.
+< Press once, lift the stamp straight up, and let the ink dry before you turn the page. We have scrap paper here if you want to try it.
+> The upstairs room is closed, and I think the number three stamp is there. Does that mean I can't finish the booklet today?
+< They moved that stamp to the front desk today. You don't need to go upstairs. Ask for the one with the lighthouse on it.
+> Great. If I decide not to collect all of them, can I still keep the booklet? I like the drawings.
+< It's yours to keep, finished or not. Just leave the stamp and the pad by the model.
+? Which box gets the ship stamp? | The empty box numbered two.
+? Where is the lighthouse stamp today? | At the front desk.
+! Ask whether you can keep a booklet with missing stamps. | Can I keep this booklet if I don't collect all the stamps?
+
+# trains | Rail travel | 铁路与长途
+@ trains-small-bin-under-table-rubbish-trolley | 火车上的小垃圾桶是拉开还是掀开 | Finding where to put rubbish on a train | 分清小垃圾盒、分类标记与经过的清洁推车。
++ pull-out bin | 抽拉式垃圾盒
++ plain paper | 普通纸
++ rubbish trolley | 收垃圾的推车
++ keep the aisle clear | 不挡过道
+> Where should I put my empty sandwich bag? There is a small flap under the table, but I don't know if it's a bin or part of the seat.
+< That's a pull-out bin. Use the handle at the bottom. Don't try to lift the tabletop.
+> I see a paper symbol inside. My bag is paper with a clear plastic window. Does that go in here as well?
+< Please keep that one for the rubbish trolley. Use the small bin for plain paper like the receipt, without food or drinks on it.
+> Does the trolley come through before the next stop? That's where I'm getting off.
+< It should pass in a few minutes. If it hasn't come by your stop, take the bag with you and use the bin at the station.
+> I'll keep it in my tote for now. I also have a bottle with a little juice left, so I won't put that into the small bin either.
+< Good. Close the pull-out bin after you use it, so it doesn't stick into the aisle.
+? Where is the handle for the small bin? | At the bottom of the flap.
+? What should you do if the trolley hasn't passed by your stop? | Take the bag off and use a station bin.
+! Ask where to put a takeaway bag on the train. | Is this the right bin for my sandwich bag, or should I wait for the trolley?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-scale-pan-digital-luggage-test | 买便携行李秤先试怎么扣上 | Trying a handheld luggage scale in a shop | 看懂挂带、锁定读数和测量单位。
++ luggage scale | 行李秤
++ loop the strap through | 把带子穿过去
++ hold it steady | 保持稳定
++ lock the reading | 锁住读数
+> I want a scale I can take on a trip. This one is small, but it doesn't have a hook. How do I attach it to my suitcase?
+< Loop the belt through the suitcase handle and clip it back onto the scale. Try it with this light display bag first.
+> I lifted the bag and the numbers jumped. Do I have to read the screen while I'm holding it in the air?
+< Hold it steady until it beeps. Then you can put it down. The display will keep the final reading for a few seconds.
+> It says nine point two pounds. My airline gives the limit in kilograms, so I'd rather see the weight that way.
+< Use the unit button while the bag is on the floor. Select kg, then weigh it again.
+> That's easier. I'm not going to lift my big case in the shop, but can I see how the strap comes off when I'm done?
+< Press the clip to open it and slide the belt out of the handle. Keep the strap with the scale, so you don't leave it on the case.
+? What tells you the reading has locked? | The scale beeps.
+? Which unit does the traveler's airline use? | Kilograms.
+! Ask if you can try a luggage scale with a light bag. | Could I try this luggage scale with a light bag first?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-public-benches-wet-paint-tape | 公园的长凳围了带子，哪张还能坐 | Finding a dry place to sit in a park | 区分刚刷漆与下雨湿，确认可坐的位置。
++ wet paint | 油漆未干
++ taped off | 用带子围住
++ sit under the shelter | 坐到棚下
++ dry off | 擦干
+> Is this bench closed because of the rain? It looks dry now, but there is a yellow ribbon tied across the seat.
+< No, it was painted this morning. Leave the ribbon where it is. The benches we haven't painted are under the shelter.
+> I can see two benches under there. One has a shiny patch in the middle, though. Is that paint too?
+< That's rainwater from a drip in the roof. The bench at the far end is dry. Look for the blue sign next to it.
+> Thanks. I only need a place to sit for a few minutes and sort my map. Are we allowed to use that little table as well?
+< You can use the table. The corner closest to the path is still wet, so put your map on the other side.
+> I'll do that. My friend is coming later. Should I tell her to look for the shelter opposite the fountain?
+< Yes. Tell her the west side of the fountain, where the shelter has a blue sign. There is another shelter across the lawn.
+? Why is the first bench taped off? | It was painted this morning.
+? Where is the dry bench? | At the far end under the shelter, beside a blue sign.
+! Ask which bench is safe to sit on. | Which bench is dry and okay to sit on?
