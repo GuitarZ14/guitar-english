@@ -1,0 +1,143 @@
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-skate-rental-one-heel-lifts | 租冰鞋时一只脚后跟总抬起来 | Trying a different pair of rental skates | 试穿左右脚，说明哪只鞋松，再确认换鞋会不会扣掉上冰时间。
++ my heel lifts | 我的脚后跟会抬起来
++ the same size in a different pair | 同一码的另一双
++ lace them up | 把鞋带系好
++ counts from your first scan | 从首次扫码开始计时
+> I think one of these rental skates is too loose. The left boot feels fine, but my right heel lifts when I bend my knees. Should I try a smaller size?
+< Let's try the same size in a different pair first. These boots are a little worn inside, and a smaller one might squeeze your toes.
+> Can I stand up to check them? I couldn't really tell how the first pair felt while I was sitting on the bench.
+< Yes, once you lace them up, stand on the black rubber mat behind the bench. Keep the blade guards on until you get to the ice entrance.
+> This pair feels much better. Do I need a new ticket because you changed the skates? I bought a forty-minute session at the desk.
+< No, keep that ticket. Your session counts from your first scan at the ice entrance, not from when you pick up the skates.
+> Great. The sign near the gate says everybody has to leave the ice at five. It's just after four now, so there's plenty of time.
+< Right. Bring both blade guards back with the skates when you're done. There's a separate return shelf beside the rental desk.
+? Which heel lifts in the first pair? | The right heel.
+? When does the session start? | At the first scan at the ice entrance.
+! One skate feels loose but the other fits. Ask to try another pair in the same size. | My left skate feels loose. Can I try another pair in the same size?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-shower-squeegee-not-floor | 这把小刮水器是擦玻璃的，不是拖地的 | Asking what a shower squeegee is for | 问清浴室工具的用途，发现积水时知道该怎么描述。
++ a small rubber blade | 小橡胶刮条
++ pull it down the glass | 沿玻璃往下刮
++ a puddle outside the shower | 淋浴区外的一摊水
++ the bottom seal | 底部密封条
+> There's a tool with a small rubber blade hanging inside my shower. Do you use that to push water across the floor, or is it for the glass?
+< It's for the glass. If you want to use it, pull it down the glass after your shower, then hang it back by the handle.
+> That makes sense. The bathroom has a small puddle outside the shower, though. It seems to come from under the door, not from the glass itself.
+< The squeegee won't solve that. I can send someone to check the bottom seal. Are you still in room two fourteen, next to the stairs?
+> Yes. I'm going out to dinner at seven. Could you check it after that? I'd rather not have a repair while I'm getting ready.
+< I'll put down any time after seven fifteen. For now, I've got a dry bath mat here. We can replace the wet one before you go out.
+> Thanks. Please leave the dry one at the door if I'm on the phone. I can pick it up before I go downstairs.
+< Of course. Keep the shower door closed if you use it again before the check, and tell us if water still gets out.
+? What is the squeegee for? | The shower glass.
+? What part does the hotel plan to check? | The bottom seal.
+! Tell reception there's water under the bathroom door and give a time for a check. | Water is getting under the shower door. Could someone check it after six?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-shirt-hidden-spare-button | 衬衫的备用纽扣缝在洗标旁 | Finding the spare button on a shirt | 说明缺的是哪一种纽扣，先找备用扣，再选择换货或修补。
++ a cuff button | 袖口纽扣
++ sewn next to the care label | 缝在洗标旁
++ a full-size button | 正常大小的纽扣
++ put it on for you | 帮你把它缝上
+> I bought this shirt here yesterday. One cuff button is missing. The front buttons are all there, so I don't need a whole new set.
+< There's often a spare sewn next to the care label on the inside. Turn up the left side at the bottom and you should see two there.
+> I see them. One is bigger than the other. The one on the cuff looks like the small one, but I don't want to cut the wrong button off.
+< The little one matches the cuff. The full-size button is for the front. I can ask our alterations desk to put the spare on for you.
+> How long would that take? I'm leaving town this afternoon, but I could pick it up after lunch if the shop won't need me to stay.
+< Drop it off before noon and it will be ready at one. There's no charge for this because the shirt was missing a button when you bought it.
+> That's easier than finding another shirt. Do I need to bring the receipt again, or should I wait for a text when it's done?
+< I'll staple a little claim slip to this receipt. Just show the slip at the alterations desk. We don't send texts for small repairs.
+? Where are the spare buttons? | By the care label inside the shirt.
+? Which spare matches the cuff? | The smaller one.
+! A button is missing from the front of a shirt. Ask if it can be sewn on by tomorrow. | A front button is missing. Could you sew on the spare by tomorrow?
+
+# trains | Rail travel | 铁路与长途
+@ trains-dining-car-thermos-fill-level | 火车餐车能给保温杯添多少热水 | Getting a thermos refilled on a train | 问餐车能否给自己的杯子加热水，听清何时能去、能装多少。
++ fill my thermos | 给我的保温杯加水
++ leave the lid off | 先别盖盖子
++ just below the line | 到刻线下方一点
++ come back in ten minutes | 十分钟后再来
+> Can I get some hot water for tea? I have my own thermos, so I don't need a paper cup. I haven't opened my tea bag yet.
+< We can fill your thermos at the counter, but not while we're pulling out of the station. Can you come back in ten minutes?
+> Sure. Do you want me to bring it empty? There's a little cold water in the bottom and I can finish that at my seat.
+< Empty is best. Take off the lid before you hand it over. We'll fill it to just below the line inside, not all the way to the top.
+> Is that because the lid goes quite far into the bottle? I don't want it to overflow when I screw the top back on.
+< Exactly. We'll hand it back on the counter so you can close it there. You don't need to pay for hot water from the dispenser.
+> Good to know. Is this the only counter, or can I just ask the person with the snack trolley when they pass my seat?
+< Only here in car four. The trolley carries bottled drinks, not hot water. Once the train has settled into the journey, we'll be glad to help.
+? How long should the traveler wait? | Ten minutes.
+? What does the snack trolley not carry? | Hot water.
+! Ask for a little hot water and show where to stop filling your mug. | Could I have some hot water, please? Just below this line is enough.
+
+# transit | Getting around | 城市交通
+@ transit-ticket-machine-paid-paper-jam | 售票机扣款了，但车票卡在里面 | Reporting a ticket that did not print | 记下售票机编号，别立刻再刷一次，先问服务台怎么查。
++ the slot where tickets come out | 车票出口
++ the screen went back to the start | 屏幕回到首页
++ a pending payment | 一笔待处理的付款
++ a number on the side | 机身侧面的编号
+> I paid for a day ticket at that machine. The screen went back to the start, but nothing came out. I can see a bit of paper stuck inside the slot.
+< Please don't pull on the paper. Is it the machine near the lift, or the one closer to the street entrance?
+> The one by the lift. I took a photo of the number on the side. It says machine six, if that helps.
+< That helps. When did you pay? I can check that machine's last few sales. Did you use a bank card or cash?
+> Bank card, about three minutes ago. The app shows a pending payment. Should I buy a second ticket from another machine?
+< Not yet. I can see that the sale went through and the printer stopped. I'll print the same ticket at this desk without charging you again.
+> Thanks. Is it still good for the rest of today? I haven't used it yet, so I wasn't sure if the time changed.
+< Yes, the date and end time stay the same. Use the barcode on the new ticket at the gate and keep it until your last trip.
+? Which machine was it? | Machine six, by the lift.
+? Does the traveler need to pay again? | No, the desk will print the ticket.
+! Report an unpaid-looking ticket machine where your card was actually charged. | The machine took my card payment, but it didn't print a ticket. Can you check machine four?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-breaded-fish-sauce-vs-crumbs | 想点不裹面包糠的鱼，菜单上怎么看 | Asking for fish without a breadcrumb coating | 区分酱汁和裹粉，问清有没有同种鱼的烤制版本。
++ coated in breadcrumbs | 裹了面包糠
++ grilled without a coating | 不裹粉直接烤
++ the fish of the day | 今日供应的鱼
++ comes with the same sides | 配菜一样
+> I'm looking at the fish lunch. The picture shows something golden on top. Is that a sauce, or is the fish coated in breadcrumbs?
+< Those are breadcrumbs. That dish is fried with the coating on. The lemon sauce comes in a little jug next to the plate.
+> I like the fish, but I'd rather have it grilled without a coating. Could the kitchen do that with the same kind of fish?
+< Yes, the fish of the day is cod, and that's the same fish. The kitchen can grill a piece without the crumbs. It takes about five minutes longer.
+> That's fine. Does the grilled one come with the same sides? I'd like the potatoes and beans if they're available with it.
+< It normally comes with rice, but I can swap the rice for potatoes. The beans stay. I'll leave the lemon sauce on the side so you can add it yourself.
+> Perfect. My friend wants the one in the picture. Could you bring both plates together, even if mine finishes later?
+< Certainly. I'll ask the kitchen to wait on the fried one so neither plate has to sit before it comes out.
+? What's golden on the fish in the picture? | Breadcrumbs.
+? Which side will be replaced? | The rice.
+! Ask whether the kitchen can grill a piece of fish without a coating and serve the sauce separately. | Could you grill the fish without the coating and put the sauce on the side?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-waterproof-phone-pouch-dry-test | 下水前先检查防水手机袋有没有漏 | Testing a phone pouch before using it | 学会听懂封口折法和纸巾检查，分清湿的是外面还是里面。
++ fold the top over twice | 把袋口折两次
++ press across the seal | 沿封口按紧
++ a dry tissue inside | 里面放一张干纸巾
++ wipe the outside first | 先把外面擦干
+> I bought this phone pouch for a boat tour. The top has two clips, but the instructions are tiny. Do I just click them together?
+< Press across the seal first, all the way to both ends. Then fold the top over twice and close both clips. One clip on its own isn't enough.
+> Could I test it here without putting my phone in? I'd rather find out that it leaks while the phone is still in my bag.
+< Put a dry tissue inside and close it. Hold the empty pouch under water in this basin for a short time, then take it out.
+> The outside is dripping now. If I open it like this, a drop might fall in even if the seal worked, right?
+< Right. Wipe the outside first, especially around the clips. Open it on the dry part of the counter, then check the tissue.
+> The tissue is dry. The boat guide said we could get splashed, but I'm not planning to take photos under the water.
+< Good. A quick test can catch a bad seal, but it doesn't prove the pouch is safe for diving. Check its label and stick to the stated limits.
+? How many times should the top be folded? | Twice.
+? Why wipe the outside before opening? | To keep drops from falling in.
+! Ask how to test a new pouch without putting anything valuable inside. | How can I test this pouch before I put my phone in it?
+
+# devices | Devices | 网络与设备
+@ devices-print-kiosk-paper-size-fit-margin | 打印行程单时，别让右边的字被切掉 | Keeping the edge of a printout from getting cut off | 先看预览，区分按原尺寸和适应纸张，确认缩放后仍能扫码。
++ the right edge is cut off | 右边缘被切掉了
++ print at actual size | 按原尺寸打印
++ fit to page | 适应页面
++ a little white space | 一点白边
+> I'm printing my ferry confirmation, but the preview cuts off the right edge. Part of the barcode is outside the page. Is something wrong with the file?
+< The file is probably fine. Look at the size options under the preview. It looks like you chose to print at actual size.
+> I did. The original page says A four, but this printer is set to letter paper. Will changing the size on the screen put different paper in?
+< No, this tray only has letter paper today. Leave the paper setting alone and choose fit to page. Check that the whole barcode now sits inside the white border.
+> It does. There's a little white space above and below the text now. Is that all right, or have I made the barcode too small?
+< That's fine for a small change like this. Print one copy first. If the black bars look clear on paper, you'll have a backup for your phone.
+> One copy is enough. Do I choose color for this, or does the printer charge less for black and white?
+< Use black and white for this document. It costs twenty cents, and you can pick it up in the lower tray as soon as it comes out.
+? Which size option keeps the barcode inside the page? | Fit to page.
+? How much is the recommended print? | Twenty cents.
+! The edge of your reservation is missing in the preview. Ask for help printing it on the paper available. | The right edge is cut off. How do I fit this reservation onto the paper that's in the printer?
