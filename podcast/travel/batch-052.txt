@@ -1,0 +1,142 @@
+# shopping | Shopping and payment | 购物与付款
+@ shopping-harmonica-key-matching-c-song | 买口琴前怎么确认是什么调 | Checking the key printed on a harmonica | 分清型号和调性，拿一把适合 C 调入门曲的口琴。
++ in the key of C | C 调的
++ stamped on the end | 刻在侧面末端
++ the model number | 型号编号
++ play along with the lesson | 跟着课程示范一起吹
+> I'm looking for a harmonica for a beginner lesson. The teacher says to get one in the key of C, but these boxes all seem to look the same.
+< The boxes share a design because they're the same model. Look for the key in the small square at the end, next to the barcode.
+> The card here says ten holes. Is that the way to tell this one is in C, or does nearly every box on this shelf say that?
+< Ten holes tells you the type of harmonica, not the key. This box has a C in the square. The box behind it is marked G.
+> Great. Once I take it out of the box, is the key still marked anywhere? My friend bought the same model in a different key.
+< It's stamped on the metal cover near the right end. Put your name on the case, too, so you don't mix them up at practice.
+> That makes sense. Can I buy this one sealed? I'll wait until the lesson to try it so I know I'm playing the first notes correctly.
+< This one's sealed. I'll check the label once more before I ring it up, so you take the C one home and can play along with the lesson.
+? Which key does the teacher ask for? | The key of C.
+? Where can the customer find the key on the instrument? | On the metal cover near the right end.
+! Ask the shop clerk for a sealed harmonica in the key of G. | Do you have a sealed one of this model in the key of G?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-room-service-tray-hallway-collection | 客房送餐吃完了，托盘放门外吗 | Arranging pickup for a room service tray | 问清何时来收托盘，别把热汤和餐盘放在狭窄走道。
++ clear the tray | 收走餐盘和托盘
++ leave it inside | 先放在房间里
++ block the hallway | 挡住走廊
++ ask for a pickup | 联系酒店来收
+> We finished our room service dinner. Should I put the tray outside the door? There's still half a bowl of soup on it.
+< Please leave it inside the room for now. The hallway on that floor is narrow, and a tray outside can get in the way of other guests.
+> We need the desk back to spread out a map. Could someone pick it up before we go down to the lobby in half an hour?
+< I can send someone in about fifteen minutes. They'll knock at your door first, so you don't have to leave the tray out as a signal.
+> Thanks. The tea cups on the tray are the ones from the room, not from the order. We'd like to keep those for later.
+< Take the cups off the tray and leave the plates and cutlery where they are. You can keep the little pot of tea, too.
+> Do I need to sign the slip again when the tray goes back? I already signed the one the server brought with our food.
+< No, we'll only be picking up the used dishes. If you've already gone when they knock, just ring us again when you get back.
+? Where should the guests leave the tray until pickup? | Inside the room.
+? Which items does the guest want to keep? | The room's tea cups.
+! You finished dinner and want the trolley collected before bedtime. Ask reception. | We're done with dinner. Could you send someone to clear the tray before we go to bed?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-salad-dressing-brought-two-jugs | 两份沙拉长一样，怎么分清哪份酱 | Telling two salad dressings apart at lunch | 认瓶子标签和酱汁颜色，避免把两份不同调味混起来。
++ salad dressing | 沙拉酱汁
++ the darker one | 颜色更深的那份
++ keep them separate | 分开放，不要混在一起
++ bring a fresh jug | 重新拿一壶来
+> We ordered two of the same salads, one with lemon dressing and one with balsamic. The bowls look the same, and there are two small jugs.
+< The dressings come separately so you can add as much as you like. The darker dressing is balsamic; the pale yellow one is lemon.
+> Okay. This jug has a dark mark on the handle, but the liquid inside is yellow. Do I go by the mark or by the color of the dressing?
+< Go by the liquid. The colored marks on the handles show which kitchen station the jugs came from. They don't say what's in them.
+> Good thing I asked. I think the darker one has a drop of the other dressing on its rim. Could we get a clean jug of balsamic?
+< Of course. I'll take this one back. I'll set the new balsamic jug beside your friend's bowl and leave the lemon one with you.
+> Thanks. Are the little dishes for bread, or should we use them to try a bit of dressing before pouring it over the salad?
+< They're for bread, but feel free to taste a little there first. I'll bring the bread when I come back with the dressing.
+? Which dressing is pale yellow? | The lemon one.
+? Where will the server put the fresh balsamic jug? | Beside the friend's bowl.
+! Ask which jug has the lemon dressing because you haven't poured anything yet. | Which jug has the lemon dressing? I'd like to check before I pour it on.
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-nature-center-bird-hide-sliding-window | 观鸟屋的窗能开吗，怎样不惊走鸟 | Opening a viewing flap quietly in a bird hide | 听清观察窗的开法、观鸟位置和什么时候该停在原地。
++ bird hide | 观鸟隐蔽屋
++ viewing flap | 可以开合的观察窗板
++ slide it open slowly | 慢慢滑开
++ stay behind the window | 留在观察窗后面
+> Is this little wooden building the place to watch birds? We can see the pond from the path, but we don't want to get any closer and scare them.
+< Yes, it's the bird hide. Take the last two seats on the left if you'd like to watch the reeds. The right side looks out over open water.
+> The window in front of the left bench is shut. Do we lift the flap all the way up, or leave it where it is?
+< That one slides sideways. Open it slowly, just wide enough for your binoculars. The little strip of felt along the track keeps it quiet.
+> There's a bird close to the reeds now. My friend wants to move to the better seat on the right. Is it okay if she walks over?
+< Wait until the bird swims past the reeds. If you stand now, you'll pass in front of the open window, and it may see you move.
+> All right, we'll stay where we are. Should we close our window again before we leave, even if somebody is still at the other end?
+< If nobody is taking your seats, slide your flap shut. Leave the other windows alone, and pull the door gently behind you on the way out.
+? Which side looks out over open water? | The right side.
+? When should the visitor change seats? | After the bird swims past the reeds.
+! You're inside the hide and the flap is closed. Ask the guide how to open it quietly. | Does this flap slide or lift, and how far should I open it?
+
+@ attractions-pressed-coin-machine-design-wheel | 纪念压币机是先选图案还是先投币 | Picking a design on a pressed-coin machine | 分清要压的硬币和机器收的费用，听清先选图案的顺序。
++ a pressed coin | 压成纪念品的硬币
++ line up the arrow | 把箭头对准
++ turn the handle | 摇动手柄
++ drop into the tray | 掉到下方的托盘里
+> I'd like to make one of these coins with the old bridge on it. The machine has two slots. Which one is for the coin that gets pressed?
+< The narrow slot on the left takes the copper coin you want to keep. The wider slot on the right takes the payment for using the machine.
+> Got it. Should I put both coins in right now? I haven't chosen a picture, and the arrow is halfway between the bridge and the tower.
+< Choose the picture first. Turn the small wheel until the arrow points right at the bridge. It should click when it's in the right place.
+> I heard the click. I've put the coins in, but I don't see a start button. Is the long handle what makes the machine work now?
+< Yes. Turn the handle in the direction shown by the painted arrow. Keep turning until your pressed coin drops into the little tray underneath.
+> There it is. It's longer than it was before. Can I take it out now, or does it need to cool down?
+< You can take it right away. If you want to make another one with the tower, line up that design before putting in any more coins.
+? Which slot takes the coin that will be pressed? | The narrow slot on the left.
+? What sound tells the visitor the design is in place? | A click.
+! Tell another visitor not to pay before selecting a picture. | Choose a design first. Turn the little wheel until the arrow lines up, then put the coins in.
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-dance-workshop-clean-indoor-shoes | 临时参加舞蹈体验课，户外鞋能进场吗 | Joining a dance class with clean indoor shoes | 问清舞室是要求专用鞋还是干净室内鞋，怎么参加第一段热身。
++ indoor shoes | 只在室内穿的鞋
++ scuff the floor | 在地板上蹭出痕迹
++ a spare pair | 一双备用鞋
++ join the warm-up | 跟着做热身
+> Hi, I'm here for the beginner dance session. I only brought the shoes I wore on the street. Can I use them in this room?
+< We'd rather you changed. The floor was just cleaned, and grit from outdoor shoes can scratch it. You don't need special dance shoes, though.
+> I could take these off. Is dancing in socks okay for the first lesson, or are they too slippery on that floor?
+< Skip the socks on their own. There's a shelf of loan shoes by the changing room. Pick a pair that fits and bring it here so I can note the size.
+> Thanks. I wear a thirty-eight at home, but some of those shoes are marked with letters. Which pair should I start with?
+< Start with the blue pair marked medium. Walk a few steps before the session. If your heel lifts when you walk, try the smaller pair.
+> This pair feels fine. I'm a few minutes late. Do I wait until the first song ends, or just join at the back?
+< Join the warm-up at the back. We'll start the steps from the beginning after that. When we're done, hand the shoes back at this desk.
+? Do visitors need special dance shoes? | No, clean indoor shoes will do.
+? Where can the visitor find loan shoes? | On the shelf by the changing room.
+! You brought only outdoor shoes. Ask the instructor what you can borrow. | I only brought street shoes. Do you have a clean pair I can borrow for class?
+
+# devices | Devices | 网络与设备
+@ devices-phone-camera-grid-and-horizon-level | 拍海平面总是斜，相机里的线怎么看 | Using the level guide when taking a travel photo | 区分取景九宫格和水平提示，用不改变构图的方式把海面拍平。
++ the horizon | 地平线或海天交界线
++ the grid lines | 取景网格线
++ the level guide | 水平提示线
++ straighten the shot | 把画面摆正
+> Could you show me something on this phone camera? Every photo I take of the sea looks tilted, even when the beach feels flat under my feet.
+< Turn on the level guide in the camera settings. On this phone, that's a different switch from the grid, which just helps you place things in the frame.
+> I have the grid on already and I like where the little boat sits. When I turn the level on, will it change where the camera crops the shot?
+< No, it just shows a short line near the middle of the screen. Tilt the phone a little until that line straightens and turns yellow.
+> I see it. The boat is still above the lower grid line. Should I take the picture as soon as the little line goes yellow?
+< Yes, if the rest of the picture looks the way you want. Try pressing the shutter without shifting your grip, so the phone doesn't twist again.
+> That looks much better. Does the yellow line get saved in the photo? I'd rather it didn't show in the picture I send home.
+< It's only a guide on the screen. Open the photo you just took and you'll see the boat and horizon without the yellow line.
+? What does the grid help you do? | Place things in the frame.
+? Does the yellow line appear in the saved picture? | No, it's only an on-screen guide.
+! You want to keep the boat in the same position while straightening the photo. Ask which guide to turn on. | Which setting shows whether the phone is level without changing the frame?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-laundromat-auto-dose-detergent-drawer | 自助洗衣机自动加洗衣液，还用自己倒吗 | Checking if the laundromat washer adds detergent | 认出自动投放标识，想用自己的洗衣液要换哪台机器。
++ detergent included | 已包含洗衣液
++ automatic dispenser | 自动投放装置
++ detergent drawer | 放洗衣液的抽屉
++ bring your own detergent | 自带洗衣液
+> I brought a little bottle of detergent, but this washer has a sign saying detergent included. Am I supposed to pour mine in anyway?
+< Not on this one. The machines with the green labels have an automatic dispenser. It adds detergent after the wash cycle starts.
+> That explains why I couldn't pull open the little drawer. Is there a way to turn the automatic detergent off? I prefer the unscented kind I brought.
+< You can't turn it off on the green machines. Use number twelve by the window; it has a white label and lets you add your own.
+> Found it. There are three spaces in this drawer. Which one do I use if I'm just running a normal wash?
+< Use the middle space, the one marked main wash. Follow the amount on your bottle. The small space with the flower is for fabric softener.
+> Okay. Will the price on the screen be for the wash alone, or is the dryer included if I want to use it afterward?
+< It's just the wash. The dryers are along the back wall, with separate prices on their own screens.
+? Which washers add detergent automatically? | The ones with green labels.
+? Where is washer twelve? | By the window.
+! You want to use your own unscented detergent. Ask for a machine without automatic dosing. | I'd like to use my own unscented detergent. Which machine can I use?
