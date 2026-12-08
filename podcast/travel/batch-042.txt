@@ -1,0 +1,143 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-shower-rubber-mat-hook | 酒店浴室两块垫子怎么用 | Using the Rubber Shower Mat | 分清淋浴里的防滑垫和门外擦脚的布垫。
++ rubber mat | 橡胶防滑垫
++ suction cups | 吸盘
++ face down | 朝下
++ hang it to dry | 挂起来晾干
+> There are two mats in the bathroom. One is folded by the sink, and the other is rolled up behind the door. Which one can go in the shower?
+< Use the rubber one behind the door. The cloth one goes just outside the shower, so you have somewhere dry to step when you get out.
+> I can feel one side is bumpy and the other side has small cups. Is the bumpy side supposed to touch the shower floor?
+< No, put the suction cups face down. Press the corners gently before stepping on the mat. If it still shifts when you press it, ask us for another one.
+> Thanks. Yesterday I left a cloth mat inside a shower, and it was wet all night. Do I leave this rubber one on the floor after I use it?
+< Please lift it and hang it to dry on the lower hook, not over the towel rail. It can drip into the shower there.
+> All right. If housekeeping takes the cloth mat tomorrow, can I get a clean one even if I still have clean towels?
+< Yes. Call the room desk and ask for a clean bath mat. They'll know you mean the cloth one, not another towel.
+? Which mat goes in the shower? | The rubber one behind the door.
+? Where should the rubber mat dry? | On the lower hook.
+! Ask for a fresh mat to step on outside the shower. | Could I have a clean cloth bath mat for outside the shower?
+
+# trains | Rail travel | 铁路与长途
+@ trains-sleeper-berth-reading-light | 夜车铺位的阅读灯在哪里 | Finding the Sleeper Reading Light | 只开自己的阅读灯，不误按车厢的服务按钮。
++ top berth | 上铺
++ reading light | 阅读灯
++ call button | 服务呼叫按钮
++ turn it toward the page | 把灯转向书页
+> Could you show me the reading light for the top berth? I want to read for a bit without turning the main light on again.
+< It's the small lamp by the pillow. The switch is underneath it. The round button beside the door is a call button, not a light switch.
+> I've found it. It seems bright even on its first setting. My friend is on the bottom berth and needs to sleep.
+< Turn it toward the page and away from the aisle. Try closing your curtain halfway. You can leave a little opening to reach your water bottle on the shelf.
+> Thanks. I leave the train early tomorrow. If I pull the curtain all the way across later, will the attendant still know which berth is mine?
+< Yes, the berth number is on the outside. If you want a wake-up knock, ask the attendant before midnight, while they're still making rounds.
+> I'll do that. Is there a quieter way to get them if I need help in the middle of the night? I don't want to wake everyone up.
+< Walk to the staff door at the end of the carriage if you can. Use the call button if you need help getting down from your berth.
+? Where is the light switch? | Underneath the lamp by the pillow.
+? When should they request a wake-up knock? | Before midnight.
+! Ask for a small reading light without waking your roommate. | Where's the reading light? I'd like to read without waking the person below me.
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-sundial-clock-difference | 院里日晷为什么比钟慢 | Reading the Courtyard Sundial | 看影子和刻线，分清太阳时间与手表时间。
++ the shadow falls on | 影子落在
++ the hour mark | 整点刻线
++ solar time | 太阳时
++ use your watch | 以手表为准
+> My watch says one fifteen, but this sundial's shadow is near twelve. Has the stone been turned around since it was installed?
+< No, it's in the right position. The sundial shows solar time at this spot. Your watch also uses the clock change for summer, so they don't have to match.
+> Where do I look first? I can see the wide shadow of the metal piece, but it covers more than one line.
+< Look at the sharp edge of the shadow, not the middle. On this dial the guide shows which edge to read. It sits between the twelve and one marks now.
+> There are some lines that don't point straight down like the others. Are those for half hours, or is that the other scale?
+< The short marks are the half hours. The diagonal line with the date next to it is a feature of this sundial. See the drawing on the small sign.
+> I'm meeting my group at the gate at two. I won't wait until the shadow reaches the two on this, then.
+< Right, use your watch for the meeting. The shadow may also disappear for a while if those clouds get any thicker.
+? Which part of the shadow should they read? | The sharp edge indicated on the guide.
+? Which time should they use for the group meeting? | The time on their watch.
+! Ask why a sundial doesn't match your watch. | Why does the time on this sundial look different from the time on my watch?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-trail-boot-brush-seeds | 走步道前怎么刷掉鞋底泥籽 | Using a Trail Boot-Cleaning Station | 看清干刷和备用工具的位置，把夹在鞋底的泥与种子刷掉。
++ boot brush | 刷鞋刷
++ stuck in the tread | 卡在鞋底纹路里
++ scrape off the mud | 把泥刮下来
++ use the handle for balance | 握住扶手站稳
+> This sign says to clean my shoes before I start the forest walk. Is this little metal frame a boot brush, or do I need to find water somewhere?
+< It's a dry brush. Please don't wet it. We ask hikers to remove mud and seeds that might have come from a different track.
+> The mud is mostly stuck in the tread by my heel. I tried rubbing my shoes on the grass, but that didn't reach the deep parts.
+< Hold the rail and pull the heel back over the stiff brush. If a clump still won't come out, use the scraper on the right of the frame.
+> Do I brush both shoes before and after the track? There is another sign on the way out, but I can't read it from here.
+< Yes, do both. The exit brush is next to the green post, just before the parking lot. You won't have to come back to this entrance.
+> Thanks. I've got a walking pole too, with a rubber tip. There was mud on it when I got out of the car.
+< Wipe the tip over the tray beneath the brush. That catches the dirt. Please don't knock the mud off on the plants beside the path.
+? Why do hikers clean their shoes here? | To remove mud and seeds brought from other tracks.
+? Where is the exit brush? | Next to the green post before the parking lot.
+! Ask how to clean mud out of your boot tread. | How do I get the mud out of the deep parts of the tread?
+
+# rental | Rental cars | 租车自驾
+@ rental-rear-washer-separate-control | 后窗喷水要用哪个拨杆动作 | Finding the Rear Window Washer | 停车后确认后窗喷水位置，不把前后雨刷弄混。
++ rear window washer | 后窗清洗喷水
++ the rear wiper | 后雨刷
++ hold it for a moment | 保持一小会儿
++ let go | 松手
+> I'm picking up this car, and the rear window is dusty. I can turn the back wiper on, but how do I spray water on the back instead of the front?
+< These controls differ by model. In this car, the small ring on the end of the right lever controls the back. Leave the car parked while you try it.
+> I can see a window symbol and a little set of drops. Is the one with no drops only for the wiper?
+< Yes. The mark with drops is the washer. Turn the small ring to that mark and hold it for a moment. It should spring back when you let go.
+> It worked, and the wiper went across the glass a few times. Will it keep moving after I turn the ring back to off?
+< It finishes its last sweep and then stops. If you hear the pump but nothing comes out, stop trying and tell the desk rather than holding the ring down.
+> Good. I'll check the rest of the windows before I leave. Should I come back here if the washer stops working later today?
+< Call the number on the rental slip first. They can tell you where their nearest desk is. It's on the second line under the address.
+? Which control sprays water on the rear window in this car? | The small ring on the end of the right lever, turned to the drops.
+? Where can they find the rental phone number? | On the second line under the address on the rental slip.
+! Ask a rental clerk to show you the rear washer while the car is parked. | Could you show me the rear window washer before I drive off?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-rehearsal-shared-music-stand | 排练室谱架怎样借用 | Borrowing a Music Stand for a Jam | 临时加入合奏，把谱架调到两个人都看得见。
++ music stand | 谱架
++ share one stand | 两个人共用一个谱架
++ turn the top toward you | 把谱面转向你
++ fold it away | 折起来收好
+> Are those music stands for everyone? I brought my guitar, but my chord chart is on paper and I don't want to put it on the floor.
+< Use the black one by the wall. The tall silver one belongs to the keyboard player, so leave that one where it is.
+> Thanks. Could we share one stand? I can see it from this chair, but I think you're too far to the side to read the small letters.
+< Slide it between the chairs and turn the top toward you a little. I'll move my chair closer. Then we can both see the last line without leaning forward.
+> This is good. The pages keep closing when I turn to the second one. Have you got a clip that's light enough for this stand?
+< There are two plastic clips in the little tray under the amplifier. Use one on each side. The metal clips are too strong for the bottom lip of this stand.
+> After we finish, should I leave the stand open for the next group, or fold it away? Our slot ends at nine.
+< Fold it and put it back by the wall. Leave the clips in the tray. The next group is coming with their own stands.
+? Which stand can the visitor borrow? | The black one by the wall.
+? Where are the clips? | In the little tray under the amplifier.
+! Ask to share a stand so that both players can see a chord chart. | Could we move the stand between our chairs so we can both see the chord chart?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-skewer-ends-color-bill | 竹签末端颜色怎么结账 | Counting Skewers at the Noodle Counter | 吃完留下竹签，按颜色结账。
++ keep the skewers | 留下竹签
++ the colored end | 带颜色的一头
++ pay at the counter | 到柜台结账
++ a separate plate | 单独的小碟
+> I got noodles and three skewers from the hot counter. Do I pay for the skewers now, or bring my bowl to the cashier when I'm done?
+< Pay at the counter when you've finished. Keep the skewers, though. We count them by the colored end, because some are a different price.
+> I have two with a blue end and one with a red end. Are the colors for the price, or do they tell me what kind of meat is on them?
+< Here they show the price. Check the label by the tray to learn what's on the skewer. A blue mark doesn't tell you whether there's meat or not.
+> My friend may get some skewers too, but we're paying separately. Can we put the used ones on the same plate if we remember how many we each had?
+< Please use a separate plate for each bill, so we can count the colors correctly. There are small plates next to the chopsticks.
+> Good. Do you need the noodle bowl back as well? I could leave it over with the dishes instead of carrying it up here.
+< Leave the bowl by the dishes. Bring just the small plate with the skewers and tell the cashier which noodles you ordered.
+? Why does the staff count the colored ends? | Because the colors show different prices.
+? What should they bring to the cashier? | The small plate with the skewers.
+! Ask how to keep two people's skewers separate for the bill. | We're paying separately. Should we put our used skewers on two plates?
+
+# transit | Getting around | 城市交通
+@ transit-pedestrian-canal-towpath-exit | 沿运河抄近路，在哪个出口上去 | Leaving the Canal Towpath for the Street | 看到桥不等于能上街，听清哪座桥旁边才有出口。
++ the towpath | 运河边步道
++ go up to street level | 上到街面
++ the first bridge | 第一座桥
++ the narrow ramp | 狭窄的坡道
+> Does this path by the canal take me toward the market? The map shows a short walk, but it looks like the street is well above the water.
+< Yes. Follow the towpath with the water on your right. You'll cross under two bridges before you can go up to street level.
+> The first bridge has steps on the far side in this photo. Is that a public exit, or does it end at the old house?
+< Those steps go to a private door. Keep going to the stone bridge after that. You need the narrow ramp beside it, not the broad steps by the water.
+> Is the ramp hard to see? I have a small suitcase and would rather not try to carry it up steps in the rain.
+< Look for a red arrow at the bottom of the ramp. It says Market Street. Take it slowly if it's wet. It comes out behind the bakery.
+> So once I'm up by the bakery, should I turn left to get to the covered part of the market?
+< Turn right instead. The left entrance is closed on weekdays. The right one has a clock over the door and a place to put umbrellas by the stalls.
+? Which way should the water be as they walk? | On their right.
+? How do they get up to the street? | Take the narrow ramp by the stone bridge.
+! Ask whether a route from the towpath has steps or a ramp. | Is there a ramp up to the street, or do I need to use the steps?
