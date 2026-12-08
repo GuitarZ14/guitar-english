@@ -1,0 +1,142 @@
+# food | Restaurants | 餐厅与咖啡店
+@ food-hot-pot-two-broths-divider | 鸳鸯锅的隔板会不会串味 | Ordering Two Broths in One Hot Pot | 同一口锅点一辣一清，问清汤底、勺子和添汤方式。
++ a divided pot | 中间有隔板的锅
++ mild broth | 清淡汤底
++ keep the ladles separate | 汤勺分开用
++ top up the broth | 添汤
+> My friend wants spicy broth, but I'd like something mild. Can we order two broths without getting a second burner on our table?
+< Yes. Our divided pot has two sections. The spicy broth goes on the right, and the mushroom broth goes on the left.
+> Is the mushroom broth really mild? I can eat a little pepper, but I'd like to start with something that isn't hot at all.
+< It starts without chili. Keep the ladles separate. The one with the red handle is for the spicy side. If the pot boils too hard, some broth can splash across.
+> Good to know. If the level on one side gets low, should I pour in the water from the jug on the table?
+< Ask us to top up the broth instead. The jug is for drinking. Tell us which side is low, so we bring the right refill.
+> I'll do that. Can the vegetables go in both sides, or do I need to order a second plate for my side?
+< You can share one plate. Use the serving tongs to move the raw vegetables from the plate to the pot. There are two pairs by the spoons.
+? Which side is mushroom broth? | The left side.
+? What is the water in the jug for? | For drinking.
+! Ask for mild broth on one side and spicy broth on the other. | Can we have mild broth on one side and spicy broth on the other?
+
+@ food-ice-cream-cone-in-cup | 天热时，冰淇淋可以连甜筒倒扣进杯吗 | Getting an Ice Cream Cone in a Cup | 想吃脆筒又怕一路滴，直接问杯子和甜筒能不能分开拿。
++ a scoop in a cup | 一球冰淇淋装杯
++ keep the cone on the side | 甜筒单独放
++ melt quickly | 化得快
++ a small spoon | 一把小勺
+> Could I get one scoop of lemon? I like the crunchy cone, but I'm going to walk back to the hotel and it's hot outside.
+< It will melt quickly today. I can put the scoop in a cup and keep the cone on the side. Then you can eat the two together as you go.
+> That's perfect. Can I have a lid on the cup for the first few blocks? I'm going to be carrying a bag in my other hand.
+< Yes, I'll use the taller cup so the lid won't touch the scoop. There will only be one scoop in it, even though the cup looks bigger.
+> Could you wrap the cone in a napkin, instead of putting it inside the cup? I'd like it to stay dry and not go soft.
+< Sure. I'll hand you the cone by itself. You can take a small spoon from the jar here, or I can put one in the bag for you.
+> Thanks. Can you point out a bit of shade on the way? I want to eat it before I turn onto the sunny part of the street.
+< There's shade along the side of the bookshop. Turn left when you leave, and you'll see two benches just past its door.
+? Why should the cone be wrapped separately? | To keep it dry and crunchy.
+? Why does the shop use a taller cup? | So the lid won't touch the scoop.
+! Ask for a scoop in a cup and the cone separately. | Could I have the scoop in a cup, with the cone on the side?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-classical-guitar-string-tie-ends | 古典吉他的弦是打结还是有球头 | Choosing Tie-End Classical Guitar Strings | 在陌生琴行先说琴桥怎么固定弦，再确认材质和张力。
++ classical guitar strings | 古典吉他弦
++ tie the strings to the bridge | 把琴弦系在琴桥上
++ ball end | 球头
++ normal tension | 常规张力
+> I'm looking for classical guitar strings. My guitar is at the hotel, but I took this photo of the bridge. Can you help me choose a set?
+< From this photo I can see that you tie the strings to the bridge. Choose these nylon tie-end strings. This other nylon set has a small ball at the end.
+> The two packets look nearly the same. Is there something on the packet I can read to make sure I'm taking the tie-end set?
+< Look for Tie End on the back by the diagram. On the other packet it says Ball End. The front only gives the tension and the series name.
+> My lesson is tomorrow. I'd like the guitar to feel about the same as it usually does. Should I choose normal tension or high tension?
+< If your old set was normal tension, stay with normal. Do you remember the old packet, or have a picture of it? It will be easier to match than guessing from the color.
+> I have a picture on my phone. It says Normal. I'll take the tie-end packet in that tension, and keep the receipt in my guitar bag.
+< Good. This pack includes all six strings. You can check the individual string labels when you open it, so they don't get mixed up.
+? Which end type matches the way the existing strings are attached? | Tie end.
+? What tension did the old packet say? | Normal tension.
+! Show a guitar shop a photo and ask for nylon tie-end strings. | Here's a photo of my bridge. Do you have nylon tie-end strings in normal tension?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-parcel-locker-door-reopened | 快递柜关上了，包裹还没拿出来 | Reopening a Pickup Locker Before Leaving | 在原地保留取件记录，问清重开和找工作人员的路径。
++ the locker door clicked shut | 柜门咔哒一声关上了
++ open it again | 把门再打开
++ the pickup screen | 取件界面
++ the locker number | 柜格号码
+> I scanned my pickup code here, but the locker door clicked shut before I got the parcel out. The screen now says the pickup is complete.
+< Stay at the locker for a moment. Open the receipt on your phone. If it shows Picked up, tap Help on that receipt, not the start screen.
+> There's a button that says Open it again. Can I tap it here, or does it send a request for someone to come unlock the locker?
+< Tap it once while you're next to the locker. Your pickup screen should show the locker number again. Look at the door before you close the app.
+> It shows number twelve, and the little light is on, but the door hasn't moved yet. Should I try the original QR code again?
+< No. If it doesn't open, use the call button on the locker screen. Say which location you're at and give them number twelve. Don't pull hard on the handle.
+> Now it's open. I'll check the label before shutting it. Is there another button to show that I actually took the parcel this time?
+< No further button here. Close the empty door, wait for its light to go off, and keep your receipt if there's any problem later.
+? Where is the Help button they should use first? | On the receipt for the pickup.
+? Which locker number appeared? | Number twelve.
+! Tell support the locker closed before you removed your parcel. | The locker says I've collected my parcel, but the door closed before I took it out. Could you help me reopen it?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-hill-viewer-left-right-limits | 观景台固定望远镜怎么转 | Turning the Fixed Viewer at a Lookout | 学会判断旋转方向和转到头的阻力，别把指示牌当准星。
++ fixed viewer | 固定式观景望远镜
++ turn it gently | 轻轻转动
++ how far it turns | 能转多大范围
++ line up the tower | 对准那座塔
+> Is this fixed viewer free to use? I'd like to see the lighthouse, but the viewer is pointed down at the trees.
+< It's free. Hold the two rubber grips and raise the front a little. The viewer also turns left and right, but it won't go all the way round.
+> I tried to turn it left and it stopped. Should I press the round thing under the viewer before turning it?
+< No. That's the capped bolt that holds it on the post. When it stops, you've reached the limit. Turn it gently back to the right.
+> Now I can see a red roof. The map by the rail says the lighthouse is beyond the red roof. Should I move it farther up or farther right?
+< Go a little higher. Line up the tower with the middle of the lens, then use the small black ring to bring it into focus.
+> That worked. My child is too short to reach this one. Are all the viewers here the same height?
+< There's a lower one by the far gate. Don't stand on the railing or the bench. The gap under the lower viewer is clear, so your child can stand close to it.
+? Is the fixed viewer free? | Yes, it's free.
+? Where can a shorter child use a lower viewer? | By the far gate.
+! Ask someone to help you aim a fixed viewer at a lighthouse. | Could you show me how to aim this viewer at the lighthouse?
+
+# devices | Devices | 网络与设备
+@ devices-fitness-watch-pool-lane-length | 手表把游泳距离算长了 | Matching a Watch to a Shorter Pool | 先确认泳池长度和表内设置，不靠圈数硬猜。
++ pool length | 泳池长度
++ one length | 游完泳池单程
++ set it before you start | 开始前设好
++ total distance | 总距离
+> My watch says I swam four hundred meters, but I only went from end to end eight times. Is this a fifty-meter pool?
+< This one is twenty-five meters from wall to wall. The larger pool next door is fifty. Your watch may still be set for the other pool.
+> You're right. It shows a pool length of fifty. Does one length mean going there and back, or just going once to the other end?
+< One length is one way. Set twenty-five before you start a new swim. You can watch how it counts when you turn at the wall.
+> Does that mean I actually did two hundred meters today? I can leave today's session as it is and write a note about the correct distance.
+< If you swam eight full lengths in this pool, yes. The posted length is on the blue sign over the steps, so you can confirm it next time.
+> Good. Would I use the same setting for the outdoor pool? It looked wider, but I couldn't tell how far it was between the walls.
+< Please check its sign first. The width doesn't tell you the length. If there's no sign, ask the lifeguard before you start.
+? How long is this pool? | Twenty-five meters.
+? What does one length mean? | Going from one end to the other once.
+! Ask the lifeguard the pool length before setting a watch. | How long is this pool? I want to set the right length on my watch.
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-postbox-book-swap-return-unneeded | 路边换书箱没带书也能拿吗 | Taking a Book from a Street Book Box | 看懂换书箱规则，分清免费取阅和借阅登记。
++ book swap box | 换书箱
++ leave one another day | 改天再放一本进去
++ no return date | 不限归还日期
++ shut the little door | 把小门关紧
+> Is this little box of books open to visitors? I found a short novel in English, but I don't have another book with me to leave in its place.
+< It's for anyone. Take one if you'll read it. You can leave one another day if you have a book you're ready to give away.
+> Do I need to write down my name and the book title inside the cover? There's a notebook on the lower shelf.
+< No. That notebook is for suggestions. There's no return date and no sign-out list. You can pass the book to somebody else when you're finished.
+> Nice. The book I'm carrying is from a hotel shelf, so I probably shouldn't leave it here unless I ask the front desk first.
+< That's right. Only leave books that belong to you. And if the box is full, don't put books outside where they can get wet.
+> All right. The small door moves on its own in the wind. Do I have to lock it with the latch after I take this book?
+< Yes, shut the little door and slide the latch across. Ready for the next visitor, and the rain won't blow in.
+? Do visitors need to leave a book immediately? | No, they can leave one another day.
+? What is the notebook for? | Suggestions.
+! Ask whether you may take one book without having anything to leave. | Can I take a book today if I don't have one to leave?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-gym-treadmill-speed-units | 酒店跑步机上的速度是公里还是英里 | Checking Treadmill Speed Units | 先看速度单位，不要把跑步机的速度和手机配速混着看。
++ miles per hour | 每小时英里数
++ kilometers per hour | 每小时公里数
++ the unit on the screen | 屏幕上的单位
++ set it before you start | 开始前设好
+> Before I start walking, can you tell me what the speed number on this treadmill means? The screen just shows three next to a tiny symbol.
+< The tiny symbol says MPH, for miles per hour. The display on the machine by the window uses kilometers per hour.
+> I usually walk at four kilometers per hour. So if I set this one to four, it'll be faster than what I'm used to?
+< Yes. I suggest using the one by the window if you're expecting kilometers per hour. That way you can use the number you already know.
+> Is that one available now? There is a towel resting on the bar, but there isn't anyone near it.
+< A guest is coming back for the towel. Wait until they clear it, or use the center treadmill. That one also uses kilometers per hour.
+> I'll use the center one. I see speed and pace on two separate screens. Pace isn't another name for miles per hour, is it?
+< No. Pace shows how many minutes it takes to cover a kilometer. Read the bigger speed number on the left if you want kilometers per hour.
+? What does MPH stand for on the first machine? | Miles per hour.
+? What does pace show on the center treadmill? | How many minutes it takes to cover a kilometer.
+! Ask which treadmill shows speed in kilometers per hour. | Which treadmill shows kilometers per hour instead of miles per hour?
