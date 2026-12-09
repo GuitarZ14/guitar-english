@@ -1,0 +1,149 @@
+# shopping | Shopping | 购物
+@ shopping-guitar-string-single-ball-end | 琴弦断了一根，到琴行怎么买单根 | Buying a Single Guitar String on a Trip | 说明琴弦粗细和钢弦类型，确认单根出售并对包装编号。
++ a single string | 一根单弦
++ the high E string | 一弦，高音 E 弦
++ ball end | 球头
++ string gauge | 弦的粗细规格
+> I'm traveling with an acoustic guitar, and the thinnest string broke this morning. I don't need a whole pack if I can buy just that one. Do you sell single strings here?
+< Yes. You want the high E, not the low E. Do you know its gauge? If you have a photo of the old packet, we can check the first number on it.
+> Here's a photo. It says twelve to fifty-three. The guitar uses steel strings. I can still see a little brass piece at the end of the broken one.
+< That's the ball end. I'll get a single plain steel twelve with a ball end. There are nylon strings on the next hook that also have a little end piece, so don't go by the picture alone.
+> Thanks. The packet in your hand says point zero one two on the front. Is that the same as the twelve on my original set, or is the decimal important here?
+< It's the same gauge. The full number is in inches. Look for plain steel and point zero one two together. The packet marked sixteen is thicker and isn't the one you asked for.
+> I'll take one. Could you leave it sealed? I have a spare back at the room and want to keep this one marked in my case until I need it.
+< Of course. I'll leave it in its sleeve and write high E across the receipt. Keep it flat in the pocket so you can find the label when you need it.
+? Which E string broke? | The high E.
+? Which gauge should the shopper buy? | Point zero one two.
+! Ask for one plain steel high E with a ball end. | Do you sell a single plain steel high E string with a ball end?
+
+
+# services | Local services | 本地服务
+@ services-supermarket-cart-coin-release | 买完东西放回手推车，硬币怎么退 | Getting Back a Trolley Deposit | 识别归还滑轨、硬币或代币，以及排尾没有链条时去哪里。
++ a trolley deposit | 手推车押金
++ the return rail | 归还轨道
++ push the key in | 把插片推入
++ the coin slot | 投币口
+> I've finished shopping, but the coin is still inside the trolley handle. I pushed the trolley into the row by the exit, and nothing came out. Am I using the wrong row?
+< The row is fine. The coin stays in until you connect the trolley in front of it. Take the flat key on that trolley's short chain and push it into the back of your handle.
+> I see a small key now, but it won't reach without pulling the chain really hard. My front wheels are against that bump in the rail. Should I pull harder?
+< Don't pull the chain. Straighten the front wheels and push the trolley another few inches. The bump keeps loose trolleys from rolling out. Once you're past it, the key will reach.
+> That did it. I'm seeing the coin stick out of the slot now. My friend's row is completely empty, though. Where does she find a key if there isn't another trolley?
+< There's a short chain attached to the post at the far end of every empty row. It's easy to miss because the key sits in a little notch on the post.
+> Thanks. We both used tokens from the shop. Can we take them with us, or are they supposed to go back to the service desk on our way out?
+< If you borrowed one from the desk, hand it back. If you bought one from the machine at the entrance, keep it for your next visit. Both fit the same slot.
+? What releases the coin? | The flat key on a short chain.
+? Where is the key in an empty row? | On the post at the far end.
+! Ask where to find the key to return a trolley in an empty row. | This row is empty. Where's the key that releases the trolley deposit?
+
+
+# attractions | Attractions | 景点与参观
+@ attractions-stained-glass-backlit-photo-position | 彩窗拍出来一片黑，哪里有光 | Finding the Light Behind a Stained-Glass Display | 确认灯光模拟的下一轮和允许拍照的位置。
++ backlighting | 背光照明
++ switch on | 亮起
++ from the side | 从侧面
++ a photography mark | 拍照位置标记
+> The stained-glass panel in this room looks bright in the guidebook, but through my camera it looks almost black. Does it only light up during the tour, or can we see it now?
+< The backlighting switches on for two minutes every quarter hour. The panel is away from a window, so it needs light from behind. The next cycle starts at eleven fifteen.
+> Great. Is it okay to take a photo then? I'd like one without the bright exit sign reflected in the glass, but the only spot I can see in front of the panel has that sign behind me.
+< You can take photos without flash. Stand on the small blue square to the left and angle the camera slightly. From the side you won't catch the exit sign in the middle of the panel.
+> I'll try that. Can I put my tiny tripod there? It only has short legs, so I thought it might fit on the bench without taking up the aisle.
+< Please leave the tripod in your bag. The bench is for sitting, and this room gets busy when the lights come on. You can rest your hands against the rail instead, without reaching over it.
+> Good idea. My friend wants a close look at the lead lines as well. Will they be easier to see while the light is on, or should she come back when it's dim again?
+< For the lead lines, try the sample board beside the door. It has a small piece you can see up close, and it stays lit even after the big panel goes dark.
+? When is the next lighting cycle? | At eleven fifteen.
+? Where can visitors see the lead lines up close? | At the sample board beside the door.
+! Ask where to stand to avoid the exit sign reflecting in your photo. | Where should I stand so the exit sign doesn't reflect in my photo?
+
+
+# social | Social situations | 日常交流
+@ social-public-piano-stuck-sustain-pedal | 公共钢琴弹完音还没停，找谁问 | Reporting a Stuck Pedal on a Public Piano | 分清踏板延音和按键故障，说明现象给场馆人员。
++ sustain pedal | 延音踏板
++ lift your foot | 抬脚
++ ring on | 余音一直响
++ leave a note on it | 给它留张说明
+> Can I ask you about the public piano by the window? I played a few quiet notes, but they kept ringing even after I lifted my foot from the right pedal. Is that normal on this piano?
+< It should stop sustaining when you release that pedal. Did it spring back up to the same height as the one on the left, or did it stay lower than the other pedals?
+> It stayed low. I moved the stool back and tried one note without putting my feet near the pedals. It was still ringing, so I stopped playing. I didn't try to pull the pedal up.
+< That's useful to know. Leave the pedal alone. I'll put a note on the music rest so the next player doesn't think the key is stuck. Our technician can look at it later.
+> Should I tell you which note I played? It was a middle C after I moved the stool, but before that it seemed to happen with everything I played.
+< I'll write that different notes rang on even without the pedal being pressed. That's clearer than saying the C key is the problem, so the technician knows where to start.
+> Thanks. There's a smaller piano by the stairs. Is that one also for visitors? I was hoping to try a short piece before my friend gets here.
+< Yes, that's open until four. The little sign says ten minutes per person if someone is waiting. If nobody's there, go ahead and try your piece.
+? Which pedal stayed lower? | The right pedal.
+? Where will staff put the note? | On the music rest.
+! Report that several notes keep ringing after you stop using the pedal. | Several notes keep ringing after I lift my foot from the right pedal. Could someone check the piano?
+
+# access | Accessibility | 无障碍出行
+@ access-concert-earplug-music-filter-fit | 音乐会太响，哪里能拿耳塞 | Asking for Earplugs at a Music Venue | 问清泡棉与带滤芯的耳塞，确认包装和从哪边重新入场。
++ foam earplugs | 泡棉耳塞
++ filtered earplugs | 带滤芯耳塞
++ take the edge off | 稍微减弱刺激感
++ step out for a minute | 出去缓一会儿
+> The opening band was louder than I expected, and I'd rather not stand through the rest without earplugs. I saw a sign for hearing protection by the entrance. Do I ask here or at the coat desk?
+< Ask here. These sealed foam pairs are free. There's also a filtered kind at the merchandise table. It lets you hear more of the music clearly while taking the edge off the volume.
+> Are the filtered ones available individually, or only as a set with spare filters? I won't need extras. I'd like to see whether there is a small size before I buy them.
+< They sell one sealed pair at a time. The small size comes in a yellow packet. Ask the seller to show you the instructions before opening it, so you can check whether it looks right for you.
+> Okay. If I step outside to put them in somewhere quieter, will I need my ticket again on the way back? My phone is nearly out of charge.
+< Stay just inside the building. There's a quiet lobby beyond the heavy curtain on the left. You can go in and out of that area without scanning your ticket again.
+> Great. My friend will wait by our spot. Can I take a free foam pair back to her? She isn't sure whether she wants to move farther from the speakers.
+< Take one sealed pair from the bowl. If it's still too loud, you can both move toward the back wall. The sound staff can point you to an area farther from the speakers.
+? Which earplugs are free? | The sealed foam pairs.
+? Where is the quiet lobby? | Behind the heavy curtain on the left.
+! Ask for a sealed pair of earplugs and a place to fit them away from the speakers. | Could I have a sealed pair, and where can I put them in away from the speakers?
+
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-minibar-fridge-sensor-empty-shelf | 冰箱里能放自己的饮料吗 | Using an Empty Shelf in a Hotel Fridge | 区分带计费感应的商品冷柜和可放个人物品的空层。
++ the minibar | 迷你吧
++ a sensor shelf | 带感应装置的层板
++ the empty shelf | 空层
++ charge it to the room | 记在房费账上
+> There are soft drinks lined up in the fridge in my room. I bought a bottle of juice at the market and want to chill it for tonight. Can I move the drinks to make space?
+< Leave the drinks on the upper shelf. There are sensors under them. If a bottle is lifted and left out for a while, the minibar may put a charge on your room.
+> I see an empty space on the bottom, but the shelf has no sign. Is that for our own food, or is the whole fridge set up to watch what we take out?
+< The bottom shelf is free to use. It doesn't have a sensor. Lay the juice flat only if the cap is tight. If it won't fit without touching the upper row, let us know.
+> I already lifted one of the little bottles to read the label, but I put it right back unopened. Should I check the bill now or wait until I check out tomorrow?
+< Tell me which bottle it was and your room number. I'll see whether a charge appeared. If it did, we'll ask housekeeping to confirm the seal before removing the charge.
+> It was the small orange soda in room three thirty. The juice fits on the bottom now. Could you put a note on the account so the morning staff know I spoke to you?
+< Yes. I'll note that you lifted the orange soda to read the label and didn't open it. It's a different bottle from your own juice, so there's no need to label the juice.
+? Which shelf can guests use for their own drinks? | The bottom shelf.
+? What will staff check before removing a charge? | Whether the original bottle is still sealed.
+! Explain you lifted but did not open a minibar drink. | I lifted a minibar drink to read the label, but I didn't open it. Could you check whether it was charged?
+
+
+# transit | Local transit | 城市交通
+@ transit-terminal-map-you-are-here-rotated | 站内地图为什么和手机方向反着 | Reading a Rotated Map in a Transit Terminal | 听懂面向地图时的左右，以及红点与真正出门方向。
++ face the map | 面朝地图
++ turn the map around | 把地图转过来
++ the red dot | 红点
++ the north arrow | 指北箭头
+> I'm trying to get to the river shuttle, and this wall map shows the river on the left. My phone shows it on the right. Which way should I walk from where we're standing?
+< Face the wall map. It's drawn to match what you'd see if you looked through the wall. The arrow for north points down, not up. From here the river exit really is to your left.
+> I see the north arrow now. There's a red dot next to a coffee cup picture near the bottom. Is that our position or another entrance farther down the hall?
+< That's where you are. The coffee kiosk is behind you. Follow the green line on the floor toward the river, but ignore the green lift symbol on the wall. They aren't the same thing.
+> Okay, floor line. Our friend is coming from the taxi lane and will face the map on the other side of the hall. Should I message her to turn left as well?
+< Better tell her to follow River Exit. At her map, left may not point the same way. For a meeting point, say the round clock by the glass doors, where both routes come together.
+> Perfect. Does the shuttle leave from those glass doors, or do we still have some distance to walk after we meet?
+< Step outside and follow the ramp down to the second landing. The first landing is for sightseeing boats. Look for a small shuttle flag at the second one.
+? What does the red dot show? | Where the traveler is standing.
+? Where should the friends meet? | By the round clock near the glass doors.
+! Ask directions from a wall map that faces a different way from your phone. | The map on my phone faces a different way. Which way is the river exit from here?
+
+
+# indoors | Indoor activities | 室内活动
+@ indoors-swimming-locker-wristband-number-only | 泳池手环没显示柜号怎么办 | Finding a Locker Number on a Pool Wristband | 分清刷手环与看柜号，听懂确认灯和服务台读号流程。
++ a wristband | 手环
++ tap the reader | 轻碰读卡器
++ the locker number | 储物柜编号
++ a steady green light | 持续亮绿灯
+> I tapped my pool wristband and put my things in a locker. Now the band has no number printed on it. I thought it would show which locker I'd chosen. How can I find it again?
+< The band doesn't show the number. Tap it on the reader beside the changing room exit. The little screen shows the number for a few seconds, without opening any locker.
+> Good. I can see two readers there. One is beside the exit door and the other is on the wall with a picture of a locker. Which one reads the number?
+< Use the one with the picture of a locker. The reader on the door is for leaving the pool area. If you use that one first, you might have to scan back in.
+> It says forty-seven. When I get there, should I hold the band against the handle until it opens, or just tap it once and pull? I don't want to lock it again by tapping twice.
+< Tap it once and wait for a steady green light, then pull the door. If it keeps flashing red, come back here. Don't tug the handle while the light is red.
+> All right. After I take everything out, do I need to tap again to free the locker for another person? I'm leaving in a few minutes.
+< Close the door without tapping. The locker becomes free when you return the wristband at the desk. We'll check that forty-seven is clear before we reset the band.
+? Where does the screen show the locker number? | At the locker reader by the changing room exit.
+? When should the guest pull the door? | When the green light stays on.
+! Tell the desk that you've forgotten the locker number and ask them to read your wristband. | I've forgotten my locker number. Could you read it from my wristband?
