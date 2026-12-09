@@ -1,0 +1,142 @@
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-sliding-cupboard-door-safe | 衣柜推拉门挡住了保险箱 | A Sliding Wardrobe Door in the Way | 酒店房间的保险箱开不全，先问如何移动另一扇柜门。
++ sliding door | 推拉门
++ overlap | 重叠
++ track | 滑轨
++ leave its own door ajar | 让箱门留条缝
+> Hi, I found the safe inside the wardrobe, but its door hits the sliding panel halfway. I can get my passport in, but not the small camera. Am I opening the wrong side?
+< Stand in front of the wardrobe and push both sliding panels to your left until they overlap. The opening should then be completely clear on the right.
+> The outside panel moves, but the one behind it stops. I hung my coat inside when I arrived. Could the sleeve be getting caught somewhere?
+< Check the bottom track before you push again. Long coats sometimes hang onto the track. Lift the coat, then try the back panel without forcing it.
+> That was it. Now the safe opens all the way. Can I slide the wardrobe doors back after I lock it, or do they have to stay open?
+< You can close the wardrobe. Before you check out, take everything out of the safe and leave its own door ajar, so housekeeping can see it's empty.
+> If the door doesn't open tomorrow, should I keep trying the code? I don't want the safe to lock me out while I'm rushing for the train.
+< No. Stop after the first error and call reception. Give us your room number, but please don't read your code out over the phone.
+? Which side of the wardrobe must be clear? | The right side.
+? What should the guest do with the safe door when leaving? | Leave it a little open.
+! Ask where the wardrobe panels should go to clear the safe door. | Which way should I slide the wardrobe panels so I can open the safe all the way?
+
+# attractions | Activities | 景区门票和活动
+@ attractions-board-game-cafe-table-timer | 桌游店从什么时候算时间 | When Does Our Table Time Start? | 初到桌游店，核对计时起点、教学时间和结束前的提醒。
++ one hour per table | 每桌一小时
++ timer | 计时器
++ set up | 把游戏摆好
++ extension | 加时
+> Hi, there are three of us, and we've never been here before. The sign says one hour per table. Does that hour start when we sit down or when you bring the game?
+< It starts when we hand you the first game. The menu and the five-minute rules explanation are free, so feel free to ask before we start the timer.
+> Then we'd like a game with short rounds. One person needs to leave after forty minutes. Can the other two finish without restarting from the beginning?
+< Choose the blue box. Each round is separate, and two people can start the next round after your friend leaves. Don't choose the large orange box for this visit.
+> Should we set up the cards ourselves, or do you have a sample table to show us where everything goes?
+< I'll set up the first round right here. After that, use the picture inside the lid. Keep the red pieces in the tray; they're only used with four players.
+> How will we know when the hour is almost up? We don't want to begin a round we can't finish.
+< At ten minutes to go, we'll turn the little card on your table to the yellow side. If you need an extension, ask before you start another round.
+? When does the table timer start? | When the first game is handed to the group.
+? What does the yellow side of the card mean? | Ten minutes remain.
+! Ask for a game that three people can start and two can finish. | Do you have a game that works if one of the three of us leaves after a few rounds?
+
+# transit | Getting around | 城市交通
+@ transit-temporary-crossing-two-buttons | 施工路口有两套过街按钮 | Which Button at a Temporary Crossing? | 遇到道路施工，辨别临时信号灯、过街按钮和中途等候区。
++ temporary crossing | 临时人行横道
++ press the button once | 按一次按钮
++ traffic island | 安全岛
++ flashing | 闪烁的
+> Excuse me, I'm trying to reach the bus stop across the road. The old crossing button is covered with a bag. Is this yellow post the one we use now?
+< Yes. Press the button on the yellow post once. Look at the small signal on the same post, not at the tall light for the traffic.
+> I see two sets of white stripes on the road with a gap in between. Does this button stop both directions of traffic at once?
+< No, there are two stages. Cross the first half when the green person shows, then stop on the traffic island and press the other button there.
+> If the green person is already flashing when I get there, should I walk across, or wait for the next green signal?
+< Wait for the next steady green if you haven't started crossing. If you're already on the road, finish crossing that half without stopping in the traffic lane.
+> Once I reach the other side, is the bus stop still by the pharmacy? I don't want to wait at the wrong sign with this bag.
+< The usual stop is closed. Turn right after you cross and walk past the pharmacy. The temporary stop has a white board with the route numbers.
+? Where is the second crossing button? | On the traffic island.
+? How do you recognize the temporary bus stop? | Look for a white board with the route numbers.
+! Ask whether the two halves of the crossing use different buttons. | Do I press another button when I reach the traffic island?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-salad-bar-weigh-bowl | 自选沙拉称重，碗重怎么算 | Does the Salad Scale Count the Bowl? | 在称重沙拉吧确认扣除盒重和哪些食物应分开结账。
++ by weight | 按重量计价
++ subtract the weight | 扣除重量
++ lid | 盒盖
++ keep them out | 分开放，不放进去
+> Hello, it's my first time at this salad counter. The sign says it's sold by weight. Do I weigh the empty bowl before I fill it?
+< No, take a bowl from this shelf. The scale at the checkout subtracts the weight of our bowls. Use the small brown one if you're eating alone.
+> I've already picked up a clear lid from the lunch boxes next door. Can I use it with this bowl, or should I take a different lid?
+< Use the lid marked small salad bowl. Leave it off when you go to the scale. We weigh the open bowl, then you can put the lid on before you leave.
+> I also want a bread roll and a little packet of dressing. Should I put those in the bowl before the cashier weighs it?
+< Keep them out. The roll and the packet both have fixed prices. If you put them in the bowl, the scale can't tell them apart from the salad.
+> Thanks. The label on this spoon says serving spoon. I nearly took it to the table. Is there a smaller clean fork for customers?
+< There are wrapped forks by the napkins beyond the checkout. Take one after paying; you don't need to put it on the scale either.
+? Why doesn't the customer weigh an empty bowl? | The checkout scale subtracts the bowl's weight.
+? What must stay off during weighing? | The lid.
+! Ask whether the bread is charged by weight. | Do I keep the bread roll separate, or is it weighed with the salad?
+
+# devices | Devices | 网络与设备
+@ devices-rental-camera-date-overlay | 租的相机照片带日期水印 | Removing a Rental Camera Date Stamp | 租相机前试拍，确认关闭日期水印不会改错时间。
++ date stamp | 日期水印
++ display info | 显示信息
++ playback | 回放
++ test shot | 试拍
+> Could I check something before I take this rental camera out? The test photo has today's date printed in orange in the corner. I don't want it on my pictures.
+< That's the date stamp. It's separate from the camera clock. Open the shooting menu and look on the second page, below the image size option.
+> I see an item called display info. If I turn that off, will the date disappear from the image file, or just from this little screen?
+< Only from the screen. Go down one more line to date stamp and choose off. Don't change the clock; you'll want the correct time in the file details later.
+> I've turned it off. The first test photo still has the orange numbers. Does the change only work when I take another picture?
+< That's right. Take a new test shot of the blank counter, then press playback. The old photo won't change because the stamp is already part of it.
+> The new one looks fine. Do I have to switch it back on when I return the camera, or can I leave the menu the way it is?
+< You can leave it off. When you return the camera, we'll restore our usual setup ourselves. Just take your own memory card with you.
+? Which setting removes the date from new photos? | Date stamp, set to off.
+? Will the setting remove a stamp from an old photo? | No. The stamp is already part of the old photo.
+! Ask how to keep the correct camera time without printing it on photos. | Can I turn the date stamp off without changing the clock?
+
+# shopping | Shopping | 购物与付款
+@ shopping-ceramic-plate-display-chip | 买盘子时发现展示品有缺口 | Checking a Plate Before It Is Wrapped | 买易碎品时确认展品和库存是否同款，并检查边缘再打包。
++ display piece | 展示品
++ chip | 缺口
++ glaze | 釉面
++ wrap separately | 分别包起来
+> I like this small plate with the blue fish on it. There's a tiny chip on the edge. Is this the last one, or do you have another in its box?
+< That one is only our display piece. I have two new ones in a drawer. They have the same blue pattern, but the brush marks won't be exactly alike.
+> Could I compare the two before you wrap one? I'm buying it as a gift, so I'd like to check that the edge feels smooth all the way around.
+< Of course. Hold the plate over this mat. Run a finger gently around the rim. The pale dot in the middle is under the glaze and isn't damage.
+> I'll take the one on the right. I also have a jar in this bag. Can you wrap the plate separately so the jar doesn't knock against it?
+< I'll wrap it twice in paper and put it in a flat box. Carry the box upright by itself rather than putting it under the jar.
+> Is the shop name printed on the box? I'd rather keep the receipt in my pocket and leave the price out of the gift.
+< The box is plain. The printed label on the lid only says fragile and has no price. I'll hand the receipt directly to you.
+? Why isn't the little pale dot a problem? | It's under the glaze and isn't damage.
+? Where does the shopkeeper put the wrapped plate? | In a flat box.
+! Ask to check the edge and have an item wrapped apart from a heavy jar. | Could I check the rim before you wrap the plate separately from this jar?
+
+@ shopping-guitar-amp-clean-channel | 在琴行试琴，怎么请店员切到干净音色 | Trying a Guitar on the Clean Channel | 旅行逛琴行试琴，分清干净音色、增益和总音量。
++ clean channel | 干净音色通道
++ gain | 增益
++ master volume | 总音量
++ switch back | 切回去
+> Could I try this electric guitar for a minute? I'm comparing how the strings sound on chords, so I'd like to hear it without distortion first.
+< Sure. The amp was left on the drive channel. I'll switch it to the clean channel and put the master volume just above zero.
+> Is that the black knob on the far right? I've only used a smaller amp at home, and the numbers here are hard to see from the chair.
+< Yes. The knob next to it is gain. Leave that one alone for now. If you need the guitar a little louder, turn up only the master volume.
+> The level is fine now. My friend wants to try the drive channel after me. Can we compare it at the same loudness, or is the second channel louder by default?
+< The drive channel is a little louder on this amp. Turn the master down before switching, and then bring it back up slowly until it sounds about the same.
+> That makes sense. When we're done, should I switch back to clean or leave it where it is for the next person?
+< Switch back to clean and turn the master back down. You can leave the cable plugged in if the next person is already waiting.
+? Which control should the traveler use to raise the loudness first? | The master volume.
+? What should happen before switching to the drive channel? | Turn the master volume down.
+! Ask a shop assistant to set up a clean guitar sound for a chord comparison. | Could you put this amp on the clean channel at a low volume? I'd like to compare a few chords.
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-coin-hair-dryer-overheat-credit | 投币吹风机吹到一半停了 | A Coin-Operated Hair Dryer Stops Early | 在公共更衣室区分超时和机器过热，避免多投钱。
++ put a coin in | 投硬币
++ overheat | 过热
++ vent | 通风口
++ credit | 剩余使用时间
+> Excuse me, I put a coin in the hair dryer, and it stopped after about a minute. The little display still says two minutes. Should I put another coin in?
+< Don't pay again. The timer pauses when the dryer overheats. Look at the air vent on the back. Is your towel covering it at all?
+> Yes, the end of the towel was against the back while I was standing here. I've moved it. How long should I wait before I try the button again?
+< Give it two minutes. Leave the dryer in its holder so air can move around it. When the small red dot goes out, press the green button once.
+> If the dot stays red, is there another one I can use? My hair is still wet, and I'd rather not run out the door in the cold.
+< There's another dryer by the mirrors in the far corner. Ask me before you use that one. I'll note the remaining time and move your credit across.
+> Great. Does the display round up the time? I want to know whether there are really two minutes left or just a little more than one.
+< It shows full minutes until you get down to the last minute; then it counts seconds. If you see two now, plan on roughly two minutes.
+? What stopped the dryer early? | It overheated when the towel covered the vent.
+? Where is the other dryer? | By the mirrors in the far corner.
+! Tell the attendant you have unused time and ask whether they can transfer it. | This dryer has stopped, but there's time left on the display. Could you move the credit to the other one?
