@@ -1,0 +1,143 @@
+# trains | Rail travel | 铁路与长途
+@ trains-split-platform-letter-sections | 同站台两头，去哪一头等车 | Finding the right end of a split platform | 同一站台有 A、B 两段，怎样确认等的是自己那趟车？
++ the far end | 远的一端
++ the front section | 前面那一段
++ the departure board | 发车信息屏
++ the whole platform | 整个站台
+> My ticket says platform six, but the sign above these stairs says six A to the left and six B to the right. Are those two different platforms, or can I wait anywhere?
+< It's one long platform with two sections. On this service, the short train for Oakford leaves from six B, at the far end on your right. It doesn't use the whole platform.
+> I can see a train from here, though. It looks ready to go, and a lot of people are getting on. Is that ours?
+< No, that one is the service to Mill Road at six A. Check the front of the train or the departure board above the section before you get on. You're looking for Oakford and ten past eleven.
+> Right. Can I walk along the platform with my suitcase once I get down there, or will I have to come back up the stairs to switch?
+< You can walk straight along. Follow the blue signs for six B and allow about two minutes from these stairs. Keep behind the line while the other train leaves.
+> So six B isn't my seat or coach number. It's just the section where I wait?
+< Exactly. This train has no reserved seats, so once you've checked the destination, you can use any open door.
+? Which section do I need? | Six B, at the far end on the right.
+? What confirms it's the right train? | The sign says Oakford and eleven ten.
+! Ask whether both parts of platform four serve your train. | My ticket says platform four. Do I need to wait at four A or four B?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-watch-strap-lug-width | 买表带，先量两个表耳之间 | Measuring a replacement watch strap | 老表带断了，店员量的是表壳两耳间距，不是手腕。
++ an old watch strap | 旧表带
++ the gap between the lugs | 两个表耳之间的间距
++ a spring bar | 弹簧杆
++ try it on | 戴上试试
+> The strap on my watch broke while I was putting it on this morning. Could you help me find a replacement? I saw a twenty-two millimeter one in the window, but I'm not sure what that number means.
+< It means the width where the strap meets the watch. See these two little tabs on each side of the case? I'll measure the gap between them, not the full width of the watch.
+> I see. So even though my wrist is quite small, that's not the number I need to check first. What does mine measure?
+< This one is eighteen millimeters, so the strap in the window won't fit. I have a brown leather one and a black nylon one at that width.
+> I'll be out walking most of the week and it might rain. Could I try the nylon one? And do I need those little metal pins from my old strap?
+< No, this one comes with its own spring bars. I can fit it here while you wait. Once it's on, you can check whether you can reach a hole that feels comfortable.
+> Thanks. If it's still loose on the tightest hole, do you have a shorter version rather than a narrower one?
+< Yes. We can keep the same eighteen millimeter width and choose a shorter strap. Let's try this one before we open the other pack.
+? What width fits this watch? | Eighteen millimeters.
+? Does the nylon strap come with pins? | Yes, it has its own spring bars.
+! Ask for a short strap that fits the same watch. | This width fits my watch, but the strap is too long. Do you have a shorter one?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-motion-sensor-bathroom-light | 酒店浴室灯一会儿就灭，怎么留亮 | Keeping a motion-sensor bathroom light on | 分清灯坏了还是感应超时，找到浴室墙上的常亮设置。
++ go out on its own | 自己熄灭
++ a motion sensor | 动作感应器
++ keep the light on | 让灯保持亮着
++ switch it back | 把它切回去
+> The light in my bathroom goes out on its own while I'm in the shower. It comes back on when I step out, so I don't think the bulb is broken. Is there a switch I've missed?
+< There is a motion sensor near the door. It can't see movement through the shower curtain, so it sometimes thinks the room is empty. The switch you need is just inside the bathroom.
+> There are two switches there. One has a picture of a fan and the other has three little labels. Do I need to turn both of them on?
+< No, leave the fan as it is. On the light switch, move the slider from Auto to On. That should keep the light on until you move it back.
+> Can I do that before I get into the shower, or does it have to be dark before I change the setting?
+< You can do it before you get in. Just check that the slider is all the way up. The middle setting is Auto, and the bottom one turns the light off.
+> Got it. I'll switch it back after the shower. If it still goes dark on On, should I call the desk again?
+< Please do. Tell us it went out with the switch on On, so we can send someone to check the light itself.
+? Why does the sensor miss the guest's movement? | The shower curtain blocks it.
+? Where should the slider go? | All the way up to On.
+! Report a bathroom light that goes out even after changing the setting. | I moved the switch to On, but the bathroom light still goes out.
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-hostel-induction-pan-symbol | 电磁炉亮着，为什么锅不热 | Finding the right pan for an induction hob | 用共享厨房时辨认锅底标志，弄清炉子有电但不加热的原因。
++ an induction hob | 电磁炉
++ a coil symbol | 线圈标志
++ the small ring | 小炉区
++ sit flat | 底部放平
+> I'm trying to heat some soup in the hostel kitchen. The number on the stove lights up, but it keeps flashing and the pan is still cold. Am I using the wrong control?
+< It might be the pan. This is an induction hob, and that shiny pan on the counter doesn't work with it. Have a look for a little coil symbol on the bottom.
+> I can't find one on this pan. Are there any pots that guests are allowed to use, or do I need to bring my own?
+< Look in the drawer under the sink. There is a small black pot with the symbol on it. Put it in the middle of the small ring, so it sits flat.
+> There are two sets of numbers on the panel. Once the pot is in the right place, which one changes the heat?
+< Use the controls on the left for that ring. Start on four. If the number stays steady instead of flashing, the hob has found the pot.
+> It stopped flashing. Thanks. Is it all right to leave the pot in the sink after I eat, or do I need to put it back straight away?
+< Wash it, dry it and put it back in the same drawer. Please turn the hob off before you sit down to eat.
+? What mark should I look for? | A little coil symbol on the base of the pot.
+? How can I tell it has found the pot? | The number stops flashing.
+! Ask which pot works on the shared stove. | The display is flashing, but my soup isn't heating. Which pot should I use?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-fresh-noodles-cook-at-home-or-ready | 橱窗里的鲜面，买来能直接吃吗 | Is the fresh pasta ready to eat? | 看懂鲜面和热食柜台的区别，确认小份现煮在哪里买。
++ fresh pasta | 鲜意面
++ uncooked | 没煮过的
++ the hot food counter | 热食柜台
++ get something to go | 买点吃的带走
+> I'd like to buy something for lunch and eat it in the park. That pasta in the window looks nice. Can I get one of those little trays to go?
+< You can buy it here, but that pasta is uncooked. The trays in the window are for people to take home and boil. For lunch in the park, try our hot food counter.
+> Oh, I thought fresh meant it had just been cooked. Is the hot counter the one by the cakes, or is it in a different shop?
+< It's in this shop, past the cakes on your left. There should be tomato pasta and a spinach pie today. You can ask for a small box of the pasta.
+> Great. If I get a small pasta and a drink, do I need to come back here to pay for everything?
+< No, pay at the hot food counter. The cold drinks are in the fridge beside it. Tell them you'd like a fork if you're heading straight to the park.
+> Thanks. Will that pasta already have cheese mixed in? I don't mind cheese, but I'd rather have it on top so I can add a little myself.
+< They put grated cheese on when they serve it, so you can ask for it separately.
+? Why can't I eat the tray of fresh pasta in the park? | It hasn't been cooked yet.
+? Where do I pay for hot pasta and a drink? | At the hot food counter.
+! Ask whether a box of dumplings is already cooked. | Are these dumplings ready to eat, or do I need to cook them at home?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-planetarium-late-entry-dark-show | 天文馆开场后，还能进去吗 | Missing the start of a planetarium show | 观众厅黑下来后不再入场，听清下一场和换票办法。
++ the doors close | 停止入场
++ the next showing | 下一场放映
++ put you on standby | 把你加到候补名单
++ free up a seat | 空出一个座位
+> I have a ticket for the two o'clock planetarium show. It's just after two, but the door is closed and I can't see anyone at the entrance. Is it still possible to get in?
+< Once the show starts, the room goes completely dark, so we don't let anyone in late. The next showing of the same film is at three fifteen.
+> Can I use this ticket for that showing? I booked online, so I'd rather not buy another ticket if there's a way to move it.
+< I can move it here for you. There are two seats left, but they're not next to each other. If you're alone, that's no problem.
+> There are two of us, actually. My friend went to buy some water. Is there much chance of sitting together if we wait?
+< I can keep these two separate seats for you and put your names on the standby list for a pair. If a pair frees up, I'll let you know when you check in.
+> That works. When should we come back? We thought we might look at the space suits upstairs while we wait.
+< Be back at this desk by three. Then go in together when the doors open. Please don't wait for a call or a message.
+? Why can't I enter once the show starts? | The room goes completely dark.
+? What time should we come back to the desk? | By three o'clock.
+! Ask to move to the next showing after arriving late. | I missed the start of my show. Can you move my ticket to the next one?
+
+# transit | Getting around | 城市交通
+@ transit-ferry-upper-deck-wind-shelter | 想在渡轮上拍照，又怕风太大 | Choosing a sheltered spot on a windy ferry | 区分上层露天甲板、下层靠窗座和到港前的集合广播。
++ the open deck | 露天甲板
++ out of the wind | 避风
++ a window seat | 靠窗座位
++ the docking announcement | 靠岸广播
+> I'd like to take a few pictures of the harbor, but it's cold and windy outside. Is the open deck the only place I can see the lighthouse from this ferry?
+< You can see it from inside as well. A window seat on the left side downstairs gives you a good view. The front of the upper deck gets the strongest wind.
+> I already have a seat downstairs, but it's on the right. Are seats assigned, or can I move over if I see a free one?
+< They're not assigned. You're welcome to move now. If you'd like an outdoor photo later, the back of the upper deck has a glass screen that keeps some of the wind off you.
+> That sounds better. Is there a time when we're not allowed to go up there? I don't want to be in the wrong place when we arrive.
+< When you hear the docking announcement, come back downstairs and wait inside until we've tied up. Don't go down just because the boat starts to slow.
+> Thanks. Do you know roughly when we'll pass the lighthouse? I'd rather get my camera out before then.
+< In about ten minutes. Look for the red roof first. The lighthouse stands just beyond it.
+? Which seats have a good view from inside? | The window seats on the left downstairs.
+? When should I come back downstairs? | When you hear the docking announcement.
+! Ask for a place with a view that is out of the wind. | Is there somewhere sheltered where I can still see the harbor?
+
+# devices | Devices | 网络与设备
+@ devices-rental-keyboard-at-symbol-layout | 借来的电脑，怎么打出邮箱里的 @ | Finding the at sign on a borrowed keyboard | 区分键帽和系统输入布局，切回原布局再归还电脑。
++ the at sign | 邮箱里的艾特符号
++ the keyboard layout | 键盘输入布局
++ the input menu | 输入法菜单
++ switch it back | 切回原设置
+> I'm trying to type my email address into the luggage form on this computer. When I hold Shift and press two, I get a quotation mark instead of the at sign. Is the key stuck?
+< No, the keyboard that's printed on the keys is American, but someone switched the computer to a British layout. The same key can type a different character in each setting.
+> That explains why the other letters seem to work. Can I change it for a minute without closing the form? I've already filled in most of it.
+< Yes. Click the little keyboard icon by the clock and select US English. Then click back in the email box. It won't clear the information you've entered.
+> I see two options, and the top one says UK. I should choose US below it, even though the rest of the form is already in English?
+< That's right. You're changing the keys, not the language of the page. Shift and two should now give you the at sign.
+> It worked. Do I need to set it back before I leave the desk?
+< Yes, please put it back on UK from the same menu so the next person finds the usual setting.
+? Why did Shift and two give a quotation mark? | The computer was using the British layout.
+? Where do I change the layout? | From the keyboard icon next to the clock.
+! Ask for help typing an email address on a borrowed computer. | I'm trying to type my email address, but I can't find the at sign on this keyboard. Can you help?
