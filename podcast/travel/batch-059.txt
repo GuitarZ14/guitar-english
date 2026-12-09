@@ -1,0 +1,143 @@
+# airport | Air travel | 机场与航班
+@ airport-arrivals-meeting-overflow-pickup-level | 到达大厅接不到人，先对楼层 | Finding the correct airport pickup level | 区分到达出口、停车楼和上层临时接客区。
++ pickup lane | 接客车道
++ one level up | 上一层
++ short-stay car park | 短时停车场
++ pillar number | 立柱编号
+> My sister texted that she's at pillar twelve, but I found two pillars with that number. I'm standing outside arrivals and she says she can't see me.
+< There are separate pillar numbers on the arrivals road and the upper pickup lane. What colour is the sign in the photo she sent?
+> Hers is orange. The one in front of me is blue, and there's a sign here pointing across the road to the short-stay car park.
+< Orange means she's one level up. Don't cross the car park entrance. Take the lifts inside arrivals and follow the orange pickup signs on level two.
+> Can she wait at the curb while I walk up, or does she have to keep moving if I'm not there yet?
+< If she's been there more than a minute or two, ask her to circle back. Stand by the pillar first and text when you're ready to get in.
+> The lift has two buttons labelled two, one for parking and one for the terminal. Which button should I use?
+< Use terminal level two. The orange pickup lane is outside the terminal doors, not inside the parking building.
+? What colour marks the upper pickup lane? | Orange.
+? Which floor button should the passenger use? | Terminal level two.
+! Check that your driver is on the same level as you. | Is your pillar on the arrivals level or the orange pickup level upstairs?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-bronze-map-touch-replica | 浮雕地图是给人摸的，旁边原件不是 | Using a touchable relief map beside an original | 确定哪块是可触摸复制品，再找起点与路线。
++ relief map | 凸起地形图
++ full-size replica | 原尺寸复制品
++ follow the raised line | 顺着凸线摸
++ original under glass | 放在玻璃罩下的原件
+> There's a bronze map on the low table and another one under glass. The sign says touch the route. Which one is it talking about?
+< The one on the low table. It's a full-size replica and it's there for visitors to touch. The original stays under glass.
+> Where do I start? There are raised circles at both ends of the path, and I can't tell which one represents the entrance.
+< Feel along the bottom edge. Start at the larger circle beside the square notch, then follow the raised line toward the river.
+> I feel another line crossing it near the middle. Is that a second route, or does it show the wall around the old town?
+< That's the wall. The route is smooth and unbroken, but the wall has a row of little bumps where the old towers stood.
+> Can I have a paper map to take with me? I want to try the smaller section of the walk outside afterwards.
+< Pick up a map at the desk by the exit. The short route is the blue one, and it starts on this side of the river.
+? Which map is safe to touch? | The replica on the low table.
+? What do the little bumps represent? | The old towers on the wall.
+! Ask where the short outdoor walk begins. | Where does the short blue route start on the paper map?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+@ food-bakery-two-number-dispenser-counters | 面包店有两个取号机，别拿错队 | Taking the right number at a bakery counter | 听懂热食、预订取货和面包柜的排队分别。
++ take a number | 取个排队号
++ bread counter | 面包柜
++ order collection | 预订取货
++ call out a number | 叫号
+> I took number forty-two at the door, but the screen above the bread counter just called sixty-eight. Have I missed my turn?
+< Let me see the ticket. Yours starts with H, which is for the hot food counter. The bread counter uses tickets starting with B.
+> I only want a loaf and two plain rolls. Where is the machine for that queue? I only noticed the one near the door.
+< The little machine next to the bread display has brown tickets. Take one there and watch the left side of the screen for your number.
+> While I wait, can I collect a cake I ordered yesterday? It should be under my friend's name, but I don't know the order number.
+< Go to the separate collection desk at the back. No queue ticket is needed there, but bring the message confirming the order if you have it.
+> If the bread number comes up while I'm picking up the cake, will I need to take a new ticket?
+< Keep the brown ticket and tell the bread cashier when you come back. If it's still busy, they'll call the next person first and help you shortly after.
+? What does H on the ticket stand for here? | The hot food counter.
+? Does cake collection need a queue ticket? | No, it uses the separate collection desk.
+! Ask which number you need for a loaf, not hot food. | Which ticket should I take if I'm only buying bread?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-shower-head-rail-slider-button | 淋浴喷头滑不动，不是要拧墙上的杆 | Adjusting the height of a hotel showerhead | 分清升降卡扣、喷头角度和水龙头。
++ shower rail | 淋浴升降杆
++ sliding holder | 可滑动的喷头座
++ keep the button pressed | 按住按钮不放
++ tilt the head | 调整喷头角度
+> The showerhead is much too high in my room. I tried turning the ring around the rail, but it doesn't seem to move. I don't want to pull the whole thing off the wall.
+< The rail itself doesn't move. Look for a small grey button on the back of the holder, on the side facing the tiles.
+> I can feel a button. Do I press it once and then slide the holder, or do I need to keep it pressed while lowering it?
+< Keep it pressed with one hand and support the holder with the other. Release it once the showerhead is at the height you want.
+> Now it stays lower, but the spray is aimed at the shower door. Can I tilt the head without unlocking the height again?
+< Yes. Hold the holder still and tilt the showerhead in its cradle. That's separate from the slider and won't change the height.
+> If the holder starts sliding down again when the water comes on, should I try tightening the round ring?
+< No, please call us. We'll send someone to check the holder rather than having you force the ring.
+? Where is the grey button? | On the back of the holder, facing the tiles.
+? What changes the angle without changing the height? | Tilting the head in the cradle while holding the holder still.
+! Ask how to move a showerhead down without forcing the rail. | Where is the release button for the showerhead holder?
+
+# rental | Rental cars | 租车自驾
+@ rental-interior-dome-light-door-switch | 租来的车关门了，顶灯怎么还亮着 | Setting a rental car's cabin light to door mode | 辨认顶灯的常亮、随门和关闭模式，熄火前验证。
++ cabin light | 车厢顶灯
++ the door setting | 随车门开关的设置
++ stays on | 一直亮着
++ a short delay | 短暂延时
+> The light over the back seat is still on even though I've shut all the doors. I don't want to leave the rental car parked like that overnight.
+< Check the small switch next to the light itself. Slide it away from the solid light icon; that position keeps it on even with the doors closed.
+> There are three positions. One has a door on it, and one is blank. Which one do I want if I still need light when I open the door?
+< Use the door setting in the middle. The blank position keeps the lamp off when the door opens, which probably isn't what you want.
+> I set it to the door icon, but the lamp is still on after I shut the back door. Does that mean a door hasn't caught properly?
+< This car has a short delay. Close all the doors and wait. If the dashboard still shows a door open, check that door before locking the car.
+> Now it has gone out, and there's no warning on the dashboard. Can I leave it in this setting while we're parked?
+< Yes. Test it from outside: open the back door, make sure it comes on, then shut it and wait for it to go out again.
+? Which setting gives light when the door opens? | The middle setting with the door icon.
+? Why might the light not go out immediately? | The light has a short delay.
+! Ask how to stop the cabin light staying on overnight. | Where's the switch to stop this cabin light staying on after I park?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-guitar-hanger-wide-headstock-yoke | 吉他挂架的叉口能不能放得下琴颈 | Trying a guitar hanger before choosing it | 核对琴颈宽度、琴头能否托住以及接触材料。
++ wall hanger | 吉他壁挂架
++ padded arms | 有软垫的叉臂
++ sit evenly | 两边都能平稳托住
++ wall clearance | 琴身和墙之间的空隙
+> I'm looking for a wall hanger for my classical guitar. Its neck is wider than the guitar on display. Will it fit between those two padded arms?
+< This hanger has a fixed opening. The next model has a wider opening, but the headstock still needs to sit evenly on both arms.
+> I brought my guitar. Could we try the wider one on your display board so I can see how it sits before I buy it?
+< Sure. I'll support the body while you lower the neck into the hanger. This one lets the padded arms turn a little to fit the shape.
+> The neck fits, but the back of the guitar almost touches the board. Do you have the same shape with more space behind it?
+< Yes, there's a longer model. It leaves more room for a deep body. Look for a black L on the label, not just the picture on the box.
+> Can I check what the pads are made of before paying? I'd rather see the maker's instructions than guess whether it's fine for my finish.
+< The material and finish notes are on the folded card inside the box. We can open it at the counter and check before you decide.
+? What must sit on both arms? | The headstock.
+? How is the longer model marked? | With a black L on the label.
+! Ask to check whether a hanger clears the back of your guitar. | Could I try the longer hanger to see how much space it leaves behind my guitar?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-outdoor-choir-printed-participation-sheet | 公园合唱能跟唱吗，先问哪一句进 | Joining the final verse of a park singalong | 学会问能否加入、从哪一段进以及怎么借歌词纸。
++ singalong | 大家一起唱的活动
++ come in on the chorus | 到副歌再跟进
++ lyric sheet | 歌词纸
++ pick up the tune | 听会旋律
+> I heard your group singing from across the park. Is this a rehearsal, or are people walking by allowed to join for a song?
+< The first half is a rehearsal, but we'll end with a singalong in a few minutes. Anyone can join for that part.
+> I don't know the song. Do you have a lyric sheet, or is it one of those songs everyone here learns as a kid?
+< There are lyric sheets in the blue folder on the bench. The chorus is printed in larger type, and you can sing just that if you want.
+> I'd like to listen once before I try. How will I know when to come in? Everyone seems to be looking in a different direction.
+< Watch the person with the guitar. She'll lift the neck a little at the end of the verse, then the chorus starts on the next beat.
+> Should I stand in the line with the singers, or stay out here at the edge with the people who are listening?
+< Stay near the bench for the first chorus so you can hear clearly. If you pick up the tune, move closer for the final chorus.
+? Where are the lyric sheets? | In the blue folder on the bench.
+? What signals that the chorus is about to start? | The guitarist lifts the neck slightly at the end of the verse.
+! Ask if you can sing just the chorus. | Is it okay if I listen to the verse and only come in on the chorus?
+
+# transit | Getting around | 城市交通
+@ transit-taxi-boot-folding-seat-opt-in | 出租车后备厢放不下箱子，能不能换车 | Asking for a bigger taxi at the rank | 听懂保留乘客座位、行李不放腿上和改派大车。
++ taxi rank | 出租车排队点
++ fold a seat down | 放倒一个座位
++ an estate car | 后备厢较大的旅行车
++ keep your place | 保留排队位置
+> There are three of us and we have these two big cases. The boot on the first taxi looks small. Should we try to squeeze everything in before we get in?
+< Let the driver check the boot first. One case may fit upright, but if the boot lid can't close, we'll send a bigger car.
+> Could we fold a rear seat down instead? We'd still want a proper seat belt for everyone, so I don't want anyone squeezed in.
+< In that car you'd lose one of the three passenger places you're allowed to use. It's better to wait for the estate car behind it.
+> If we let this car go, do we have to go to the back of the queue? We've already waited ten minutes.
+< No, keep your place at the front. I'll ask the next group to take the small car, then bring the larger one around.
+> Will the bigger car change the fare? We're going to the station, not out to the airport.
+< Here the estate cars use the same city meter. If you ask for a separate van, that's different. You don't need a van for those two cases.
+? Why not fold down the rear seat? | They need all three passenger places.
+? Do they lose their place in the queue? | No, they can stay at the front.
+! Ask for a taxi with space for three passengers and two bags. | Could we get a car that seats three people and fits two large cases in the boot?
