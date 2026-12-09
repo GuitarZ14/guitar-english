@@ -1,0 +1,418 @@
+# airport | Air travel | 机场与航班
+@ airport-passport-kiosk-cover-glare | 自助值机读不到护照 | A Passport the Kiosk Cannot Read | 先调整证件摆放，失败后转人工，不把扫描失败当成订票失败。
++ remove the cover | 取下护照套
++ face down | 正面朝下
++ hold it flat | 把它按平
++ a staffed counter | 人工柜台
+> The check-in kiosk keeps asking me to scan my passport again. Does that mean my booking has disappeared?
+< No, this message only says it cannot read the document. Please remove the cover and open it at the photo page.
+> Should the photo page be face down on the glass? I was holding it above the scanner because I saw a light underneath.
+< Yes, put it against the glass and hold it flat. Keep your fingers off the printed lines along the bottom while it reads.
+> It has read my name now, but the screen still says to see an agent. Should I start again on another machine?
+< There's no need to repeat it. Take your passport and booking reference to the staffed counter under the yellow sign, number six.
+> Can I leave my suitcase here while I get help? I haven't printed a bag tag or handed the case over yet.
+< Please take it with you to counter six. The agent will check the booking and tell you where to drop off the bag afterward.
+? What should you remove before scanning? | The passport cover.
+? Which counter should the traveler use? | Counter six.
+! Your passport still will not scan; ask where to get help. | Which staffed counter should I go to with my booking reference?
+
+@ airport-self-tag-loop-receipt | 自助行李牌长条和小票怎么分 | Looping a Self-Service Bag Tag | 分清绕在提手上的长条、自己保留的凭条和后续交运点。
++ backing paper | 背面的衬纸
++ through the handle | 穿过提手
++ claim receipt | 行李领取凭条
++ bag-drop desk | 行李交运柜台
+> The machine has printed a long luggage label and a little receipt. Do both pieces need to go on my suitcase before I queue?
+< Keep the claim receipt yourself and put the long label on the case. I'll show you using the side handle, which is easier to reach.
+> Do I peel all the backing paper off at once? I'm worried the whole strip will stick to itself before I get it through.
+< Peel just the marked end first, then pass the strip through the handle. Join the two marked ends with the printed barcode facing outward.
+> The label is attached, and I still have the small receipt. Does that mean the airline has already accepted my bag?
+< Not yet, you still need the bag-drop desk. Go to desk nine, where someone will scan the label and weigh the suitcase before accepting it.
+> Should I put the receipt inside the suitcase so it travels with the bag? I don't want to lose the number on the way.
+< Keep it in your hand luggage instead. You may need that number to ask about the bag later, so don't pack it in the case.
+? Which piece does the traveler keep? | The claim receipt.
+? Where does the suitcase go next? | To desk nine.
+! Ask for help putting a self-service label on your bag. | Could you show me how to loop this label through the handle?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-room-phone-outside-line | 客房电话怎么打市内电话 | Making a Local Call from the Room | 问清拨号顺序和本店收费，再请前台代为联系。
++ outside line | 外线
++ local number | 市内号码
++ per minute | 每分钟
++ put the call through | 接通电话
+> I'm trying to call the walking-tour office from my room. The local number works on my friend's phone, but here I only hear a tone.
+< This room phone needs an outside line first. Dial zero, wait for a second tone, and then enter the full local number on your confirmation.
+> Is that call included in the room price? I only need to ask whether tomorrow's walk starts at the square or the visitor center.
+< Calls from your room cost one pound per minute here. If you prefer, I can call their office from reception and check the meeting place.
+> That would help, thank you. Can you also ask whether I should arrive ten minutes early, since my confirmation doesn't mention an arrival time?
+< Certainly, and there is no charge for that assistance. Please bring the confirmation down so I can read the tour name and booking reference correctly.
+> If they need to speak to me directly, could you put the call through? I'll wait beside reception rather than go back to my room.
+< Yes, you can use the handset at this end of the desk. Come down now and we'll call together before their office closes at five.
+? What must you dial first? | Zero.
+? What should the guest bring to reception? | The tour confirmation.
+! Ask about the cost before making a room-phone call. | How much does a local call from this room phone cost per minute?
+
+@ hotel-evening-visitor-intercom | 晚间访客在楼下按哪个门铃 | Meeting a Visitor at the Hotel Door | 分清客房内线和门口对讲，按本店流程下楼接朋友。
++ intercom button | 对讲按钮
++ meet her downstairs | 下楼接她
++ sign in | 登记
++ the side entrance | 侧门
+> My friend is bringing back a book this evening. If the front door is locked, can she ring my room directly from the street?
+< The intercom button by the front door calls reception, not individual rooms. Ask her to say your name, and we'll call you on the room phone.
+> Would it be easier to give her my key card? I could leave it with her this afternoon and collect it when she arrives later.
+< Please keep your card with you and meet her downstairs. Evening visitors sign in at reception before going upstairs with the guest they are meeting.
+> She's coming at eight, but the sign by the side entrance says it closes at seven. Should she use that entrance anyway and ring?
+< No, send her to the front door on Market Street. The side entrance is for daytime access and the intercom there is currently out of service.
+> We only need a few minutes to exchange the book. Could we sit in the lobby instead of taking the lift up to my room?
+< Of course, the small table beside reception is available. She should still sign in, and you can let us know when she leaves afterward.
+? Who answers the front-door intercom? | Reception.
+? Which street is the front door on? | Market Street.
+! Tell a friend how to reach you after the hotel door locks. | Ring reception at the front door and give them my name.
+
+# transit | Getting around | 城市交通
+@ transit-coach-rest-stop-headcount | 长途巴士休息时几点回车上 | Getting Back After a Coach Break | 把发车时间与回车时间分清，离车前问清集合点。
++ rest stop | 中途休息站
++ back on board | 回到车上
++ do a headcount | 清点人数
++ keep it with you | 随身保管
+> Is this our final stop, or are we just taking a break? Several people are getting their coats, and I can't hear the announcement clearly.
+< It's a rest stop, and we're staying here for twenty minutes. The coach leaves at two thirty, so please be back on board by two twenty-five.
+> Can I leave my passport in the bag above my seat while I buy lunch? I don't want to carry the whole backpack into the café.
+< Take your passport, wallet, and phone and keep them with you. The large suitcase can stay in the luggage hold because we aren't unloading it here.
+> There are three blue coaches outside the café. How can I recognize ours when I come back without trying each door in the parking area?
+< Look for the green triangle in the front window and bay four. Take a photo of that sign before you go if it helps.
+> Will you do a headcount before leaving? I might use the toilet after buying food, but I'll watch the time on my phone carefully.
+< Yes, but please don't rely on that as extra time. If there is a long queue, come back to the coach before two twenty-five.
+? When must passengers be back on board? | By two twenty-five.
+? What sign identifies this coach? | A green triangle.
+! Ask the driver to clarify a break's return time. | What time do we need to be back on board, before the coach leaves?
+
+@ transit-water-taxi-shared-or-charter | 水上出租船的价格是整船还是每人 | A Shared Boat or a Private Charter | 比较下一班合乘船和包船，按人数与等待时间作决定。
++ shared departure | 合乘班次
++ private charter | 私人包船
++ per person | 每人
++ wait for the next boat | 等下一班船
+> The sign says sixty pounds to the island, but someone mentioned twelve. Is one price for a return trip and the other for a single?
+< They are different services, not different ticket directions. Sixty is the private charter price for the whole boat, and twelve is per person on a shared departure.
+> There are only two of us, and we don't mind waiting. When is the next shared boat, and where would we get on it?
+< The next shared departure is at eleven fifteen from pier two. This boat at pier one is waiting for a private group, so don't board it.
+> Does twelve pounds bring us back this afternoon as well? We want to walk around the island and have lunch before returning to town.
+< It's a one-way fare, so buy your return separately. The timetable at pier two shows the afternoon shared departures, and I can point them out.
+> We'll wait for the next boat rather than book a private charter. Can we pay for two single tickets now and choose the return later?
+< Yes, that's twenty-four pounds for your two outward tickets. Keep the tickets ready at pier two, and check the return times before you leave.
+? What does the sixty-pound price cover? | The whole boat on a private charter.
+? Which pier has the shared departure? | Pier two.
+! Ask whether a boat fare is shared or private. | Is this price per person on a shared boat, or for the whole boat?
+
+# trains | Rail travel | 铁路与长途
+@ trains-request-halt-tell-conductor | 小站不停站，要先告诉列车员吗 | Asking for a Request Stop | 确认本站停车方式，在指定时间找列车员说明目的地。
++ request stop | 招呼站
++ tell the conductor | 告诉列车员
++ before we leave | 出发前
++ the next carriage | 下一节车厢
+> My ticket says Brook Halt, but that stop has a tiny star beside it on the timetable. Does the train actually stop there today?
+< It does if someone needs it, because Brook Halt is a request stop. On this service, you must tell the conductor that you want to get off there.
+> Is there a button beside the door that I should press when we get close? I used one on a tram yesterday afternoon.
+< No, the door button doesn't request a stop on this train. Tell the conductor before we leave this station, so she can notify the driver.
+> Where can I find her now? I don't want to sit down and wait for ticket checks if that would be too late to ask.
+< She's in the next carriage, wearing a red badge beside the doorway. I'll watch your suitcase here while you speak to her, if you like.
+> Thanks, I'll go now and tell the conductor clearly. Is Brook Halt the first stop after this station, or is there another one in between?
+< There's one stop before it, called East Farm. Once you've told her, keep listening for Brook Halt and have your things ready after East Farm.
+? Who must the traveler tell? | The conductor.
+? Which stop comes before Brook Halt? | East Farm.
+! Ask how to arrange a stop at a small station. | Do I need to tell the conductor before we leave for Brook Halt?
+
+@ trains-pass-night-journey-travel-day | 夜车跨过午夜，通票选哪天 | A Travel Day for an Overnight Journey | 在虚构通票客服对话中，分清上车日期与到达日期，实际规则仍按所持通票确认。
++ travel day | 乘车日
++ departure date | 出发日期
++ activate the pass | 激活通票
++ a separate ticket | 另一张车票
+> I'm adding tonight's sleeper to my travel pass, but it arrives tomorrow morning. Should I select tomorrow as the travel day in this app?
+< For the pass you have shown me, select tonight's departure date for this direct sleeper. You board on Tuesday evening, so choose Tuesday here.
+> I also booked a local train after arriving on Wednesday. Will that be covered automatically because it connects with the sleeper on the same journey?
+< No, that new train on Wednesday needs another travel day on this pass. You can use a separate ticket instead if you want to save a day.
+> I bought a separate ticket for that short ride already. Before I activate the pass, could you check that I haven't selected Wednesday by mistake?
+< Your screen currently shows Wednesday, so change it to Tuesday before activating. Then open the journey list and check that the sleeper appears under Tuesday.
+> Does activating the pass also create my sleeper berth reservation? I have a second document with a carriage number and a bunk number on it.
+< No, keep that reservation document as well as the pass. Show both when asked, and use the separate local ticket after arriving on Wednesday.
+? Which day should be selected for this sleeper? | Tuesday.
+? What else should the traveler keep? | The berth reservation document.
+! Ask staff to check the travel day for your particular pass. | Could you check which travel day my pass needs for this overnight train?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-wine-in-sauce-premade | 不想吃加酒的酱，点餐前问清楚 | Asking About Wine in a Sauce | 说清饮食偏好，区分现做酱汁与预制批次，再选合适的菜。
++ made with wine | 用酒制作
++ leave it out | 不加它
++ already prepared | 已经做好
++ on the side | 另放一边
+> The mushroom dish sounds lovely, but I prefer food without alcohol added. Is the sauce made with wine, or is wine just listed as a suggested drink?
+< The sauce is made with white wine in the kitchen. The glass shown beside the description is a suggested drink, but the sauce contains wine too.
+> Could the kitchen leave it out of my portion? I'm happy to wait a little longer if a fresh sauce can be made without it.
+< That sauce is already prepared in a large batch, so we can't remove the wine. We can serve the grilled mushrooms with olive oil instead.
+> Would the olive oil come on the side rather than over the mushrooms? I'd like to try them first and add a little myself afterward.
+< Yes, I'll ask for the oil on the side and no wine sauce. The side dish is plain rice, which the kitchen also prepares without added alcohol.
+> Thank you for checking instead of just changing the suggested drink. Can you repeat the order so I know the kitchen will receive the right request?
+< Grilled mushrooms, plain rice, olive oil on the side, and no wine sauce. I'll pass that exact request to the kitchen before I send the order.
+? Can the wine be removed from the prepared sauce? | No, it is already prepared in a batch.
+? What will replace the wine sauce? | Olive oil on the side.
+! Ask whether a dish is prepared with alcohol. | Is the sauce made with wine, and is there an option without added alcohol?
+
+@ food-reserved-table-return-time | 订好桌子只有九十分钟，晚到怎么算 | Checking a Restaurant's Table Time | 问清用餐截止时间和朋友迟到的影响，再决定是否换桌。
++ table time | 用桌时间
++ until seven thirty | 到七点半为止
++ the whole party | 全体用餐客人
++ a later sitting | 后一轮用餐时段
+> Our reservation is for six, but my friend will arrive at six twenty. Does our ninety-minute table time begin when the whole party is here?
+< This table is yours until seven thirty, even if someone arrives later. We have another booking afterward, so the end time stays the same.
+> Could I order a drink now and wait before ordering the food? I don't want my friend to feel rushed through the meal when she arrives.
+< You can, but that would leave about seventy minutes for the meal. We also have a counter table available until eight if you'd prefer that.
+> Is the counter table high with stools, or does it have regular chairs? My friend won't enjoy a high stool after walking around all day.
+< It has regular chairs and is beside the open kitchen. It's a little livelier there, but you would have an extra half hour together.
+> Let's take that one, then, as long as we still have two seats together. Could you update the booking before I message my friend the change?
+< Done, I've moved both of you to the counter table until eight. Tell your friend to give your booking name when she arrives at six twenty.
+? When does the original table time end? | At seven thirty.
+? What kind of chairs does the counter table have? | Regular chairs.
+! Ask whether a late arrival changes the table's end time. | If one person arrives late, does our table still have the same end time?
+
+# shopping | Shopping | 购物与付款
+@ shopping-print-edition-number-not-price | 版画上的 18/50 是价格吗 | Reading an Edition Number on a Print | 分清版次编号、售价和装裱范围，购买前核对标签。
++ edition number | 版次编号
++ the price label | 价格标签
++ without a frame | 不带框
++ protective sleeve | 保护套
+> I like this harbor print, but it says eighteen over fifty in pencil. Is that a sale price, or does it describe the picture somehow?
+< That's the edition number, not the price label. This copy is number eighteen from an edition of fifty, and the price is thirty pounds.
+> The one on the wall has a wooden frame around it. Is thirty pounds for that framed picture, or for a loose print from the drawer?
+< Thirty is for the print without a frame. A framed copy costs fifty-five, but a loose print is easier to pack for your flight home.
+> I'd prefer the loose one, but can I look at the edges first? I want to check it before it goes into any packaging.
+< Certainly, I'll lay it on this clean board for you. Please hold only the edges; this copy has a small white border around the printed image.
+> This copy looks good, and I'd like the one we've just checked. Can it travel flat rather than rolled up in a poster tube?
+< Yes, I'll put it in a protective sleeve between two stiff boards. Keep that flat in your bag, and the receipt will show thirty pounds.
+? What does eighteen over fifty mean? | It is the edition number.
+? How much is the loose print? | Thirty pounds.
+! Check whether an art price includes a frame. | Does the price include the frame, or is it for the print alone?
+
+@ shopping-used-guidebook-missing-foldout-map | 二手旅行指南缺了折页地图 | Checking a Used Guidebook's Contents | 付款前检查附图完整性，区分低价缺件和较完整的另一本。
++ foldout map | 折页地图
++ missing insert | 缺失的附件
++ check the contents | 检查内容
++ the complete copy | 完整的那本
+> This used city guide is only four pounds, which seems good. Could I check the contents before you wrap it, especially the map listed inside the cover?
+< Of course, but that copy has a missing insert. The foldout map was originally in this back pocket, and the reduced-price sticker mentions it's missing.
+> I see the empty pocket now. Are the small street maps on the pages still there, or were those cut out by a previous owner too?
+< The printed pages are all here, including the neighborhood maps. It's only the separate foldout that is missing, and we checked the page numbers yesterday.
+> Do you have another copy with the same text and the map? My phone battery doesn't last very long, so a large paper map would be useful.
+< There's a complete copy on the lower shelf for seven pounds. It's the same edition, and you can unfold its map on this table to check it.
+> The map in this one is intact, so I'll take the complete copy. Could you put it back into the pocket rather than folding it differently?
+< Certainly, it fits along the original folds. That's seven pounds, and I'll leave the four-pound copy on the shelf with its missing-map label showing.
+? What is missing from the cheaper copy? | The separate foldout map.
+? How much is the complete copy? | Seven pounds.
+! Ask to check an included map in a used book. | Could I check that the foldout map is still in the back pocket?
+
+# attractions | Activities | 景区门票和活动
+@ attractions-escape-room-english-hints-screen | 密室游戏可以用英文提示吗 | Choosing the Language of Escape-Room Hints | 先确认谜题和提示语言，再了解怎样向工作人员求提示。
++ written hints | 文字提示
++ hint button | 提示按钮
++ time penalty | 时间惩罚
++ leave the room | 离开房间
+> We booked the clockmaker escape room for this afternoon. Before we start, can you check whether the puzzles need us to read long passages in the local language?
+< The labels in that room are bilingual, and we can switch the written hints to English. The short introduction video also has English subtitles available.
+> That's good, because one of us understands signs but not fast speech. If we get stuck, do we talk into a microphone or press something?
+< Press the hint button below the screen, and a staff member will send a written hint. You don't need to explain the puzzle over a microphone.
+> Is there a time penalty each time we ask? We want to try ourselves, but we don't want to spend the whole session misunderstanding one instruction.
+< At this venue, hints don't take minutes off your hour. If the hint itself is unclear, press again and we can phrase it another way.
+> And if someone wants to leave the room for a break, do we need to solve something first? I'd like everyone to know before starting.
+< No, the exit is available throughout, and I'll show it to all of you now. I'll also set the hints and subtitles to English before the timer begins.
+? Where is the hint button? | Below the screen.
+? Do hints reduce the available time here? | No, they don't take minutes off the hour.
+! Ask about language support before an activity begins. | Can we have written hints and subtitles in English before we start?
+
+@ attractions-boat-tour-lifejacket-fitting | 船游救生衣太松，出发前请人检查 | Asking Staff to Check a Lifejacket | 描述不合身的感觉，由现场工作人员选合适型号并确认。
++ lifejacket fitting | 救生衣试穿检查
++ feels too loose | 感觉太松
++ a smaller size | 小一号
++ before boarding | 登船前
+> We collected two lifejackets from that rack, but mine feels too loose. Should I just tighten every strap, or can someone check the size first?
+< Please bring it to the fitting desk before boarding. Our crew member there will choose the right size and check the fit with you in person.
+> Is the desk beside the ticket window or down on the boat? I can see another group waiting near the steps with their jackets already on.
+< It's the blue desk beside the ticket window, on this level. Stay here for the fitting rather than following that group down the steps.
+> My daughter has an adult jacket too, and it doesn't seem right for her. Can the crew check hers at the same time as mine?
+< Yes, bring her with you instead of choosing by color from the rack. We have different sizes, and the crew will select hers after checking with her.
+> Will we miss our booked departure while we get this sorted? The boat leaves at eleven, and it is ten fifty-five already on my phone.
+< I'll tell the boarding crew you're at the fitting desk. Finish both checks first, and we'll then direct you to your boat rather than ask you to rush.
+? Where is the fitting desk? | Beside the ticket window.
+? Who will choose the child's jacket? | A crew member.
+! Ask staff to check equipment before boarding. | This lifejacket feels too loose; could a crew member check the size and fit?
+
+@ attractions-pottery-firing-after-departure | 陶艺课作品烧好时，人已经离开了 | Collecting Pottery After Leaving Town | 订课前核对烧制时间、邮寄费和地址确认，避免把未烧作品当当天可用成品。
++ firing time | 烧制时间
++ ready for collection | 可以领取
++ shipping quote | 邮寄报价
++ delivery address | 收件地址
+> I'd like to book tomorrow's pottery class, but I leave town on Friday. Will the bowl I make be ready to take home after the two-hour session?
+< Not after this class, because the clay still needs drying and firing time. Work from tomorrow's session will be ready for collection in about three weeks.
+> Could I take it away unfired just as a souvenir? I don't need to use it for meals, but it would have to survive a train journey.
+< We don't offer that for this workshop, because the new pieces are too fragile to pack. We can quote for shipping after firing if you give us a destination.
+> I'm staying in another hotel next week, but I'll be home before the three weeks are up. Should I give you the next hotel's address or my home address?
+< Give us the delivery address where you can receive it after it's ready. For your trip, that sounds like your home, and we'll confirm the shipping quote before you book.
+> Is postage included in the class price shown on the board? I'd like to know the full cost before deciding whether this workshop fits my budget.
+< Postage is separate from the class fee. Write down your destination here, and I'll get the quote so you can decide before paying for tomorrow's place.
+? When will the pottery be ready? | In about three weeks.
+? Is postage included in the class fee? | No, it is separate.
+! Check collection plans before booking a workshop. | I'll leave town before firing is finished; could you quote for delivery to my home?
+
+# rental | Rental cars | 租车自驾
+@ rental-seat-memory-after-unlocking | 解锁后座椅自己动了，先核对记忆设置 | A Rental Car's Saved Seat Position | 停车时请店员说明座椅记忆，调整后再次确认驾驶位置。
++ saved position | 已保存的位置
++ seat memory | 座椅记忆
++ adjust it again | 重新调整
++ before driving away | 开车离开前
+> I adjusted the driver's seat a moment ago, but it moved back when I unlocked the car again. Did I press the wrong button on the key?
+< This car has seat memory linked to a saved position. Let's keep it parked while I check whether it is recalling the previous driver's setting.
+> I can reach the pedals now, but the seat back is too far away. Can you show me which controls move the seat and which change its angle?
+< Certainly, I'll demonstrate while the car stays parked. After that, adjust it again yourself and check the steering wheel and mirrors from your normal driving position.
+> Could you stop it recalling the old position when I unlock? I'll be the only driver this week, so I don't need two different settings.
+< I'll check the vehicle instructions and turn off that automatic recall for your rental. We can test it by locking and unlocking after you've finished adjusting.
+> That worked, and the seat stayed where I left it. Before driving away, is there anything else I should check after changing the position this much?
+< Check that the seat is secure and that you can use the controls comfortably. I'll stay here while you confirm the mirrors and driving position once more.
+? What setting may the car be recalling? | The previous driver's saved position.
+? How will they test the change? | By locking and unlocking the car.
+! Explain a seat that moves after unlocking. | The seat moves when I unlock the car; could you check the saved position with me?
+
+@ rental-no-spare-wheel-assistance-number | 后备箱没有备胎，先问救援流程 | Finding the Rental Car's Assistance Details | 出发前辨认随车包并记录救援联系方式，不自行猜测使用修补工具。
++ spare wheel | 备胎
++ repair kit | 修补包
++ roadside assistance | 道路救援
++ exact location | 准确位置
+> Before we leave, could you show me the spare wheel? I lifted the boot floor and found a small case, but there isn't a wheel underneath it.
+< This rental doesn't carry a spare wheel; that case is a repair kit. If you have a puncture, contact our roadside assistance before deciding what to use.
+> Is the assistance number on this little card in the glove compartment? There are two phone numbers, and I don't want to call the booking line by mistake.
+< Use the number under Roadside Assistance, not Reservations. I'll circle it on your rental copy, and the same number is saved in the confirmation email.
+> What information will they ask for when I call? I can read the registration plate, but I may not know the road name in a new place.
+< Give them the registration plate and your exact location as clearly as you can. You can describe nearby signs and ask how to share a map location.
+> Should I open the repair kit now to see what's in it? I'd rather understand the process before there's a problem during the trip.
+< I'll show you the vehicle's instructions here before you go. Keep the kit sealed for now, and let assistance guide the next steps if a problem occurs.
+? What is in the small case? | A repair kit.
+? Which phone heading should the traveler use? | Roadside Assistance.
+! Ask about the help process before leaving the rental desk. | If this car has no spare wheel, who should I call before using the repair kit?
+
+# devices | Devices | 网络与设备
+@ devices-calendar-tour-time-zone-display | 日历里的导览时间和确认单不一样 | Checking a Calendar Event's Time Zone | 区分活动当地时间和日历显示时区，向主办方核对实际集合时间。
++ local time | 当地时间
++ time zone | 时区
++ calendar invitation | 日历邀请
++ confirmation email | 确认邮件
+> My confirmation email says the walking tour starts at ten, but my calendar shows nine. Has the organizer moved the tour earlier without sending a new message?
+< The tour still starts at ten local time here. Your calendar invitation may be displaying it in the time zone you used before arriving in this city.
+> I changed my phone clock yesterday, but I didn't check the calendar settings. Could the event display use something different from the main clock on the phone?
+< Let's look at the event details instead of guessing from the big number. This invitation lists ten in the organizer's time zone, while your display shows nine.
+> Should I edit the start time to ten myself? I don't want to create another mistake if the display changes again when I travel tomorrow.
+< Keep the original invitation and check your app's display time zone first. For tomorrow's walk, use the confirmation email: ten local time at the fountain.
+> Thanks, I'll make a note with the city name and local time. Is arriving at nine fifty enough, or do you need us there earlier?
+< Nine fifty is fine, and I'll be holding a blue folder beside the fountain. The email's meeting place and start time have not changed.
+? What time does the tour start locally? | At ten.
+? What will the guide be holding? | A blue folder.
+! Confirm a meeting time when your calendar looks different. | Could you confirm the start time in local time for this city?
+
+@ devices-video-call-echo-second-device | 旅途中开视频，两台设备互相回声 | Removing Echo During a Travel Video Call | 两人同室入会时只留一套音频，保留第二台设备的画面。
++ join without audio | 不接入音频地加入
++ mute the microphone | 将麦克风静音
++ speaker volume | 扬声器音量
++ keep the camera on | 保持摄像头开启
+> My sister and I joined the family video call from this room, and everyone hears an echo. Could you help us check before our parents join?
+< Are both your laptop and her phone connected with their microphones and speakers on? Having two active audio connections in the same room can cause that problem.
+> Yes, we want to use the laptop to see everyone and her phone to show our travel photos. Can we keep both pictures without both sets of sound?
+< Use the laptop for the room's sound and let the phone join without audio. Muting only the phone's microphone may still leave its speaker playing the call.
+> I found the leave-audio option on her phone and selected it. The camera is still on, but can she continue sharing the photos from that screen?
+< Yes, in this app she can keep the camera on and share the screen without joining audio. Let's ask the person on the call whether the echo has gone.
+> They say it sounds clear now, and both pictures are still visible. Should I turn the laptop's speaker volume all the way up for my parents?
+< Keep it at a comfortable level and test once they join. Leave the phone disconnected from audio so you don't accidentally bring the echo back.
+? Which device will handle the room's sound? | The laptop.
+? Can the phone still share pictures in this app? | Yes, without joining audio.
+! Explain how you want to use two devices in one call. | Can this phone share pictures without audio while the laptop handles the sound?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-campsite-shower-token-timer | 营地淋浴投币后什么时候开始计时 | Timing a Token-Operated Campsite Shower | 投币前问清计时开始点，分清暂停水流和暂停时间。
++ shower token | 淋浴代币
++ start the timer | 开始计时
++ pause the water | 暂停水流
++ get everything ready | 把东西都准备好
+> I bought a shower token at reception, but I've never used this type of shower. Does the timer start when I insert it or when I turn on the water?
+< In this shower block, inserting the token starts the timer immediately. Get everything ready first, because one token gives you six minutes from that moment.
+> There's a button labeled Pause beside the tap. If I press that while using shampoo, will I save the remaining minutes for later in the session?
+< That button will pause the water, but it doesn't stop the timer. You can restart the flow during your six minutes, without adding another token.
+> Can I buy an extra token from a machine inside the shower block? I'd rather have one ready than walk back wet if I need more time.
+< Tokens are sold only at reception, which closes at eight this evening. The shower block stays open later, but there isn't a token machine inside.
+> I'll get another token before eight, then. Is there a dry shelf for my clothes, or should I leave my bag outside the cubicle?
+< Each cubicle has a dry shelf behind the door and a hook above it. Put your things there and get ready before you insert the first token.
+? When does the timer start here? | As soon as you insert a token.
+? Does pausing the water stop the timer? | No, the timer continues.
+! Check how a timed shower works before paying. | Does pausing the water also pause the timer on this shower?
+
+@ essentials-campsite-pitch-number-grass-strip | 营位号码指草地还是旁边的硬地 | Finding the Boundaries of a Campsite Pitch | 结合营位图和木桩辨认分配区域，搭帐篷前核对相邻车辆空间。
++ allocated pitch | 分配的营位
++ boundary marker | 边界标记
++ grass strip | 草地条
++ keep the lane clear | 保持车道畅通
+> Our booking says pitch twenty-three, but the number is between a gravel space and a grass strip. Which part is ours for a small tent?
+< Your allocated pitch is the grass strip to the left of the numbered post. The gravel space belongs to the next pitch, so don't put your tent there.
+> There are two little wooden markers farther back as well. Do those show the rear corners, or are they just labels for something planted in the ground?
+< Those are the rear boundary markers for your space. Keep your tent between them and this front post, and I'll show you the outline on the map.
+> Where should we park our small car after unloading the tent? The grass strip seems just wide enough for the tent, without much room beside it.
+< Your car goes in the visitor parking area by reception, not beside the tent. You can unload here first, but please keep the lane clear afterward.
+> Thanks, I'll move the car before we start setting up. If the tent turns out to cross a marker, should we ask you before moving to another space?
+< Yes, come back to reception and we'll check another suitable pitch. Please don't move to an empty one yourself, because it may already be reserved.
+? Which side of the post is the tent pitch? | The grass strip on the left.
+? Where should the car be parked? | By reception in visitor parking.
+! Ask for a pitch's boundaries before setting up. | Could you show me which boundary markers belong to our allocated pitch?
+
+# social | Small talk | 旅行中的日常闲聊
+@ social-community-run-pace-not-race | 社区晨跑是比赛还是轻松跑 | Joining a Community Run at the Right Pace | 问清是否比赛、配速分组和掉队后的联络，按自己的情况选择。
++ social run | 轻松交友跑
++ at your own pace | 按自己的配速
++ the slower group | 较慢的一组
++ meeting point | 集合点
+> I saw the Saturday run on the café noticeboard, and I'm visiting for the weekend. Is it a race with numbers, or can a visitor just join?
+< It's a social run, not a race, and visitors are welcome. We meet at this café at nine, then split into two groups before leaving.
+> I can run comfortably, but I'm slower than most club runners. Could I choose the shorter route instead of trying to keep up with everyone?
+< Yes, the slower group takes the three-kilometer loop through the park. The other group goes six, and both finish back here, so choose whichever suits you.
+> Do I need to know the route already? I don't want to take a wrong turn if I stop to tie a shoelace or take a short walk.
+< Tell the group leader you're new, and she'll explain the route before starting. There's also a volunteer at the back of the slower group.
+> That sounds manageable, so I'll try the shorter loop. Is there a fee to join, or do I need to buy something from the café afterward?
+< There's no joining fee and no purchase required. Come a few minutes before nine, and I'll introduce you to the slower group's leader at the meeting point.
+? How long is the shorter route? | Three kilometers.
+? Is a café purchase required? | No, it isn't.
+! Ask whether a running group suits your pace. | Is there a slower group with a shorter route that I could join?
+
+@ social-beach-cleanup-borrowed-equipment | 旅行时参加海滩清洁，工具去哪领 | Joining a Beach Cleanup for an Hour | 确认集合点、可参与时长和借用工具归还位置，不把短期帮忙当成果承诺。
++ beach cleanup | 海滩清洁活动
++ litter picker | 垃圾夹
++ borrowed equipment | 借用的工具
++ return it here | 归还到这里
+> I noticed your beach cleanup sign while walking past the harbor. Can someone visiting for the day help for an hour, or do you need regular volunteers only?
+< Visitors can join for part of the morning. Please meet us at the orange tent beside the harbor café at ten, and tell the coordinator when you need to leave.
+> I don't have work gloves or a litter picker in my travel bag. Would I need to buy those somewhere before coming back to the tent?
+< We lend gloves, a litter picker, and a collection bag at the tent. Wait for the coordinator's briefing before starting, so you know what to collect and what to leave.
+> My train leaves at noon, so I would have to finish at eleven. Is it okay to leave earlier than the rest of the group?
+< Yes, tell the coordinator at the start and again when you finish. Return your borrowed equipment to the orange tent rather than leaving it beside a public bin.
+> Should I take a full collection bag straight to the café's rubbish area? I can carry it back on my way to return the tools.
+< Bring the bag to the collection point behind our tent instead. A volunteer there will handle the bags, and we'll check your tools back in at the front.
+? Where do volunteers meet? | At the orange tent by the harbor café.
+? Where should full bags go? | To the collection point behind the tent.
+! Ask about helping briefly during a visit. | Can I join the beach cleanup for an hour and borrow equipment here?
+
+@ social-book-club-listener-no-finished-book | 旅行时去读书会，没读完能旁听吗 | Visiting a Book Club as a Listener | 说明自己没读完，确认是否欢迎旁听和怎样尊重讨论。
++ sit in | 旁听
++ spoilers | 剧透
++ discussion circle | 讨论圈
++ introduce yourself | 自我介绍
+> The library notice says there's a book club tonight, and I recognize the author's name. May a visitor sit in even without finishing the book?
+< You're welcome to sit in, and there's no membership requirement for this meeting. Just tell the host you're visiting and haven't finished it when you introduce yourself.
+> I've only read the first three chapters in translation. Will the group discuss the ending, or is tonight mostly about the opening and the main characters?
+< Tonight covers the whole novel, so there will be spoilers. If you'd rather avoid them, next week's author interview is a separate event about the writing process.
+> I don't mind learning the ending, and I'd enjoy listening to people talk about it. Do I have to prepare a question or read something aloud?
+< No, listening is fine, and the host invites comments without making everyone speak. The discussion circle is in the small room upstairs, starting at six thirty.
+> Can I bring a notebook to jot down words I don't know? I'm practicing English, but I don't want to interrupt every time someone uses a new expression.
+< Absolutely, and you can ask the host about a few words afterward. Arrive around six twenty so you have time to introduce yourself before the discussion begins.
+? Will the meeting reveal the ending? | Yes, it covers the whole novel.
+? Is speaking required? | No, listening is fine.
+! Ask to attend a discussion as a listener. | I haven't finished the book; would it be okay to sit in and listen?
