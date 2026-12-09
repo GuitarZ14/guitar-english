@@ -1,0 +1,142 @@
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-music-headphone-jack-two-ports | 乐器馆试听台，两个孔都能插吗 | Listening together at an instrument exhibit | 分清连接耳机的孔和设备维修口，试听时先调低音量。
++ listening station | 试听台
++ headphone socket | 耳机插孔
++ maintenance port | 维修接口
++ start at low volume | 先用低音量播放
+> We want to hear what this old instrument sounded like. Can we use both sockets on the listening station so we can listen at the same time?
+< Only the socket with the headphone icon carries sound. The other one is a maintenance port, even though it's almost the same size.
+> Is there a second set of headphones we can borrow, or do we need to pass this one back and forth?
+< There's a splitter in the drawer under the display. Plug that into the headphone socket first, then plug two sets of headphones into it.
+> The first recording doesn't seem to start when I put the headphones on. Is there a sensor or do I have to choose a track?
+< Tap the instrument name on the screen, then press play. Start at low volume; the last visitor may have turned the dial up.
+> Can I replay just the short guitar example? I want to hear the attack again without listening to the whole spoken introduction.
+< Yes. The second mark on the playback bar is where the playing starts. Tap there once the track is running.
+? Which socket carries sound? | The one with the headphone icon.
+? Where does the playing begin? | At the second mark on the playback bar.
+! Ask to listen together without swapping one headset. | Can we borrow a splitter so we can use two pairs of headphones?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+@ food-espresso-tasting-flight-order | 三杯咖啡试饮，从哪杯开始 | Reading an espresso tasting flight | 听懂试饮顺序、盘上的编号和水的用途。
++ tasting flight | 一组小份试饮
++ lightest to darkest | 从浅到深
++ numbers on the tray | 托盘上的编号
++ a sip of water | 一小口水
+> I ordered the espresso tasting flight, but the three cups are the same size and none of them has a name on it. Which one do I start with?
+< Start with the cup by number one. The numbers are printed on the tray, not on the cups. They go from the lightest roast to the darkest.
+> I turned the tray around to make space for my friend's plate. Does that mean I should go from right to left now?
+< Follow the numbers rather than the direction. Number two is the one with the blue saucer. Number three has the dark green saucer.
+> Is the glass of water there to dilute the coffee? The first one smells very strong, even though you said it's the lightest.
+< Take a sip of water between coffees if you want to compare them. Here, lighter refers to the roast, not the serving size or intensity.
+> If I like the second one, can I order it as a full-sized drink with milk?
+< Yes. Ask for a latte made with today's number two beans. The name is written on the small card at the front of the tray.
+? Where are the numbers? | On the tray, not on the cups.
+? What does lightest refer to? | The roast.
+! Ask to order your favourite tasting coffee with milk. | Could I get a latte made with the number two beans from this flight?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-ice-machine-room-pitcher | 制冰机在响，冰为什么没落下来 | Getting ice from a hotel dispenser | 听清冰盒怎么放、按哪个键和冰块能不能带去房间。
++ ice dispenser | 出冰机
++ an ice bucket | 冰桶
++ hold the button down | 按住按钮
++ a few cubes at a time | 一次只出几块
+> I'm trying to get some ice from the machine by the lifts. The green light is on and I can hear it running, but nothing falls into my cup.
+< It's a combined ice and water dispenser. The front lever gives you water. Hold the black button above the left opening for ice.
+> I pressed it once and let go as soon as I heard a noise. Do I need to wait for it to fill the chute?
+< Keep the button down for two or three seconds. It starts slowly, then drops a few cubes at a time. Put the bucket directly under the left opening.
+> Where do I get a bucket? I only found a tall glass beside the kettle in the room, and it barely fits under the opening.
+< Look on the shelf below the machine. The clean buckets are upside down. Take one, and grab a liner from the small box beside it.
+> Can I leave the bucket in my room after I use the ice, or do you want it back here before midnight?
+< Leave the empty bucket beside the kettle. Housekeeping will collect it in the morning. Please don't put it in the fridge with the lid on.
+? What does the front lever dispense? | Water.
+? Where are the clean buckets? | On the shelf below the machine.
+! Ask where to put a bucket to collect ice. | Which opening dispenses ice, and do I hold the button down?
+
+# rental | Rental cars | 租车自驾
+@ rental-ev-charge-flap-unlock | 租来的电车，充电盖为什么按不开 | Opening a rental EV's charging flap | 分辨车门解锁、按压充电盖和正进入充电状态的提示。
++ charging flap | 充电口盖板
++ unlock all the doors | 给所有车门解锁
++ press and release | 按一下就松开
++ dashboard message | 仪表盘提示
+> I'm beside the charger, but I can't open the charging flap. I pressed it twice and it didn't move, and I don't want to pull on the edge.
+< Did you unlock the whole car, or just the driver's door? On this car, the charging flap stays locked if only that door is unlocked.
+> I think I tapped the key once. How do I know it's unlocked the other doors as well?
+< Press the unlock button twice. Before trying the charging flap again, check that you can open one of the back doors.
+> The rear door opens now. Do I push the centre of the cover or the side nearest the rear light?
+< Press the rear edge once and release it. The cover should pop out a little, and then you can swing it open.
+> It's open now. Once I plug in, how can I tell charging has actually started rather than just connected?
+< Check the dashboard in this car. It should say charging and show the estimated time. A message that just says connected doesn't mean it's started.
+? How can the driver check all doors are unlocked? | Try opening a back door.
+? What confirms charging has started? | The dashboard says charging and shows an estimated time.
+! Describe a locked charging flap without trying to pry it open. | The charging flap won't open. Do I need to unlock all the doors first?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-jacket-pockets-basting-stitches | 新外套的口袋是缝死的吗 | Asking about pockets sewn shut on a jacket | 识别临时缝线和装饰袋，试穿时不直接扯。
++ sewn shut | 被缝住
++ loose stitches | 松的缝线
++ decorative pocket | 装饰性口袋
++ open them up | 把缝线拆开
+> I like the way this jacket fits, but the two front pockets feel as if they're sewn shut. Are they real pockets or just part of the design?
+< Those two are real. The manufacturer closes them with a few loose stitches so they keep their shape before the jacket is sold.
+> The little one at the top looks similar. Can that one hold a folded train ticket, or should I use a front pocket?
+< The top one is decorative. You can feel a pocket lining behind the lower openings, but there isn't one behind the top seam.
+> Can I open the lower ones now so I can see how deep they are? I don't want to pull a thread and leave a mark.
+< Please leave them as they are until you've decided. If you buy the jacket, I can open both with a small seam ripper at the counter.
+> That's fine. I'll buy it if the same size is available in navy. Is this the only colour left?
+< We have navy in the stockroom. I'll bring one out for a final try-on before I open the pockets.
+? Which pocket is decorative? | The little one at the top.
+? When can the clerk open the pockets? | After the customer buys the jacket.
+! Find out whether a pocket is real before touching the stitches. | Is this a real pocket that's just sewn shut, or is it decorative?
+
+@ shopping-gift-receipt-no-price-card-return | 送人的礼物能开不写价格的小票吗 | Asking for a gift receipt without the price | 区分普通小票和礼品小票，对方换货时不用看到价格。
++ gift receipt | 礼品小票
++ leave the price off | 不印价格
++ exchange for another colour | 换成另一种颜色
++ put the refund back on the card | 退款退回原卡
+> I'm buying this scarf for a friend I'm visiting. I want her to be able to change the colour, but I don't want the price in the bag.
+< I can print a gift receipt. It shows the date and the item number, but not the amount you paid.
+> Does she need the card I'm paying with if she just wants to swap it for a different colour? I won't be here after this weekend.
+< Not for an even exchange. She needs the gift receipt and the tag still attached. A refund would have to go back to your card.
+> The regular receipt has a few other things I bought for myself. Can the gift receipt show only the scarf?
+< Yes, I'll select just that item. You keep the full receipt, and I'll slide the gift receipt into this small envelope.
+> Can she exchange it at the branch near her flat, or does she need to bring it back to this shop?
+< She can use either branch within thirty days. Just tell her to bring the envelope with the scarf when she goes.
+? What information is left off the gift receipt? | The price paid.
+? How long does the friend have to exchange it? | Thirty days.
+! Ask for a gift receipt for just one of several items. | Could you print a gift receipt for just the scarf?
+
+# trains | Rail travel | 铁路与长途
+@ trains-heritage-steam-open-window-tunnel | 坐蒸汽火车，什么时候关窗 | Riding a steam train through a tunnel | 听懂开窗提示和拍照应坐哪侧，不把手机伸出窗。
++ steam train | 蒸汽火车
++ slide the window shut | 把窗推上关好
++ a short tunnel | 一段短隧道
++ soot from the engine | 机车的煤灰
+> This is my first time on a steam train. Can I leave the window open for photos, or are we supposed to keep it closed while the train is moving?
+< It can stay slightly open in the open air. Keep your hands and camera inside. Slide it shut before the short tunnel just after the river.
+> Is that because it's noisy in the tunnel, or because air comes through the window much faster there?
+< It's mainly the soot from the engine. In the tunnel it can drift back through the windows much more easily than outside.
+> How do I know we've reached the river? I won't have the route map open if I'm using my phone as a camera.
+< You'll see an old red signal box on the left, then the river bridge. I'll walk through and remind everyone before the tunnel.
+> If I switch to the left side for the river, should I leave the window beside this seat open for other people?
+< Check with the person sitting there, and don't move anyone's bags. From the left window you'll get the best view of the old mill just before the bridge.
+? When should the windows be shut? | Before the short tunnel after the river.
+? Where is the best view of the mill? | From the left side.
+! Ask if you can take a picture from the left seat with the window closed. | Is it all right if I sit on the left and take photos through the closed window?
+
+# transit | Getting around | 城市交通
+@ transit-after-hours-skybridge-closure | 商场关门了，人行天桥还能走吗 | Crossing after a mall skybridge closes | 咨询闭馆后仍开放的过街路线、入口和电梯。
++ enclosed footbridge | 封闭式人行天桥
++ after closing | 关门后
++ a street-level crossing | 地面过街处
++ set back from the road | 往里退了一点，不紧挨马路
+> My map tells me to take the footbridge from the shopping centre to the station. The glass doors at the bridge are locked. Did I go to the wrong floor?
+< No, this is the right floor. The enclosed footbridge closes when the shops close. The street-level crossing still works all night.
+> I don't know this side of the road. If I take the lift down, do I cross right in front of the shopping centre?
+< Not there. Turn right at the main doors and pass the taxi rank. The crossing has lights and sits beyond the second bus stop.
+> On the other side I only see a car park sign. How will I know which entrance leads to the station?
+< Look behind the bus shelter for the station's smaller blue sign. The entrance is set back from the road, next to the car park ramp.
+> Does that entrance have a lift? I'm carrying a bag that I can't take down a full flight of stairs.
+< Yes. Once you go through the blue doors, the lift is straight ahead. The stairs are on your left.
+? When does the footbridge close? | When the shops close.
+? What's next to the station entrance? | The car park ramp.
+! Ask for a route that is open after the shopping centre closes. | Is there a way to the station at street level after the footbridge closes?
