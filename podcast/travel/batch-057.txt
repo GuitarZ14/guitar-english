@@ -1,0 +1,143 @@
+# access | Accessibility | 无障碍出行
+@ access-hotel-signature-counter-height | 酒店前台太高，坐着怎么签字 | Signing at a lower hotel reception counter | 练习请前台拿低位签字板，同时保留行李在身边。
++ lower counter | 较低的柜台
++ signing pad | 电子签字板
++ bring it around | 拿到柜台外侧来
++ reach it from here | 从这里够得着
+> I can see the screen from my chair, but the signing pad is too far back on the counter. Is there a lower place where I can finish checking in?
+< Yes, there's a lower counter at the end, next to the little lamp. You don't need to join the queue again. I'll meet you there.
+> I've got a suitcase and a backpack here. Can I leave them beside me when I move over, or will the next guest need that space?
+< Bring both with you. There's room under the end of the counter for the suitcase, and you can keep the backpack on your lap.
+> Do I also need to reach the card reader to pay the deposit? The one at this end looks fixed in place.
+< That reader is fixed, but we have a portable one. I'll bring it around and hold it where you can check the amount before tapping.
+> Thanks. Could you leave the signing pad flat when I sign? It slides a bit if it's tilted toward me.
+< Sure. I'll put it flat on the lower counter and hand you the pen.
+? Where is the lower counter? | At the end, next to the lamp.
+? What can the staff bring around to pay? | A portable card reader.
+! Ask for a signing pad you can reach without standing up. | Could you put the signing pad on the lower counter so I can reach it?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-garden-fragrant-plants-touch | 植物园的闻香标签能不能摸 | Finding the scratch-and-sniff labels in a garden | 听懂哪些位置能触摸、怎么闻香以及哪里能洗手。
++ scent label | 气味介绍牌
++ rub the panel | 摩擦嗅闻板
++ leave the leaves alone | 不要碰叶片
++ handwashing station | 洗手处
+> The sign calls this the scent garden. Does that mean we can rub a leaf between our fingers to smell it, or should we leave the plants alone?
+< Leave the leaves alone. The plants are small right now, but each of those low signs has a panel you can rub to release the scent.
+> I tried the first sign and couldn't smell anything. Am I supposed to rub the picture or the metal strip underneath it?
+< Rub the small circle next to the name. The metal strip is the raised text label, not part of the scent panel.
+> Is this one meant to smell like lemon? I can smell something sweeter but I'm not sure whether it's from the next sign.
+< That's the lemon one. Try it before the mint panel. The mint stays on your fingers a bit longer and can cover the other scents.
+> Is there somewhere to wash our hands before we go into the café?
+< Yes, there's a handwashing station just past the garden exit. It's on the left, before the café's outdoor tables.
+? What part of the sign do you rub? | The small circle next to the name.
+? Where can you wash your hands? | Just past the garden exit, on the left.
+! Ask whether you can touch the plants or only the label. | May I touch the leaves, or should I just use the scent label?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-cobbler-loose-heel-stack | 走着走着鞋跟开始松了 | Getting a loose heel fixed on the road | 区分简单补胶和需要等候的维修。
++ heel coming loose | 鞋跟松了
++ glue it back on | 重新粘回去
++ set properly | （胶）牢固地粘好
++ ready for collection | 可以来取
+> The heel on this boot moves when I put weight on it. I put tape around it to get here, but it keeps coming apart.
+< Let me take the tape off. The rubber at the bottom is fine. It's the whole heel that's lifting away from the boot.
+> Can you just glue it back on while I wait? I need something I can walk in this evening.
+< I can repair it today, but not while you wait. I need to clean the old glue off first and let the new glue set properly.
+> I have sandals at the hotel. Could I come back at four, or will it still be too early?
+< Come at five thirty. If you get here earlier, the heel may look ready but still move when you start walking.
+> Should I leave both boots so you can compare the height, or only the damaged one?
+< Just leave the damaged one. I'm keeping its original heel, so I won't have to match the height of a replacement.
+? When can the boot be collected? | At five thirty.
+? Do both boots need to stay? | No, only the damaged one.
+! Ask if the repair can be collected before dinner. | Will the boot be ready for collection by five thirty?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+@ food-bakery-cream-puff-fill-later | 下午才吃，泡芙能先不挤馅吗 | Picking up cream puffs just before serving | 听懂怎么预约现填、几点取和预订小票的用途。
++ fill the shells | 给泡芙壳挤馅
++ go soft | 变软
++ set some aside | 留几只出来
++ pick-up slip | 取货凭条
+> These cream puffs look good, but I won't see my friends until late this afternoon. Will the pastry still be crisp if I buy them now?
+< Once we fill the shells, they start to go soft. If you're coming back past the bakery, we can fill a fresh batch closer to the time.
+> Could you set six aside for me? I'd like three vanilla and three coffee, but I don't need the paper box this morning.
+< Of course. What time will you be back? The shop stays open until six, but the pastry kitchen closes at half past four.
+> I can be here at four fifteen. Should I queue at the display counter again, or is there a separate place for orders?
+< Go to the small counter by the entrance. We'll give you a yellow pick-up slip now, and the order will be under the number on it.
+> Can you mark which are coffee? They look the same in the tray, and one of my friends only wants vanilla.
+< We'll put them in two small boxes and write the flavour on each lid. You can pay when you collect them.
+? When does the pastry kitchen close? | At half past four.
+? Where does the customer collect the order? | At the small counter by the entrance.
+! Reserve a box for later and ask for it to be filled near pick-up. | Could you set six aside and fill them just before I pick them up?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-connected-door-noise | 连通房的门一直传来声音 | Noise through a connecting door | 听懂换房时的时间和行李安排。
++ connecting door | 两间客房之间的连通门
++ carry through | （声音）传过来
++ room move | 换房
++ leave the bags with reception | 把行李寄存在前台
+> There's a locked door next to the wardrobe in our room. We can hear the television from the room on the other side even though the hallway is quiet.
+< That's a connecting door. It stays locked unless both rooms are booked together, but sound can carry through it more easily than through the wall.
+> Could we move to a room without one? We don't mind losing the view, but we do need two separate beds.
+< There's a twin room facing the courtyard. It's still being cleaned and should be ready by two, not at the usual three o'clock check-in.
+> We'll be out for lunch by then. Do we need to bring everything downstairs before we go?
+< Yes, please pack and leave the bags with reception by noon so housekeeping can start on your old room.
+> Should we keep the old key card until the new room is ready, or hand it back now?
+< Hand it back when you drop your bags off. When you return, collect the new key here and take your bags up.
+? Which room is available? | A twin room facing the courtyard.
+? When will the old key be returned? | When they drop off their bags.
+! Ask for a quieter room with two separate beds. | Is there a quieter twin room without a connecting door?
+
+# rental | Rental cars | 租车自驾
+@ rental-ferry-roof-box-height | 车顶箱会不会超出轮渡限高 | Measuring a roof box before a ferry trip | 轮渡按装好车顶箱后的总高度分车道。
++ roof box | 车顶行李箱
++ vehicle height | 车辆总高度
++ clearance | 可通过的高度余量
++ taller lane | 给较高车辆走的车道
+> I'm picking up the car with the roof box I requested. Does the height printed on the rental sheet include that box?
+< No, that's the height of the car on its own. If you're checking clearance, you need to include the rack and the box as well.
+> I'm booked on a ferry tomorrow. I chose the lane for vehicles under two metres when I made the booking.
+< Let's measure it here on level ground. With the box fitted, it's two metres and six centimetres to the top.
+> Can I just turn up and use the taller lane, or do I need to change something before we drive to the terminal?
+< Check with the ferry operator first. The taller lane may need a different booking, especially if the crossing is nearly full.
+> If they can't change it, can I bring the box back here and make the drive without it?
+< Yes. Bring the car back before this desk closes at six and we'll remove it. Please don't try to take it off at the terminal.
+? What is the fitted height? | Two metres and six centimetres.
+? Who should the driver contact first? | The ferry operator.
+! Tell a ferry agent that the car is now over two metres. | My rental car is two metres six with the box. Can I change to the taller lane?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-luggage-tag-paper-insert | 行李牌上不想露出住址 | Choosing a luggage tag with a cover | 看懂信息卡、遮挡片和备用纸卡怎么用。
++ paper insert | 里面可更换的纸卡
++ privacy flap | 遮住资料的小盖片
++ facing out | 朝外
++ spare insert | 备用纸卡
+> I'd like a tag for my suitcase, but I don't want my home address where everyone in the airport can see it. Do you have one with a cover?
+< This one has a flap. You can leave the name visible in the little window and put a phone number or email underneath the flap.
+> The little card in the sample has writing on both sides. Which side should face out if I want only the name to show?
+< This side, with the name line at the top. The other side puts all the details in the window, so don't use that side for this.
+> Can I replace the card on a future trip, or does it get sealed once I close the flap?
+< It's replaceable. Undo the strap, slide the card out, and put the new one in before you reattach the tag.
+> Does the pack come with another blank card? I might put my work number on it this time and my personal number next time.
+< There's one spare insert under the cardboard backing. Take it out before you throw the packaging away.
+? What is visible in the little window? | Only the name.
+? Where is the spare insert? | Under the cardboard backing.
+! Ask for a tag that hides your contact details. | Do you have a luggage tag that shows my name but covers my contact details?
+
+# transit | Getting around | 城市交通
+@ transit-counterflow-exit-fare | 地铁出站走错闸机 | Taking the wrong exit through the fare gates | 区分站内换出口与出站后重新进站。
++ exit through the gates | 刷出闸机
++ underpass | 地下通道
++ tap back in | 重新刷卡进站
++ street level | 地面
+> I followed the exit sign and tapped out, but my map shows the museum on the opposite side of the avenue. Can I cross inside the station?
+< The passage inside the station only connects the two platforms. Once you're outside the gates, there's a separate public underpass for crossing the avenue.
+> The sign near the lift says East and West. I thought that meant I could tap back in and come out on the other side.
+< You can, but the system will treat that as a new journey. You don't need to pay another fare just to get across.
+> Where's the entrance to the public passage? I have a suitcase, so I'd rather not carry it up and down stairs.
+< Take the lift to street level, turn left past the bus stop, and look for the lift beside the bakery. It goes down to the public passage.
+> Is the lift on the museum side working today? The map still shows some construction near the main entrance.
+< Yes. Come up by the library and follow the pavement to the museum. The construction is at the other end of the block.
+? Which route is free? | The public underpass.
+? Where do you come up? | By the library.
+! Ask for a step-free crossing without paying another fare. | Is there a lift to the public underpass so I don't have to tap in again?
