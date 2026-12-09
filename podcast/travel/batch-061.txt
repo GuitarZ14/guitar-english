@@ -1,0 +1,151 @@
+# shopping | Shopping and payment | 购物与付款
+
+@ shopping-guitar-pick-rounded-corner | 拨片不换厚度，换圆一点的尖 | A Rounder Pick at the Same Thickness | 买拨片时分清厚度、尖端形状和试奏规则。
++ feel stiff | 手感偏硬
++ slide across the strings | 从琴弦上滑过去
++ use a rounded corner | 用较圆的一角
++ buy them separately | 可以单独购买
+> I forgot my guitar picks at the hotel. I usually play a point eight millimeter pick, but mine catches on the strings when I strum fast. Is there a shape that might help?
+< Try a rounder tip at the same thickness first. If you change the shape and thickness together, it's harder to tell which change you like.
+> This one looks almost like a triangle. Can I use any of the three corners, or does it only work from the pointed end?
+< You can use any corner. Two corners are rounder on this model. Try one of those and then turn the pick around to compare it with the sharper corner.
+> Would it be all right if I tried it on your acoustic guitar? I mainly want to hear whether it scrapes when I sweep across all six strings.
+< Use the guitar on the stand next to the stool. Those loose picks in the tray are for trying. Please don't open the sealed packs on the wall.
+> The round corner feels smoother, and I can still hear the softer strokes. Do I have to take a whole pack, or can I buy just two?
+< You can buy them separately from the drawer under the counter. I'll get you two in the same thickness as the one you just tried.
+? What does the clerk suggest changing first? | The tip shape, not the thickness.
+? Which pick can the customer use for the test? | A loose pick from the tray.
+! Ask to try a rounder pick without changing thickness. | Can I try the same thickness with a rounder tip?
+
+# attractions | Museums and sights | 景区门票和活动
+
+@ attractions-gallery-framed-print-corner-protectors | 相框要怎么装才不压到四角 | Packing a Framed Print for the Trip Home | 在展馆商店购买带框小画，确认护角、外盒和携带方式。
++ corner protectors | 护角
++ press against the glass | 压住玻璃
++ carry it upright | 竖着拿
++ fit under the seat | 能放到座位底下
+> I'd like to buy this framed print, but I'm taking the train this afternoon. Can you wrap it so the corners don't get damaged in my bag?
+< Yes. We put a cardboard protector over each corner. Then we put the picture into a flat box that doesn't press against the glass.
+> I have a backpack, not a suitcase. Would it be safer to slide the box inside it or carry the box separately by the handle?
+< Carry it separately. The box is wider than most backpacks, and it could bend if you squeeze it in. I'll add a handle so you can carry it upright.
+> Would it fit under a train seat? Last time I left a poster on the rack overhead, so I want to keep this next to me.
+< It might, but don't slide it under there if other bags could crush it. It's small enough to keep upright between your feet once you're seated.
+> Could you put the price receipt in a little envelope on the outside? It's a gift, and I'd rather not open the box once it's wrapped.
+< Sure. I'll put the receipt in a separate envelope and tuck it into the outer handle. The box itself won't have a price label on it.
+? What goes on the four corners? | Cardboard protectors.
+? Why does the customer want the receipt outside? | The print is a gift, and they don't want to open the box.
+! Ask for the box to be packed with a handle. | Could you add a handle so I can carry the box upright?
+
+# essentials | Daily travel | 旅行中的小麻烦
+
+@ essentials-hotel-revolving-door-wide-side-entrance | 两件行李，别挤酒店旋转门 | Taking the Wide Hotel Entrance with Two Bags | 从旋转门旁的宽门进酒店，听懂开门按钮和夜间入口提示。
++ revolving door | 旋转门
++ clear the doorway | 完全通过门口
++ wall button | 墙上的按钮
++ lobby intercom | 大厅门禁对讲机
+> I have a guitar case and a suitcase, and the revolving door looks quite narrow. Can I bring both through the glass door on the left instead?
+< Yes. That wide door is for guests with luggage too. Press the button on the wall beside the flower pot and wait for the door to open fully.
+> Should I pull the suitcase behind me or leave it outside while I put the guitar down? I don't want the door to close on either one.
+< Keep the suitcase behind you and hold the guitar upright. The door stays open while you're passing through. Once you're inside, walk a few steps so the next guest can get in.
+> I'm coming back late tonight with another bag. Does that same wall button work after midnight, or is there a different entrance?
+< After midnight the button is off. Use the intercom to its right and tell the night receptionist you're a guest. They can open the same wide door for you.
+> All right. Will they need my room number, or can I give my name if I haven't checked in by then?
+< Your booking name is enough before check-in. Have it ready before you call, especially if the lobby is busy with another late arrival.
+? What is next to the wall button? | A flower pot.
+? How can you get in after midnight? | Use the intercom to ask reception to open the wide door.
+! Ask to bring a large suitcase through the wide door. | Can I bring this suitcase through the wide door beside the revolving one?
+
+# rental | Rental cars | 租车自驾
+
+@ rental-pedestrian-garage-return-after-hours | 车停地库了，人从哪里进去 | Getting Back into the Garage on Foot | 从街上返回停车库取车，问清人行入口的位置和扫码方式。
++ on foot | 步行
++ vehicle ramp | 车辆坡道
++ pedestrian entrance | 人行入口
++ scan the square code | 扫方形码
+> I parked our rental car downstairs this morning and came out through the shopping center. If we get back after the shops close, can we still reach the garage?
+< Yes, but the doors through the shopping center will be locked. The garage has a separate pedestrian entrance on the street. Don't walk down the vehicle ramp.
+> Is that the black door beside the ramp? I saw a sign for deliveries there, and I couldn't tell whether customers were allowed through it.
+< Keep going past that one. Look for the orange door by the bicycle rack. It leads to the lift, and you can go straight to level minus two.
+> Is the orange door unlocked all night? The ticket from this morning has a square code and a number printed underneath.
+< After eight, scan the square code at the reader beside the door. The number below it identifies the ticket, but it won't open the door by itself.
+> My partner kept the ticket in her bag. I nearly left it on the dashboard. If I forget it another time, is there a way to call someone from outside?
+< Press the help button under the scanner. Tell the attendant your plate number and where you parked. It's much faster if you have the ticket with you.
+? Where is the pedestrian door? | By the bicycle rack.
+? Which part of the ticket opens the door? | The square code.
+! Ask which entrance has the lift to the second basement level. | Which door takes me to the lift for level minus two?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+
+@ food-cafe-wobbly-table-wedge | 咖啡桌晃，能换位置吗 | Asking for Help with a Wobbly Table | 说明桌腿晃动，听懂店员是垫桌脚还是帮客人换桌。
++ wobble | 晃动
++ spill over the edge | 从边上洒出来
++ wedge under the leg | 在桌脚下塞一块垫片
++ clear another table | 收拾出另一张桌子
+> Sorry, this table rocks every time I rest my elbows on it. The tea has already spilled over the edge of the saucer. Could we move to the window table?
+< The window table is reserved at noon. Let me try a rubber wedge under this short leg first. Could you hold your cup while I lift the corner?
+> Sure. My plate is the one with the slice of apple cake. I'll move it to the bench too so it doesn't slide when you lift the table.
+< Thanks. Can you press down gently on your side now? If the floor is uneven in more than one spot, I'll clear the empty table by the wall for you.
+> This feels steady now. We can stay here, but the tea dripped down the side of the table and onto the floor next to my bag.
+< I'll wipe that up. Could you hang your bag on the hook under the bench? It's easier to reach from your seat and won't get wet there.
+> That's helpful. Do I need to go back to the counter for a fresh saucer, or could you bring one when you come back?
+< I'll bring a dry saucer and a napkin. You can leave the cup on the table now. I'll be back in a minute.
+? Why can't they move to the window table? | It's reserved at noon.
+? What goes under the short leg? | A rubber wedge.
+! Ask about moving if the table still wobbles. | If it still wobbles, could we move to the table by the wall?
+
+# hotel | Hotel stays | 酒店与住宿
+
+@ hotel-shower-door-bottom-seal | 淋浴门关了，水还是流出来 | Water Is Leaking from the Shower Door | 向前台指出门底漏水的位置，约好维修时段和入房方式。
++ leak under the door | 从门底漏水
++ rubber strip | 橡胶密封条
++ keep the floor dry | 让地面保持干燥
++ give permission to enter | 允许工作人员进房
+> There's a puddle outside the shower in my room. I wiped it up before breakfast, but it came back after my partner showered. The glass door was fully closed both times.
+< Thanks for telling me. Did it come from underneath the door or where the glass meets the wall? That helps us bring the right part upstairs.
+> Under the door, near the handle side. The little rubber strip looks loose there. I put a dry towel across that spot, but I'd rather not keep using towels to stop it.
+< We can send someone to look at the strip around eleven. Are you planning to be in the room then, or can we go in while you're out?
+> I'll be out from ten to twelve. You can go in during that time. Please leave a note so I know whether it's safe to shower when I get back.
+< We'll write down what we did. If the strip needs a replacement that we don't have today, we'll call before you get back and discuss moving rooms.
+> Do I need to leave my key card with you? I have just one, and I'll need it to get back into the lift lobby.
+< Keep your card. I'll make a note that you gave us permission to enter between ten and twelve. We'll knock before we go in, even if you're out.
+? Where does the water come out? | Under the glass door, near the handle side.
+? When may staff enter? | Between ten and twelve.
+! Report a loose rubber strip and ask for a time. | The strip under the shower door looks loose. When could someone have a look?
+
+# airport | Air travel | 机场与航班
+
+@ airport-luggage-strap-loose-tail | 托运行李带的长尾巴要怎么收 | Securing a Loose Luggage Strap | 在值机柜台收好松散的行李带，避免遮住托运标签。
++ wrap the strap around | 把带子绕一圈
++ tuck the loose end in | 把松散的一头塞进去
++ cover the barcode | 挡住条形码
++ remove it altogether | 整条取下来
+> I put a bright green strap around my suitcase so I can spot it on the belt. The end is hanging down. Can I check the bag in like this?
+< Please tuck the loose end in first. It could catch on the belt. The strap itself is fine if it's tight around the case and doesn't cover the baggage tag.
+> I can shorten it, but the buckle is right below the handle. Is that where you're going to stick the label with the barcode?
+< I'll loop the tag around the side handle. Keep the buckle on the front of the case so the two don't overlap and the scanner can read the barcode.
+> Here's the loose end folded under the strap. It doesn't move when I pull on it. Do you still need me to remove the strap altogether?
+< No, that's secure. Just remove this older paper tag from the top handle before I send the bag down. We only want the new destination tag on it.
+> I'll do that now. Where's the small copy that I should keep in case the suitcase doesn't appear at the other end?
+< Here it is, next to your boarding pass. Keep that part with you. The large label stays on the suitcase until you collect it.
+? What might a loose strap end catch on? | The baggage belt.
+? What should be removed from the top handle? | The older paper tag.
+! Ask whether a suitcase strap can stay on the bag. | Can the strap stay on if I tuck in the loose end?
+
+# social | Small talk | 旅行中的日常闲聊
+
+@ social-jam-night-acoustic-strap-heel-pin | 借来弹的吉他，背带只能扣一头 | Fitting a Guitar Strap at a Jam Night | 在旅行时参加临时合奏，确认另一头背带怎么固定，避免损伤借来的琴。
++ strap button | 背带扣
++ tie it behind the nut | 把它系在上弦枕后面
++ keep it clear of the strings | 别碰到琴弦
++ play sitting down | 坐着弹
+> Thanks for lending me the guitar for the jam. I found a strap button at the bottom, but there isn't one near the neck. Do you usually play this one sitting down?
+< Usually, yes. If you want to stand, there's a soft lace in the pocket of the case. It goes through the hole at the other end of the strap.
+> Where do I tie it on the guitar? I don't want the strap pulling the strings sideways while I'm playing.
+< Pass it under the strings behind the nut, on the headstock side. Tie it snugly around the headstock and check that it doesn't touch the vibrating part of the strings.
+> My strap's quite long. Should I shorten it while the guitar is on my shoulder, or put the guitar back on the stand first?
+< Put it back on the stand first, then adjust the strap. I'll hold the guitar while you try it again. If it doesn't feel steady, there's a chair next to the singer.
+> Let's start seated for the first song. Once I know how much room we've got between the mic stands, I might try standing for the second one.
+< Good idea. Take the chair without arms so your guitar can sit normally on your leg. I'll keep the strap nearby in case you want it later.
+? What should you find in the case pocket? | A soft lace for the strap.
+? Why does the guitarist choose to sit for the first song? | They haven't checked the space between the mic stands yet.
+! Ask where to tie the strap on a borrowed guitar. | Where can I tie the strap without touching the strings?
