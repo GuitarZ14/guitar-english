@@ -1,0 +1,142 @@
+# airport | Air travel | 机场与航班
+@ airport-lounge-entry-time-before-departure | 休息室时间按起飞算，不按登机算 | Checking when a lounge pass starts | 买了休息室通行券，分清可进时间、登机时间和中途能否再进。
++ a lounge pass | 休息室通行券
++ scheduled departure | 原定起飞时间
++ from two thirty onward | 两点半起
++ come back in | 再次进入
+> I bought a lounge pass with my ticket. The sign says it works from three hours before departure, but the boarding time on my pass is earlier. Which time should I use?
+< Use the scheduled departure time, not boarding. Your flight is listed at five thirty, so you can enter from two thirty onward. It's just after two now.
+> Can I leave my carry-on here while I wait, or do I have to keep it with me until I can go inside?
+< Keep it with you, please. There are seats beside the bookshop, just across from the lounge. You don't need to come back at exactly two thirty.
+> Once I get in, can I step out to buy something and come back? I don't want to scan the pass and find out it only works once.
+< You can come back in today. Ask me for a small paper receipt when I scan your pass, and show the receipt on your way back.
+> Great. Is there a screen inside showing when my gate opens, or should I use the app?
+< There is a flight screen by the exit, but there are no boarding announcements inside. Keep an eye on the screen or use your airline's app.
+? Which time is used for entry? | The scheduled departure time.
+? What do I show when I come back in? | The paper receipt.
+! Confirm what time you can enter the lounge. | My flight leaves at six. What time can I use this lounge pass?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-camera-obscura-table-image | 暗房桌上的街景不是录像 | Watching a live image in a camera obscura | 等眼睛适应黑暗，弄清哪台可以转动镜头、该往哪里看。
++ let your eyes adjust | 让眼睛适应黑暗
++ the viewing table | 观看投影的桌面
++ a live image | 实时画面
++ turn the handle | 转动手柄
+> Is this where the camera obscura demonstration takes place? I expected a screen on the wall, but all I can see is a white table in the middle.
+< The table is the screen. When we close the door, let your eyes adjust for a moment. The image of the street will appear on the table, not on the wall.
+> Is it a recording from earlier today, or will we be able to see people walking past right now?
+< It's a live image. Mirrors and a lens bring the light in from the roof. When a cloud covers the sun, the picture on the table gets dimmer too.
+> I can see the clock tower now. Could we turn the picture toward the river? I read that there is a handle somewhere in the room.
+< I can turn the main handle for the group. After the show, there's a small model in the hall where visitors can try the same movement themselves.
+> I'll wait and try the little one. Is it fine if I stand here near the door until the lights come back on?
+< Stand beside the railing instead. We need to leave the door clear. Please keep your phone screen off until we leave the room.
+? Where does the image appear? | On the white viewing table.
+? Can I turn a handle myself? | Yes, on the small model after the show.
+! Ask if there is a hands-on version after the show. | Is there a model we can try ourselves after the demonstration?
+
+@ attractions-fixed-viewer-aim-before-coin | 观景台投币望远镜，先对准再投币 | Getting ready before paying for a viewing telescope | 弄清取景、清晰度和计时从什么时候开始。
++ a coin-operated viewer | 投币观景镜
++ line it up | 先对准
++ the focus wheel | 对焦旋钮
++ once the coin drops | 硬币落下之后
+> I'd like to see the boats through this viewer, but I can't see anything yet. Should I put the coin in first, or is there another cover to remove?
+< You don't have to remove anything. You can turn the viewer before you pay. Use the little line on top to point it toward the boats first.
+> So that line gives me the general direction. Will I still be able to move the viewer once the picture comes on?
+< Yes. You can still move it left and right. The wheel underneath makes the picture sharper. The large handle on the side is for changing the angle, not the focus.
+> I only have one coin, so I want to use the whole time looking. Does the timer begin when I touch the focus wheel?
+< It starts once the coin drops, and you've got two minutes. Get it facing the right way first, then put the coin in and adjust the focus quickly.
+> Thanks. Will this take a smaller coin, or only the one shown next to the slot?
+< Only the coin shown. If you need change, ask at the visitor desk before putting anything in.
+? What should I do before paying? | Point the viewer toward what you want to see.
+? How long does one coin give me? | Two minutes.
+! Ask how to focus a public viewing telescope. | The picture is blurry. Which wheel makes it sharper?
+
+# devices | Devices | 网络与设备
+@ devices-hotel-speaker-bluetooth-input-switch | 酒店音箱连上了，怎么还是电台 | Switching a room speaker to Bluetooth input | 蓝牙显示已连不代表音箱选对了输入，先找信号源按键。
++ connected to the speaker | 已连上音箱
++ the input button | 输入源按钮
++ switch from radio to Bluetooth | 从电台模式切到蓝牙
++ turn the volume down | 把音量调低
+> My phone says it's connected to the speaker in my room, but I can still hear the radio coming from the speaker. My podcast is playing on the phone, and I don't hear it out loud.
+< It sounds like the speaker is still set to radio. A phone can stay connected while the speaker plays a different input. Is there a little button marked Source on top?
+> Yes, next to the volume knob. I've been turning the knob, but it just makes the radio louder. Do I hold the other button down?
+< Just press it briefly until the blue Bluetooth symbol shows. Don't hold it down. Holding it starts pairing again, which you don't need if your phone is already connected.
+> The radio stopped, and now I can hear the podcast. Is there any way to keep the volume low when I go back to the radio afterward?
+< Turn the volume down before changing the source. On this model the radio can sound louder than the phone, even when the knob is in the same place.
+> I'll do that. Do I leave Bluetooth connected when I check out tomorrow?
+< You can disconnect it on your own phone. There's no need to reset the speaker or change the other settings.
+? Which button changes the input? | The button marked Source.
+? What does holding the button do? | It starts pairing again.
+! Report a speaker that is connected but still playing radio. | My phone is connected, but the speaker is still playing the radio. How do I change the input?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-counter-cheese-sell-rind-edible | 奶酪外皮能吃吗，买前怎么问 | Asking whether a cheese rind is edible | 分清奶酪的外皮和包在外面的蜡，学会请店员切一小块。
++ the rind | 奶酪外皮
++ a layer of wax | 一层蜡
++ peel it off | 把它揭掉
++ cut a small wedge | 切一小块楔形奶酪
+> I'm buying cheese to take to a picnic. These two look quite similar inside, but one has a red edge and the other has a pale outside. Can I eat both edges?
+< The red one has a layer of wax. Peel it off before you eat the cheese. The pale one has a natural rind you can eat if you like the taste.
+> I won't have a knife at the park. Does the wax come off in one piece, or could you cut it off for me here?
+< I can take it off for you at this counter. Would you like me to slice the cheese as well, so you can just put it on crackers?
+> Yes, please. There are only two of us. Could you cut a small wedge first, rather than selling me one of the big pieces already wrapped?
+< Of course. I'll cut about a hundred grams and show you before I wrap it. The price on the sign is for a hundred grams, not for the whole cheese.
+> That's just right. Can you wrap the slices separately from the crackers so the crackers stay dry?
+< Yes, I'll put the slices in paper and leave the crackers in their own packet.
+? Which edge needs to come off? | The red wax.
+? What's the price on the sign for? | A hundred grams.
+! Ask the shop assistant to remove the wax and cut a few slices. | Could you take off the wax and cut the cheese into a few slices?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-heated-towel-rail-timer-button | 酒店毛巾架怎么只热半小时 | Using the timer on a heated towel rail | 分清定时加热键和房间温控，不需要为了烘毛巾调高室温。
++ a heated towel rail | 加热毛巾架
++ the timer button | 定时按钮
++ a half-hour cycle | 半小时的定时加热
++ turn itself off | 自动关闭
+> Is the rail in the bathroom just for hanging towels, or does it get warm? My towel is still damp, but I don't want to turn up the heating in the whole room.
+< It's a heated towel rail with its own timer. It isn't linked to the room thermostat. Look beside the bathroom door for a small button with a clock on it.
+> I see the clock button and a switch with a little fan. Which one should I press if I just want to warm one towel?
+< Press the clock button once. A light will come on and the rail will warm up for thirty minutes. You don't need to change the fan setting.
+> Will the rail stay hot until I switch it off? I'm about to go down for dinner, and I'd rather not leave it on all night.
+< It will turn itself off at the end of the cycle. The rail may still feel warm for a little while afterward, even though the light is no longer on.
+> Thanks. Can I hang two big wet jackets on it as well, or is it only meant for towels?
+< Please use it for towels only. There's a drying rack for jackets on the covered balcony near the stairs.
+? How long does one press heat the rail? | Thirty minutes.
+? Where can I hang a jacket? | On the drying rack near the stairs.
+! Ask how to warm a towel without heating the room. | Can I turn on the towel rail without raising the room temperature?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-guitar-case-body-depth-and-neck-rest | 买琴箱，别只量吉他的长度 | Checking whether a guitar fits a hard case | 看琴身厚度和琴颈支撑，避免琴箱盖一压才关得上。
++ a hard case | 硬琴箱
++ the body depth | 琴身厚度
++ the neck rest | 琴颈托
++ force the lid shut | 用力把盖子压上
+> I'm flying home next week, and I need a hard case for this guitar. My friend measured its length for me, and it looks as if it would fit the case in your window.
+< Let's check the body depth as well. Two guitars can be the same length but have different bodies. If the lid won't close easily, we don't want to force it.
+> You're right. The back of the guitar doesn't seem to sit flat in that one. Is there a deeper case that's still about the same length?
+< Try this blue case. Put the body in first, then let the neck sit on the padded rest. The head of the guitar shouldn't be resting against the end of the case.
+> This one closes without any pressure. Should I add some padding around the body, or is that small gap at the side all right?
+< Shake the closed case gently once. If the guitar slides, we'll try the other size rather than filling the gap with loose items.
+> I didn't feel it move. Does the price on the tag include the shoulder strap inside the pocket?
+< Yes, the strap is included. I'll show you where it clips on before you leave.
+? What should I measure besides the length? | The body depth.
+? What is included in the price? | The shoulder strap.
+! Ask to try a deeper case. | The lid won't close easily. Could I try a deeper case in the same length?
+
+# transit | Getting around | 城市交通
+@ transit-rental-bike-saddle-clamp-height-mark | 租车坐垫太高，怎么请店员调 | Adjusting the saddle on a rental bike | 分清坐垫高度和前后位置，找到标记，调整后重新试坐。
++ lower the saddle | 把坐垫调低
++ the seat post | 坐垫杆
++ the height mark | 高度刻度
++ take a short test ride | 短距离试骑
+> The bike feels fine when I'm standing beside it, but the saddle seems high when I get on. Could you lower it a little before I take it out?
+< Sure. I'll lower the seat post a little and keep the saddle pointing straight ahead. We don't need to move the saddle backward or forward for that.
+> My partner used one of your bikes yesterday. She told me her saddle was at mark five. Should I use the same mark on this bike?
+< Don't start from her number. You have a different bike, and the marks aren't a standard size. Let's try the setting we just made and see how it feels.
+> This feels better. Where can I do a short test ride before I leave? I don't want to ride straight into traffic to find out.
+< Use the small courtyard behind the shop. The gate to the street is on the other side, so there's space to start, stop, and come back to me.
+> It's comfortable now. Will the setting stay the same if I rent this exact bike again tomorrow?
+< Someone else might change it. I'll note the number on your rental slip. Ask us to set the same bike back to that mark.
+? Is mark five the same on every bike? | No, it's not a standard size.
+? Where can I test the bike? | In the courtyard behind the shop.
+! Ask staff to lower the saddle before you ride. | Could you lower the saddle a little? I'd like to try the bike before I leave.
