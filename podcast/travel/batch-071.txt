@@ -1,0 +1,150 @@
+# shopping | Shopping | 购物
+@ shopping-market-watch-strap-extra-hole | 手表带长了，能现场打个孔吗 | Adding a Hole to a Watch Strap | 先试戴确认位置，区分皮表带和不能当场打孔的材质。
++ watch strap | 表带
++ punch a hole | 打一个孔
++ the next notch | 下一个扣孔
++ mark the spot | 标记位置
+> Hi, I bought this watch here yesterday. I like it, but even the tightest hole leaves it turning around my wrist. Can you add a hole to the strap, or would I have to buy a different one?
+< We can punch one extra hole in this leather strap while you wait. It's better to try it on first. If the hole is too close to the buckle, the loose end can stick out.
+> Is it all right if I fasten it a little above the wrist bone? That's where I usually wear my watch, so I don't want the new hole to feel right here and too tight farther up.
+< Yes, put the face where you want it. I'll hold the buckle in place and mark the spot with a pencil. Move your hand a few times before you take it off so we can check the fit.
+> That feels right. My friend has the same watch with a cloth strap. If hers is loose too, can she come back here and have the same thing done?
+< Not with this punch. Cutting a cloth strap here can leave loose threads. She can bring it in, and we'll see whether a shorter strap fits the same watch.
+> That makes sense. Do I have to leave the watch and come back this afternoon? I'm taking a bus from the square in about half an hour.
+< Stay here. Punching the hole and checking it takes about five minutes. There's no charge for this adjustment on a watch you bought from us.
+? What is the visitor's strap made of? | Leather.
+? How long will the adjustment take? | About five minutes.
+! Ask the shop to mark the new hole before punching it. | Could you mark the spot while I'm wearing it before you punch the new hole?
+
+
+# attractions | Attractions | 景点与参观
+@ attractions-choir-cathedral-quiet-rehearsal | 教堂合唱排练能旁听吗 | Sitting In on a Choir Rehearsal | 区分公开排练和正式礼拜，坐对区域并等停顿再离开。
++ open rehearsal | 公开排练
++ the back pews | 后排长椅
++ between pieces | 两首曲子之间
++ the side aisle | 侧边走道
+> We came to see the stained glass, but there's a choir rehearsing. The door was open, and a few people are sitting at the back. Is it okay to listen for ten minutes, or is this a private practice?
+< This first part is an open rehearsal. You're welcome to sit in the back pews. Please keep the front rows clear because the singers' bags and sheet music are spread out there.
+> We can sit at the back. My daughter wants to take a quick picture of the window, not the singers. Is that allowed from our seats if we turn the flash off?
+< Please wait until the rehearsal ends. Even without a flash, the screen can distract people when the room is this dark. The windows will stay lit until they close the building.
+> Okay, we'll put the phone away. We have a table booked nearby, so we might need to leave before the singers finish. Is it better to go back through the front or use that door to our left?
+< Use the side aisle and the left door. Wait until one piece stops before you stand up. There's a heavy latch, so pull the door slowly rather than letting it slam.
+> Thanks. The notice outside says there is a service later today. If we come back for a photo after dinner, can we still walk through the whole building, or does the route change?
+< During the service, sightseeing stops. It starts at six and usually ends around quarter to seven. If you're here after that, ask the person at the front door where to go.
+? Where may visitors sit? | In the back pews.
+? When does sightseeing stop? | During the service.
+! Ask if you can listen briefly and where to leave quietly. | May we listen for a few minutes, and which door should we use to leave quietly?
+
+
+# food | Food and drink | 餐饮
+@ food-fresh-pasta-travel-and-cooking | 市集买的新鲜意面怎么带回住处 | Taking Fresh Pasta Back to an Apartment | 分清冷藏与常温包装，并问清下锅后何时开始计时。
++ fresh pasta | 新鲜意面
++ keep it chilled | 保持冷藏
++ a flatter pack | 扁一点的包装
++ once it boils again | 再次煮沸之后
+> I'd like some of this fresh pasta to cook at our apartment tonight. We're spending another hour in the market first. Can I put it in my shopping bag, or does it need to stay cold all the way home?
+< Keep it chilled. If you're not leaving straight away, I can keep your pack in this fridge until you're ready to go. Or I can show you dried pasta that can stay in your bag.
+> I'd rather have the fresh one. I'm worried the filling might get crushed when it goes into my backpack. Is there a flatter pack I can carry on top instead of a bag loose at the bottom?
+< Yes, I'll put the filled pasta in a shallow tray and leave it in the fridge. When you collect it, hold it flat. You can carry the dry bread underneath, not on top of it.
+> Thanks. The cooking card says three minutes. Do I set a timer the moment I drop the pasta in, or do I wait until the water starts bubbling again?
+< Wait until it boils again, then count about three minutes. Keep the water at a gentle boil, not a hard one. Take one piece out to check before you drain the whole pot.
+> We'll do that. If I pay now, will I need the receipt to collect the tray? All the trays by the fridge look the same from this side of the counter.
+< Keep the receipt. I'll write twelve on the slip and put the same number on your tray. Come to this end of the counter when you return, so you don't have to line up again.
+? Where will the shop keep the pasta while the visitors browse? | In the fridge.
+? When should the cooking timer start? | Once the water boils again.
+! Ask the stall to hold the pasta cold until you are ready to leave. | Could you keep this pack in the fridge until we're ready to leave the market?
+
+
+# transit | Local transit | 城市交通
+@ transit-tram-request-folding-step-hold | 有台阶的老电车停站时怎么上 | Asking for the Folding Step on a Vintage Tram | 提前让司机放折叠踏板，确认哪扇门能稳当上下。
++ a folding step | 折叠踏板
++ the front door | 前门
++ hold the rail | 扶住栏杆
++ let the driver know | 先告诉司机
+> Is this the old tram that goes around the harbor? My father walks with a cane. I can see a big gap under the back door. Will there be a smaller step at any of the stops?
+< This is the harbor tram. It has a folding step, but only at the front door. If you wait by the driver, I can show him that you need it before he starts boarding.
+> Thank you. Should I go up ahead of my father and keep a hand free to help, or do we wait until the driver gets the step all the way out first?
+< Wait until the driver says it's ready. Your father can hold the rail from the platform. Let him go up slowly, and you can follow once he's standing inside.
+> All right. We want to get off at the maritime museum, two stops from here. Do we have to tell the driver again, or will he put the step down automatically when he sees us at the front?
+< Let him know when you board. Say you're getting off at the maritime museum and need the step there as well. He can wait until other passengers have passed before helping you get down.
+> That would help. Is there a seat close to the door so my father doesn't have to walk through the car while it's moving? He's fine once he's sitting down.
+< There are two seats just inside the front door, on the left. Ask me before you board if they're taken. I can check whether there is space on the next tram.
+? Which door has the folding step? | The front door.
+? Where do they plan to get off? | At the maritime museum.
+! Tell the driver you need the step both to board and to get off. | We'll need the folding step here and again when we get off at the maritime museum.
+
+
+# hotel | Hotels | 酒店住宿
+@ hotel-lobby-guest-umbrella-drip-sleeve | 借伞回酒店，湿雨伞放哪儿 | Returning a Wet Umbrella at a Hotel | 区分酒店借伞和客人自带的伞，先套袋或放沥水架。
++ umbrella stand | 雨伞架
++ a drip sleeve | 防滴水伞套
++ the numbered tag | 编号牌
++ borrowed umbrella | 借来的伞
+> I borrowed an umbrella here this morning. It's soaked, and I don't want to walk across the carpet with it dripping. Is the tall stand near the door where I should leave it?
+< The tall stand is for guests' own umbrellas. Leave borrowed ones on the low rack on the tile, just inside the entrance. They'll drain there without dripping onto the carpet.
+> Okay. The umbrella has a blue band around the handle, but I can't find the paper slip from this morning. Do I need to tell you the number to get it cleared from my room?
+< The number is on the small metal tag under the band. Leave the band on. Tell me your room number and I'll note the umbrella number myself when I collect it from the rack.
+> It's room two oh eight. My friend brought her own umbrella but wants to carry it upstairs rather than leave it by the door. Is there something she can wrap around it so the floor stays dry?
+< There are drip sleeves in the box beside the elevator. Put the tip in first and slide one up over the folded umbrella. Take the sleeve off when you're back outside rather than swinging the wet umbrella open here.
+> She'll grab one. We might go out again after dinner. Can I take the same umbrella off the low rack if it's still there, or should I come back to the desk first?
+< Come back to the desk first. We bring the dry ones behind the desk and lend them out again. The low rack is for returns only, so you don't accidentally take one that's still wet.
+? Which rack is for borrowed umbrellas? | The low rack on the tile.
+? Where are the drip sleeves? | Beside the elevator.
+! Tell reception you are returning a borrowed umbrella but have lost the paper slip. | I'm returning our umbrella, but I lost the paper slip. Can you check it by the tag?
+
+
+# access | Accessibility | 无障碍出行
+@ access-museum-raised-map-orientation-notch | 摸展馆地图时怎么找方向 | Using a Raised Map at a Museum | 摸到定位缺口，分清墙、过道和站立位置。
++ a raised map | 立体触摸地图
++ a notch | 缺口
++ solid line | 实线
++ the wide passage | 宽通道
+> My father has very low vision. We found this raised map near the entrance, but we can't tell whether the entrance is at the top or bottom. Could you show us which way to hold it?
+< Put the little notch on the lower right. Then the dotted circle near the bottom is where you're standing. Your father's right is the right side of the map when he faces the galleries.
+> He's found the circle. What are the two long raised lines next to it? One stops halfway across. We're looking for the lift without going through the main exhibition room.
+< Those lines are walls. The break is an opening into the wide passage. Follow it with a finger up and to the right, until you reach a raised square with two short bumps.
+> Is that square the lift? On the paper map I can see another square for the stairs, but I don't know how the two are shown on this one.
+< The two bumps mean the lift. The stairs have three short ridges side by side, like steps. You'll pass the stairs on your left before you reach the lift doors.
+> That makes sense. Can we carry this board along until we've found our way, or is it supposed to stay on this little stand for other visitors?
+< Leave this board on the stand. There's a smaller raised map at reception you can borrow. It uses the same symbols, so you won't have to learn a different set upstairs.
+? Where should the notch be? | At the lower right.
+? What marks the lift? | A square with two short bumps.
+! Ask how the lift and stairs are marked on the raised map. | Could you show us how to tell the lift and stairs apart on this raised map?
+
+
+# hotels | Hotels | 酒店住宿
+@ hotels-borrow-hair-dryer-diffuser-fit | 酒店吹风机能借到烘罩吗 | Borrowing a Diffuser for a Hotel Hair Dryer | 学会说卷发烘罩，确认是换整台吹风机而不是把配件硬装上去。
++ a hair diffuser | 卷发烘罩
++ a narrow nozzle | 窄风嘴
++ clip onto | 扣在……上
++ the matching dryer | 配套吹风机
+> Hi, there is a dryer in our bathroom, but it has a narrow nozzle. I'm looking for the round attachment with little fingers for curly hair. Do you have one I can borrow?
+< We do have a diffuser, but it doesn't fit the dryer fixed to your bathroom wall. I can lend you the matching dryer and the diffuser together. Keep the wall dryer where it is.
+> That would be great. Do I need to leave it with you now to attach it, or can I fit the round part myself when I get upstairs? I don't want to force it on the wrong way.
+< I can show you here. With the dryer unplugged, press the two gray tabs and line them up with the slots. It should clip on without much pressure. If it doesn't, stop and bring it back.
+> I see how it goes. There isn't a socket by the bathroom mirror apart from the one for an electric shaver. Is there a better place in the room to plug this dryer in?
+< The regular socket is beside the desk mirror in the bedroom. Use it there, not the shaver socket, and keep the dryer away from water. The cord reaches the chair without an extension.
+> Thanks. We're staying two nights. Can I keep both pieces until we check out, or does another guest have it reserved for tomorrow morning?
+< You can keep them until checkout. Put the dryer and the attachment back into the cloth bag after they've cooled. Drop the bag at this desk when you return your key.
+? Does the diffuser fit the wall dryer? | No, it needs the matching dryer.
+? Where should the borrowed dryer be plugged in? | Beside the desk mirror in the bedroom.
+! Ask if the hotel has a diffuser and a dryer that it fits. | Do you have a diffuser and a hair dryer that it fits?
+
+
+# services | Local services | 本地服务
+@ services-coin-press-flat-penny-damaged | 纪念币边缘有毛刺，能帮忙换一枚吗 | Reporting a Sharp Edge on a Souvenir Coin | 不强拆机器，分清纪念币与投币回收口，交给工作人员处理。
++ a rough edge | 粗糙的边
++ a sharp burr | 毛刺
++ the return tray | 退币托盘
++ take it out of service | 暂停使用机器
+> I used the coin machine in the lobby and got the design I wanted, but one edge feels sharp. My son was going to put it in his pocket. Could you have a look before I let him take it?
+< That's a sharp burr, not just the stamped pattern. Leave it on the counter, please. Don't rub the edge with your finger. I can swap it for one from the sample tray.
+> Thank you. It made a scraping sound on the way out. I saw another round coin underneath, too. Was I supposed to take that, or is it part of how the machine works?
+< The lower slot is the return tray. If your coin went in correctly and the design came out, the round coin may belong to someone else. I'll check that tray when I stop the machine.
+> Do you want me to show you which design I used? It's the bridge, the second picture from the left. I don't think my son turned the handle any harder than usual.
+< That's useful. I'll put a sign up and take the machine out of service until we can check it. Please don't try it again with another coin, even on a different design.
+> Sure. Can the replacement have the same bridge picture? We walked across it this morning and wanted a little reminder of this trip.
+< Yes, here's the bridge one in a paper envelope. There's nothing else to pay. I'll put the sharp coin aside so the person checking the machine can compare it with this one.
+? What is wrong with the first coin? | There is a sharp burr on the edge.
+? Which design does the visitor still want? | The bridge.
+! Report a sharp edge and ask for a safe replacement. | This coin has a sharp edge. Could I swap it for one with the same design?
