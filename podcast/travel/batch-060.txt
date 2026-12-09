@@ -1,0 +1,143 @@
+# access | Accessibility | 无障碍出行
+@ access-aircraft-movable-aisle-armrest-transfer | 靠走道座位扶手能抬起来吗 | Asking about a movable aisle armrest | 在登机前确认哪排能抬扶手、谁能现场协助。
++ aisle armrest | 靠走道的扶手
++ movable armrest | 能抬起来的扶手
++ transfer into the seat | 从辅助椅移到座位
++ confirm the seat number | 核对座位号
+> I arranged boarding help, but I need to make sure the aisle armrest moves. I can't transfer into the seat comfortably if that armrest stays down.
+< Let me check the aircraft seating chart. The aisle armrest at your seat, twelve C, is fixed on this aircraft. Fourteen C is marked as movable.
+> Is fourteen C empty now, or should I speak to someone before I try to change seats in the app?
+< It's free. Don't change it yourself in the app; I'll update your seat here and add the new number to the boarding assistance note.
+> Will the crew know how to move the armrest? I've seen some hidden buttons and don't want to force the wrong part.
+< Tell the crew at the aircraft door that you need the movable aisle armrest raised. They'll check the seat and help before you transfer.
+> Does the printed boarding pass still show my old seat, or do I get a new one before we start boarding?
+< Here's a new pass marked fourteen C. Keep that one and show it when the boarding assistance team comes to get you.
+? Which row has a movable armrest? | Row fourteen at seat C.
+? Who will help raise the armrest? | The cabin crew.
+! Ask the agent to confirm a movable armrest before boarding. | Could you check that the aisle armrest at my seat can be raised?
+
+# attractions | Museums and sights | 景区门票和活动
+@ attractions-aquarium-tunnel-curved-glass-distance | 水族馆弧形玻璃里，鱼看着为何更近 | Comparing the tunnel and flat aquarium windows | 先辨认玻璃变形，再问哪里能看清鱼的比例和游动路线。
++ curved window | 弧形玻璃窗
++ a flat viewing panel | 平面观察窗
++ looks wider near the edge | 靠边看起来更宽
++ watch it swim past | 看它从眼前游过
+> That ray looked much bigger at the edge of the tunnel than it did above us. Are there two different rays, or am I seeing the same one twice?
+< It's the same ray. The curved window can shift the size and shape you see, particularly when you stand to one side and look through the edge.
+> Is there somewhere else we can see it without the shape changing? I want to show my daughter the tail and the fins in the same view.
+< Try the flat viewing panel on the next level. It looks into the same tank from the front, and the rays often swim past near the sandy bottom.
+> Do we have to go through a different ticket gate to get upstairs? The tunnel looks one-way from here.
+< No gate. Continue through the tunnel and take the lift after the blue bench. Turn right when you come out upstairs.
+> Is there a clear lower spot on that window for a child, or will we have to pick her up?
+< It's low enough to see from the floor. Stand near the left end; the middle tends to fill up as the feeding time approaches.
+? Is it the same ray? | Yes, the curved window changes how it looks.
+? Where is the lift? | Just past the blue bench.
+! Ask where you can see the same tank through flat glass. | Is there a flat window where we can see this same tank?
+
+# devices | Devices | 网络与设备
+@ devices-hotel-projector-presentation-cropped-edges | 投影漏掉边缘的字，怎么显示全 | Making a presentation fit a hotel projector | 区分电脑镜像和投影显示比例，保留四边字幕。
++ cropped edges | 被裁掉的画面边缘
++ mirror the screen | 镜像显示电脑屏幕
++ fit the whole picture | 显示完整画面
++ black bars | 黑边
+> My laptop shows the whole slide, but the first and last words on the projector are missing. I didn't notice until I put up the guitar diagrams.
+< The projector is set to fill the screen. That makes the picture larger and can crop the sides. It isn't the same as mirroring your laptop.
+> Can I change that with the projector remote? I don't want my laptop's display settings to change just before the workshop.
+< Yes. Press the picture size button and pick Fit, not Fill. It should show the whole image even if you get a black bar at the top or bottom.
+> Now I can read the sides, but the slide looks a little smaller. Should I zoom it until the black bars go away?
+< Leave the size as it is for now. Try your most crowded slide and stand at the back to see whether the smallest labels are readable.
+> If it looks too small from the back, can I make just the labels bigger in the file and keep the projector setting?
+< That's what I'd do. Keep Fit on the projector, then enlarge the parts people need to read on the slide.
+? On the remote, choose Fit or Fill? | Fit.
+? Where should you check the smallest labels? | From the back of the room.
+! Ask how to fit a whole slide without changing the laptop. | Can I fit the whole slide from the projector remote without changing my laptop settings?
+
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-grocery-bottle-return-receipt-slot | 退瓶机吐出的凭条该在哪换钱 | Redeeming a bottle-return voucher at a shop | 看清退瓶机不是直接出现金，凭条可抵扣或到服务台兑现。
++ bottle deposit | 瓶子押金
++ return voucher | 退瓶凭条
++ take it off the total | 从购物总价里抵扣
++ the service desk | 服务台
+> I put six bottles into the return machine and pressed finish. It printed a slip instead of giving me coins. Did I miss another button for cash?
+< No, the machine only prints a return voucher. It shows your deposit credit and a barcode. Take it to a checkout or the service desk.
+> I'm buying groceries here anyway. Do I scan the barcode before I scan the food, or wait until the total comes up?
+< Wait until you've scanned the groceries. Then choose voucher on the payment screen and scan the slip to take it off the total.
+> What if the voucher is worth more than what I'm buying? I'm only getting a small bottle of water.
+< In that case, go to the service desk instead. They'll settle the voucher there, and you can pay for the water normally.
+> I put one bottle in twice because it rolled back out. Is the amount printed here based on everything I tried or only what the machine accepted?
+< Only accepted bottles count. The slip has the accepted number on the second line, just above the deposit total.
+? What does the machine print? | A return voucher with a barcode.
+? Where can someone go if the voucher exceeds their purchase? | The service desk.
+! Ask how to use a bottle-return voucher at self-checkout. | When should I scan this bottle-return voucher at the self-checkout?
+
+# food | Restaurants and cafés | 餐厅与咖啡店
+@ food-fondue-long-fork-to-plate | 吃芝士火锅，长叉和餐叉怎么分 | Using the dipping fork at a fondue table | 搞清长叉只蘸不入口，顺便问锅里的奶酪太稠怎么办。
++ fondue fork | 芝士火锅用的长叉
++ dip one piece at a time | 一次蘸一块
++ put it on your own plate | 放到自己盘里
++ turn the burner down | 调小炉火
+> We've never had cheese fondue before. There are two forks at each place. Is the long one for eating, or only for dipping the bread?
+< Use the long fork to dip one piece at a time. Put the bread on your own plate and eat it with the short fork.
+> The cubes are falling off when I pull them out. Should I use two forks to lift the bread out of the pot?
+< Try piercing through the crust rather than the soft middle. Use one long fork, and turn it gently to catch the cheese before lifting it out.
+> The cheese is bubbling a lot near the edge. Is that how it's meant to stay, or are we supposed to turn the burner down?
+< I'll turn it down a little. You want it warm and loose enough for dipping, not boiling at the edge.
+> If it gets thick later, is there something on the table we're supposed to add? I can see a little jug on another table.
+< Ask me rather than adding anything yourself. The water on this table is for drinking, not for thinning the fondue.
+? What is the long fork for? | Dipping one piece at a time.
+? What should they do if the cheese gets too thick? | Ask the server instead of adding water.
+! Ask which fork to use for eating at a shared fondue table. | Do I put the bread on my plate and eat it with the short fork?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-shampoo-dispenser-empty-or-locked | 洗发水按不出来，是没了还是锁着 | Checking a refillable shower dispenser | 分清首次解锁和瓶内空了，确认替换时不用开门等人。
++ refillable dispenser | 可补充的按压瓶
++ pump head | 按压泵头
++ turn it to unlock | 转一下解锁
++ a replacement bottle | 替换瓶
+> The shampoo dispenser in my shower won't pump. The bottle is mounted on the wall, and I can't see how much is left through the label.
+< Does the pump head go down when you press it, or does it stay firmly in place? Those two problems have different fixes.
+> It goes down and comes back up, but no shampoo comes out. The conditioner next to it works straight away.
+< Then it's not locked. Sometimes a refill takes several presses to reach the top, but if nothing comes out after five or six, we'll replace it.
+> I've already tried that. We're heading to dinner now. Could someone leave a small replacement outside the room rather than coming in while we're out?
+< Certainly. We'll leave a sealed bottle in a bag on the hook outside your door. You don't need to wait in the room.
+> When I get back, how do I tell it's shampoo and not another bottle of conditioner? The labels look almost the same here.
+< We'll put a paper label reading Shampoo on the bag. Tomorrow housekeeping can replace the dispenser during your usual room service.
+? Does the shampoo pump move? | Yes, it moves but nothing comes out.
+? Where will the spare bottle be? | In a bag on the hook outside the door.
+! Ask for a sealed replacement without a room visit. | Could you leave a sealed bottle of shampoo outside my room?
+
+# shopping | Shopping and payment | 购物与付款
+@ shopping-capo-flat-board-pad | 古典吉他买变调夹，压条是不是平的 | Choosing a capo for a flat fingerboard | 比较压条弧度和弦宽，试夹时检查每根弦。
++ a flat fingerboard | 平指板
++ curved rubber pad | 弧形橡胶压条
++ adjustable tension | 可调压力
++ check each string | 逐根检查弦
+> I'd like a capo for a nylon-string guitar. The one on the counter says acoustic, but I can't tell if the rubber pad is flat or slightly curved.
+< That's the curved model. If your classical guitar has a flat fingerboard, try the one with the straight pad. It's also a little wider across the strings.
+> I have the guitar with me. Can I try it on the second fret before choosing? My old one left the outside string buzzing.
+< Yes. Sit by the practice stool and put the capo just behind the fret wire. This model lets you adjust the tension so you don't have to clamp it hard.
+> The first string sounds clear, but the sixth sounds dull. Should I tighten the screw a full turn?
+< Check that the pad sits across all six strings first. Move it over a little, then adjust the tension in small steps only if it still buzzes.
+> It's clear now. Could I try one in my usual position further up the neck before I pay?
+< Yes, try it where you'll use it most. Check each string once before you play a whole chord.
+? Which pad goes with a flat fingerboard? | The straight pad.
+? What should you check before adding more tension? | Whether the pad reaches all six strings.
+! Ask to test a capo on your own nylon-string guitar. | Is it okay if I try this flat capo on my classical guitar before I buy it?
+
+# transit | Getting around | 城市交通
+@ transit-canal-swing-bridge-foot-wait | 运河桥打开了，等还是绕路 | Crossing a canal while the swing bridge is open | 听懂关桥时间、可走的替代路线和不能走的临时栈道。
++ swing bridge | 平转式开启桥
++ wait for the barrier to lift | 等栏杆抬起
++ walk round by the lock | 从船闸那边绕行
++ allow extra time | 多预留一点时间
+> I'm trying to get to the market on the other bank. The bridge has turned sideways and there's a barrier across the footpath. Is it closed for the day?
+< No, it opens like this to let boats through. There are two boats waiting now, so it should swing back in about ten minutes.
+> My map shows a narrow path right next to the bridge. Do people use that little platform to get across while the bridge is open?
+< No, that's for the bridge crew, not for crossing. If you need to keep moving, follow this bank to the lock and use the public path there.
+> I've got a stroller with me. Which way would you go if you didn't want to lift it up any steps?
+< I'd wait here. The route by the lock has stairs on the far side, and it's fifteen minutes even without the stroller.
+> Once the bridge looks straight again, can I start across, or is there a separate signal?
+< Wait for the barrier to lift. The bridge can look straight before it's locked into place. The attendant will raise the barrier once it's ready.
+? Why is the bridge open? | To let boats through.
+? Which route has stairs? | The public path by the lock.
+! Ask whether waiting is faster than walking round. | Is it quicker to wait for the bridge or walk round by the lock?
