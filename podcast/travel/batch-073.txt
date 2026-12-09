@@ -1,0 +1,148 @@
+# dining | Dining | 餐厅与点餐
+@ dining-cake-shop-candle-size-box | 买蛋糕后想点蜡烛，怎么一起带走 | Packing Birthday Candles with a Cake | 分清放进蛋糕和装进纸袋，确认步行携带时怎么保持盒子平稳。
++ a number candle | 数字蜡烛
++ put them in separately | 分开放进去
++ the cake board | 蛋糕底托
++ carry it from underneath | 从底下托着拿
+> I ordered the small chocolate cake under the name Lily. I'd like two number candles, a three and a zero, but we're not lighting them until tonight. Can you put them in the box with the cake?
+< I'll put them in a separate paper bag. The cake is quite soft when it's first boxed. If the candles slide around in the box, the sharp ends might leave marks on the icing.
+> That makes sense. The box looks taller than the cake. Are there already decorations sticking up, or is it just the size of box you have here?
+< There's a small chocolate sign standing on top, but it clears the lid. Hold the box level from underneath. If you carry it by the string alone, the cake board can move to one side.
+> We'll walk for fifteen minutes and then leave it with our host. Is a refrigerator necessary right away, or can it stay in its box on the table until dessert?
+< Put it into the fridge when you arrive and leave the lid shut. This one has a cream layer. Take it out about fifteen minutes before you want to cut it.
+> Thanks. The host already has a lighter, so I only need the candles. Can you tape the bag to the handle so I don't lose it while I'm holding the box?
+< Yes, I'll tape it over the knot, not against the lid. The receipt is in the paper bag too. You can pull it off by the loose end of the tape.
+? Why are the candles packed separately? | The sharp ends could mark the icing.
+? Where should the cake go on arrival? | In the fridge.
+! Ask for two separate number candles and confirm how to carry the cake. | Could you pack the number candles separately and show me how to hold the cake box?
+
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-toothbrush-kit-paper-wrapper | 酒店牙具不是都摆在房间里 | Asking for a Toothbrush Kit at a Hotel | 前台借用前确认牙膏是否随包、什么时候能领取。
++ a dental kit | 一次性牙具包
++ a travel-size tube | 旅行装小管
++ individually wrapped | 单独密封包装
++ collect it at the desk | 去前台领
+> Hi, I left my toothbrush in the last hotel. There are little bottles in this room, but I don't see a toothbrush or toothpaste. Do you keep a toothbrush kit at the front desk?
+< Yes, you can collect a dental kit here. Inside the paper sleeve there's a toothbrush and a travel-size tube of toothpaste. The brush is individually wrapped.
+> Thanks. I bought a new tube of toothpaste earlier, so I only need the brush. Is there a smaller packet with just the brush? I'd rather not open a tube I won't use.
+< There are brush-only packets in the basket on the right. The one at the front is for adults. The shorter brush in the yellow sleeve is the child size.
+> The adult one is fine. My friend is checking in after midnight and might need a kit as well. Will the desk be open, or should I take one for her while I'm here?
+< The night desk is staffed. She can ask for a kit when she collects her key. After eleven, use the bell beside the night window instead of waiting at this counter.
+> I'll send her that. Is there any cost for the separate brush? I don't have my wallet with me right now, but I can bring my room card if you need it.
+< There is no charge for the first one. You don't need to show your room card. Please leave the unopened kits in the basket for later guests.
+? What comes with a full dental kit? | A toothbrush and a small tube of toothpaste.
+? Which packet has a child's toothbrush? | The yellow sleeve.
+! Ask for a toothbrush only and check whether it is free. | Could I get a toothbrush without toothpaste? Is there a charge?
+
+# attractions | Attractions | 景点与参观
+@ attractions-tide-pool-dry-rock-naturalist | 潮池讲解从哪里看才不会踩到生物 | Watching a Tide-Pool Talk from Dry Ground | 找讲解集合点，听清湿石和岸边观察线的区别。
++ tide pool | 潮池
++ a dry ledge | 干燥的岩台
++ stay behind the rope | 留在绳子这一侧
++ point it out | 指给你看
+> Is this where the tide-pool walk starts? I can see a group down on the rocks, but there's also a notice about staying behind the rope. I don't want to follow them into a closed area.
+< The group below is staff checking the pools. Visitors meet by the wooden steps, on this side of the rope. The first part of the talk is from the dry ledge above the pools.
+> Can we still see the small animals from up there? My daughter wants to spot a crab, and she gets impatient if she only sees the water moving.
+< The guide has a viewing tube you can take turns using. It cuts the reflection on the water. Ask her to point out a crab under the edge of a rock rather than lifting the rock yourself.
+> I see. Do we need boots or can we stay dry the whole time? My shoes have an open side, and I didn't bring a second pair for the drive home.
+< For the dry talk, ordinary shoes are fine. If you join the lower walk afterward, the wet stones are slippery, and we'd ask you to wear shoes with a closed toe.
+> We'll stay for just the dry talk. How long is it? We need to get back to the parking lot before the bus leaves at quarter past two.
+< It takes twenty minutes and starts at one forty. You can leave from the wooden steps at the end. Don't cross the low rocks to take a shorter route back.
+? What helps reduce the reflection? | A viewing tube.
+? How long is the talk from dry ground? | Twenty minutes.
+! Say you want to join only the dry part and ask where to meet. | We'd like to stay on dry ground. Where should we meet for the first part?
+
+
+# services | Local services | 本地服务
+@ services-visitor-badge-clip-lanyard-display | 参观证不想戴脖子上，能换夹子吗 | Wearing a Visitor Badge on a Clip | 找证件正面和回收处，换衣时记得把胸牌一起换过来。
++ a clip-on badge | 夹式胸牌
++ a lanyard | 挂绳
++ face outward | 正面朝外
++ hand the badge back | 归还胸牌
+> I've signed in for the studio tour. The visitor badge has a long cord, but I'll be wearing a thick scarf. Is there another way to wear it where people can still see it?
+< We have clip-on holders in this tray. Move the paper badge from the lanyard to a holder. Clip it high on your coat, with your name and the blue strip facing outward.
+> Is the blue strip for the tour group? Mine says visitor at the top, but my friend's has a green strip. We booked at the same time and thought we'd be together.
+< Both colors can go on the studio tour. Blue means you've already picked up headphones here. Your friend should collect a set at the next desk, and they can swap her badge if needed.
+> Thanks. We're planning to put our coats in the cloakroom. Can I wear it on my bag strap instead, or does it have to be on my shirt?
+< A bag strap is fine, as long as you carry the bag. If you also check the bag, move the badge to your shirt. Keep the strip visible so the guide doesn't have to stop to ask.
+> Got it. Are we supposed to bring the holder back here after the tour, or is there a place to return all the equipment by the exit?
+< By the exit, give the headphones to the guide and drop the holder in the basket. Keep the paper that has your name, or put it in the little recycling bin beside the basket.
+? What does the blue strip mean? | The visitor has picked up headphones.
+? Who takes the headphones at the exit? | The guide.
+! Ask to use a clip instead of a lanyard. | Can I use a clip instead of a lanyard and keep the badge visible?
+
+# outdoors | Outdoors | 户外与公园
+@ outdoors-ski-goggles-fit-over-glasses | 滑雪镜压眼镜，租前怎么试 | Trying Ski Goggles Over Glasses | 先不摘眼镜，检查边框、侧槽和头盔能否一起戴。
++ fit over glasses | 套在眼镜外面
++ press on the frame | 压住眼镜框
++ a side notch | 侧面的缺口
++ the helmet strap | 头盔带
+> I'd like to rent goggles for this afternoon. I need to keep my glasses on. The first pair went over them, but I felt the right side of the frame pressing against my face.
+< Try the pair on the lower shelf. It has a deeper frame and little notches at the sides for the arms of your glasses. Don't pull the strap tight until everything is sitting straight.
+> This one doesn't press on the sides. I brought my own helmet. Could I try it on with the goggles before I decide? The last rental place gave me a pair that left a large gap at the top.
+< Yes. Put the helmet on first and clip the goggle strap around the back. Look up a little. If the helmet pushes the goggles down onto your nose, you'll need a different frame.
+> It feels comfortable. It's cloudy outside, though. This lens looks quite dark. Is there a lighter one that still fits over glasses, or do all the rental ones use the same lens?
+< The pair with the yellow tag has a lighter lens in the same frame. Try looking from inside the shop toward the snow through both pairs before you pick one.
+> The yellow-tag pair is easier to see through. If it fogs up outside, should I wipe the inside with the cloth in my pocket?
+< Don't wipe the inside while it's wet. Come back here, and we can let it dry in the rack or swap the pair. Keep the soft pouch for when you're not wearing them.
+? Why does the deeper frame have side notches? | To make room for the arms of the glasses.
+? Which pair has the lighter lens? | The pair with the yellow tag.
+! Ask to try goggles over your glasses with your own helmet. | Could I try these goggles over my glasses with my helmet on?
+
+
+# food | Food and drink | 餐饮
+@ food-cafe-two-for-one-coupon-cheaper-drink | 两杯咖啡的券，免费的是哪杯 | Using a Two-for-One Café Coupon | 先读清同杯型和低价杯减免，确认券在付款前出示。
++ a two-for-one coupon | 买一送一券
++ the cheaper drink | 价格低的那杯
++ the same size | 同杯型
++ before you pay | 付款之前
+> I found this coupon in the visitor map. It says two for one. Can I use it for one oat latte and one black coffee, or do both drinks have to be exactly the same?
+< Different drinks are fine if they're the same size. The cheaper drink comes off the bill. A medium black coffee and a medium oat latte would both count.
+> We could do that. My friend wanted a large coffee to take away, though. Could I pay the difference between medium and large on her cup and still use the coupon?
+< For this coupon the two cup sizes must match. You can both go large, or both stay medium. Takeaway and sitting in are both fine. It's just the size that has to match.
+> We'll both stay medium, then. Is the oat milk charge included in the offer? The menu has a little star by the oat latte, but the print below is hard to read.
+< The oat milk is already included in the latte price. Extra syrup is not part of the coupon, so tell me if you want any before I ring it up.
+> No syrup, thanks. Do you need the printed coupon, or could I scan a photo of it at the table after we get our drinks?
+< Show me the printed coupon before you pay. I'll scan the code right here, and you can check that the black coffee has come off the bill before tapping your card.
+? Which drink is taken off the bill? | The cheaper drink.
+? When does the cashier need the coupon? | Before payment.
+! Ask whether two different drinks of the same size are covered. | Are two different drinks covered if they're the same cup size?
+
+
+# transit | Local transit | 城市交通
+@ transit-platform-help-phone-train-time-no-signal | 站台没信号，用问询电话怎么说 | Using a Platform Information Phone | 分清问询键和紧急键，报站台编号及目的地。
++ an information phone | 问询电话
++ the blue button | 蓝色按钮
++ the platform number | 站台编号
++ an updated departure time | 更新后的发车时间
+> The board at this small station is blank, and neither of our phones has a signal. Is that yellow box a phone we can use to ask about the next train?
+< Yes. Use the blue information button on the left. The red button goes to emergency help, so you don't need it just to check a timetable.
+> I'll try it. Do I pick up the handle first? I can't see a handset, just a speaker and a metal plate with a number on it.
+< It's hands-free. Press the blue button once and wait until someone answers. The number on the metal plate identifies the platform. Read it out if they ask where you are.
+> Thanks. We want the train to Westfield, not the one that ends at the next village. Should I ask when the next train leaves or say where we're going first?
+< Say Westfield first. Then ask whether the train stops there and whether the departure time has changed. There may be two trains on this track within fifteen minutes.
+> Got it. If we have to change platforms, can we cross here at the end of the platform? I've seen a footbridge sign, but can't see the bridge itself.
+< Use the stairs beside the shelter to reach the footbridge. Never cross the tracks. Ask about the lift if you can't use the stairs; it's around the other side of the shelter.
+? Which button is for timetable questions? | The blue one on the left.
+? What should they say first to identify their train? | Their destination, Westfield.
+! Use the information phone to ask whether the next train stops at Westfield. | Hello. Does the next train from this platform stop at Westfield?
+
+
+# shopping | Shopping | 购物
+@ shopping-craft-stamp-bookplate-name-space | 买藏书票时，名字该留在哪里 | Choosing a Bookplate at a Craft Market | 分清可贴的藏书票和印章，先试纸张大小与签名位置。
++ a bookplate | 藏书票
++ peel off the backing | 撕下背纸
++ the inside cover | 封面内侧
++ leave room for a name | 给名字留位置
+> These little cards have pictures of birds and blank space at the bottom. Are they bookmarks? I want something I can put inside a book I'm giving to a friend.
+< They're bookplates. They go on the inside cover and have the owner's name on them. This set has sticky backing, so you peel off the paper after you decide where to put one.
+> That's what I need. The book is small and has a dark blue lining inside. Should I take the white one, or does the cream-colored one have the same amount of space to write?
+< Take a look at the smaller cream one. The owl stands on the left, so there is more room on the right for a name. The white one is wider but has a picture across most of the bottom.
+> I prefer the owl. If I write my friend's name on it now, do I need a special pen? I only have a black gel pen in my pocket.
+< That pen should work. Try it on this sample first and give the ink a little time to dry. Write the name while the backing is still on, so the card stays flat on the table.
+> All right. Can I buy just two, or are they only sold as a full sheet? I'd like one for the gift and one extra if I make a mistake.
+< I'll cut two off the sheet without lifting the backing. Keep them between these two little pieces of card so the corners don't curl in your bag.
+? Where does a bookplate go? | On the inside cover.
+? Which design leaves more room for a name? | The small cream one with the owl.
+! Ask for two small bookplates and a sample for testing your pen. | Could I buy two of the small bookplates and try my pen on a sample?
