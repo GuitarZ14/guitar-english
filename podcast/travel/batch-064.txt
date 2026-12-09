@@ -1,0 +1,141 @@
+# essentials | Daily travel | 旅行中的小麻烦
+@ essentials-laundry-rinse-hold-door | 洗衣机打不开门 | The washer door is locked | 自助洗衣时发现机门锁住，问清如何把水排完。
++ drain | 排水
++ rinse hold | 漂洗暂停
++ spin only | 只脱水
++ cycle | 洗衣程序
+> Excuse me, the numbers on my washer stopped moving, and the door won't open. I can still see water inside. Is the machine broken?
+< It's on rinse hold. That setting keeps the clothes in the water until you pick the next step. Please don't pull the door.
+> I must have pressed it by mistake. I've got wool socks in there, so I don't want the machine to spin them hard.
+< Choose drain, not spin only. Turn the dial until the little arrow points to the word drain, then press start once.
+> The water is going down now. Do I open the door as soon as the drum stops, or should I wait for something?
+< Wait for the red lock light to go out. It can take another minute even when you can't hear the pump anymore.
+> And if the light still stays on after that, should I put in another coin to start a new cycle?
+< No, call the number on the front and tell them it's washer four. They can check it without charging you for another wash.
+? Which setting avoids spinning the wool socks? | Drain, not spin only.
+? When is it safe to open the door? | When the red lock light goes out.
+! Ask a laundry worker what to do if the door is still locked. | The water is gone, but the lock light is still on. Could you check washer four?
+
+@ essentials-sewing-zipper-lining | 行李袋拉链卡住了 | A suitcase zipper caught the lining | 在修理摊区分布料被夹和拉链损坏，问清临时修法。
++ lining | 内衬
++ zipper pull | 拉链拉头
++ teeth | 拉链齿
++ stitch | 缝一针
+> Hi, can you look at the zipper on my small travel bag? It stopped halfway, and I have a coach to catch later today.
+< The teeth look fine. A fold of lining has caught under the zipper pull. Tugging harder might tear the fabric inside.
+> Could you free the fabric without replacing the whole zipper? I only need the bag to close safely for the rest of this trip.
+< Yes. I'll ease the pull back and put two stitches in the lining to hold it away from the zipper. It should take twenty minutes.
+> There's a small inside pocket near the tear. My bus ticket is in there. Can I take it out before I leave the bag?
+< Of course. Use the other opening at the end. That way you won't move the part that's stuck while you reach inside.
+> Thanks. Do I need to pay now, or can I pay once I've tried the zipper with everything back inside?
+< Pay when you collect it. I'll leave the bag open so you can check the stitches yourself before you zip it up.
+? What got caught in the zipper? | A fold of the lining.
+? How long will the repair take? | About twenty minutes.
+! Tell the repairer you need to remove your ticket first. | My bus ticket is in the inside pocket. Could I take it out before I leave the bag?
+
+# shopping | Shopping | 购物与付款
+@ shopping-folding-umbrella-case | 湿伞能放回袋子吗 | Packing a Wet Folding Umbrella | 逛街遇雨，买防水伞套前先看开口和排水方法。
++ umbrella sleeve | 伞套
++ zip all the way | 把拉链拉到底
++ absorbent | 能吸水的
++ turn inside out | 翻到里面朝外
+> I'd like a cover for this wet folding umbrella. I'm getting on a bus soon, and the thin bag it came with is already dripping.
+< Try this sleeve with a zip along the side. The lining absorbs the drops, so you don't have to squeeze the umbrella through a small opening.
+> Mine has a round handle that's wider than the folded fabric. Can I close the zip over it, or should I leave the handle outside?
+< Leave the handle out. Put the tip in first, then close the zip just up to the handle. Hold it upright when you step onto the bus.
+> Can I put the whole sleeve in my backpack once I'm on the bus? My train ticket is in the front pocket, and I don't want it getting wet.
+< I'd use the side pocket and keep the open end pointing up. If the sleeve gets soaked, the narrow seam by the zip can let a little water out.
+> How do I dry the sleeve at the hotel? Is it okay to close it again after I take the umbrella out?
+< Leave it open. Turn the lining inside out and hang it over a towel rail overnight. The towel rail doesn't need to be heated.
+? Which part of the umbrella should stay outside the sleeve? | The handle.
+? Where should the traveler keep the sleeve on the bus? | In the side pocket with the open end pointing up.
+! Ask whether a wide umbrella handle can fit in this sleeve. | Should I leave this wide handle outside, or can I zip the sleeve all the way up?
+
+# trains | Rail travel | 铁路与长途
+@ trains-seat-lamp-neighbor-beam | 列车阅读灯照到别人了 | Pointing a Reading Light Away | 夜车上调整阅读灯照射角度，既看得清书又不照到隔壁。
++ reading light | 阅读灯
++ beam | 光束
++ tilt | 倾斜
++ glossy page | 有光泽的纸页
+> Excuse me. Does this little light belong to my seat or to both of us? I want to read, but I saw it shine across your face when I pressed it.
+< It's yours. The lamp head has a small joint. Tilt it toward your lap instead of turning the whole panel by the window.
+> I can see the cover, but the light is making a white spot on the shiny page. Should I move the book, or can the beam go farther left?
+< The beam can go a little left. Try aiming at the outside edge of the page and resting the book flat on the tray. That should cut the reflection.
+> That's clearer now. Do you want me to switch it off when your friend comes back? I can read on my phone with the screen dimmed later.
+< No need. It doesn't reach either of us from that angle. Just don't use the bright overhead light; that one shines on the whole row.
+> One more question. I might fall asleep before the next stop. Does the reading light go off automatically when I put the tray back up?
+< They work separately. Press the same small button to switch the lamp off. It's the one directly below the lamp, not the call button by the aisle.
+? Where should the light point to avoid bothering the neighbor? | Toward the traveler's lap.
+? Which button turns off the reading light? | The small button directly below the lamp.
+! Check whether your reading light is okay now. | Is the light out of your eyes now? I can tilt it a little more if you like.
+
+@ trains-station-locker-wheel-depth | 有轮子的行李放不进柜子 | Will the wheels fit inside the locker? | 存包时确认衣物压好后，柜门还能不能关严。
++ locker | 寄存柜
++ depth | 深度
++ lip | 凸起的边
++ lie flat | 平放
+> The small locker looks wide enough for my carry-on, but the wheels stick out a little. Do they count when you measure the bag?
+< Yes, count the wheels and the handle. The depth shown on the screen is with the door closed. There's a raised lip inside the door.
+> I can pull the handle all the way down, but the wheels don't fold. Would the bag fit better if I lay it on its side?
+< Try putting it in flat with the wheels toward the back. Put it in slowly, and stop if the wheels hit the back wall before the bag clears the door.
+> That worked, but the strap from my jacket is hanging out. Do I have to shut the door to see if there's room for the jacket too?
+< Fold the jacket and tuck the strap on top of the bag first. Don't shut the door with the strap hanging over the lip. It has to close freely.
+> Now it closes without pushing. Does the locker start charging as soon as I shut it, or only when I finish on the payment screen?
+< Only when you confirm payment. Check that the screen shows locker eighteen before tapping confirm. That's the number on the door you just tried.
+? How should the traveler position the wheels? | Toward the back of the locker.
+? When does the locker start charging? | When the traveler confirms payment.
+! Ask to check a locker before paying. | Could I check whether the bag fits with the door closed before I confirm payment?
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-fan-timer | 浴室风扇关不掉 | Why the bathroom fan keeps running | 询问浴室风扇的延时设置，并确认是否会影响睡觉。
++ extractor fan | 排风扇
++ run on | 继续运转
++ setting | 设置
++ front desk | 前台
+> Hi, I turned the bathroom light off a few minutes ago, but the fan is still running. Is there another switch I missed?
+< That room has a timed extractor fan. It runs for twelve minutes after the light goes off so the bathroom can dry out.
+> I didn't know that. I switched the light back on twice while I was looking for a fan switch. Does that restart the timer?
+< Yes, it starts counting again each time you turn the light off. Leave it off for twelve minutes and keep the bathroom door shut if the sound bothers you.
+> I can do that. I need to leave early in the morning, so I'm going to shower before bed instead of waiting until breakfast.
+< That should work. The fan sounds louder with the door open. If it hasn't stopped after fifteen minutes, call the front desk and tell us the time you turned off the light.
+> Should I switch off the whole room with the key card before I call? I still need to charge my phone for tomorrow.
+< No, leave the card where it is. That keeps the outlet by your bed on. Just make sure the light in the bathroom stays off.
+? Why does the fan run after the light goes off? | It helps the bathroom dry out.
+? When should the guest call the front desk? | If the fan hasn't stopped after fifteen minutes.
+! Ask whether a bathroom fan will stop by itself. | I've turned the bathroom light off, but the fan is still on. Will it stop by itself?
+
+# food | Restaurants | 餐厅与咖啡店
+@ food-restaurant-board-sides | 主菜配菜能不能换 | Can I change the side dish? | 证实套餐可换配菜，问清哪些不另加钱。
++ side dish | 配菜
++ included | 已包含
++ swap | 替换
++ surcharge | 额外费用
+> I think I'll have the grilled chicken. The chalkboard says it comes with fries. Can I have a side salad instead, or is that a separate order?
+< You can swap the fries for the green salad at no extra charge. The tomato salad with cheese is a separate dish, though.
+> The green salad is fine. I saw a bottle of dressing on the next table. Could you leave the dressing off mine and bring it in a small cup?
+< Of course. I'll write dressing on the side. Do you want the chicken sauce on the side as well, or is that fine on the plate?
+> The chicken sauce can stay on the plate. And my friend wants her fries. Can you make sure the kitchen doesn't change both orders?
+< Sure. One grilled chicken with salad and one with fries. I'll put the small cup of dressing next to the salad, not in the middle of the table.
+> Thanks. Does the lunch deal include a drink? We may only have time for water before we head back to the station.
+< It includes still tap water. Bottled sparkling water is extra. I'll bring a jug and two glasses so you don't have to wait to ask again.
+? Which salad can replace the fries at no extra charge? | The green salad.
+? What kind of water costs extra? | Bottled sparkling water.
+! Ask for a side salad with the dressing separate. | Could I swap the fries for a green salad and have the dressing on the side?
+
+# attractions | Activities | 景区门票和活动
+@ attractions-park-map-loop-markers | 环线两头的路标不一样 | Following a loop with two trail markers | 步行前核对进出环线的不同路标和关闭的支路。
++ trail marker | 步道路标
++ clockwise | 顺时针
++ fork | 岔路口
++ loop | 环线
+> I'd like the short loop through the marsh. The map shows a blue line, but the sign at the start has a white bird on it. Am I in the right place?
+< Yes, the blue is only on the map. Follow the white bird on the trail posts. Going clockwise, you'll reach the first viewing deck in about fifteen minutes.
+> Is the deck where the trail turns back, or do I keep going past it? I'd rather not take the same path twice.
+< Keep going past the deck until the path forks. The wooden footbridge on the left is closed today, so take the gravel path on the right.
+> Will I still see the white bird after that? There's a green leaf on some of the photos on the park map.
+< After the fork, follow the green leaf for the return half. You'll pass a water fountain, then come out next to the bicycle stands.
+> How long should I allow in total if I stop for a few pictures? My friends are meeting me at those bicycle stands at two.
+< Allow forty-five minutes including a quick photo stop. If you're late, don't try the bridge as a shortcut. Stay on the marked gravel path.
+? Which marker shows the return half? | The green leaf.
+? Where does the return path come out? | Next to the bicycle stands.
+! Ask which path to take at the fork. | If the footbridge is closed, should I take the path on the right at the fork?
