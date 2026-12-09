@@ -1,0 +1,136 @@
+# attractions | Attractions | 景点与参观
+@ attractions-souvenir-embossed-token-return-slot | 景点纪念章机把代币退回来了 | Using a Souvenir Token Press | 选好图案后再投代币，分清退币口与纪念章出口。
++ design dial | 图案旋钮
++ return slot | 退币口
++ line up the marks | 把两个标记对齐
++ turn the handle | 转动手柄
+> I bought one of these brass tokens at the desk. I put it into the press and heard it fall, but the handle still won't turn. Is the machine out of order? I don't want to force it.
+< It might just be the design dial. The little white line has to point exactly at a picture. If it's between two designs, your token drops straight into the return slot, and the handle stays locked.
+> Oh, there it is. I thought that opening was where the finished souvenir would come out. I'd like the lighthouse rather than the ship. Can I change the dial before I try again?
+< Yes, choose the lighthouse first. Line up the marks, then put the same token in the top slot. Give the handle one full turn to the right, until you feel it come back to the starting point.
+> Will I hear the token come out, or do I need to stop and check halfway? I'm with a school group, and the room is getting a little noisy as the next group comes in.
+< Don't stop halfway. The finished token drops into the wide tray below the handle. The return slot is the narrow one on the left, so you can tell them apart even if you don't hear it drop.
+> That worked. My sister wants the ship on hers. Should I leave the handle where it is, or does the machine have to be set back before the next person uses it?
+< Leave it where it stopped. She just needs to choose her design before she puts her token in. If it comes back unmarked again, check the dial before you buy another token.
+? Why did the first token come back? | The dial was between two designs.
+? Where does the pressed token land? | In the wide tray below the handle.
+! Ask how to select the ship and reuse a returned token. | Can I select the ship and put the same token back in?
+# dining | Dining | 餐厅与点餐
+@ dining-oven-pie-slice-cold-or-warmed | 点一块派，要不要加热 | Warming a Slice of Pie at a Bakery | 区分派的温度和馅料，问清加热时间和配料单放。
++ by the slice | 按块卖
++ from the chilled case | 从冷藏柜拿
++ warm it through | 把里面也热透
++ on a separate plate | 用另一个盘子装
+> Hi, do you sell the apple pie by the slice? I only want a piece to eat here. The one on the counter looks warm, but I can't see a price beside it anywhere.
+< The whole pies on the counter are orders waiting for pickup. Our single slices come from the chilled case. We can warm one through in the small oven, which takes about seven minutes.
+> Seven minutes is fine. Is the one with the crisscross top just apple, or does it have anything else in the filling? I saw two very similar labels when I walked past the case.
+< The crisscross pie has apple and blackberry. The plain apple is the one with the flat, solid top. I can show you a slice before we warm it if you want to see the difference.
+> I'll take plain apple, please. Does it normally come with cream? My friend wants some, but I only want to share the pie if mine doesn't end up with cream all over it.
+< No problem. The cream is optional and comes in a little pot. I can also serve the pie on two separate plates so neither of you has to cut it at the table.
+> Two plates would be great. Do you need a table number? We're sitting right beside the front window, but I don't see any numbers on those tables yet.
+< Take this wooden number to the table and stand it up next to the window. I'll bring the plates when the pie is ready. You can leave the number there when you're done.
+? How long does the oven take? | About seven minutes.
+? Which pie is plain apple? | The one with the flat, solid top.
+! Order one warm slice and ask for the cream separately. | Could I have one warm slice of plain apple pie with the cream on the side?
+# services | Local services | 本地服务
+@ services-cinema-original-audio-subtitle-listing | 买电影票前确认原声和字幕 | Checking Film Audio and Subtitles | 读懂影院场次缩写，确认原声版和字幕语言。
++ original audio | 原声
++ dubbed version | 配音版
++ showing | 场次
++ subtitles throughout | 全程有字幕
+> Hi. We're looking at the six twenty screening, but there are two listings for the same film. One says O V and one says dubbed. Does O V mean the original audio? We don't speak the local language well.
+< It does. That film was made in Japanese. The O V screening keeps the Japanese audio and has English subtitles throughout. The dubbed version uses the local language and doesn't have any subtitles.
+> We'll take the original, then. The website shows that one in Screen Four, and the board above you says Screen Two. Which should we follow? I don't want us sitting through the wrong film.
+< It's now in Screen Two. We moved it this afternoon because the projector in Screen Four needed a repair. The tickets I print here have the updated room, even if your saved listing still shows Four.
+> Thanks. How far back should we sit if the subtitles are what we need to read? We're both fine with a seat near the middle, but the front row felt too close last time.
+< Row F is a good distance. There are two together just left of the centre. Row H is farther back, but those two seats are separated by the aisle, not next to one another.
+> Row F works. Will the usher want one ticket for each person, or can I hold both of them? My friend's going to pick up a drink while I wait near the doors.
+> You can hold both, but go through together. Doors open ten minutes before the film. Look for the blue Screen Two sign just beyond the snack counter, not the red arrow to the upstairs rooms.
+? What language are the subtitles in? | English.
+? Which screen is the original showing in now? | Screen Two.
+! Ask for two seats together with a good view of the subtitles. | Could we have two seats together where we can read the subtitles easily?
+# outdoors | Outdoors | 户外与公园
+@ outdoors-canoe-dry-bag-roll-closure | 泛舟前怎么封好防水袋 | Closing a Dry Bag Before a Canoe Trip | 确认防水袋封口的折法、装载位置和贵重物品的存放。
++ roll the top down | 把袋口往下卷
++ click the buckle shut | 把卡扣扣好
++ dry bag | 防水袋
++ leave some room | 留一点空位
+> Hi, is this blue bag for putting my phone and towel in? There's no zip at the top. I don't see how it closes, and I'd rather check before we push the canoe away from the dock.
+< That's a dry bag. Put the towel in first, but leave some room at the top. Press the flat strips together, roll the top down three times, and then click the buckle shut.
+> Can I do it twice if I have a thick sweatshirt in there? With the towel and the sweatshirt together, it's hard to make another full turn without taking one of them out.
+< Use the larger grey bag instead. Three rolls make a better seal. Don't jam things in so tightly that the top bulges. We have spare bags in the crate by the life jackets.
+> Where should we put the bag once we're in the boat? The floor looks a little wet already. Is the front seat best, or does the person steering need it nearer the back?
+< Set it low in the middle, between the two seats. Keep the floor by your feet clear. The bag can handle splashes, but it isn't meant to stay under water, so don't put it over the side to wash it.
+> I can leave my phone here if that makes more sense. We only need it for the car park later. Is there a dry place behind the desk or somewhere we can lock it up?
+< There are small lockers beside the dock office. Leave the phone there if you won't use it on the water. Keep the locker key in a zipped pocket on your jacket rather than loose in the boat.
+? How many times should they roll the top? | Three times.
+? Where should they put the bag in the canoe? | Low in the middle, between the two seats.
+! Ask for a bigger dry bag because the sweatshirt is thick. | Could we use a larger dry bag? This sweatshirt is too thick for this one.
+# hotels | Hotels | 酒店住宿
+@ hotels-room-door-number-no-light | 酒店房门号码晚上看不清 | Finding a Hotel Room in a Dark Corridor | 理清门牌与楼层的关系，问清夜间入口和不吵醒别人的找房办法。
++ motion sensor | 感应器
++ the number plate | 门牌
++ the inside corridor | 室内走廊
++ stairs on the left | 左边的楼梯
+> Hi. I have room two twelve, but I walked up one flight and couldn't see any numbers on the doors. The lights at that end are off. Did I go to the wrong part of the building?
+< It sounds like you used the outside stairs. They do go to the second floor, but they end near rooms two twenty to two thirty. For two twelve, take the inside stairs on the left of the desk.
+> Okay, that's the staircase past the breakfast room, right? I came in through the rear door earlier, and I don't remember going past any signs for guest rooms. I might have gone the long way around.
+< It's before the breakfast room. Look for the brass handrail beside the front desk. At the top, turn right. The first door on that side is two ten, and yours is right after it.
+> Will the light come on as I walk in? My friend is already asleep. I don't want to shine the phone around or knock on someone else's door while I'm figuring out the number plates.
+< There's a motion sensor at the turn. Walk a step past the top stair and the corridor light should come on. If you can see the window at the far end, you're facing the right way.
+> Great. Can I use those same stairs if I come in after midnight tomorrow? The front door has a keypad, and I wasn't sure whether that meant it would close to guests too.
+< Use your room card on the reader below the keypad. That opens the front door after midnight; you don't need to punch in a code. The inside corridor stays open all night.
+? Which staircase leads to room two twelve? | The inside stairs on the left of the desk.
+? How does the guest get in after midnight? | Tap the room card below the keypad.
+! Ask how to reach your room without taking the outside stairs. | How can I get to room two twelve without taking the outside stairs?
+# trains | Rail travel | 铁路与长途
+@ trains-station-timetable-booklet-holiday-column | 纸质列车时刻表要读哪一列 | Reading the Holiday Column on a Train Timetable | 看懂节假日列和注脚，核对当天末班车是否有中途换乘。
++ holiday column | 节假日那一列
++ a footnote | 脚注
++ not on public holidays | 公共假日不运行
++ change at the junction | 到枢纽站换车
+> Hi, I'm looking at this timetable booklet for tomorrow. It's a Monday, but the hotel told us it's a local holiday. Do I follow the weekday column, or the notes at the bottom of the page?
+< For tomorrow, use the Sunday and holiday column on the far right. The columns in the middle are ordinary weekdays. Check the small letters beside the times too; those are footnotes about individual trains.
+> We're coming back from Green Harbour after dinner. I see a nine forty with a little B beside it. Is that an extra train for the holiday, or does the letter mean it won't be running?
+< B means the train only runs on regular Sundays, not on public holidays. Tomorrow the last train you can take is at nine ten. It goes as far as Elm Junction, where you have to change.
+> Does the train to the city wait if the first one is a few minutes late? We're travelling with bags, and I don't want to choose a return time that leaves us stuck halfway home.
+< Normally it waits up to five minutes, not longer. There are nine minutes between the two trains on the printed schedule. If you want more room, take the eight twenty instead; that one goes straight through.
+> Eight twenty is better. Do we need to write the time on the open return ticket today, or can we keep the same ticket if we finish dinner early and catch an earlier train?
+< Keep the same ticket. You don't have to mark a time on it. When you get to Green Harbour, read the destination on the platform screen. A train at nearly the same time goes the other way.
+? Which column applies tomorrow? | The Sunday and holiday column on the far right.
+? Which earlier train goes straight through? | The eight twenty.
+! Ask which train runs on the holiday and avoids a change. | Which train is running on the holiday and goes all the way without a change?
+# shopping | Shopping | 购物
+@ shopping-market-handmade-bowl-stack-cloth | 手作瓷碗怎么包才好带回家 | Packing Handmade Bowls for the Trip Home | 选给旅途带走的包装，避免两个碗直接套紧。
++ nest the bowls | 把碗套着叠
++ a layer of padding | 一层缓冲垫
++ carry it flat | 平放携带
++ a tight fit | 塞得太紧
+> I'd like these two little ceramic bowls. Can they go in one box? I'm travelling with a small bag, so I'd rather not end up with two big packages that take up most of the space.
+< We can fit them in one box, but don't nest the bowls directly. The glaze can get scratched if the bottoms touch. I'll put a layer of felt between them and put some paper around the edge.
+> That sounds good. Is there a smaller box if the felt goes in just like that? The tall gift box looks nice, but I have a pair of shoes to fit in the bag as well.
+< Use the shallow brown box, not the square gift box. It'll be a close fit but not too tight. Don't press a heavy book on top; wrap the whole box in a sweater instead.
+> Should I carry it flat, or is it all right turned on its side on the train? My bag usually sits upright under the seat. I can move a few things to make room if needed.
+< Flat is better. If you turn the box sideways, the felt may shift and the two bowls could knock together. Put your shoes alongside the box, not on top of it.
+> Perfect. One bowl is a gift. Will the felt leave any marks if I don't unpack the box until I get home tomorrow? I won't have time to open everything at the hotel.
+< It shouldn't leave marks; it's dry and uncoloured. I'll put the receipt in the bag outside the box, so you won't have to unwrap it if you need to look at the price.
+? What goes between the bowls? | A layer of felt.
+? Which box does the shop suggest? | The shallow brown box.
+! Ask them to pack both bowls in one small box with padding between. | Could you pack both in one small box with a layer of padding between them?
+# transit | Local transit | 城市交通
+@ transit-bank-paper-map-one-way-cycle-lane | 找河边入口时别误走单向车道 | Finding the Walking Side of a Riverside Lane | 区分步行入口和单向自行车道，听清过街位置与坡道。
++ a one-way cycle lane | 单向自行车道
++ walking entrance | 步行入口
++ just past the bend | 刚过拐弯处
++ level with the road | 和路面齐平
+> Excuse me, does this narrow lane lead down to the river? The paper map shows a path behind the bridge, but I only see an arrow painted on the road. Is it all right to walk that way?
+< That arrow is for the one-way cycle lane. There's no footway there. For the walking entrance, stay on this pavement until you're just past the bend, near the blue water fountain.
+> Do we cross the street at the bend? The map makes it look as if the entrance is on this side, but buildings here are close together and it's hard to tell which one is the right gap.
+< No, keep to this side until you see the fountain. Then use the marked crossing directly opposite it. The entrance is next to the green gate on the other side, not the first gap after the bridge.
+> My friend is pulling a suitcase. Is the walking entrance level with the road, or are there steps? We can take a longer way if the case won't fit down a narrow staircase.
+< There's a shallow ramp through the gate. Keep to the right when it splits; the left fork ends in steps. The right branch is a bit longer but has room for two people to pass.
+> That sounds easy enough. Once we're by the water, do we turn towards the bridge to find the ticket booth, or is it farther along the bank? We have a boat trip booked for this afternoon.
+< Keep the river on your left and you'll see the ticket booth before the second bench. If you reach the bridge again, you've turned the wrong way. The booth has a red roof.
+? Where should they cross? | At the marked crossing opposite the blue fountain.
+? Which fork has the ramp without steps? | The right branch.
+! Ask for the walking entrance and say you have a suitcase. | Where's the walking entrance? We have a suitcase and need a route without steps.
