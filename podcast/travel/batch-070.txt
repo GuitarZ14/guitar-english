@@ -1,0 +1,145 @@
+# services | Local services | 本地服务
+@ services-post-office-hand-cancel-postmark | 明信片想留一枚清楚的邮戳 | Asking for a Hand Postmark | 区分纪念邮戳和寄件用的邮戳，留好地址栏。
++ a hand postmark | 手盖邮戳
++ the address side | 写地址的一面
++ date stamp | 日期戳
++ leave a clear space | 留出一块空白
+> Hi, I bought this postcard because it shows the old lighthouse. I'd like the town's name to show clearly on the stamp when my sister gets it. Is there something I should ask for at the counter?
+< Ask for a hand postmark. We can use the round date stamp here, but it'll go across the postage stamp, not on the picture side. It still goes out with the regular mail.
+> That's perfect. I saw another stamp at the visitor desk that has a tiny picture of the lighthouse. Could I use both, or would the machines read the lighthouse as a second address?
+< You can use the lighthouse stamp as a souvenir on the picture side. On the address side, leave a clear space around the address and below it. That's where the sorting label may go.
+> I've written her address on the right. There's a short message on the left, but it doesn't cross the center line. Is there enough room by the stamp, or should I move the sticker up a little?
+< Leave the postage stamp where it is. Just move the little star sticker away from that corner. I want the town name and today's date to land on bare paper so they come out clearly.
+> I can peel it back without tearing the card. Should I drop it into the blue mailbox outside after you stamp it, or does it need to stay here now?
+< Leave it with me, please. I'll put it in the tray for today's pickup. The blue box outside has already been emptied, so cards put there now won't leave until tomorrow.
+? What should the visitor ask for? | A hand postmark.
+? Why shouldn't the visitor use the blue mailbox now? | It has already been emptied for today.
+! Ask to send the postcard with a clear town postmark. | Could you hand stamp this postcard so the town name comes out clearly?
+
+# attractions | Attractions | 景点与参观
+@ attractions-mosaic-workshop-tile-carryout | 马赛克体验课的作品怎么带走 | Taking Home a Mosaic from a Workshop | 听明白瓷片、底板与填缝何时完成，并保持作品平放。
++ mosaic tiles | 马赛克瓷片
++ backing board | 底板
++ let the glue set | 让胶固化
++ carry it flat | 平着拿
+> I'm leaving town tomorrow morning. If I join the mosaic workshop this afternoon, will I be able to take the piece with me? I'm not sure how long it needs to dry.
+< Choose the small square board. We use quick-setting glue for that size, so the tiles should stay in place by the end of class. The bigger pieces have to stay overnight.
+> The sample on the table has white material between the tiles. Is that part done in class, too? Mine would be a present, so I'd like it to look finished when I give it away.
+< You won't fill the gaps in class today. Let the glue set until tomorrow evening. Then use the little bag of white grout we give you, following the instructions that come with it.
+> Can I pack the board upright in my backpack, or does it have to lie flat? I will be on a train, so I might need to keep it on my lap instead of in the overhead rack.
+< Carry it flat in the shallow box, with the tiles facing up. Don't put a book on top. The lid protects the surface from a light touch, not from the weight of a bag.
+> I can keep it flat until I get home. If a corner tile comes loose anyway, do I press it straight back down or wait and use the spare glue?
+< Don't press the other tiles while the board is drying. Put the loose tile in the box and point it out before leaving class if it happens here. I'll put a spare glue tube in your kit.
+? Which board can the visitor take the same day? | The small square board.
+? When can the visitor fill the gaps? | Tomorrow evening, once the glue has set.
+! Ask how to carry the finished small mosaic on a train. | How should I carry this small mosaic on the train while the glue is setting?
+
+
+# hotels | Hotels | 酒店住宿
+@ hotels-room-smoke-alarm-single-chirp | 酒店房间每隔一会儿响一声 | Reporting a Smoke Alarm Chirp at a Hotel | 区分间隔短响与连续报警，请前台安排维修或换房。
++ a single chirp | 短响一声
++ a steady alarm | 持续报警
++ send someone up | 派人上楼
++ move rooms | 换房
+> Hi, I'm in room four twelve. Something above the door makes a short beep every minute or so. It isn't a constant alarm, but I can hear it from the bed. Could someone take a look?
+< I'll send someone up. Before we do anything else, do you see or smell any smoke, or is it just that single chirp? If there's smoke or a steady alarm, leave by the stairs and tell us from outside.
+> No smoke that I can see or smell. I counted three beeps in about three minutes. I don't want to touch the device myself, and it's too high to reach from the floor anyway.
+< That's right, leave it alone. Our overnight technician is on another floor and should be there in ten minutes. Would you rather wait in the lobby while she checks it?
+> The lobby is fine. If it takes longer, could I change rooms? I'm catching an early airport bus and I don't want to spend the rest of the night waiting with my bags unpacked.
+< I can hold room four fifteen for you. It's on the same floor, past the lifts on the left. If we need to move you, I'll make a new key here at the desk.
+> Thanks. I'll take my passport and phone downstairs now and leave the suitcase in the room for the moment. Should I bring the old key back with me if I move?
+< Yes, keep it until you've moved your suitcase. Bring it back after you check the new room. I'll also write down the time you called so the morning desk knows what happened.
+? What room is the guest in now? | Room four twelve.
+? How long should the technician take to reach the room? | About ten minutes.
+! Report a repeating single beep and request a repair check. | Something above my door gives a single beep about once a minute. Could someone come and check it?
+
+# outdoors | Outdoors | 户外与公园
+@ outdoors-garden-glasshouse-shoe-covers | 植物园雨后进温室要套鞋套 | Using Shoe Covers at a Glasshouse | 先刷掉厚泥，再在干处穿鞋套，听懂坡道出口在哪儿。
++ glasshouse | 玻璃温室
++ scrape off the mud | 刮掉泥巴
++ shoe covers | 鞋套
++ step onto the mat | 踏上垫子
+> We came through the garden path in the rain, and our shoes are muddy. The sign at the glasshouse says clean footwear only. Is there a tap outside, or are we supposed to wait until the path dries?
+< You can go in now. Use the boot brush by the stone wall to scrape off thick mud. Then step onto the black mat inside the porch before you put on the shoe covers.
+> I can see a bowl of blue covers right beside the brush. Should I take a pair from there now? I'm worried they'll tear if I pull them over wet boots.
+< Those blue ones are for small shoes. For boots, take the white ones in the porch. They stretch farther. Hold the rail while you pull each cover over the heel.
+> Thanks. Can I keep the covers on when we step outside between the two rooms? The map shows a narrow open yard, and the next door looks only a few steps away.
+< Go through the covered walkway instead. The open yard has wet steps, and the covers can be slippery there. The walkway is just past the fern room, to the right.
+> We'll take the walkway. When we leave, do we pull the covers off at the front entrance, or is there a place at the far end as well?
+< At the far end, there's a bench beside the ramp. Sit there and take the covers off before going onto the ramp. Put them in the marked bin, not in the tray with clean ones.
+? What takes off the thick mud? | The boot brush by the stone wall.
+? What color covers are for boots? | White.
+! Ask where to remove and dispose of the covers. | Where should we take off the shoe covers, and which bin should we put them in?
+
+# shopping | Shopping | 购物
+@ shopping-book-dust-jacket-vs-under-cover | 买到的书封图和书本身不一样吗 | Checking the Dust Jacket on a Gift Book | 拆分护封、小瑕疵和签名位置，买书送人前先看清楚。
++ dust jacket | 书的护封
++ corner crease | 角上的折痕
++ under the cover | 封面里面
++ signed copy | 签名本
+> I'm buying this illustrated book as a gift. The copy on display has a bright cover, but the ones behind the desk look plain. Is that a different edition, or are they just wrapped differently?
+< It's the same edition. The bright paper on the display book is the dust jacket. The hard cover underneath is plain blue. We keep the other jackets in a drawer so the corners don't get bent.
+> I saw a small sign for signed copies. If I buy one, is the signature on the jacket or inside the book? I'd like to be able to show my friend without pulling the jacket off.
+< It's on the title page inside the book, just below the author's printed name. The signed ones are in the stack with the yellow bands. The bands aren't stuck to the pages.
+> Could I check the jacket before you wrap it? One corner on the sample has a crease. I don't mind on my own books, but I'd rather give her one that looks new.
+< Sure. I'll pull out a fresh jacket and fit it on the signed copy. You can look at the edges under the desk lamp before I put it in the gift bag.
+> This one looks good. I'm taking it on a train, and it'll be in my backpack for several hours. Can I skip the ribbon and have something flat around the corners instead?
+< I'll put it between two thin sheets of card and give you the gift bag folded separately. Slide the book flat into your bag, and use the gift bag when you're ready to hand it over.
+? Is the plain blue cover a different edition? | No, it's under the dust jacket.
+? Where is the signature? | On the title page.
+! Ask to check the jacket before the gift is wrapped. | Could I check the dust jacket before you wrap the book?
+
+# family | Family travel | 亲子出行
+@ family-museum-baby-carrier-fit-loan | 博物馆推车不能进，怎么借背带 | Borrowing a Baby Carrier at a Museum | 问清借用点和适用标签，先由工作人员协助试戴。
++ a baby carrier | 婴儿背带
++ stroller parking | 婴儿车停放处
++ the weight range | 适用体重范围
++ help me adjust it | 帮我调一下
+> The sign says strollers can't go into the upstairs gallery. My daughter usually rides in hers on long visits. Is there a place to borrow a carrier, or should we just see the lower floor today?
+< You can borrow a carrier from the family desk beside the stairs. That gallery has narrow aisles, but the lower floor is fine for strollers. You can leave yours in the marked parking area.
+> She's ten kilos and wearing a thick coat. I can see two carriers on the desk, with different labels. Do the letters tell me the weight, or are they for the person wearing it?
+< Check the weight range printed underneath the letter, not the letter alone. The woman at the desk can show you the label and help you adjust the carrier before you go upstairs.
+> I'll ask her. Can my partner take over halfway through if my shoulders get tired? He's taller than I am. I don't want him to put it on with my settings if it won't fit.
+< You can switch, but come back to the family desk for help changing the fit. There's a bench there, and you'll have more room than in the gallery to get things settled.
+> That works. Do we need to leave any paperwork while we use it? I've got the ticket on my phone, but my passport is locked in the hotel safe.
+< Your ticket number is enough. You don't need to leave a passport. Bring the carrier back to the same desk by four thirty, even if you're staying longer to see the lower floor.
+? Where can the visitor borrow a carrier? | At the family desk beside the stairs.
+? What must the visitor leave to borrow it? | Just the ticket number.
+! Ask for help checking whether a carrier fits before going upstairs. | Could you help me check the fit before we go upstairs?
+
+
+# food | Food and drink | 餐饮
+@ food-soup-dumpling-serve-spoon | 第一次吃汤包，汤别洒到桌上 | Eating Soup Dumplings with a Spoon | 问清汤包与普通蒸饺的区别，听懂勺子和蘸料怎么用。
++ soup dumpling | 汤包
++ broth inside | 里面的汤汁
++ rest it on the spoon | 放到勺子上
++ let it cool | 放一放，让它凉一点
+> Excuse me, are these the soup dumplings we ordered? The other basket looks almost the same. The menu picture showed a spoon, but we have only chopsticks and small dipping dishes on our table.
+< Yes, the basket with the white paper underneath has the soup dumplings. The other basket has steamed vegetable dumplings without broth inside. I'll bring you two soup spoons.
+> Thanks. My first one stuck a little to the paper, so I left it alone. Should I lift it at the top or try to slide the chopsticks underneath to pick it up?
+< Lift it gently by the gathered top and rest it on the spoon. If it tears, the spoon will catch the broth. Give it a moment to cool before you take a bite.
+> Got it. There's dark liquid in the little dish and some thin strips that look like onion. Is that soy sauce? I might use a little, but I'd like to taste the broth first.
+< It's black vinegar with ginger, not soy sauce. You can put a few drops on the dumpling once it's on the spoon, or leave it plain for the first bite.
+> The plain one is good. Could we order another basket later if we're still hungry? Do they make them in advance, or do we need to allow time for the second basket?
+< You can order again. They steam each basket after you ask, so allow about eight minutes. If you're nearly done, tell me now and I'll send the order to the kitchen.
+? Which basket has soup dumplings? | The one with white paper underneath.
+? What is in the dipping dish? | Black vinegar and ginger.
+! Ask for soup spoons and confirm which basket contains broth. | Could we have two soup spoons, and which basket has the dumplings with broth inside?
+
+# transit | Local transit | 城市交通
+@ transit-station-family-room-folding-changing-table | 车站换尿布桌在哪，怎么打开 | Finding the Fold-Down Changing Table at a Station | 看懂折叠桌和家庭洗手间标志，确认候车时能否回来。
++ changing table | 尿布台
++ fold-down shelf | 折叠台板
++ family restroom | 家庭洗手间
++ diaper bin | 尿布垃圾桶
+> I'm looking for somewhere to change my son's diaper before our train. I went into the restroom near the platform, but there was only a shelf by the sink. Is there a separate family room?
+< Yes. Go back through the passage to the ticket hall. The family restroom is just past the lockers, on the left, under the picture of an adult with a baby.
+> Thanks. I saw that door earlier, but it looked locked. Do I need to get a key, or does the red dot beside the handle just mean somebody is in there?
+< The red dot means it's occupied. Wait for it to turn green; no key is needed. The changing table folds down from the wall, behind the door, not from the shelf near the sink.
+> Okay. Can I bring the stroller in with me? I'd rather not leave it in the hall, and I'm on my own, so there's no one to stand outside with it.
+< Yes, it fits through that wider door. Leave the path to the door clear once you're inside. There's a small covered diaper bin beside the table, so you won't have to carry the used one back out.
+> That's great. Our tickets were checked once at the entrance to the platform. Will we be able to come back with the same code, or should we wait until just before the train?
+< Use the staffed gate when you come back. Show the same ticket and say you went to the family restroom. The automatic gate may show that the code was already used.
+? What does the red dot mean? | The room is occupied.
+? Where is the changing table? | On the wall behind the door.
+! Ask where to change a diaper and how to get back to the platform. | Where is the family restroom, and how do I get back to the platform afterward?
