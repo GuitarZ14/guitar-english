@@ -1,0 +1,143 @@
+# local-history | Local history rooms | 地方历史资料室
+@ local-history-microfilm-morning-evening-editions | 同一天的旧报纸，怎么找到晚报版本？ | Finding the evening edition on microfilm | 听懂同日期的不同版本、卷片标签和带出处的扫描。
++ microfilm | 缩微胶卷
++ edition | 版本
++ reel | 卷片
++ citation | 出处
+> My grandmother kept a clipping from a boat show in this town. She wrote the date on the back, but not the name of the newspaper. I've found that date on the screen and can't see the photo.
+< There were two editions of that paper on Saturdays. You're looking at the morning reel. The evening edition often used the same date on the front page, so check the little letter beside it.
+> I see an M. Does the reader have a way to jump from M to E, or should I put this reel away first? I don't want to lose the page where I found the list of boats.
+< They are separate reels. Write down the page number first, and leave the morning reel on the return cart. I'll bring the evening reel for the same week. Don't put either reel back in the cabinet yourself.
+> Thanks. If we find the photo, can I save a copy that includes the newspaper's name and date? My cousin is putting it in a family album and wants to know exactly where it came from.
+< Scan the full page first. That keeps the name, date, and page number together. A second scan can show just the photo at a larger size. Write the edition letter on your note so the citation is complete.
+> I'll do that. I've only got a few minutes before I need to meet the rest of our group. If we don't finish today, can I come straight back to this machine tomorrow?
+< Book a reader at the desk before you go. You can ask us to hold the evening reel overnight with your booking, so you won't have to order it from the cabinet again.
+? Which edition is marked M? | The morning edition is marked M.
+? What should you scan first to keep the source information? | Scan the full page first.
+! Ask the desk to hold tonight's reel for tomorrow. | Could you hold the evening reel for my booking tomorrow?
+
+# winter-street-food | Winter street food | 冬季街边小吃
+@ winter-street-food-roasted-chestnuts-shell-bag | 买烤栗子，壳往哪里放？ | Buying roasted chestnuts for a walk | 问清一袋大小、哪批好剥，以及路上如何收好栗子壳。
++ roasted chestnuts | 烤栗子
++ shell | 外壳
++ split open | 裂开
++ empty pocket | 空夹层
+> Those chestnuts smell great. There are only two of us and we've already had lunch. Is the small bag enough to share, or does that size only come with a few chestnuts at the bottom?
+< The small bag is about a dozen. The bowl on the left came off the heat a few minutes ago. Those are still warm and easier to handle than the ones coming out of the pan now.
+> We'll take a small bag from the left bowl. I can see a cut in each shell, but some have opened up more than others. Are the ones that split open wider easier to peel?
+< Usually, yes. Start at the cut and take the shell off there. I'll pick some with wider openings because you're eating as you walk. Keep the bag open for a little while so the steam can escape.
+> Is there a bin along the river path for the shells? We're heading down the steps by the bridge, and I don't think I saw any bins between there and the little boat dock.
+< Use this double paper bag. The empty pocket on the outside is for the shells. When you reach the boat dock, there's a general waste bin beside the ticket window, just before the wooden ramp.
+> That's handy. We might save half the bag until we get to the hotel. Should I keep the unused chestnuts in that top section, or is there a separate bag if we don't finish them?
+< Keep them in the main inside pocket. I'll give you a spare small bag for later as well. Move the chestnuts there before you throw this double bag away, so you don't lose the rest with the shells.
+? About how many chestnuts are in a small bag? | About a dozen.
+? Which part of the double bag holds the shells? | The empty pocket on the outside.
+! Ask for a small bag of chestnuts that are easier to peel. | Could I have a small bag of the ones that are easy to peel?
+
+# indoor-climbing | Visiting a climbing gym | 旅行时去攀岩馆
+@ indoor-climbing-borrow-brush-chalk-bowl | 攀岩馆借刷子，刷完放回哪里？ | Borrowing a brush at a bouldering gym | 听懂公用刷子的标记、用途和归还位置。
++ bouldering gym | 抱石馆
++ chalk | 镁粉
++ hold | 岩点
++ brush rack | 刷子架
+> I'm visiting for the weekend and bought a day pass. I have shoes and a chalk bag, but no brush. There are brushes on the wall and some on bags. Which ones may visitors use?
+< The brushes with orange handles on the small rack are shared. The brushes clipped to chalk bags belong to other climbers. You can take one orange brush to your section and bring it back when you're done.
+> Thanks. The first hold on the yellow problem has a thick white patch. Is the brush for getting excess chalk off that hold, or do you want us to wipe all the holds between turns?
+< Brush just the hold that needs it and use the soft side for the holds. You don't need to clean the whole route. Please wait until the climber ahead of you is off the wall before stepping up to brush.
+> I can do that. I also found a brush with an orange handle on a bench by the wall, but the bristles are quite wet. Is that one for a different surface in the gym?
+< It shouldn't be wet. Bring it to the desk rather than putting it back with the dry ones. We can set it aside and give you a dry brush from the rack if you need another.
+> Got it. We're splitting up for a bit, so I'll let my friend know where the rack is. Is it the same rack next to the chalk bowl, or is there another one by the entrance?
+< The rack next to the chalk bowl. Bring the dry one back there before you go to the next room. That way the next person doesn't have to look all over the gym for one.
+? Which brush handles mark the shared brushes? | The shared brushes have orange handles.
+? Where should you take a wet brush? | Bring it to the desk.
+! Ask whether visitors can borrow the orange brushes. | Are the orange brushes on this rack for visitors to borrow?
+
+# guesthouse-windows | Guesthouse windows and shutters | 民宿窗户与百叶
+@ guesthouse-windows-morning-light-inner-shutter-catch | 民宿房间太早亮，内窗板怎么扣？ | Keeping early light out at a guesthouse | 听懂内外窗的不同用途、扣的位置和不挡风的替代办法。
++ shutter | 窗板
++ catch | 搭扣
++ window frame | 窗框
++ window seat | 窗边坐榻
+> We love the room, but the sun came through the top of the curtain before six. We noticed two wooden panels folded beside the window. Are those decorative, or can they block the morning light?
+< Those are the inner shutters. Close them before you go to bed and they'll cover the bit above the curtain. Leave the outside shutters as they are; guests don't need to reach outside to close them.
+> I pulled the left panel toward the middle, but it swung back when I let go. Is there a catch I'm missing? I don't want to push hard on the old wood just to make it stay.
+< Close the right panel first. Then bring the left one over to meet it. The catch is on the inside edge of the left panel, about halfway up. It hooks into the matching piece on the right.
+> That makes sense. If we want the window slightly open for air, can we still fasten both shutters? The room gets warm at night and we'd rather not close everything up if we don't have to.
+< With those panels fastened, very little air comes through. If you need the open window, leave the shutters folded. I can bring you a sleep mask instead, or show you the small fan under the window seat.
+> A mask would be great, thank you. If I still try the shutters while we're out this afternoon, should I close the curtain too, or is the room all right with just the panels shut?
+< Just the panels is fine. When you open them again, fold both all the way back against the window frame. That leaves the seat clear and stops the panel from swinging into the curtain.
+? Which panel closes first? | Close the right panel first.
+? What can block the light if you want to keep the window open? | The host can bring a sleep mask.
+! Ask where the catch is on the left shutter. | Where's the catch on the left shutter?
+
+# flea-market | Flea market finds | 跳蚤市场淘货
+@ flea-market-drawer-pull-hole-spacing | 淘到旧柜把手，量哪里才知道能不能装？ | Choosing an old drawer pull | 听懂孔距怎么量、旧螺丝为何分开装，以及能不能只买一个。
++ drawer pull | 抽屉把手
++ screw hole | 螺丝孔
++ center to center | 中心到中心
++ matching pair | 配成一对的两个
+> That brass handle looks just like the one missing from my little chest at home. The two holes in the drawer are eight centimeters apart. Do I measure this handle across the ends or between the screws?
+< Measure from the center of one screw to the center of the other. Ignore the curved ends. On this one the screws sit a little closer together than eight centimeters, even though the handle is wider than that.
+> I can't check the drawer again until I get home. I have a straight photo with a ruler across the two holes. It looks like eighty millimeters, but one end of the ruler is outside the picture.
+< That's fine as long as you can read the marks at both hole centers. One is on twenty and one on a hundred, so the difference really is eighty. I have a pair in this tray with that spacing.
+> I only need one. Will you split the pair, or should I come back later to see if there's a loose one? I'd rather keep my old handle on the other drawer because it still works.
+< These two are sold together because the pattern matches. There's one loose handle on the brown cloth with the same spacing. It looks a little darker, so you can compare it with the photo before you choose.
+> I'll take the loose one. Could you pack the screws separately? It needs to go in the pocket with my glasses, and I don't want the ends of the screws rubbing against them all the way home.
+< I'll put the screws in a small paper envelope and wrap the handle on its own. I'll write eighty millimeters on the envelope so you can tell this set from any other pieces you pick up today.
+? What is the right way to measure the screw spacing? | Measure from one screw center to the other.
+? Where is the single handle with the right spacing? | It is on the brown cloth.
+! Ask whether you can buy just one of the two handles. | Could I buy just one, or do they have to go as a pair?
+
+# cafe-drinks | Ordering drinks at a cafe | 咖啡馆点饮品
+@ cafe-drinks-ginger-soda-syrup-on-side | 姜味汽水太甜？能把糖浆分开放吗？ | Ordering ginger soda with syrup on the side | 分清现调与瓶装，问清辣味来源并自己控制甜度。
++ made to order | 现点现做
++ syrup on the side | 糖浆另放
++ sparkling water | 气泡水
++ a splash | 一小口量
+> I'm looking for a cold drink after our walk. The menu says ginger soda in two places. One is under bottles and one is under house drinks. Is the house one less sweet than the bottled one?
+< The bottled one is already mixed, so we can't change it. The house one is made to order. We usually add two small pumps of ginger syrup to sparkling water, but you can ask for less syrup.
+> I'd like the ginger taste but not much sugar. If you use one pump instead of two, will it just taste like plain sparkling water, or is there a way to make the ginger stronger without adding more syrup?
+< We can pour a splash of unsweetened ginger juice into the glass. It's sharper than the syrup. You could have a little syrup on the side, try the drink first, and add only as much as you want.
+> That sounds good. My friend will arrive in ten minutes and may want to taste it. Could you keep the extra syrup in a small cup rather than mixing it in when you bring the drink over?
+< Certainly. I'll bring the plain ginger mix in the tall glass, and the syrup in a little cup with a spoon. Use the spoon rather than pouring the whole cup in, because a little changes the taste quickly.
+> Thanks. I'm sitting at the small table by the door. Should I bring the glass back to the counter if I want more sparkling water, or do you have a bottle I can take to the table?
+< Bring the glass back to us. We have a tap for the sparkling water here, so we'll top it up from the counter. Keep the little syrup cup at your table until you're finished.
+? Which ginger soda can be adjusted? | The house ginger soda is made to order.
+? What adds ginger flavor without extra sugar? | A splash of unsweetened ginger juice.
+! Ask for the syrup separately. | Could I have the ginger syrup on the side, please?
+
+# outdoor-public-art | Outdoor public art | 户外公共艺术
+@ outdoor-public-art-bronze-plaque-tactile-replica | 街头浮雕想摸一摸，哪一块是体验版？ | Finding the touchable copy of a bronze plaque | 分清历史原件与可触摸复制品，问清拓印能在哪里做。
++ bronze plaque | 铜制浮雕牌
++ raised line | 凸起的线条
++ tactile replica | 可触摸复制品
++ rubbing | 拓印
+> We're following the harbor history walk. My daughter found the picture of the old fish market on this bronze plaque. She can see the boats but wants to feel the lines. Is this the one visitors can touch?
+< This plaque is the original. Please leave it alone. There's a touchable copy a little farther along the wall near the steps. It has the same raised lines, but it is set lower for children and wheelchair users.
+> We have paper and a pencil from the trail kit. Is it all right to make a rubbing from that lower copy? She wants to put the outline of the biggest boat on the back of her map.
+< Touch the lower copy with your hands, but keep pencil away from it. There's a separate rubbing plate at the visitor shelter, just past the steps. It shows only the big boat, so the outline will fit on your paper.
+> Does the shelter have a table to work on? The wind is strong here, and I don't want her to lose the map over the wall while she's holding the paper in place with only one hand.
+< The rubbing plate is built into a bench under the shelter roof. There are two clips beside it. Clip her own sheet down, make the rubbing on that, then carry the sheet separately from the map.
+> That will work. Is it easier to go around the steps from the road, or do we need to go up them and then come down again to reach the shelter with her little brother in a pushchair?
+< Stay on this level and follow the ramp on the wall side. It reaches the shelter from behind. Look for the boat symbol on the bench so you don't mistake the ordinary seat for the rubbing station.
+? Which copy can visitors touch? | The low copy near the steps.
+? Where is the rubbing plate? | It is in a bench at the visitor shelter.
+! Ask which way avoids the steps with a pushchair. | How can we reach the shelter without taking these steps?
+
+# luggage-repair | Small luggage repairs | 旅行行李小修
+@ luggage-repair-suitcase-wheel-pair-height-match | 行李箱坏了一只轮，为什么建议换一对？ | Replacing a worn suitcase wheel away from home | 听懂轮子高度匹配、修理前是否清空，以及当日能否取件。
++ caster | 万向轮
++ sits level | 放着不歪
++ wheel housing | 轮座
++ leave a contact number | 留联系电话
+> One wheel on my suitcase keeps catching when I turn a corner. I leave tomorrow evening by coach. Can you tell at the counter whether you have the right replacement, or would you need me to leave the case?
+< I can check the wheel housing now. It looks like a standard size, but the wheels on this side are both quite worn. A fresh one will be a little taller than the old one next to it.
+> Is the difference enough to make it lean, even if I only roll it from the hotel to the bus station? The two wheels on the other side look all right, so I'd like to leave those alone.
+< I would replace the two worn ones together and leave the other side alone. I'll compare the new set with the good side before I fit it, so the suitcase sits level instead of pulling to one side.
+> That works. I've got some clothes in the case. Do I need to carry everything back to my room first, or can I leave it packed if I take out the things I need this evening?
+< Please empty the small corner under the lining so I can reach the fittings. The clothes in the middle can stay. Take any valuables with you, and leave a contact number where I can reach you today.
+> I'll move the shoes out of that corner now. We have dinner booked pretty far from here. If you finish later than expected, what is the latest I can pick it up without waiting until tomorrow?
+< The repair bench closes at six, but the front counter stays open until seven. I'll text you when the case is ready. If you come after six, just show your receipt at the front counter.
+? Which wheels does the repairer recommend replacing? | Both worn wheels on the same side.
+? What is the latest pickup time today? | The front counter is open until seven.
+! Ask whether you need to empty the whole suitcase. | Do I need to empty the entire suitcase before I leave it here?
