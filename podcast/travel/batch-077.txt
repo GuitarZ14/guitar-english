@@ -1,0 +1,148 @@
+# shopping | Shopping | 购物
+@ shopping-ceramic-number-tile-mount | 买陶瓷门牌时确认安装方式 | Buying a Ceramic House Number | 确认挂法、刻字顺序和陶瓷包装。
++ mounting holes | 安装孔
++ a hanging frame | 悬挂框
++ side by side | 并排
++ pack them apart | 分开包好
+> I like these blue number tiles. I'd like to take a two and a seven home. The sample above the door has screws at the corners. Are the holes already drilled?
+< Only the tiles on the lower shelf have mounting holes. The ones in your hand fit into a frame. If you don't want to drill into the tiles, choose the frame.
+> I'd rather use a frame. I need the two tiles side by side, not one above the other. Is this long frame for two numbers or three?
+< That's for three. This shorter one fits two, and you can slide both tiles in from the left. Put the seven in first if you want the final number to read twenty-seven.
+> Thanks. Could you put them into the frame to show me, then take them out again? My suitcase is quite full and I think they'll travel better in separate pieces.
+< Of course. I'll put a piece of card between the tiles, then wrap the frame separately. Keep the little stopper inside this paper bag; it stops both tiles sliding back out.
+> Is there an easy way to tell which side to put up? The pattern looks the same after I turn the spare tile round.
+< For numbers where it's not obvious, there's a tiny mark on the back. The mark goes at the top. I'll draw an arrow on the wrapping as well.
+? Which tiles have mounting holes? | The ones on the lower shelf.
+? What stops the tiles sliding out? | The little stopper.
+! Ask for a frame that holds three numbers side by side. | Do you have a frame that holds three numbers side by side?
+
+
+# dining | Dining | 餐厅与点餐
+@ dining-takeaway-soup-vented-lid | 外带热汤时怎么装不容易洒 | Packing Hot Soup to Take Away | 学会说希望汤碗装稳、配料分开，以及需要保留直立。
++ a vented lid | 有排气孔的盖子
++ upright | 直立放
++ an insert | 用来固定的内托
++ on the side | 另外放
+> I'd like one mushroom soup to take away. I have ten minutes to walk to my train, and my bag usually tips over when I put it down. Is the cup likely to leak?
+< We use a cup with a vented lid for hot soup. It's fine if you carry it upright, but I wouldn't put it sideways in a bag. I can give you a small carrier with a flat base.
+> That helps. Could you put the toasted bread on the side? Last time it was already mixed into the soup, and it had gone soft by the time I ate.
+< Sure. I'll put it in a separate paper packet. The cup goes in a stiff insert inside the carrier. There'll be room for the bread beside it, not on top of the lid.
+> Thanks. Can you do the two soups in one carrier? The second one is tomato, and my friend will meet me on the platform.
+< Yes. I'll use the two-cup insert. I'll mark the tomato lid with a T. Hold the carrier from underneath when you pass it over, so the cups don't tilt.
+> Could I have a spoon but no napkins? I already have some in my pocket, and we'll only open the soups after we find a seat.
+< Here are two spoons. I'll put them with the bread so they're easy to find. Keep the bag flat on the floor by your feet if the seat beside you is taken.
+? Why does the traveler want bread separate? | So it doesn't go soft in the soup.
+? How is the tomato soup marked? | With a T on the lid.
+! Ask the cafe to pack a soup so it stays upright. | Could you pack this so the cup stays upright?
+
+
+# services | Local services | 本地服务
+@ services-photo-kiosk-print-code | 在自助机上打印旅行照片 | Printing Travel Photos from a Phone | 对照取件码和付款单，选照片边框并确认哪台机器出片。
++ a print code | 取照片的打印码
++ cropped | 边缘被裁掉的
++ a white border | 白边
++ the collection tray | 取件托盘
+> I'd like to print two photos from my phone. I scanned the sign outside and picked them, but the machine here is asking for a print code. Is that the same number as my payment receipt?
+< The receipt number only shows that you paid. Open the order screen on your phone. The print code has six digits and appears below the two little photos.
+> I see it. The preview cuts off part of the sign on the first photo. Can I keep the whole picture, even if that leaves some white at the sides?
+< Choose the white border option for that photo only. Leave the second one as it is if you're happy with the crop. You don't need to place the order again.
+> Good. The code worked and the screen says the order is ready, but I can't see anything in the slot under this screen. Where should I look?
+< This screen is only for entering codes. The prints come out in the tray under the smaller machine, next to the envelopes. The order number will be on a separate slip.
+> There are already some photos in that tray. Should I just check the top two, or wait until the machine shows my number next to the printer?
+< Wait for your number, then take the bundle with the matching slip. You can leave the other photos face down. Each order prints with a paper divider between bundles.
+? Where is the six-digit code? | Below the two photos on the order screen.
+? Which machine produces the photos? | The smaller one next to the envelopes.
+! Ask to keep the whole photo and accept a white border. | Could I keep the whole picture? I don't mind a white border.
+
+
+# attractions | Attractions | 景点与参观
+@ attractions-print-workshop-carry-wet-ink | 体验印刷后怎么带走还没干的画 | Carrying a Fresh Print from a Workshop | 确认墨还湿时能否卷起、怎样隔开，以及在哪里领取保护纸。
++ wet ink | 没干的油墨
++ face up | 有图的一面朝上
++ a carrying board | 搬运用的硬纸板
++ avoid rubbing | 避免蹭到
+> I just pulled my print from the press. Can I roll it now? I came by bus and don't have a flat bag big enough for it.
+< Leave it flat for now. The ink is still wet in the dark areas. If you roll it right away, the blank side will touch the ink and pick up a copy of the design.
+> I need to head out in fifteen minutes. Is there somewhere I can leave it while I look around the shop? The table where we printed is already filling up.
+< Put it face up on the drying shelf with the red edge. The shelves without a color are for prints that are ready for pickup, so don't use those yet.
+> Will it be dry enough to pack when I get back? I can carry something flat on the bus as long as I don't have to hold the edges all the way.
+< It may still be damp. Take a carrying board from beside the drying shelf. I can clip your print to it at two blank corners, so nothing touches the picture.
+> That should work. Do I need to bring the board back tomorrow? We're leaving town early and won't be near the shop again.
+< Keep the board. Put it down flat when you get to your room, and leave the picture uncovered until the ink no longer feels sticky at the edge.
+? Which shelf is for the wet print? | The one with the red edge.
+? Does the traveler return the board tomorrow? | No, they can keep it.
+! Ask for something flat to carry a wet print. | Do you have a flat board I can carry this wet print on?
+
+@ attractions-puppet-workshop-two-crossbars | 在木偶工坊试拉线木偶 | Trying a String Puppet in a Workshop | 先分清哪个控制杆管身体、哪个管手，再选容易操作的演示木偶。
++ a control bar | 控制杆
++ the practice puppet | 练习木偶
++ tilt it forward | 往前倾
++ tangled strings | 缠住的线
+> The sign says we can try a puppet. Is it the tall one on the stand? I can see two wooden bars and I don't know which one I'm meant to hold first.
+< Leave that one on the stand; it's part of the display. Take the practice puppet with the red scarf. Hold the long bar level to keep its feet on the table.
+> The feet are down now, but the short bar keeps swinging toward me. Is that the piece I use to lift its hands, or does it make the whole puppet turn?
+< The short bar moves the hands. Try lifting one end a little. Keep the long bar still while you do it, or the puppet will lift off the table instead.
+> That works. What should I do if I want the puppet to bow? I tried lowering both bars, but the strings went loose and nothing moved.
+< Tilt the long bar forward only a little, then bring it back level. Keep a little tension in the strings. Do it once slowly before you try it with music.
+> I think one of the strings has crossed over another one. Should I twist the puppet back, or lay it down here for you to check?
+< Leave its feet on the table and hand me both bars. Don't twist the puppet. I can lift the crossed string out without tying it into a knot.
+? Which puppet may visitors try? | The one with the red scarf.
+? What does the short bar move? | The puppet's hands.
+! Ask how to make the puppet lift one hand. | Which end do I lift to make the puppet raise one hand?
+
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-room-coat-hook-vs-switch | 酒店房间里找地方挂湿外套 | Finding a Place to Hang a Coat | 问清墙边折叠挂钩怎么用，以及挂湿衣服不会滴到地毯的位置。
++ a fold-out hook | 能翻下来的挂钩
++ pull the lower edge | 拉下缘
++ a tiled floor | 瓷砖地面
++ leave it to air | 让它通风晾一晾
+> I got caught in the rain, and I can't find a hook for my coat. There are two wooden squares by the mirror. Are those light switches or something I can hang a coat on?
+< Those are fold-out hooks. Pull the lower edge toward you and the hook will open. The room lights are on the small white switch beside the door.
+> I opened one, thanks. The coat is still dripping quite a bit. Is it okay to use the one by the mirror or will it get the carpet wet?
+< Use the lower hook on the bathroom wall for a dripping coat. It's over the tiled floor. The ones by the mirror are better for things that are dry.
+> There's a towel on the lower bathroom hook. Can I move it to the bar by the basin? I want to leave some room around the coat so it will dry.
+< Yes, that's fine. You can leave the bathroom door ajar to let air in. Please don't hang the coat on the handle; the handle may catch the sleeve when the door shuts.
+> I'll do that. We're leaving first thing in the morning. If the coat is still damp, do you have a bag I can carry it in until we find somewhere to dry it?
+< There's a grey laundry bag on the bottom shelf in the closet. You can use that. Just take the coat out to air again when you reach your next stop.
+? How do the wooden hooks open? | Pull the lower edge toward you.
+? Where is the grey bag? | On the bottom shelf in the closet.
+! Ask where to hang a wet jacket without wetting the carpet. | Where can I hang a wet jacket so it won't drip on the carpet?
+
+
+# transit | Local transit | 城市交通
+@ transit-ferry-seat-row-number-side | 渡轮座位两边都编号，怎么找对一侧 | Finding a Ferry Seat with Two Row Numbers | 按舱区、座号后缀和行进方向找对座位，再确认行李放哪儿。
++ the forward cabin | 前舱
++ face the bow | 面朝船头
++ letter after the number | 数字后面的字母
++ an overhead rack | 头顶行李架
+> My ticket says twelve C. I can see two rows marked twelve, one through each door. The ropes by the signs make it look like I should not walk back and forth between them.
+< The row numbers start again in each cabin. Check the small word above the seat number. If it says forward, take the door with a blue stripe.
+> It does say forward. And is C on my left when I walk in? I can see letters on the seat backs, but some of the seats face the other way.
+< Face the bow, even if your seat faces backwards. C is on your right when you look toward the bow. The numbers near the aisle are easier to see once you're inside.
+> I also have a small bag on wheels. Can it go above my seat? It's shorter than my backpack, but the wheels make it a bit wide.
+< Put the wheeled bag in the low rack by the cabin door. Use the overhead rack for the backpack. Please keep the handle pushed all the way in.
+> Got it. Do I leave my ticket in the holder on the seat, or keep it with me? The holder has twelve C printed on it as well.
+< Keep the ticket with you. That holder is for the safety card, not boarding passes. Show your ticket if an attendant asks during the crossing.
+? Which door leads to the forward cabin? | The one with a blue stripe.
+? Where should the wheeled bag go? | In the low rack by the cabin door.
+! Ask whether row nine is in the front or back cabin. | Could you tell me whether my row nine is in the front or back cabin?
+
+
+# outdoors | Outdoors | 户外与公园
+@ outdoors-public-park-blanket-weights | 有风时在公园借野餐垫 | Borrowing a Picnic Blanket on a Windy Day | 问清哪面朝下、怎么压住四角，以及收垫子前是不是要清理。
++ a picnic blanket | 野餐垫
++ the waterproof side | 防水的一面
++ corner pockets | 四角的小兜
++ shake it out | 抖掉上面的杂物
+> We bought some sandwiches and would like to sit on the grass. I see blankets here to borrow. Do we just take one, or do you need to write down a number?
+< Tell me the number printed on the strap. Take one of the blue blankets if you're going out now. Its waterproof side is plain grey and it should face the grass.
+> Thank you. It's getting windy out there. I can use my backpack on one corner, but do you have anything for the other corners that won't leave marks on the grass?
+< Take these little soft weights. Slip them into the corner pockets, not underneath the blanket. They come as a set of four, so count them before you fold the blanket later.
+> I see. If the wind gets worse, can we move to the covered tables? I saw another group using a blanket on the wooden bench there.
+< You can move over if a table is free. Fold the blanket in half on the bench so it doesn't trail on the path. There's a low rail by the tables for shaking it out.
+> Do you want me to wipe off the grey side when we finish? The grass near the path looks a little muddy, though the spot we picked is dry.
+< Shake out the crumbs and bring it here unfolded if it's muddy. We'll clean it. If both sides are dry and clean, roll it up with the strap like this.
+? Which side goes against the grass? | The plain grey side.
+? How many soft weights should you return? | Four.
+! Ask where to return a damp blanket. | Where should I return the blanket if the underside is damp?
