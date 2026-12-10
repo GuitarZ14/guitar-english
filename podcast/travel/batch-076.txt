@@ -1,0 +1,144 @@
+# dining | Dining | 餐厅与点餐
+@ dining-deli-slice-thickness | 在熟食柜台请店员切薄片 | Asking for Thin Slices at a Deli | 说明要买多少、切多厚，以及为什么不想把两种食物包在一起。
++ by weight | 按重量卖
++ a little thinner | 再薄一点
++ a sample slice | 用来确认厚度的一片
++ wrap separately | 分开包
+> Could I get some turkey for sandwiches? I'm making four sandwiches for a train trip. I can't tell from the labels whether I have to buy a whole pack.
+< We sell it by weight at this counter. Start with two hundred grams if you want a few thin slices in each sandwich. Would you like to see how thick we normally cut it?
+> Yes, please. I'm going to fold the slices over, not lay them flat. That first slice looks a little too thick to fold without breaking.
+< I can set the machine a little thinner. This piece bends easily, but it's not so thin that it falls apart. I'll put the sample slice on the scale with the rest.
+> That looks right. I'd also like a small piece of cheddar. Could you wrap it separately? One person in our group doesn't want cheese in their sandwich.
+< Sure. I'll use a different sheet of paper for the cheese. Do you want the cheese cut into slices now, or are you taking a knife with you?
+> Sliced, please. We won't have a knife on the train. And please don't put the two packages in one sealed bag, since I'll hand the cheese to someone else.
+< No problem. The turkey will have a white label and the cheese a yellow one. You can pay for both at the front register.
+? How is the turkey sold? | By weight.
+? Which package has the yellow label? | The cheese.
+! Ask for roast beef in thin slices and a separate packet of cheese. | Could I get thin slices of roast beef and have the cheese wrapped separately?
+
+
+# attractions | Attractions | 景点与参观
+@ attractions-archive-pencil-rule | 在地方档案馆做笔记 | Taking Notes in a Local Archive | 查阅地方史资料时，问清可用的笔、纸和翻页工具。
++ reading room | 阅览室
++ loose sheet | 单张没装订的纸
++ page weight | 镇页用的压条
++ request slip | 调阅单
+> I'm here to look at the old street maps you found for me. I brought my own notebook, a pen, and a little ruler. Can I take all of that into the reading room?
+< The notebook is fine, but no pens near original papers. We have pencils at the desk. Leave the ruler in your bag unless you need to measure something for your notes.
+> I only need to copy down the street names. I also have one loose sheet with the route I've already walked. Can I lay that on top of the map while I compare them?
+< Keep your sheet on the empty side of the table, not on top of the map. Some folds are weak. If the map won't stay flat, ask me for a soft page weight.
+> Okay. I requested three maps but only see one envelope. Have the other two gone to a different table or are they still downstairs?
+< They're here. We hand out one envelope at a time so nothing gets mixed up. When you're done, bring the first envelope back with the map lying flat inside.
+> Do I have to fill in another request slip each time? I'll probably finish the first map quickly because it doesn't include much of the area I need.
+< No, all three are on the same slip. Just bring the first one back and I'll hand you the next one in the order you requested.
+? What kind of writing tool can the visitor use? | A pencil.
+? How many envelopes may be checked out at once? | One.
+! Ask for something to hold a map flat. | Could I have a soft weight to hold this map flat?
+
+@ attractions-festival-returned-seat-queue | 排电影节退票候补队 | Joining a Film Festival Returns Queue | 场次已售罄，弄清候补排队、叫号和同行分坐的选择。
++ sold out | 已售罄
++ returns queue | 等退票或空位的候补队
++ queue number | 排队号码
++ sit apart | 分开坐
+> The film was sold out online. Someone outside told me there might be returned tickets at the door. Is this the line for seats, or is it for people who already have tickets?
+< This is the returns queue. Take one number for each person and stay within sight of the small screen. We start calling numbers ten minutes before the film.
+> There are two of us, but my friend is picking up a coat. Can I collect a number for her now and meet her here in a few minutes?
+< You can take it to save time, but she has to be here when her number is called. We can't hold a seat while someone is still on the way back.
+> If our numbers are called together, are we likely to be next to each other? We're happy to sit apart if that helps us get in.
+< Tell the usher that before you pay. The first seats available are usually single seats in different rows. If you wait for a pair, someone behind you may take the singles.
+> That makes sense. The large board above the door shows another film. Is that where the numbers will come up once the hall opens?
+< No, watch the smaller screen beside the ticket desk. It shows the number and which counter to go to. You'll also hear the usher call it out.
+? When does calling begin? | Ten minutes before the film.
+? What seats tend to be available first? | Single seats in different rows.
+! Say that you and a friend can sit separately. | There are two of us, but we're happy to sit apart.
+
+
+# outdoors | Outdoors | 户外与公园
+@ outdoors-park-bench-plaque-rubbing | 在公园拓印纪念牌 | Making a Plaque Rubbing in a Park | 面对不同材质的纪念牌，问清哪块能拓、哪块只能拍照。
++ rubbing | 拓印
++ raised letters | 凸出的字
++ loose paint | 脱落的漆
++ hold the edges | 按住边缘
+> The park leaflet says visitors can make a rubbing. I brought a piece of paper and a pencil. Can I use this little blue plaque by the bench?
+< Not that one. The blue plaque is painted, and some of the paint is loose. The rubbing station is at the far end of this path, past the drinking fountain.
+> Is it the low stone with the bird picture? I'd like to take something home that reminds me of the birds we saw this morning.
+< Yes, the plate on that stone is made for rubbings. The bird and the letters stand above the surface. Use the side of your pencil, not the point, so the paper doesn't tear.
+> It's a bit windy. Can I stick the paper down with a small piece of tape? I have some in my bag from wrapping a gift.
+< Please don't use tape. Ask your friend to hold two edges while you shade across the picture. There's room for two people on that side of the stone.
+> We'll try that. Is it okay to take a picture of the blue plaque instead? It mentions the year the bench was put here, which I want to look up later.
+< A photo is fine. Stand on the path to take it, since the new plants between the path and the bench haven't had time to settle in yet.
+? Which plate is made for rubbings? | The one on the low stone.
+? What should a friend do if it is windy? | Hold two edges of the paper.
+! Ask whether you can take a picture instead of making a rubbing. | Is it okay to photograph this plaque instead?
+
+@ outdoors-binoculars-one-eye-focus | 借来的双筒望远镜怎么对焦 | Focusing Borrowed Binoculars | 在观鸟点借望远镜，分清中间调焦轮、右眼调节环和归还地点。
++ focus wheel | 中央调焦轮
++ eye cup | 目镜眼罩
++ right-hand ring | 右侧目镜调节环
++ railing | 护栏
+> I borrowed these binoculars for the walk, but the sign by the pond looks sharp in my left eye and blurry in my right. Am I turning the wrong wheel?
+< Keep looking at that sign; it won't move like a bird. First close your right eye and turn the middle wheel until the letters are clear in your left eye.
+> That worked. If I open my right eye now, do I turn the middle wheel again? I don't want to lose the setting I just found.
+< Leave the middle wheel alone for a moment. Close your left eye and turn just the ring next to your right eye. Stop as soon as those same letters look clear.
+> Now both sides are clear. I wear glasses, though, and can only see the center. Is there a way to see more without taking them off?
+< Twist both eye cups down. That lets your glasses sit closer to the lenses. If you look at a nearer bird later, use only the middle focus wheel.
+> Thank you. I might finish the loop after the desk closes. Can I leave these with the guide by the railing if I don't make it back in time?
+< The guide doesn't take returns. Look for the padded return box beside the exit map. Put the binoculars back in their case before dropping them in the box.
+? Which eye should the visitor close first? | The right eye.
+? What goes in the return box? | The binoculars in their case.
+! Ask for help adjusting borrowed binoculars while wearing glasses. | How can I adjust these binoculars without taking my glasses off?
+
+@ outdoors-park-chess-missing-rook | 在公园借一副完整的国际象棋 | Finding a Complete Chess Set in the Park | 发现棋子少了一枚，学会说缺的是哪一枚、在哪里换以及几点前归还。
++ chess set | 一副国际象棋
++ a rook | 一枚车
++ spare piece | 备用棋子
++ the shaded table | 阴凉处那张桌
+> We'd like to play a quick game at the park tables. I borrowed this set at the kiosk, but I can only find one black rook. Does the bag normally have two?
+< Yes, there should be two. Check the little pocket inside the bag first. A piece sometimes falls in there when people put the set away in a hurry.
+> The pocket's empty. There is an extra white pawn in the bag, though. Would you rather I bring the whole set back and take another one?
+< Keep the set and leave the extra pawn with me. I've got a tray of spare pieces. The black rook in it is a little shorter, but it will work.
+> Thanks. Is the shaded table beside the drinking fountain free? There's a board painted on it, so we wouldn't need to open the folding board.
+< That one is free until two. A group has booked it for a lesson after that. If you're still playing then, you can move to the long table near the gate.
+> Two is plenty of time. When we're done, should we leave the bag under the table for the next people or bring it back to this kiosk?
+< Bring it back here with the spare rook. I'll count the pieces before signing the set in. That way the next visitor gets a complete set too.
+? Which piece is missing? | One black rook.
+? When is the shaded table booked? | From two.
+! Tell the attendant that your set is missing a white knight. | I think this set is missing a white knight. Do you have a spare?
+
+
+# hotel | Hotel stays | 酒店与住宿
+@ hotel-breakfast-egg-timer | 在旅馆早餐区自己煮蛋 | Using the Breakfast Egg Boiler | 看懂篮子标记，区分食材和成品，并弄清计时从哪一步开始。
++ egg boiler | 煮蛋器
++ soft boil | 煮成溏心
++ basket handle | 篮子提手
++ set the timer | 设计时器
+> Are the eggs in this rack ready to eat? They feel quite cool. At the last hotel, the cooked eggs were all in a bowl, so I'm not sure how this works.
+< The eggs on the rack are raw. The hard-boiled ones are in the covered bowl beside the bread. For a soft egg, use the boiler with one of these baskets.
+> I'd like a soft one. There are three baskets in the water already. Do I need to wait until one of them comes out, or can I put my egg in with theirs?
+< Use the empty basket with the blue handle. It has its own slot at the front. Don't add your egg to someone else's basket; their timer might be nearly done.
+> Should I start timing while I'm putting the egg in, or once the basket is sitting in the water? I don't want to guess and take it out too soon.
+< Set the timer after the basket goes into the water. Use the time printed on the sign for this machine. The timer tells you to lift your basket; it doesn't lift it for you.
+> I'll stay here while it cooks. When it rings, where can I put the basket down? I'd rather not set a hot basket directly on the table.
+< Put the basket on the metal tray beside the boiler. There are egg cups to the left of the tray. Take one before the timer rings so it's ready.
+? Where are the hard-boiled eggs? | In the covered bowl beside the bread.
+? When should the visitor set the timer? | After putting the basket in the water.
+! Ask whether a bowl contains cooked eggs. | Are the eggs in this bowl already cooked?
+
+
+# transit | Local transit | 城市交通
+@ transit-lift-exit-front-or-back | 出站选电梯，分清两边出口 | Choosing a Lift for the Right Street Exit | 同一个站台有两部电梯，按地标找到正确一部，提前问清出电梯后怎么走。
++ far end | 另一头
++ street level | 地面层
++ opens on the other side | 从另一侧开门
++ follow the blue line | 沿蓝线走
+> I'm looking for the lift to King Street. I have a suitcase and can see one from here, but the sign above it only shows the bus station. Does it go to both exits?
+< That lift only goes to the bus station. For King Street, walk to the far end of this platform. You'll see a blue sign next to a yellow help point.
+> I thought both lifts went up to the same hall. If I take this closer one and go outside, can I just cross the street to King Street?
+< You could walk around the block, but there's no crossing right outside the bus exit. The far lift is the shorter route with a suitcase.
+> All right. Once I'm inside the far lift, do I press for street level or the ticket hall? My friend is waiting at the street entrance.
+< Press for the ticket hall. At that stop, the doors open on the other side, behind you. Follow the blue line from there to the King Street ramp.
+> Or should I tell my friend to come inside to meet me? I'm not sure if there are steps or another gate after that blue line.
+< You can meet outside. Stay on the ramp past the ticket gates and you'll come out beside the bike racks. If your friend waits by the racks, you won't miss each other.
+? Which lift goes to the bus station? | The closer lift.
+? Where should the friend wait? | By the bike racks.
+! Ask which side the lift doors open on at the ticket hall. | Which side do the doors open on at the ticket hall?
