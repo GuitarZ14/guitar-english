@@ -1,0 +1,143 @@
+# miniature-rail | Miniature railway rides | 微型铁路游览
+@ miniature-rail-direction-seats-short-platform | 小火车回程还能坐原来的座位吗？ | Do we keep our seats on the miniature railway? | 弄清微型列车折返后朝向变化，分清临时停车与下车站。
++ miniature railway | 微型铁路
++ face forward | 面朝前
++ stay seated | 留在座位上
++ return leg | 回程一段
+> We bought two tickets for the little railway around the park. My nephew wants to face forward. If we sit on this side now, will we still face forward on the return leg?
+< No, the train changes direction at the far end. The engine moves to the other end, so the seats that face forward now will face backward on the way back.
+> Can we swap to the opposite bench when it stops? We'd also like to get a picture of the engine while it's at the other end of the train.
+< Stay seated at the short platform. It's a working stop, not a place to get off. If the opposite bench in your own row is empty and the guard says it's fine, you can swap after the engine is in place.
+> So if everyone has an assigned seat today, we shouldn't ask people in another row to change with us? I don't want to hold up the train for a photo.
+< Right. On busy trips stay in the seat printed on your ticket. There is a photo point back here after you get off. The engine usually waits there for a few minutes before the next trip.
+> We'll do that. Is there a shorter ride if he doesn't enjoy facing backward? This is the first time he's tried one, and I want to tell him how long the return takes.
+< There's only one route, but the ride from the short platform back here is about six minutes. You'll hear the guard say welcome back when we reach the stop where you can get off.
+? Why do the seats face the other way on the way back? | The engine moves to the other end.
+? How long is the return from the short platform? | About six minutes.
+! Ask whether passengers can get off at the far platform. | Can we get off at the far platform, or do we stay seated there?
+
+# aquarium-visit | Aquarium visits | 水族馆参观
+@ aquarium-visit-feed-demo-two-windows | 同一个水槽，喂食要在哪一扇窗看？ | Which window is best for watching the feeding? | 确认喂食讲解的位置、站位和另一面还能看到什么。
++ viewing window | 观察窗
++ feeding talk | 喂食讲解
++ shallow end | 浅水端
++ reserved space | 预留空间
+> We got here early for the feeding talk. The map has two viewing windows for this tank, and both have the same name on them. Does it matter which one we wait at?
+< Yes, for the talk wait at the shallow end, by the green floor line. The keeper stands where you can see the food go into the water. The other window is better for watching the fish swim afterward.
+> There's a low bench right by the glass. My son wants to sit there, but a sign says to keep the space clear. Does that include the bench, or just the floor next to it?
+< You can use the bench. Leave the square of floor next to it free for visitors who use wheelchairs. Children on the bench should stay seated so the people behind can see.
+> If the talk starts while we're at the other window, can we still hear the keeper? We may need to take a bathroom break before it begins.
+< The speaker only reaches this side clearly. From the other window you'll see the fish, but you may miss what the keeper says. After the talk you can ask for the printed feeding notes at the desk.
+> Is that desk the one at the entrance? We'd like to read the notes even if we hear everything, so my son can show them to his grandparents later.
+< Yes, ask at the entrance desk. The notes have drawings and the names of the fish. Don't use a flash during the talk; if you want a brighter photo, try the other window afterward.
+? Where should they wait for the talk? | The shallow end by the green floor line.
+? What is the floor space beside the bench reserved for? | Visitors who use wheelchairs.
+! Ask where to get the printed notes if you miss the talk. | If we miss the feeding talk, where can we get the printed notes?
+
+# watch-counter | Watch repair counters | 旅行途中修表
+@ watch-counter-battery-vs-loose-crown | 手表停了，是没电还是表冠没按回去？ | Did the battery die, or is the crown still pulled out? | 在修表柜台说明停走经过，分清换电池与重新设表。
++ watch crown | 表冠
++ second hand | 秒针
++ push it in | 按回去
++ keep time | 走时准确
+> My watch stopped yesterday after I changed it to local time. I thought the battery was dead, but it was running before I tried to set it. Can you check it before opening the back?
+< The crown on the side is still pulled out. On this watch, that stops the second hand while you set the time. I'll push it all the way in first, then watch what happens.
+> The second hand is moving again. Does that mean I can keep using the old battery, or could it still be weak even though the watch has started now?
+< It doesn't look as though you need a battery today. Keep an eye on whether it keeps time during the afternoon. If it stops again with the crown fully in, come back and we'll check the battery.
+> Could you set the time for me while I'm here? My phone says half past eleven, but the station clock outside looks five minutes fast. I don't want to miss my coach today.
+< I'll use the local time shown on your phone. For the coach, trust the time on the operator's departure screen and aim to get there early. The date on the watch is already right, so I'll leave it alone.
+> When I fly home, do I pull the crown all the way out again to change the time? I don't want to think the watch is broken the next time I adjust it.
+< Yes, to change the time on this watch use the outer position. Push it back in afterward and check that the second hand is moving before you put it on.
+? Why did the watch stop when it was set? | The crown was still pulled out.
+? What should the traveler do if it stops again with the crown in? | Come back to have the battery checked.
+! Ask the repairer to check the crown before changing the battery. | Could you check whether the crown is fully in before replacing the battery?
+
+# newsstand | Newsstands | 旅行报刊亭
+@ newsstand-newspaper-weekend-insert | 买当地报纸，周末活动页怎么不见了？ | Where is the newspaper's weekend listings insert? | 区分晨版和晚版，确认活动副刊是否随报附送。
++ weekend insert | 周末副刊
++ morning edition | 晨版
++ listings | 活动日程
++ stand by the station | 车站旁报刊亭
+> I'd like today's local paper. Someone at the hotel said it comes with a page of weekend concerts. I can see two piles with the same picture on the front. Do both have the extra page?
+< Just the morning edition. The evening edition keeps the front picture, but it has a sports page in place of the weekend insert. Check the small word beside the date at the top.
+> The copy in the morning pile looks thin. Is the listings page bound into the paper, or should I see a sheet I can pull out? I don't want to take a copy that's missing it.
+< It should be folded inside the center. If it's not there, bring me the copy and I'll swap it. The top one on the pile was used as the display copy, so it may be missing the insert.
+> Found it, thanks. Do these listings include the towns along the coast, or only events in the city? We have a free afternoon and could take the train if there's something nearby.
+< The center column is for the city. The coastal listings are on the back of the insert, under the little train symbol. Check the dates there; some events are next weekend rather than today.
+> I might come back for a second copy for my friend. If you sell out of the morning paper here, will the stand by the station still have the same edition?
+< They get the same morning edition, but go before noon if you can. After lunch they'll mostly have the evening pile. I'll keep the insert in this copy so you can check it before you pay.
+? Which edition has the weekend insert? | The morning edition.
+? Where are the coastal listings? | On the back, under the train symbol.
+! Ask to check the insert before buying the morning paper. | Could I check that the weekend insert is inside before I pay?
+
+# hotel-shoe-care | Hotel shoe care | 旅店鞋面清理
+@ hotel-shoe-care-polisher-suede-brush | 酒店擦鞋机能用在绒面鞋上吗？ | Can suede shoes go in the hotel shoe polisher? | 按鞋面材料选择干刷，别把共用上蜡刷错用于绒面。
++ suede | 绒面皮
++ shoe polisher | 擦鞋机
++ dry brush | 干刷
++ shiny leather | 光面皮
+> There's a shoe polisher in the hotel hallway. My shoes picked up some dry dust today, and I'd like them to look better for dinner. Can I put these soft brown shoes under either of the brushes?
+< Yours look like suede. Don't use the machine's polish brush on them. It's for shiny leather and may leave dark marks on suede. We have a separate dry brush at reception.
+> The machine has a bare brush on the left as well. If I don't press the polish button, is the bare one all right? It looks like it has nothing on it.
+< I'd still use the separate brush. People sometimes brush polish onto both heads. I'll lend you the one that has a blue handle; we keep it dry and don't put cream on it.
+> Thanks. Can I use it at the door rather than taking it to the room? There's a small mat outside, and I don't want the dust going into the carpet upstairs.
+< Yes, use the mat beside the outer door. Step to one side if a guest is carrying luggage. Please don't use the large mat inside; it gets wet when people come in from the street.
+> I'll bring the brush back before dinner. Does it go with the umbrellas when I return it, or do you want me to hand it back to someone?
+< Hand it to us at the counter. If no one is here, leave it in the open tray with the blue handle label. Please don't put it next to the shoe cream by the machine.
+? What kind of shoes is the polish brush for? | Shiny leather.
+? Which brush should the guest borrow? | The separate dry brush with a blue handle.
+! Ask for a dry brush suitable for suede. | Could I borrow a dry brush for these suede shoes?
+
+# botanic-garden | Botanical garden visits | 植物园参观
+@ botanic-garden-temporary-label-moved-pot | 植物标签写着暂移，这盆花搬去哪儿了？ | Where did the plant with the temporary label go? | 从临时移盆标签上读出展区与路线，不以空架判断花谢了。
++ display bench | 展架
++ temporarily moved | 暂时移走
++ plant label | 植物标签
++ route arrow | 路线箭头
+> I came to see the orchid with the striped leaves. Its name is still on the display bench, but there's a small paper slip beside it and no pot. Is it finished flowering?
+< It's still flowering. The slip says that it was temporarily moved. We shift some pots for the weekend show. That orchid is now in the east room, on table E three.
+> The map shows an east greenhouse as well as an east room. Which one should I go to? I don't want to go outside and join the line again if it's just through here.
+< Stay indoors. Follow the purple route arrows through the fern hall. If you reach the glass door that leads out to the path, you've gone past the turn for the east room.
+> Will I know which pot it is once I'm at E three? The original bench here has a large label, but it looks as if you didn't move that label with the plant.
+< Look for a smaller white plant label at the back of the pot. There are several similar flowers on the table, so match the name first rather than relying on the flower color.
+> Could I take a photo of the name too? I'd like to look up what kind of leaves it has when I get home. I won't move the pot to see the little sign.
+< Yes. If the label is hard to see, the same names are printed on an A four sheet at the end of the table. Photograph the sheet; that way you don't have to reach between the pots.
+? Where is the orchid now? | In the east room, on table E three.
+? Which route arrows should the visitor follow? | The purple arrows.
+! Ask for the current location of a plant marked temporarily moved. | This plant is marked temporarily moved. Which room is it in now?
+
+# used-bookshop | Used bookshops | 二手书店
+@ used-bookshop-pencil-notes-vs-blank-copy | 二手书有铅笔批注，还能挑没写过的吗？ | Is there a copy without pencil notes? | 买礼物前区分印刷内容、手写批注和可退换条件。
++ pencil notes | 铅笔批注
++ underlining | 划线标注
++ unmarked copy | 无批注的版本
++ gift receipt | 礼品小票
+> I'm looking for a copy of this local mystery novel as a gift. The one by the door has lines under several sentences. Are they part of the printed book, or did the previous owner draw them?
+< Those are pencil lines from the previous owner. Look at the note on the price tag: it says marked copy. There might be an unmarked one on the shelf behind the counter.
+> The one behind you looks like a different cover. Is the story the same? My friend started reading a library copy and would like to finish it during the trip.
+< It's the same story in a later printing. The chapters are the same, but the page numbers are different. If your friend saved a page number, tell them to check the chapter heading instead.
+> That's fine. Can I flip through to make sure it has no writing? The paper at the back is darker, but I don't mind that if the text is clear.
+< Go ahead. The darker pages are just older paper. The copy with pencil notes costs less, but if this is a gift and you want clean pages, I'd choose the one you're holding.
+> Could you put a gift receipt inside it without the price? If my friend already owns the book, I'd like them to be able to exchange it.
+< Yes. They can exchange it for another used book within a week if they bring the receipt. I'll tuck it behind the front cover rather than between the numbered pages.
+? Who made the pencil marks? | The previous owner.
+? Why is a saved page number less useful in the other copy? | The later printing has different page numbers.
+! Ask for an unmarked copy and a gift receipt. | Do you have an unmarked copy, and could I get a gift receipt with it?
+
+# bread-bakery | Bread bakery stops | 面包房购物
+@ bread-bakery-half-loaf-slice-separately | 一条面包，能切一半、留一半整块吗？ | Can I have half of the loaf sliced and the rest left whole? | 旅途中把当餐要用的面包切片，留一半整块并分开包装。
++ slice half | 把一半切片
++ leave it whole | 留整块不切
++ crust | 面包外壳
++ paper bag | 纸袋
+> I'd like that small round loaf. We're making sandwiches for the train today, but we'd like to keep some bread for tomorrow. Can you slice half and leave the rest whole?
+< Yes, if you're buying the whole loaf. I'll cut it into two pieces first. Then one half can go through the slicer while the other half goes into a separate paper bag.
+> Could you make the sandwich slices a little thicker? We have tomatoes with us, and the very thin slices we bought yesterday fell apart before we even reached the station.
+< This machine only cuts one thickness. I can cut that half by hand instead. You'd get fewer slices, but they would be thicker. Let me know which option works better for you.
+> By hand would be great. Does the other half need a plastic bag overnight? We're staying in a room without a kitchen, and I don't want the crust to get soft.
+< Keep the whole half in the paper bag, with the cut side turned down on a clean plate if you have one. The paper lets the crust breathe more than plastic does.
+> Can you mark the bags so we don't open the wrong one on the train? My friend is carrying both, and they'll feel about the same weight once you wrap them.
+< I'll write Sliced on the sandwich bag. The plain bag is the whole half for tomorrow. Take both from the counter together; they are included in the price of the one loaf.
+? Why does the traveler choose hand-cut slices? | They will be thicker than the machine slices.
+? Which bag is for tomorrow? | The plain bag with the whole half.
+! Ask the baker to slice only half the loaf. | Could you slice this half a little thicker and leave the other half whole?
