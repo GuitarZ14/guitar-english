@@ -1,0 +1,143 @@
+# picnic-park | Picnics in public parks | 公园野餐
+@ picnic-park-table-tag | 桌上的牌子不是现在生效 | The table sign isn't in effect yet | 读懂公园野餐桌的预订牌与清场时间。
++ reservation tag | 预订牌
++ come into effect | 开始生效
++ clear the table | 清空桌面
++ walk-up table | 现场先到先用的桌子
+> We bought sandwiches at the market and were hoping to eat them under this tree. There are no other people here, but the picnic table has a yellow reservation tag tied to one corner. Does that mean we can't sit at all?
+< Check the time printed on the tag. That booking doesn't come into effect until one thirty. Anyone can sit here before then, provided the whole table is clear when the booked group arrives.
+> It's one ten now. A friend is walking from the station and could be ten or fifteen minutes. It looks as if we could sit here now, but we probably couldn't finish lunch together before the group comes.
+< In that case try a walk-up table. The ones beside the rose garden can't be reserved. They're unpainted wood, and there's a drinking fountain just past them. You won't have to move halfway through lunch.
+> Can we put our bags on one of those while we meet our friend at the gate? We have a little cooler as well. It would save us carrying everything back along the path twice.
+< Please don't leave things on an empty table. One person can stay with the food while the other walks to the gate. If everyone goes, take the bags along and find a free table when you return.
+> Understood. Is the fountain safe for filling a water bottle? The sign by the pond says the water is for the plants, and I don't want to mix the two up.
+< Yes, use the fountain with the bottle symbol next to the rose garden. The low tap beside the pond is for gardening. If the fountain is busy, there's another drinking fountain at the gate.
+? When does the reservation start? | At one thirty.
+? Which tables cannot be reserved? | The wooden tables by the rose garden.
+! Ask if you can use a tagged table for a short break before its booking. | Can we sit here for ten minutes if we clear the table before the reservation starts?
+
+# drive-in-cinema | Drive-in cinema visits | 汽车影院
+@ drive-in-cinema-fm-audio-no-idling | 汽车影院的声音从哪儿听？ | Where does the sound come from at a drive-in? | 开场前问清车内广播、借用小收音机和避免车灯挡屏幕。
++ tune to | 调到某个频道
++ FM frequency | FM 频率
++ leave the engine running | 让发动机保持运转
++ portable radio | 便携式收音机
+> This is our first drive-in movie. We can see the screen from our space, but I don't see a speaker beside the window. Is the sound supposed to come from a speaker up by the screen, or is there something we borrow?
+< The sound comes through FM radio. The frequency is printed in large numbers on your parking slip. Once you tune to it, you should hear a short music loop before the film starts.
+> The car radio seems to turn itself off after a few minutes. We don't know this rental car very well. Are we allowed to leave the engine running so the radio stays on for the whole film?
+< Please keep the engine off during the film. We have battery-powered portable radios at the front counter. There's no charge; they just ask for the number printed on your parking slip so they can match the radio when you return it.
+> I'll borrow one, then. We also have chairs and thought we might sit beside the car rather than inside. Will the little radio still pick up the sound from there? We don't want to make it loud enough for the whole row.
+< It will. Keep the chairs inside the painted lines of your own space. Put the radio between you and turn it down. The speaker doesn't need to be loud if it's close to both listeners.
+> If we need to leave before the end, do we drive straight out? The automatic lights came on when I opened the car door just now, and I'd hate to shine them across the screen from the front row.
+< Let an usher know before you start the car. They'll guide you along the side lane and collect the radio on the way out. That way you won't have to drive across the spaces in front of the other cars.
+? Where is the FM frequency printed? | On the parking slip.
+? What should they do before leaving early? | Let an usher know before starting the car.
+! Ask to borrow a radio because your car radio shuts off. | Could we borrow a portable radio? Ours switches off when the car is parked.
+
+# farm-shop | Farm shop visits | 农场商店
+@ farm-shop-honesty-box-change | 自助农摊不找零怎么办？ | What if the farm stall can't give change? | 在无人值守的小摊上看清付款和记账规则。
++ honesty box | 自助投款箱
++ exact change | 正好的零钱
++ make a note | 记一笔
++ come to | 合计为
+> We stopped at this farm stall on our walk, and I'd like two jars of jam. The price says four pounds each. There isn't anyone at the counter, though, and I only have a ten-pound note. Does the box give change?
+< No, it's an honesty box. Once you put money in, you can't get it back or take change out. There's a card reader by the window, though. It wakes up if you press the small button underneath.
+> The screen is on now. It asks me to enter a total rather than scan anything. If I add a small bag of apples, should I type in the amount for each item separately or pay the whole amount at once?
+< Pay the whole amount once. Apples are two pounds a bag, so that comes to ten pounds. You could use your note after all. Just check that it's the small bag; the large one costs more.
+> I'll do that. I see a notebook beside the jars. Do you want visitors to write down that they've paid? I'm not sure whether I should put my name in it or just leave the money in the box.
+< Just make a note of the items and the total. No name or card details. We use the list to see what needs filling up again, so write two jars of jam and one small bag of apples.
+> There's a basket next to the exit with a label on it. Can I take it to carry the jars back to the path, or is it for putting something back after I've finished?
+< That's the return basket for empty jars. Take a paper bag from under the counter instead. Hold it by the bottom on the walk back; jars can tear the handles if the bag swings too much.
+? Does the honesty box give change? | No, it doesn't.
+? What goes in the notebook? | The items and the total, but no name.
+! Ask how to pay when you don't have exact change. | I haven't got the exact change. Can I pay the total by card?
+
+# cafe-counter | Café counter visits | 咖啡店柜台
+@ cafe-counter-pastry-temp-label | 这标牌是说柜台温热，还是点了才加热？ | Is the pastry warm, or will you heat it to order? | 在咖啡店问清糕点是否现加热、外带如何装。
++ warm to order | 按单加热
++ crisp up | 加热至酥脆
++ air holes | 透气孔
++ on the side | 另放一边
+> I'd like one of the spinach pastries, but I'm taking it to the park. The label says warm to order. Does that mean they're already warm behind the glass, or do you put mine in the oven after I pay?
+< We heat it after you order, if you ask. The pastries in the case are at room temperature. It takes about three minutes in the oven; that's just enough time for the outside to crisp up again.
+> I'm walking about twenty minutes before I eat. Will it get damp if you put it straight in a closed bag? I don't need it hot, but I do like the flaky outside and don't want it to turn soft.
+< For that walk, I'd give it to you at room temperature. If you do want it heated, we have a cardboard box with air holes. Leave the holes uncovered so steam can get out.
+> I'll take it at room temperature. Is the small cup next to it a sauce? I couldn't tell whether it was included or only for people eating inside. I don't want the sauce to soak into the crust.
+< It's a tomato dip, and it comes with the pastry even if you take it away. I'll pack it on the side with a tight lid. Open the cup after you get to the park, not in the bag.
+> Great. Could I get two napkins instead of a fork? I'll eat it by hand. There's already enough in the bag, and I'm trying not to take things I won't use.
+< Of course. I'll put the napkins in the outside pocket of the bag so they stay dry. Keep the dip upright when you walk, and you can eat the pastry out of its paper sleeve.
+? How long does the oven take? | About three minutes.
+? Where does the dip go? | In a separate cup with a tight lid.
+! Order a pastry without heating and ask for the sauce separately. | Could I have the spinach pastry without heating, with the dip on the side?
+
+# canal-lock | Canal lock visits | 参观运河船闸
+@ canal-lock-viewing-chamber | 看船过闸，站上游还是下游？ | Where can I watch a boat go through the lock? | 问清船闸的观察位置、什么时候能看见水位变化。
++ lock chamber | 船闸闸室
++ water level | 水位
++ viewing platform | 观景平台
++ level with | 和……齐平
+> We're here to watch a boat go through the lock, but nobody seems to be on the little bridge next to the gates. Is that a good place for a photo, or should we watch from somewhere else?
+< Use the viewing platform beside the path. The little bridge is only for people working the lock. From the platform you can see into the chamber and stay clear of anyone handling the gates.
+> The boat seems to be going away from us very slowly. Which part should I watch if I want to see the water level rise? I thought it would start changing as soon as the boat came between the walls.
+< Watch the wet line on the stone wall after the gate behind the boat shuts. The water in the chamber will rise until it's level with the higher part of the canal. Then the far gate can open.
+> Will the boat coming the other way pass this one in the chamber? I can see a second boat on the far side, so I wondered if we should wait and see both together.
+< Not here. The chamber is too narrow for them to pass side by side. The second boat waits until this one is clear. After that you'll be able to see the water go down instead of up.
+> We'll stay for both, then. Is the small sign below the rail meant to show today's times? It seems to have a drawing of a boat, but I can't read the little numbers from here.
+< It's a diagram of the two water levels, not a timetable. There are no fixed times for these boats. You can read the same diagram on the big board near the benches without leaning over.
+? Where should visitors stand to watch the lock? | On the viewing platform beside the path.
+? Why does the second boat wait? | The boats can't pass side by side in the chamber.
+! Ask when to watch the rise in water level. | Which gate closes before the water starts rising?
+
+# hotel-family | Family hotel stays | 亲子入住
+@ hotel-family-travel-cot-delivery | 订了婴儿床，入住前能布置好吗？ | Can the cot be ready before we check in? | 带孩子晚到，向前台确认婴儿床实际能送到的时间。
++ travel cot | 便携式婴儿床
++ set up | 布置好
++ room allocation | 房间分配
++ bedtime | 睡觉时间
+> Hello, I'm calling about a booking for tonight. I put a request for a travel cot in the notes. Our train gets in just before ten, and our daughter will be ready for bed. Can the cot be in the room when we arrive?
+< Let me check the request. Yes, I can see it on the booking, and we have a cot available. The room allocation isn't final yet, so I can't tell you the room number, but I'll ask housekeeping to set it up after five.
+> Thank you. The booking confirmation shows a room with a double bed. Is there enough space for a cot and our bags, or should we bring just one bag upstairs first and leave the other one at reception?
+< You won't need to leave a bag downstairs. I'll ask for one of the wider rooms on the second floor. Those have a space near the wardrobe for bags, so they don't sit in the way of the door.
+> Can you make a note that we don't need the sofa bed opened? It's only two adults and one little child. If there's a choice, having somewhere to sit while we unpack would be more useful.
+< Yes, I'll leave the sofa closed. There is also a lift from reception, so you won't have to use the stairs with your bags. If the room changes before you arrive, I'll make sure the note goes with it.
+> One more thing: if our train is late, will the night receptionist know about the cot? I don't want to call again from the station if all this is already on your screen.
+< Yes. The night receptionist can see the same notes. Just tell them the surname on the booking when you get here. If your expected arrival moves past midnight, send us a message so they know you're still coming.
+? When will housekeeping set up the cot? | After five.
+? When should they send a message? | If they expect to arrive after midnight.
+! Confirm that the cot will be ready and the sofa can stay closed. | Could you set up the cot before we arrive and leave the sofa bed closed?
+
+# local-radio | Local radio on a trip | 旅途本地广播
+@ local-radio-road-report-second-station | 小镇路况广播为什么只报高速？ | Why is the traffic report only about highways? | 停车时询问广播时段和地区，分清全州消息和本地路况。
++ traffic bulletin | 路况简报
++ local station | 本地电台
++ on the hour | 整点
++ make a detour | 绕行
+> We're about to drive to the lakeside market. The clerk at the car rental desk said there might be road work. We listened to the traffic bulletin while we were parked, but it only mentioned highways far from here. Is there a more local station?
+< Yes. You were probably on the statewide station. The local station has the town name in its name and gives short traffic reports on the hour. The next one should be at ten o'clock.
+> That's in six minutes. Can we wait here at the information center to hear it, or do we need to move the car? I don't want to try changing stations while I'm driving through town.
+< You're fine in the short-stay spaces for up to fifteen minutes. There's also a board here with today's works on it. Look for Market Road, not Lake Road; the two roads meet, but the work is only on one of them.
+> The board says Market Road is open in one direction. If we go north from here, does that mean we'll be able to get into the market but might have to leave a different way?
+< That's right. You can go north on Market Road to reach the car park. To come back, make a detour along Lake Road. Follow the temporary signs at the car park exit rather than turning back the same way.
+> We'll make a note of that now. Is the little orange line on the printed map the detour? The other orange line goes around the lake, which looks like a much longer drive than I expected.
+< Use the short orange line that joins Lake Road at the small roundabout. The line around the lake is a cycling route, not a detour for cars. If the bulletin says anything different at ten, check with us before you leave.
+? When is the next local traffic report? | At ten o'clock.
+? Which road should they use to come back? | Lake Road.
+! Ask which station reports local closures. | Which local station should we listen to for road closures near the market?
+
+# theater-visit | Visiting a theater | 剧院参观
+@ theater-visit-interval-bell-return | 中场休息听到提示铃，该回座了吗？ | Does that interval bell mean I should go back to my seat? | 分清剧院的两次提示铃，选对回座入口。
++ interval | 中场休息
++ warning bell | 提示铃
++ aisle | 过道
++ get back to your seat | 回到座位
+> Is that bell telling us to go back inside now? This is my first time at this theater, and I was going to get some water during the interval. There are still quite a lot of people in the lobby.
+< That was the first warning bell. There are five minutes before the second half starts. You can fill your bottle at the fountain beside the coat racks, but I wouldn't join the long line at the bar now.
+> That should be enough. I came out through the door near the stage, but my seat is at the back of the hall. Is there an entrance that doesn't make me walk past people who are already seated?
+< Use the doorway beside the stairs, where the sign says Back Rows. It opens directly onto the rear aisle. The door near the stage leads to the front aisle, and you'll have farther to walk from there.
+> My friend is still waiting for a drink at the bar. When the second bell rings, do the doors close straight away, or do we have a little time to get back to our seats after hearing it?
+< Come back when you hear it. The doors stay open briefly, but the ushers close them once the hall lights start to go down. If your friend is still outside then, they'll need to wait for a suitable break.
+> I think I'll go back ahead of her. Can I carry the water into the hall? The bottle has a screw cap. I saw a sign asking people not to bring drinks to their seats.
+< A capped water bottle is allowed. The sign is about open cups from the bar. Keep the bottle in your bag once you're seated, and send your friend a message about the rear door while you're still in the lobby.
+? How long is left after the first bell? | Five minutes.
+? Which door leads to the rear aisle? | The doorway beside the stairs, marked Back Rows.
+! Ask whether you have time to fill your water bottle before going back. | Was that the first bell, and do I have time to fill my bottle?
