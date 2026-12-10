@@ -1,0 +1,143 @@
+# shopping | Shopping | 购物
+@ shopping-guitar-pedal-demo-match-bypass-volume | 旅行逛琴行：试效果器怎么对比音量？ | Comparing a Guitar Pedal at the Same Volume | 练习请店员接上可试的效果器，比较开关前后音色而非谁更响。
++ demo unit | 试用机
++ bypass | 旁通，关闭效果
++ match the volume | 把音量调成一样
++ power adapter | 电源适配器
+> I'm visiting for the weekend and saw that little drive pedal in the window. Could I try it through a clean amp? I'd like to hear it at about the same volume when it's on and when it's off.
+< Sure. The one in the window is sealed, but there's a demo unit on the small amp by the back wall. Use that one. The amp is already set to a clean sound.
+> Thanks. When I switched the pedal on, it got a lot louder. I like the rougher sound, but I'm not sure how much of that is just the extra volume. Which knob should I turn down?
+< Turn down the knob marked Level, not Gain. Then play the same short chord with the pedal on and in bypass. Keep the amp where it is so you only change one thing.
+> That sounds closer now. Can I try it with my own guitar too? I brought it in a soft case, and the pickups are a little quieter than the ones on this shop guitar.
+< No problem. I'll turn the amp down before we swap guitars. Once yours is plugged in, we can set the volume again and you can check the same chord on your own instrument.
+> I think I'll buy it if the fresh one includes a power adapter. It would be awkward to get back to my room and find the demo had something that the new box doesn't.
+< The adapter belongs to the shop setup. It's sold separately. Let me show you the box list before you decide, so you can see what you're getting.
+? Which knob adjusts the output volume? | The one marked Level, not Gain.
+? Is the power adapter included in a new box? | No. It is sold separately.
+! Ask to compare the pedal on and off at similar volume. | Can we match the volume first so I can compare it on and in bypass?
+
+# indoors | Indoor activities | 室内活动
+@ indoors-public-pool-lane-circle-arrows | 公共泳池怎么同道游：跟箭头还是各游一边？ | Reading the Direction Signs in a Public Pool | 认清同道环游和双人分道规则，问清从哪里入水才不挡人。
++ swim clockwise | 顺时针游
++ split the lane | 两人各游泳道的一边
++ pass at the wall | 在池壁处让超
++ lane sign | 泳道指示牌
+> It's my first time here. I normally swim on my own, but this lane already has two people in it. The sign has a pair of curved arrows. Does that mean we all go around the lane in the same direction?
+< Yes. This lane circles clockwise. When you're at this end, look at the sign for which side to start on. The next lane circles the other way, so don't copy people over there.
+> I see. In my usual pool, we use one side each if there are only two swimmers. Can I do that here if one person leaves, or do we keep circling until the session ends?
+< Keep following the sign. Someone else might join without asking first. If you need a break, stay in the corner by the wall and leave the center free for people turning.
+> What if someone is a lot faster than me? I don't want them to have to stop right behind me. Is it better to move to the other side halfway along the lane?
+< Don't cross the lane halfway down. At the wall, pause in the corner and let them go first. If that happens every length, the slower lane farther down may be more comfortable.
+> I'll try the slower lane first. The steps are at this end, but there are people just about to turn. Should I wait on the deck until they push off?
+< Yes. Let them turn and move away, then enter by the steps. Start when there is a clear gap, and take another look at that lane's direction sign before the first length.
+? Do swimmers split the lane when only two people remain? | No. They keep following the posted direction.
+? Where should a slower swimmer let someone pass? | At the wall, by pausing in a corner.
+! Ask which side to start from in an unfamiliar pool lane. | Which side should I start on in this lane?
+
+# transit | City transit | 城市交通
+@ transit-station-bike-wheel-channel-stairs | 车站楼梯边有条槽：自行车能推着下吗？ | Using a Bicycle Wheel Channel at Station Stairs | 听懂自行车推行槽、等候位置和满载时的电梯替代路线。
++ wheel channel | 推自行车用的轮槽
++ push alongside | 在旁边推
++ lower landing | 下方楼梯平台
++ lift by the exit | 出口旁的电梯
+> I'm taking my bike to the street. Is this narrow metal channel next to the stairs for bicycle wheels? I don't want to put the bike there if it's meant for something else.
+< It is for bikes. Wait for the people coming up, then put both wheels into the channel. Walk beside the bike on the steps. Don't ride it down.
+> I see a gap in the metal halfway down. Does the channel start again below it, or do I need to take the bike out and turn it around on the middle landing?
+< It starts again on the same side after the landing. Pause with the bike level on the landing if someone is behind you. There's room for people to go around there.
+> I have a heavy bag on the back, so I'd rather take an elevator if there is one. The sign at this end only shows stairs. Is there a lift I can use without going back out through the gates?
+< There's a lift by the east exit. Go back past the ticket office but stay on this side of the gates. Follow the green signs past the lockers. The lift door opens toward the exit road.
+> That sounds easier with the bag. Is it far enough that I'll miss the street crossing light? My friend is waiting right across from the sign at this stair entrance.
+< The lift comes out one block farther east. Tell your friend to stay put. From the lift, turn left at street level and walk back along the station wall to the same crossing.
+? How should cyclists use the channel? | Walk beside the bike with both wheels in the channel.
+? Where is the lift? | By the east exit, beyond the lockers.
+! Ask for a lift instead of carrying a loaded bike down stairs. | Is there a lift I can use with my bike instead of taking these stairs?
+
+# errands | Travel errands | 旅途办事
+@ errands-grocery-paper-bag-handle-torn | 超市纸袋提手裂了：请店员帮忙重装 | Repacking a Grocery Bag with a Torn Handle | 请店员换袋并把重的和怕压的分开，确认是否另收费。
++ paper handle | 纸提手
++ split the load | 把重量分开
++ double-bag | 套两层袋
++ crush the fruit | 把水果压坏
+> Could I get another bag? This paper handle has torn through the side, and I haven't reached the door yet. I have to walk back to my hotel, so I don't think I can carry it like this.
+< Come over to this end of the counter. Put the bag down before you move anything. The juice bottles are heavy, so let's split the load rather than put the same full bag inside another one.
+> That's a good idea. There are peaches and some bread underneath the bottles. Could we put the bread and peaches in one small bag, so the bottles don't roll over them on the way?
+< Yes. I'll put the peaches at the bottom of the small bag and the bread above them. Keep this bag upright. The two bottles can go in the wider bag, lying flat next to each other.
+> Is the wider bag still paper? It started raining a few minutes ago. I have an old tote in my backpack, but I'm not sure the two bottles will fit inside it together.
+< It is paper. If you take out your tote, we can try one bottle on each side of the bag, with the bottles upright. Then you won't need a new paper bag for the heavy items at all.
+> They both fit in my tote. Do I pay again for the small paper bag? If the peaches and bread sit on top of the bottles, I might be able to take everything in one bag.
+< There's no charge for replacing a bag that tore at our counter. Keep the small bag separate so the bottles don't crush the fruit. Hold it under your jacket until you're out of the rain.
+? Why does the clerk want to split the load? | The juice bottles are heavy.
+? Does the store charge for the replacement paper bag? | No, not when it tore at the counter.
+! Ask to pack the heavy bottles apart from soft fruit. | Could you put the bottles in a separate bag so they don't crush the fruit?
+
+# lodging | Lodging | 住宿
+@ lodging-guest-room-tilt-window-handle | 旅店窗只能开条缝：怎样切到上倾模式？ | Opening a Guest-Room Window at the Top | 区分上倾透气和向内全开，遇到把手卡住先问前台。
++ tilt inward | 向内上倾
++ turn handle | 转动把手
++ window frame | 窗框
++ safety catch | 安全限位扣
+> Our room feels warm. The window handle turns, but the top only opens a short way. Is that a safety catch, or is this the way the window is supposed to open for fresh air?
+< That is the tilt position. It lets fresh air in through the top. If you only want a little air, leave it like that. This room's frame is set up for two kinds of opening.
+> Good. My partner wants to take a photo outside, so we were wondering if the whole window could swing inward. I tried moving the handle while the top was open, but it wouldn't turn easily.
+< Press the window gently back against the frame before you change the handle. Don't force it while it's tilted. On this window, the horizontal position is for swinging it inward.
+> It closes flat now. There's a small table directly in front of the window. Can we move it a little before opening, or does the window stop before it reaches the table?
+< Move the table away first. The lower edge swings over that spot. Keep your hands on the handle, not between the window and the frame. If it feels stiff, leave it closed and call us.
+> We'll open it for the photo, then use the top opening again. When we go out for dinner, should we close it all the way even if it isn't raining?
+< Yes, close it before you leave the room. Put the handle down once the frame is shut. If you'd rather keep the room cool while you're out, leave the fan on its lowest setting.
+? What must the guest do before changing the handle position? | Push the window gently back against the frame.
+? Which handle position lets the window swing inward? | The horizontal position.
+! Ask how to open just the top of a guest-room window. | How can I open just the top of this window for a little air?
+
+# heritage | Heritage and culture | 人文与场馆
+@ heritage-lighthouse-lens-demonstration-screen | 灯塔馆看透镜：别盯灯泡，该看哪块屏？ | Watching a Lighthouse Lens Demonstration | 找准透镜演示的观察位置，听懂等闪光图样与替代讲解场次。
++ lighthouse lens | 灯塔透镜
++ frosted screen | 磨砂屏
++ beam sweeps across | 光束扫过
++ viewing line | 观察线
+> We're here for the lens demonstration. There are people looking through the glass at the old lamp. Is the beam meant to go through that window, or should we watch a different part of the room?
+< Watch the frosted screen on the far wall. The lamp stays behind the glass. The lens turns slowly, and you'll see its beam sweep across the screen every few seconds.
+> Is it okay to stand here next to the glass? My daughter can see the metal frame, but from here the people in front of her are blocking most of the screen.
+< Come back to the yellow viewing line on the floor. There is a lower standing area to the right, just before the bench. From there she can see the screen without standing right in front of the glass.
+> I can see the screen from there. Is this a single flash, or should we wait for a pattern? I heard the guide say the light made it easier to tell one lighthouse from another.
+< This demonstration shows two short sweeps with a longer pause between pairs. Watch for more than one pair. The printed diagram by the screen shows the timing if you miss the first one.
+> We missed the first minute while we were buying tickets. Is there another run today, or can we ask the guide to show us the light pattern again now?
+< The next run is at three, about twenty minutes from now. You can keep your tickets and come back to this room. This run will stop in a moment for the guide to explain the models.
+? Where should visitors look to see the beam? | At the frosted screen on the far wall.
+? What pattern does the lamp show? | Two short sweeps, followed by a longer pause.
+! Ask where a child can stand to see the light show. | Where can my child stand to see the beam on the screen?
+
+# outdoors | Outdoors | 户外与公园
+@ outdoors-coastal-walk-hat-chin-cord | 海边徒步帽子总被吹掉：帽绳怎么调？ | Checking a Hat Cord Before a Coastal Walk | 认清下巴绳和帽围调节，选不压耳朵的帽子。
++ chin cord | 下巴绳
++ sliding toggle | 滑动扣
++ hat brim | 帽檐
++ adjust the fit | 调整松紧
+> I'm doing the coastal walk this afternoon, and my cap blew off twice this morning. This sun hat has two cords. Which one keeps it on my head when the wind picks up?
+< The long cord with the sliding toggle goes under your chin. The short one at the back changes how the hat fits around your head. Try the back one before you adjust the chin cord.
+> It already feels snug across my forehead. If I tighten the back cord any more, the inside band will press on my ears. Is there a size that sits a little higher?
+< Try the next size up and shorten the back cord just a little. This one's band sits higher on most people. The brim is also a bit narrower, which may feel better on a windy path.
+> That fits better. I'm wearing glasses, and the chin cord runs close to the ends of the arms. Can I move it slightly forward so it doesn't pull against them?
+< On this model, the cord loops are sewn in. You can route the cord in front of your ears as long as it sits comfortably. Leave room to move your jaw; don't pull the toggle all the way up.
+> I'll keep this one. Can I roll it into my day bag when I get to town? I don't want the brim to stay bent for the rest of the trip.
+< It can roll loosely. Turn the back of the hat toward the front and don't crease the brim sharply. Take it out and let it lie flat again once you've reached your room.
+? Which cord changes the size around the head? | The short cord at the back.
+? Are the chin cord loops movable on this model? | No, they are sewn in.
+! Ask to try a hat that sits higher above the ears. | Could I try a hat that sits a little higher above my ears?
+
+# transport | Transport | 交通
+@ transport-ferry-paper-ticket-wet-barcode-desk | 渡轮纸票淋湿扫不出来：到哪儿换验票方式？ | Checking In with a Rain-Damaged Ferry Ticket | 说清纸票被雨水弄坏，提供订票号并听懂人工核对位置。
++ smudged barcode | 晕开的条码
++ booking reference | 订票编号
++ staffed desk | 人工柜台
++ replacement slip | 补打小票
+> My paper ferry ticket got wet on the way here, and the black lines have smudged. The gate rejected it twice. Can I still get on the eleven fifteen boat without buying another ticket?
+< Go to the staffed desk on the left, not back to the machine. Have your booking reference ready. We can find the order and check whether the ticket has already been used.
+> I saved the email on my phone. Is the booking reference the six letters above my name, or the long payment number at the bottom? I want to have the right one open before I get there.
+< Use the six letters above your name. The long one belongs to the payment. Keep the damp ticket too. We may need to see the sailing time or the printed route if the email is slow to load.
+> The route is still clear on the paper. There are two desks on the left, one with a bright Cash Only sign and another with a small Help sign. Which queue should I join?
+< Use the Help desk. The cash queue is for new tickets. Tell the agent that the barcode got wet. Once they check it, they'll print a replacement slip for the same sailing.
+> Thanks. If they give me a new slip, do I go back to the same gate to scan it, or use the side entrance next to the desk? My friend is already waiting just past the gate.
+< Use the same gate with the new slip. Your friend can wait on the other side. If the ship has begun boarding, the desk will tell you which marked line to follow from the gate.
+? Which number does the traveler show the desk? | The six letters above the name.
+? Which queue should the traveler join? | The Help desk, not the Cash Only desk.
+! Say your paper ticket got wet and ask for help before buying another. | The barcode on my paper ticket got wet. Could you check my booking instead?
