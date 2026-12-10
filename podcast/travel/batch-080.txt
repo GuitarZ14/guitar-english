@@ -1,0 +1,133 @@
+# shopping | Shopping | 购物
+@ shopping-bag-magnetic-snap | 布包合不上：磁扣要换整套吗 | Fixing the Magnetic Snap on a Bag | 分清扣件松动和磁铁无力，问清现场修理还是次日取。
++ magnetic snap | 磁吸扣
++ lining | 内衬
++ replace one half | 只换一边
++ line up | 对齐
+> The little magnetic snap on this bag has started slipping through the lining. I'd like to fix it before I take the train tomorrow. Do you need to change both halves?
+< The magnets still pull firmly when I hold them together. The problem is the cloth around the top half. It has stretched, so the two parts no longer line up.
+> If you reinforce the cloth, can you keep the original snap? I like how flat it sits under the flap, and I don't want a new mark on the outside.
+< Yes. I'll open a short seam in the lining, put a small square of strong cloth behind the snap, and close the lining again. The outside of the flap won't change.
+> How long will that take? I can't leave the bag overnight because my train leaves just after nine. I can check out of my room a little earlier if I need to.
+< If you leave the bag with me now, it'll be ready by six today. You could also collect it at eight tomorrow, but the station is a fifteen-minute walk from here.
+> I'd rather come back this afternoon. Could I keep the strap with me? It unclips completely, and it has my little name tag on it. I can carry it separately.
+< That's fine. Leave only the bag and the damaged flap. I'll write six o'clock on the receipt. When you collect it, try the snap with your usual things inside the bag.
+? Why doesn't the snap close properly? | The cloth has stretched, so the two halves don't line up.
+? What time will the bag be ready today? | By six.
+! Ask to keep the original snap and fix the cloth. | Can you keep the old snap and reinforce the cloth around it?
+@ shopping-tiny-screw-sunglasses-repair | 旅行眼镜松了：只拧紧还是换螺丝？ | Getting a Loose Sunglasses Hinge Fixed | 用英语描述眼镜腿松动，比较拧紧和换短螺丝。
++ hinge screw | 铰链小螺丝
++ come out again | 再次脱出来
++ sit flush | 贴平
++ fold smoothly | 顺畅折叠
+> One arm on these sunglasses swings loose when I take them off. I put a screw back in yesterday, but now I can see the head sticking up again.
+< Let me open and close the arm. The screw is a little too long for this hinge. It looks as if it came from a repair kit, rather than from this frame.
+> You're right. I borrowed one from a friend. Could you just tighten it a little so it will last the weekend, or would that make the arm hard to fold?
+< A longer screw can catch even when it feels tight. I have a shorter one with the same width. I'll try that first, so the head can sit flush against the hinge.
+> Can I watch you fold it after that? The other arm still feels smooth, and I want to compare them before I decide whether to leave the glasses here longer.
+< Of course. Try this side now without pushing sideways. It should fold smoothly like the other one. If you still feel a click, we can look for wear in the hinge itself.
+> It feels fine now, and nothing sticks out above the frame. Could you put the spare screw in that tiny envelope? It might still fit another pair back home.
+< Sure. I'll mark the envelope as the old screw so it doesn't get mixed up. You can wear the glasses straight away; there's nothing to dry or set.
+? What is wrong with the old screw? | It's too long for the hinge.
+? Can the traveler wear the glasses straight away? | Yes, no part needs time to dry.
+! Ask whether a shorter screw will fit your glasses. | Do you have a shorter screw that will fit this hinge?
+# food | Food and drink | 餐饮
+@ food-stacked-lunch-tin-soup-layer | 叠层饭盒装午餐：汤放哪一层 | Packing Lunch in a Stacked Tin | 分清带密封圈的饭盒与干食层，避免汤和脆菜混在一起。
++ stacked lunch tin | 叠层饭盒
++ rubber seal | 橡胶密封圈
++ snap shut | 扣紧
++ keep upright | 竖着拿
+> I brought this stacked lunch tin because I'd rather not take three separate containers. Could you put the noodle salad, the pickle and the soup in different layers for me?
+< Certainly. Only one layer has a rubber seal, though. The larger bowl looks deep enough for soup, but it doesn't seal against the piece on top of it.
+> The lid with the seal feels heavier. Is that the one that goes on the blue bowl, or can it be put on any part of the tin?
+< It fits only the blue bowl. We'll put the soup there and snap that lid shut first. The cold noodles can go in the large bowl, and the pickle can sit in the shallow top layer.
+> That sounds good. I won't eat for about half an hour. Could you leave the crunchy onions in a small paper packet so they don't soften in the noodle salad?
+< Of course. I'll tuck the packet beside the tin, not inside the soup layer. Keep the stack upright when you carry it, even with the sealed lid. The handle is on the top clip.
+> Should I pull the top clip first when I open it at the park? I didn't buy this set; a friend lent it to me, and I haven't used it before.
+< Set the stack on the table, undo both side clips, and lift the top tray off. The blue bowl will still have its own lid on. Open that one when you're ready for the soup.
+? Which bowl gets the soup? | The blue bowl with its own seal.
+? How will the crunchy onions be packed? | In a separate paper packet beside the tin.
+! Ask which layer can keep soup from leaking. | Which layer has a lid that seals for soup?
+# sightseeing | Sightseeing | 景区活动
+@ sightseeing-glass-bottom-boat-seat-line | 玻璃底船：不换座也能看清鱼 | Finding the View on a Glass-Bottom Boat | 找对玻璃窗边的位置，学会等待鱼游过视线。
++ viewing well | 观景窗槽
++ lean over | 探身越过
++ stay seated | 留在座位上
++ come into view | 进入视野
+> I can see water through the glass, but the bench in front of me blocks the near edge. Should I change seats before you bring us over the reef?
+< You have a good place already. Use the window farther forward, not the one right below your feet. The boat will drift across the bright patch from left to right.
+> If I stay seated here, will I miss the fish that are close under the bench? Other people have moved to the center, and I'd rather not crowd them.
+< Stay where you are for the first pass. Wait until the bright patch reaches the middle of the farther window. The fish usually come into view after the plants below it.
+> I'll look for the plants first. Is it all right to take a photo from this seat if I turn my phone sideways and don't hold it out over the viewing well?
+< That's fine. Turn the flash off because it reflects in the glass. Rest your elbows on your knees if you need a steady picture, and keep the walking space clear.
+> The view is much clearer now. Will we make another pass? My daughter was looking into the nearer window just now and only saw the reflection of her shirt.
+< Yes. We'll go past once more from the opposite direction. On the way back, the darker patch comes first, so tell her to keep looking until the bright water comes into view.
+? Which window should the traveler use? | The one farther forward.
+? What usually appears before the fish? | Plants under the glass.
+! Ask which seat or window has a better view. | Can I get a better view by using the window farther forward?
+@ sightseeing-plaster-cast-seam | 雕塑工作坊：接缝为什么在翻模件上 | Finding the Seam on a Plaster Cast | 看清两片模具的接合处，区分原件与可摸的翻模件。
++ plaster cast | 石膏翻模件
++ the join | 接合处
++ two-part mold | 两片式模具
++ raised line | 凸起的线
+> The little statue on this table has a thin raised line down one side. Is that a crack, or did the artist draw a line there on purpose?
+< It's a plaster cast for visitors to handle. That line is where the two halves of the mold met. The original is the one in the glass case behind us.
+> So the seam is on the copy, not on the original. Is there a loose half of the mold that we can look inside without picking up anything fragile?
+< There's one on the padded tray. Leave it on the tray and turn the tray toward you. You'll see the pattern on the inside, but it will look the other way around.
+> Now I can see the nose in the mold, but it looks more like a hole than a bump. Is that because the plaster fills that space when the cast is made?
+< Exactly. A raised part on the statue leaves a hollow space in the mold. Compare the cheek on this sample with the matching place in the mold to see the difference.
+> Could I make a quick sketch of both? I don't need to take a photo. I'd just like to remember which side was the raised part and which was the hollow.
+< You can use the bench by the window. Take the sample cast to the bench if you'd like, but leave the mold on its padded tray. Bring the sample back when you're done.
+? Why is there a raised line? | It's where the two halves of the mold met.
+? Which object must stay on the padded tray? | The mold.
+! Ask whether a museum object is an original or a cast. | Is this the original, or is it a cast that visitors can touch?
+@ sightseeing-loan-stroller-canopy | 景区借手推车：遮阳篷怎么调？ | Adjusting the Shade on a Borrowed Stroller | 选可伸展的遮阳篷，找地图旁的归还点。
++ canopy | 遮阳篷
++ pull it forward | 把它往前拉
++ middle notch | 中间一档
++ return point | 归还点
+> We'd like to borrow a stroller while we walk around the garden. My daughter usually naps after lunch. Is there one with a shade that comes down far enough?
+< The gray one has a longer canopy. You can pull it forward in two steps. The green one folds smaller, but its shade only covers the top of the seat.
+> Could you show me the first step? I don't want to pull on the cloth and stretch it. I see two plastic pieces on the sides, but there isn't a handle.
+< Pull the front edge itself. It clicks at the middle notch. If you need more shade, open the small zipper on the back of the canopy and pull the front edge again.
+> I tried that and the extra part unfolded. If she falls asleep outside and we go into the glasshouse, can the canopy go back without opening the whole stroller up?
+< Yes, push the front edge back toward the handle. You can leave the zipper open until you want to fold the stroller. Then tuck the extra cloth inside before you close it.
+> Where should I bring it back? We're planning to leave through the lower gate because it's closer to the bus. Do I need to walk all the way up to this counter first?
+< There's a return point by the lower gate, under the small roof next to the map. Leave the gray stroller in the marked space and hand the loan card to the attendant there.
+? Which stroller has the longer canopy? | The gray one.
+? Where is the return point at the lower gate? | Under the small roof next to the map.
+! Ask if you can return the stroller at a different gate. | Can I return the stroller at the lower gate instead of bringing it back here?
+# transit | Public transport | 公共交通
+@ transit-shuttle-guitar-case-upright | 接驳车能让吉他盒竖着放吗 | Keeping a Guitar Case Upright on a Shuttle | 跟司机沟通吉他硬盒放在哪，避免重箱子压上去。
++ hard case | 硬盒
++ upright | 竖直放置
++ slide around | 四处滑动
++ luggage bay | 行李舱
+> I've got one small suitcase and this hard guitar case. Do both go into the luggage bay at the back? I'd rather not have another bag piled on top of the case.
+< The suitcase can go in the bay. The guitar case can stand in the tall rack inside, behind my seat. It has a strap that keeps long items from sliding around.
+> Will the case fit without taking up a seat? The top is wider than an ordinary bag. I can carry it to the front door instead of putting it on this loading tray.
+< Bring it to the front, please. I'll move the folding sign out of the tall rack. After I close the strap, you can take the first free seat on the left.
+> Should I give the case its own paper tag? You just handed me one for the suitcase, and the people behind us are going to a different hotel with the same name.
+< Keep the tag only for the suitcase. I'll leave the case in the rack until you get off. Our driver calls out the street name, so listen for Market Street, not just the hotel name.
+> That's the one I need. Would you mind leaving the case strapped in until I come to the front? I want to collect my suitcase from the luggage bay first.
+< No problem. Step out at the front and I'll open the bay. Once you have your suitcase, meet me at the front door and I'll hand you the guitar case.
+? Where will the guitar case stand? | In the tall rack behind the driver's seat.
+? What street name should the traveler listen for? | Market Street.
+! Ask whether your guitar case can stand upright without other luggage on top. | Could my guitar case stand upright where no other bags will go on top of it?
+# services | Everyday services | 旅行生活服务
+@ services-laundry-detachable-beads | 洗衣店：衣领的珠饰先拆还是一起洗？ | Taking Beaded Trim Off Before Cleaning | 确认可拆的珠饰如何收好，洗完何时来取。
++ detachable trim | 可以拆卸的饰边
++ inside pocket | 内侧口袋
++ separate pouch | 单独的小袋
++ leave it attached | 不拆下来
+> I have a jacket I'd like cleaned before tomorrow evening. The little beads around the collar are on a narrow strip. Do they stay on the jacket while you clean it?
+< Let me turn the collar over. This strip is held by a row of tiny buttons underneath. We can take it off first, so the beads won't get rubbed during cleaning.
+> I'd like to keep it with the jacket so it doesn't get lost. Could you tuck it in the inside pocket after you take it off, or would it go through the wash there too?
+< The pocket goes through with the jacket. We'll put the strip in a separate pouch, with the same ticket number as your jacket. Both pieces will be ready at the same time.
+> That's good. I have to leave the hotel at four tomorrow to get to a dinner. Is there a chance I could pick it up at three, rather than waiting until the end of the day?
+< Yes, three works. We're washing the light colors first thing. The receipt shows the time and says there are two pieces, even though only the jacket is being cleaned.
+> Should I put the beads back on myself when I collect it? I can see where the two ends go, but the little buttons are hard to find under the collar.
+< Ask me when you come back and I'll show you the first button. The pouch isn't sealed, so you can check both ends before leaving. Don't pull on the beads themselves.
+? How is the trim attached to the jacket? | By tiny buttons under the collar.
+? When will the jacket and trim be ready for pickup? | At three tomorrow.
+! Ask the cleaner to keep the removed trim with the same ticket. | Could you put the trim in a pouch with the same ticket number?
