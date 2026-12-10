@@ -1,0 +1,133 @@
+# heritage | Heritage and culture | 人文与场馆
+@ heritage-bell-tower-hand-wheel | 钟楼参观：听不到钟声，也能看懂轮子怎么转 | Watching a Bell Wheel Without the Bell | 看钟楼里不发声的示范轮，找对观察位置，再辨认反复经过木框的白点。
++ hand wheel | 可以用手转动的轮子
++ full turn | 完整转一圈
++ painted mark | 涂上去的记号
++ at eye level | 和视线一样高
+> I came up the tower because I wanted to see how the old bell moved. The doorway says there will be no ringing today. Is there still anything worth watching?
+< Yes. The bell stays still, but the guide turns a separate wooden wheel by hand. It shows how the rope moves without making a sound. We're about to start.
+> I can see the rope from this step, but the bottom half of the wheel is hidden behind the rail. Is the little platform on the left for visitors?
+< That one is for staff. Come to the window side instead. The wheel is at eye level there, and you can stand behind the blue line without blocking the stairs.
+> From here I can see a white dot on the rim. It just passed the top of the wooden frame. Is that the mark we're meant to follow?
+< Exactly. The guide starts with the dot at the top. Watch until it comes back to that same point; that shows one full turn. The rope moves farther than most visitors expect.
+> Could I take a short video of that first turn? I'd like to show my brother, but I don't want to lean over the line or get the other visitors in it.
+< A short video is fine from where you are. Keep the flash off, and wait for the guide to count us in. There's another turn after that if you miss it.
+? Why won't you hear the old bell? | The guide turns a separate demonstration wheel while the bell stays still.
+? What shows that the wheel has made one full turn? | The white dot returns to the top of the wooden frame.
+! The rail blocks your view. Ask where to stand instead. | Where can I stand to see the whole wheel without blocking the stairs?
+@ heritage-sign-painting-bridge-stick | 手绘招牌：手悬不稳，怎么靠支腕杆描边 | Painting a Letter Without Smearing It | 用支腕杆避开湿颜料，分辨杆头该落哪里，再试着把弧线分两笔描。
++ hand-painted sign | 手绘招牌
++ rest your wrist | 托住手腕
++ wet paint | 没干的颜料
++ in two strokes | 分两笔
+> I'm trying to add a thin cream line to this blue letter, but my hand shakes when I hold it in the air. What is that padded stick on the table for?
+< It's a support for your wrist. Set the padded end on the dry frame, not on the blue letter. Then you can rest your painting hand on the stick.
+> The frame on my side is hidden under the paper. Could I set the pad on an empty corner of the board instead? I didn't paint out there.
+< Use the little wooden block beside it. That corner looks empty, but the clear coat is still wet. The block keeps the pad off the board and gives you more room.
+> Now I can hold the brush much more steadily. Should I try to go all the way around this curve before I lift it, or stop in the middle?
+< Try it in two strokes. Paint from each end toward the middle, and meet on the flat part. It's easier to match the thickness there than right on the bend.
+> I left a tiny gap at the join. Should I fill it while the paint is wet, or will the second touch leave a mark when it dries?
+< Fill just the gap with the tip of the brush. Then set the board on the drying rack, face up. The painted edge needs to stay clear of your bag.
+? What can support the padded end when the frame is covered? | The small wooden block beside the board.
+? Where should the two strokes meet? | On the flat part of the curve.
+! Your hand is shaking while you paint. Ask how to use the stick. | Where should I rest the padded end so I don't touch the wet paint?
+# shopping | Shopping | 购物
+@ shopping-belt-shortened-buckle-end | 买皮带太长：能从扣头那端裁短吗？ | Shortening a Belt at the Buckle End | 用旧皮带比对常用孔，判断加孔和从扣头端改短的区别。
++ buckle end | 带扣头的那一端
++ punch a hole | 打一个孔
++ belt loop | 裤腰上的皮带袢
++ the offcut | 剪下来的那一截
+> I'd like this wide leather belt, but even the tightest hole is too loose. The clerk at the other stall offered to punch another hole. Could you do that here?
+< I could, but look how far the loose end would stick out past the first loop on your trousers. This buckle can come off, so I can shorten that end instead.
+> So you wouldn't have to cut off the shaped tip? I like the rounded end and the stitching on it. I brought my old belt if that would help you measure.
+< That helps. Show me the hole you use most on the old one. I'll measure from its buckle to that hole, then put the same distance at the new belt's middle hole.
+> I'd like to loosen it by one hole after lunch, so the middle sounds good. Are you cutting it here today, or would I have to come back tomorrow?
+< I can do it here in about ten minutes. Try the belt at the middle mark before I cut it. Once the leather is cut, I can't put it back.
+> At this mark it feels good over these trousers. I'll go with that. Could I keep the offcut? I'm trying to match the color to a little bag back home.
+< Certainly. I'll put the offcut in the bag separately. Before you pay, try the belt once more, this time with the buckle firmly in place, and check it at the next hole too.
+? Why does the seller suggest shortening instead of punching a hole? | An extra hole would leave too much leather hanging past the first belt loop.
+? Which hole is set to match the traveler's usual fit? | The middle hole of the new belt.
+! Ask if the seller can shorten a belt without cutting the stitched tip. | Could you shorten it from the buckle end so the stitched tip stays intact?
+# food | Food and drink | 餐饮
+@ food-bakery-fill-your-own-mixed-rolls | 自助面包店：分开装袋还是用一张标签？ | Weighing Your Own Rolls at a Bakery | 听清面包按个还是按重量计价，再按类别贴标签。
++ by weight | 按重量
++ per roll | 按每个小面包
++ bag them separately | 分开装袋
++ print a label | 打印价签
+> This is my first time in this bakery. I put two plain rolls and a seeded roll in the same bag, but I can't find a button for a mixed bag on the screen.
+< There isn't one. The plain rolls are sold by weight, and the seeded ones have a price per roll. Put the three rolls into two bags, not three.
+> So both plain rolls can stay in this bag together. Do I set the bag on the scale before I press plain rolls, or does the machine need me to choose first?
+< Set the bag on the scale, choose plain rolls, and wait for the sticker. It will show the weight and the price. Stick it onto the outside of that bag.
+> What about the bag with the seeded roll? I see a picture of it and a little box with plus and minus signs. Is that asking me to enter the quantity?
+< Exactly. Leave the second bag in your hand, press the picture, and set the quantity to one. The scale doesn't need the weight for those rolls. Print a separate sticker.
+> I've got one sticker that says two hundred grams and one that says one piece. Should I close the bags all the way now, or will someone at the till need to look inside?
+< Fold the tops once so the labels stay visible. The cashier can scan both stickers without opening anything. If you change your mind and add a roll, come back and print a fresh label.
+? Why can't all three rolls go on one label? | The plain rolls are priced by weight and the seeded roll is priced per piece.
+? What should the customer do if they later add a roll? | Print a fresh label.
+! Ask how to label a bag of three rolls that are sold by weight. | Should I put all three of these rolls on the scale together first?
+# transport | Transport | 交通
+@ transport-car-ferry-fold-mirror-side | 开车上渡轮：哪一侧后视镜要收起来？ | Folding a Mirror on a Car Ferry | 听懂甲板员的口令：停到黄线处，确认从哪一侧下车。
++ vehicle deck | 停放车辆的甲板
++ fold in a mirror | 把后视镜收起来
++ yellow stripe | 黄色线条
++ get out on this side | 从这一侧下车
+> The car in front has stopped now. Do I follow it right to the back bumper, or should I leave space for someone to cross between the two cars?
+< Bring the front of your car up to the yellow stripe, then stop. The walking space is on your left in this row, so please fold in the left mirror.
+> The left mirror is next to the driver's seat in my rental. The mirror button seems to fold both in at once. Is that all right after I've parked?
+< That's fine, but wait until you're completely stopped. The mirror on the other side isn't a problem. We need the left side clear because that's the way people reach the stairs.
+> My friend is sitting on the right side, quite close to the next row. Should she stay in the car until that row stops moving or climb over and come out with me?
+< Wait until I give you the signal, then both get out on the left. The gap on the right isn't a walking lane. Once you're out, keep going to the green stair door.
+> Can I come back down to the car during the crossing? I was going to leave my jacket inside, but I might want it if it's windy on the upper deck.
+< Take the jacket now. On this crossing we close the vehicle deck once we leave the port. We'll announce when you can go back down before we reach the other side.
+? Why does the left mirror need to be folded? | The left-hand space is the path to the stairs.
+? When may the passengers leave the car? | When the deck worker signals, both leave on the left.
+! Ask which mirror to fold and whether to do it before or after stopping. | Which mirror should I fold, and should I wait until I'm parked?
+@ transport-rail-bistro-standing-rail | 火车餐车人多：坐满了还能在哪儿用餐？ | Using the Standing Shelf in a Train Bistro | 分辨预约桌、立食台和外带杯，弄清端着热饮能坐在哪里。
++ dining car | 餐车
++ standing shelf | 站着用餐的搁板
++ table reservation | 桌位预约
++ take it back to my seat | 带回自己的座位
+> I bought a bowl of soup and a coffee at the counter. The tables marked with a little card are empty. Can I sit at one for five minutes?
+< The cards are for people who've reserved a table for a meal. The group for that first table will be here at the next stop, so please leave it free.
+> I can take the coffee back, but it's not easy to carry an open bowl down the train. The long shelf by the window looks empty. Can I eat there?
+< Yes, that's the standing shelf. Use the part next to the pastry case, where there's a raised edge. The other end needs to stay clear for people queuing at the counter.
+> That's handy. Should I put this tray straight on the shelf, or is the ledge only wide enough for the bowl and cup? I don't want the tray sticking out.
+< Put the bowl and cup on the shelf. The tray can go in the slot underneath, then you won't have to hold it. Take a spoon from the cup by the napkins.
+> Thanks. I'll finish the soup here and take the coffee back to my seat. May I get a lid? There's a bit of a curve just past the next station.
+< Ask at the end of the counter with the blue sign. We have lids there. When you're done, leave the empty bowl on the bottom rack, not in the tray slot.
+? Where can the traveler eat the soup without a table reservation? | At the standing shelf next to the pastry case.
+? Where should the traveler leave the empty bowl? | On the bottom rack.
+! All the tables have reservation cards. Ask about the standing shelf. | Can I eat at the standing shelf if I don't have a table reservation?
+# services | Everyday services | 旅行生活服务
+@ services-cobbler-tongue-loop | 旅行鞋总跑舌：穿过鞋舌环，而不是收紧鞋带 | Keeping a Shoe Tongue From Sliding Sideways | 先排查不是鞋带不够紧，再让修鞋师用鞋舌环把鞋舌固定在中间。
++ shoe tongue | 鞋舌
++ lace loop | 给鞋带穿过的小环
++ thread the lace through | 把鞋带穿过去
++ come loose | 变松、脱落
+> The tongue of this shoe moves to the outside every time I walk. I tried pulling the laces tighter, but that just made the top of my foot hurt.
+< Let me take a look. This shoe does have a little loop in the middle of the tongue. Your laces cross above it, but neither one goes through it.
+> I thought the loop was there to pull up the tongue when I put the shoe on. Do both ends of the lace have to go through from opposite sides?
+< That's right. Undo the lace down to that row, cross the ends through the loop, and then lace the rest as usual. You don't need to make it any tighter.
+> Can we try it now? The loop on my other shoe looks frayed, and I don't want to pull it off before the long walk back to the hotel.
+< This one is solid. On the other shoe, the stitching is loose on one side. I can sew it back in about fifteen minutes, if you can leave the pair.
+> I have another pair in my bag, so fifteen minutes is fine. Could you leave the laces loose at the top? I want to adjust them myself before I head out.
+< No problem. Walk around the shop for a minute before you leave. If the tongue still moves after that, show me which way it goes and we'll check it again.
+? Why did tightening the laces fail to solve the problem? | Neither lace end went through the tongue loop.
+? What needs repair on the second shoe? | One side of the loop has loose stitching.
+! Ask a cobbler to show you how to keep the tongue centered. | Could you show me how to use the loop to keep the tongue in the middle?
+@ services-hotel-borrow-vase | 旅馆买回鲜花，没有花瓶怎么办 | Borrowing a Vase at a Hotel | 说明花枝的长度，借一个不易倒的容器，再约好归还方式。
++ flower stems | 花茎
++ a wide base | 比较宽的底座
++ tip over | 倒下
++ hand it back | 把它还回去
+> I bought these flowers for my sister at the market. She's coming to see me this evening, and I don't have anything in the room tall enough to hold them.
+< Let me see the stems. We lend out glass vases, but the one at the desk is quite shallow. Would you like me to check for a taller one in the dining room?
+> A taller one would be great. The bouquet is a little heavy on one side, so something with a wide base would be better. I can wait a few minutes here.
+< In that case I'll get a ceramic pitcher. It isn't a matching vase, but it's heavier than glass and less likely to tip over if the stems lean to one side.
+> That sounds perfect. Do I fill it here, or take it empty and use the sink in my room? I'd rather not walk across the carpet with it full.
+< Take it empty. The bathroom sink is shallow, so use the small cup in your room to add water. The stems only need to sit in a few inches of water tonight.
+> Thanks. We're leaving just after breakfast tomorrow. Could I leave the pitcher on the room table when we check out, or do you need me to hand it back to you?
+< Please bring it to the desk on your way out, without the water. I'll note your room number so the morning shift knows it's the pitcher we lent you.
+? Why is the ceramic pitcher a better choice? | It's heavy and less likely to tip over with the uneven bouquet.
+? Where should the traveler return the pitcher? | To the front desk at checkout, with the water emptied.
+! You need a vase for a heavy bouquet. Ask for one that won't fall over easily. | Do you have a tall vase with a wide base that I could borrow?
