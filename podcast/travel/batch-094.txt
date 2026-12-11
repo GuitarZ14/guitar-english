@@ -1,0 +1,143 @@
+# parade-crossing | Getting across a street during a parade | 游行时怎样穿过街道
+@ parade-crossing-paused-route-steward-yellow-paddle | 游行队伍中间有空，能直接过马路吗？ | Waiting for an official crossing break | 听懂临时过街点、志愿者手势和绕行选择。
++ crossing point | 临时过街点
++ steward | 现场引导员
++ hold back | 暂时别过
++ a break in the parade | 游行的过街间隙
+> My hotel is on the other side of this road, and the map tells me to cross here. There is a gap behind the brass band. Can we cross in that gap, or is the road closed to people on foot as well as cars?
+< Please hold back here. That gap is for the next group to get into place. There is a crossing point near the flower shop, where a steward can stop both lines of people safely when the route is clear.
+> I see two people in yellow jackets, one by the flower shop and one by the little food truck. Does either of them open a crossing, or should I look for a particular sign so I do not join the wrong crowd?
+< Follow the one with the yellow paddle by the flower shop. The other person is guiding performers to their place. At the crossing, stand behind the cones until the paddle is held sideways and the steward tells you to go.
+> My friend is on the hotel side with our room key. If she walks down to meet me, can she cross toward me while I cross toward her, or do you only let one side through at a time?
+< This crossing lets both sides go in the same break. Still, it is better for one of you to wait on the far pavement. If you both start walking through a crowd, you could easily pass without seeing each other.
+> I have a train in fifty minutes. If the next break gets delayed, can I get around the parade without crossing it? I do not mind walking farther if the route is clear and I can take my suitcase.
+< Go toward the library and use the passage behind it. It comes out past the end of the parade and has no steps. From here that walk takes about twelve minutes. If the flower-shop steward closes this crossing, take the passage.
+? Where is the official crossing? | Near the flower shop.
+? How long is the step-free detour? | About twelve minutes.
+! Ask where to wait before the steward lets you cross. | Should I wait behind these cones until you tell me to go?
+
+# spice-stall | Buying spices while traveling | 旅行逛香料摊
+@ spice-stall-whole-pepper-mild-blend-shared-mill | 香料摊能现磨，但我只想磨一半 | Buying whole and ground spices from one bag | 练习说明一半现磨、一半留整粒，问清共用磨机串味。
++ whole peppercorns | 整粒胡椒
++ grind half | 磨一半
++ a separate bag | 单独一个袋子
++ strong flavor left behind | 残留的重味
+> I would like some black pepper to take home. I recognize these whole peppercorns, but I only have a small shaker in the apartment where I am staying. Could I buy one amount and have just half of it ground for this week?
+< Yes. I can weigh the whole amount, then divide it here. I would grind one half and put it in a small bag. The rest would stay whole in a second bag, at the same price per gram.
+> The grinder has a little orange powder around the lid. Is that pepper too? I am cooking for someone who does not like hot food, and I would rather not bring back a bag that tastes mostly of chili.
+< I used that grinder for dried chili earlier. I can clean it, but a little flavor may stay behind. If you prefer, use our hand mill for the small half. That one is only used for black pepper, so it is the better choice here.
+> Let's use the hand mill. Is the pepper from that mill fine enough to come out of the shaker with small holes? I do not need a powder, but very large pieces would get stuck when I shake it over the soup.
+< I can set it a little finer and check a pinch on this spoon. If it still looks too big, we can put that part through once more. I will write ground and whole on the bags so you can tell them apart.
+> Will the ground pepper keep its flavor for the trip home, or should I just use that bag up here? My train leaves next week, and I will probably open the little bag every day until then.
+< Use the open bag this week. Leave the whole peppercorns sealed and somewhere dry until you get home. If the little bag has some left, fold the top down before putting it back in your day bag.
+? Which mill is only used for black pepper? | The hand mill.
+? Which bag should remain sealed until the visitor gets home? | The bag of whole peppercorns.
+! Ask to keep some pepper whole and grind the rest. | Could you grind half and leave the other half whole?
+
+# airport-coins | Using loose change before a flight | 飞前处理手头零币
+@ airport-coins-charity-box-mixed-currencies-not-exchange | 剩下的小硬币捐哪里，外币能混投吗？ | Sorting leftover coins at an airport donation box | 看懂捐赠箱接受的币种，分清兑换和捐赠，先留够乘车零钱。
++ loose change | 零散硬币
++ mixed currencies | 多种币种
++ donation box | 捐款箱
++ keep one aside | 留一个备用
+> I am about to leave the country, and I still have a few small coins in my coat. The exchange desk says it does not take them. Is that clear box by the departures sign part of the exchange desk, or is it for something else?
+< That box is for charity, not currency exchange. Whatever you put in is a donation; you do not get a different currency back. It takes leftover coins from a number of countries, and there is a sign listing which ones.
+> I have two local coins and one coin from the country where I changed planes last week. I cannot see the name on the little coin. Do I need to sort them into separate holes before I put any of them in?
+< The accepted coins go into the same round opening. The narrow opening below it is for banknotes, not a separate coin slot. If you cannot identify that last coin, leave it out and check the sign from the side where the light is brighter.
+> I am not quite at my gate yet. Do I need a coin for a bag trolley after security? If so, I would like to keep one local coin instead of putting all my change in and needing to get more.
+< The small trolleys after security do not take coins here. The luggage lockers in this hall do, but there are no lockers by your departure gate. If you plan to use a locker first, keep the larger local coin aside.
+> I will keep that larger one until I have checked in. Is there another box after security so I can donate it later, or should I make up my mind while I am still in this hall?
+< There is another one after security, beside the water refill station before the gates split into two corridors. If you miss it, just keep the coin. You do not need to leave the secure area to come back to this box.
+? Does the clear box exchange money? | No, it collects donations.
+? What is the narrow opening for? | Banknotes.
+! Ask if there is a donation box after security. | Is there somewhere to donate these coins after security?
+
+# chapel-visit | Visiting a quiet chapel abroad | 旅行时参观小礼拜堂
+@ chapel-visit-electric-votive-light-coin-optional | 小礼拜堂的祈愿灯要用火柴点吗？ | Using the electric votive stand respectfully | 听懂电灯与蜡烛的区别、投币含义和祈愿区规则。
++ votive light | 祈愿灯
++ electric stand | 电动灯架
++ not a payment | 不是付费
++ quiet corner | 安静角落
+> I came in to see the chapel while the street outside is busy. I would like to leave a light for my grandmother. There are small cups on the stand but I cannot see matches. Is this where visitors light a candle?
+< Yes, that is the votive stand, but those lights are electric. Press the button below an unlit cup and it will switch on. We do not allow flames here because there is a wooden screen close behind the stand.
+> I see a metal opening beside the buttons. Do I have to put a coin in before I press one? I only have a large note, and I do not want to put it into the wrong place or hold up the person behind me.
+< You can press the button without a coin. The little opening is for an optional donation, not a payment for each light. If you would like to give a note, use the wooden box near the door as you leave.
+> After I turn it on, do I come back later to switch it off? I have time to sit for a few minutes now, but I would rather not leave a light on if the room is going to close soon.
+< No, leave it alone after that. It goes out on its own later, and the staff check the stand when closing. If you would like to sit, the side bench beside the stone pillar is in the quiet corner.
+> My brother is taking pictures of the windows from the doorway. Can he include the lights from there, or should he wait until there is no one by the stand? He has already turned off his flash.
+< He can take a picture of the empty stand without flash. If someone is standing there quietly, wait until they step away. Please keep the doorway clear, because a small group is coming in from the street.
+? How do visitors turn on an unlit light? | Press the button below the cup.
+? Is a donation required? | No, it is optional.
+! Ask whether you should switch the light off before leaving. | Do I need to turn this light off before I go?
+
+# sand-exhibition | Visiting a sand sculpture show | 参观沙雕展
+@ sand-exhibition-wind-net-low-photo-gap | 沙雕前拉了挡风网，想拍照该站哪儿？ | Finding the photo gap without crossing the rope | 分清护网、观赏空隙和雨后不开放的沙地通道。
++ wind screen | 挡风网
++ viewing gap | 观赏开口
++ stay on the boards | 留在木板路上
++ take the longer route | 走稍远的那条路
+> We came down to see the sand figures by the pier. They are still standing, but someone has put a low black screen across the front. Is that because the exhibition is closed, or can we still walk up and take pictures?
+< It is open. The screen breaks the wind when it blows off the water. Look for the two white posts near the middle; there is a viewing gap there. Please do not lift the mesh or step under the rope for a better picture.
+> The white posts are easy to see, but the little path to them goes right through the sand. My shoes are wet already. Is there a dry path around the back, or would that take us into the part where the artists are still working?
+< Stay on the wooden boards and pass the ticket hut on your left. There is a second turn onto the boards behind the screen. Do not take the short route through the sand; they have closed it after last night's rain.
+> My father uses a cane and may not want to walk around twice. If we get to the gap from that side, can we keep going and come out by the pier, or do we have to turn back and come the same way?
+< Keep going and you will reach a level ramp down to the pier path. There is a bench near the end of the ramp if he wants to sit. The steps by the hut are the only part you need to avoid.
+> Are there any signs in English near the sculptures? I can see numbers on the boards, but I cannot tell which one tells the story of the figure with the little paper boat in its hands.
+< The paper boat is number six. The English sheet is clipped to the inside of the ticket hut window, not to each sculpture. Take a picture of the sheet before walking around and match the numbers as you go.
+? What are the two white posts beside? | The viewing gap.
+? Which sculpture holds a paper boat? | Number six.
+! Ask if you can continue to the pier without using steps. | Can we reach the pier from there without taking any steps?
+
+# train-table | Working on a train in a shared row | 火车上用共用桌
+@ train-table-window-leaf-fold-aisle-passenger | 火车上两片折叠桌，能只打开自己这边吗？ | Folding one side of a shared train table | 分清两片桌板和共用边，方便同伴在中途下车。
++ fold-out table | 折叠桌
++ a separate leaf | 独立桌板
++ the aisle seat | 靠过道的座位
++ fold it away | 把它收起来
+> I have the window seat, and I need to look over a document before we arrive. The table looks like one long piece under the window. If I pull it out, will it block the person next to me from getting up?
+< There are two separate leaves on this train. Lift your half by the short handle under the window and leave the aisle half folded. Do not pull the handle from the middle, or you may raise both by accident.
+> That leaves enough room for my tablet. Do you know if there is a way to keep the table from slipping down? It moves a little while the train is going slowly out of the station, and I do not want it to drop.
+< Raise it until you hear one click. Then press down softly with your palm before you put anything on it. If it still moves after the click, fold it away and let a member of staff know rather than leaning on it.
+> The person in the aisle seat gets off before I do. Will my half need to be folded as well when they stand up? They have a case on the rack and said they might need to turn around to take it down.
+< If they only stand up, their own half is enough. For the suitcase, offer to fold yours away for a moment so there is room for the bag to turn. Put the tablet in your hands before you lift the release lever.
+> Is it the grey lever under the front corner, or the white button by the seat number? They are close together, and I do not want to accidentally call someone over just to put the table down.
+< Use the grey lever and guide the leaf down with your other hand. The white button turns your reading light on and off. Once the bag is down and the passenger has passed, you can put your half back up again.
+? Which table leaf can remain folded? | The aisle half.
+? What does the white button control? | The reading light.
+! Offer to fold your side before someone takes a suitcase down. | Shall I fold my side away while you get your suitcase?
+
+# taxi-paperwork | Asking for paperwork after a taxi ride | 下出租车前核对票据
+@ taxi-paperwork-card-slip-itemized-fare-expense | 刷卡小票到手了，报销还少哪一张？ | Asking for an itemized taxi receipt | 分清支付凭条与单列车费的收据，核对返程前怎么留档。
++ card slip | 刷卡凭条
++ itemized receipt | 分项收据
++ trip details | 行程详情
++ separate line | 单独一行
+> Thanks for bringing me to the conference center. I need a receipt for work. The small paper from the card machine shows the total and the last four numbers of my card. Does that count as your taxi receipt too?
+< That is only the card slip. I can print a trip receipt from the taxi meter. It shows the date and the fare separately from the bridge toll. If your office asks where the trip started, I can add the pickup point as well.
+> Could you add the station entrance, please? I walked to the north side after my train came in. If you put down just the name of the station, I will have trouble remembering which side I came out of next time.
+< I will write north entrance by the pickup. The drop-off will say conference center, main doors. Please check the time as well. Our meter uses local time, which is different from the clock you might still have on your phone.
+> Is it normal that the fare printed in the first row is lower than the amount on my card slip? I paid once and do not want my finance team to think there were two separate trips.
+< Yes. The first row is the ride, and the next row is the toll we paid on the bridge. The number at the bottom is the same total charged to your card. Keep both papers together if your office wants proof of the actual charge.
+> Can I take a picture of the trip receipt before I put it in my bag? I am taking a return taxi with someone else, so I want to keep this morning's trip separate from whatever we spend later.
+< Of course. Check that the bottom of the paper is in the picture, along with the date at the top. The receipt number is just below the total. That will help you match the two papers when you enter the expense.
+? What is printed separately from the ride fare? | The bridge toll.
+? Where is the receipt number? | Just below the total.
+! Ask for a receipt that shows the ride and the toll separately. | Could you print a receipt with the fare and toll on separate lines?
+
+# field-path | Walking a public path across a field | 走穿过牧场的公共步道
+@ field-path-stile-swing-gate-dog-side-route | 带狗走乡间步道，遇到跨栏能走旁边的门吗？ | Choosing the gate beside a country stile | 听清公共小门和农用车门，走完确认合闩。
++ stile | 步道供人跨过的栏
++ swing gate | 可开合的步道小门
++ latch | 门闩
++ clip the lead on | 扣上狗绳
+> I am following the marked footpath to the village. There is a wooden step over the fence, but my dog cannot get over it. I can see a wide metal gate and a little gate farther along. Which one is for walkers?
+< The little gate is for walkers with dogs or anyone who cannot use the stile. Follow the fence to the small yellow arrow. The wide gate is for the farmer's vehicles, so leave that one alone even if it looks open.
+> My dog is usually good at staying close. Is the lead just for when we go through the gate, or should I keep it on all the way across the field? I can see sheep along the far hedge.
+< Clip it on before you open the gate and keep it on through the field. The sheep may move even if they look settled now. When you reach the lane by the old stone wall, you will be outside the field.
+> This latch moves, but I cannot tell if the gate is supposed to open toward me or into the field. There is a muddy patch right under my feet, and I do not want to tug it the wrong way.
+< Push it slowly into the field. Stand to the right so the dog does not get caught between the gate and the fence. After you both go through, pull it shut until the latch drops back into place.
+> If someone is walking up behind me, should I leave it open for them, or wait for them to catch up? They are still near the big tree, so it might take a minute or two.
+< Close it now. They can open it again when they get here. On the other side, follow the posts with yellow tops, not the wheel marks heading downhill. Those posts take you to the stone wall and then the village lane.
+? Which gate is for farm vehicles? | The wide metal gate.
+? What must drop back into place when you shut the gate? | The latch.
+! Ask which way to open a small path gate. | Do I push this gate into the field or pull it toward me?
