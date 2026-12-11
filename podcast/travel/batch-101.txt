@@ -1,0 +1,143 @@
+# rental-cycle | Rental bicycles | 租车骑行
+@ rental-cycle-bell-reachable-before-leaving | 租来的自行车铃太远，出发前怎么试？ | Finding a Bike with a Bell You Can Reach | 说清不松手按不到铃，换车后当场试按和核对车号。
++ a thumb lever | 拇指拨杆
++ let go of the grip | 松开车把
++ the rental number | 租赁车号
++ keep the same lock | 继续用同一把锁
+> The bike fits me, but I can't ring this bell without lifting my whole hand off the handlebar. The route map shows a busy shared path. Can I try one with the bell closer to my thumb before we go?
+< Of course. Keep both hands on the grips and try the blue bike on the rack. Its bell has a small lever next to the left grip. You can try it while the bike is still standing here.
+> That one rings without any trouble. The seat also looks a little lower, which suits me. If I switch, do I have to go back to the main desk and pay for a new rental?
+< No, your booking stays the same. I'll cross out the old bike number and write down the blue bike's number. Check that the number on the frame matches the one on this slip.
+> The frame says forty-seven, and that's what you've written. The little cable lock is on the first bike. Should I move it to this one or take the lock hanging beside the blue bike?
+< Keep the lock we already gave you. The one on the rack is for holding the bikes here. Slip the rental lock through your basket strap so it won't bounce out on the path.
+> We're meeting someone at the far end of the park, so we might come back just before closing. Do we leave the bike at the rack or bring it right back to this spot?
+< Bring it to the green return line by the side gate. Show the slip there; the member of staff on returns will check the new frame number and take the lock back too.
+? Why does the visitor want a different bike? | The bell is too far from their thumb.
+? Which lock should go on the blue bike? | The lock already issued for the rental.
+! Ask to test the bell without riding away. | Can I try the bell here before I ride off?
+
+# room-light | Hotel room basics | 酒店房间
+@ room-light-master-switch-charging-outlet-mark | 关床头总灯后充不了电，哪个插座一直有电？ | Keeping a Phone Charging After Lights Out | 区分跟灯一起断电的插座和常供电插座。
++ a master switch | 总开关
++ the socket by the bed | 床边插座
++ stay on overnight | 夜里保持通电
++ the small lightning mark | 小闪电标记
+> My phone was plugged in all night, but it stopped charging as soon as I turned the lights off. The charger works in the lobby. Is the socket by the bed connected to the light switch?
+< In that room, the master switch beside the bed turns off the lamps and the socket on the left. The socket under the shelf near the door should stay on overnight, even when the lights are off.
+> I saw two sockets under that shelf. One has a tiny lightning mark and the other just has a white cover. Which one do you mean? My phone is also my alarm, so I'd like to get it right tonight.
+< Use the one with the little lightning mark. Put your phone on the shelf right above it. If the cable is short, we have a longer one you can borrow from reception.
+> Is there any way to keep the left socket on instead? I'd like the alarm close to me, but I don't mind turning both reading lamps off individually rather than using the master switch.
+< Yes, leave the master switch on and use the button on each lamp. That leaves the left socket on. The ceiling light has its own switch near the bathroom door.
+> I'll try that before bed. Sometimes the room card slips out of the slot. If I take the card out when I go downstairs in the morning, will the phone keep charging by the bed?
+< The bedside socket will turn off when you remove the card. Use the marked socket by the door if you want it to keep charging while you're out. Check the charging icon before you leave.
+? Which socket works when the card is removed? | The marked one near the door.
+? How can the visitor keep the left socket on at night? | Leave the master switch on and turn each lamp off by its own button.
+! Ask reception to lend you a longer cable. | Do you have a longer charging cable I could borrow tonight?
+
+# fountain-square | Public squares | 城市广场
+@ fountain-square-coins-mosaic-donation-slot | 喷泉里有硬币，是现在也可以投吗？ | Reading a No-Coins Sign at a Mosaic Fountain | 听懂老照片与当前规则，分清募捐口和投币许愿。
++ a mosaic floor | 马赛克池底
++ toss in a coin | 投一枚硬币
++ a donation slot | 捐款投币口
++ the old photograph | 老照片
+> The guidebook shows people tossing coins into this fountain, but the sign in front of us has a coin with a line through it. Is it only asking us not to throw coins while the water is turned off?
+< The no-coins sign applies whether the water is on or off. There was a repair last year, and the new mosaic floor can be damaged by coins. The photo in the guidebook is from before the repair.
+> I can still see a few coins under the water near the edge. Are those part of the old floor, or are people ignoring the sign? I don't want my son to copy what he sees.
+< The round shapes near the edge are bronze circles set into the tiles. You can see the same pattern on this photo panel. They won't move if you look at them when the water starts up.
+> He's been saving a small coin since breakfast. Is there somewhere nearby he can put it that helps pay for taking care of the fountain? We don't have to make a wish in the water.
+< There's a donation slot in the stone box by the big map, just past the shaded bench. The round slot on the fountain rail is only for holding the cleaning staff's sign.
+> We'll use the box. While we're over there, is the fountain likely to turn on soon? We have fifteen minutes before our walking tour and would like one photo with the water running.
+< It runs on the hour until six. You've just missed this one, so I wouldn't wait here today. You can get a clear shot of the tiled floor now, from the north corner.
+? Why does the sign prohibit tossing coins? | They could damage the mosaic floor.
+? Where can the child put a coin to help maintain the fountain? | In the stone donation box by the big map.
+! Ask where a no-coins sign applies when the water is off. | Does the no-coins rule still apply when the fountain is off?
+
+# station-lift | Station accessibility | 车站无障碍
+@ station-lift-two-door-bridge-street-level | 车站电梯前后都开门，去哪边过桥？ | Taking a Station Lift with Doors on Both Sides | 分清同层两边的出口，确认电梯去哪一层才能走过天桥。
++ doors on both sides | 前后两侧都有门
++ the footbridge level | 天桥层
++ step-free access | 无台阶通行
++ the street exit | 通往街道的出口
+> We're on platform two with a stroller, and the sign says to use the lift for the footbridge. This lift has doors on both sides. Do the front and rear doors take us to different platforms?
+< They open to different sides of the station, not different platforms at this level. For the footbridge, press the button with a bridge on it. Don't press the street button, even though it also has a stroller symbol.
+> When we came in from the street, the doors behind us opened and we thought we were supposed to turn the stroller around. On the bridge level, which set of doors opens?
+< On the bridge level the door opposite the one you're entering through will open. Just push the stroller straight out. There's a wide turning space after the door, past the yellow line.
+> We're trying to reach platform four for the local train, not leave the station. Is there another lift across the bridge, or does the ramp go all the way down?
+< Take the second lift on the bridge. The ramp is short and only goes to the ticket office. Look for the number four on the blue board above the second lift.
+> Is platform four still behind the ticket gates? Our tickets are on one phone, so I'd rather not walk out onto the street and scan in again if we don't have to.
+< You stay inside the gates the whole way. There's a quiet waiting area just to the right of the second lift when you come out on four, if you're early for the train.
+? Which button goes to the footbridge? | The button with a bridge on it.
+? Where does the short ramp lead? | To the ticket office.
+! Ask whether you can get to platform four without leaving the gates. | Can we reach platform four without going through the street exit?
+
+# archive-room | Local archive rooms | 地方档案阅览
+@ archive-room-folded-map-weights-photo-edges | 查一张老地图，自己能用手压平拍照吗？ | Using Map Weights at a Local Archive | 听懂旧折痕、软压条和拍照时不能碰地图的要求。
++ an old fold | 一条旧折痕
++ a soft map weight | 一条软压条
++ flatten it by hand | 用手压平
++ photograph from above | 从正上方拍照
+> I found my grandparents' old street on this map. The name is right across a fold and keeps disappearing as the map curls up. Is it all right if I press it flat with my hand for a moment?
+< Please don't press on the fold. The paper is weak there. We can put these two soft weights on the blank edges, which should hold the map open without bending the crease the other way.
+> The left side looks clear now, but on the right there's a little number beside the street name that I still can't read. Could we shift that weight closer to the street?
+< Keep the weight on the blank part. I'll move the lamp lower. A little light from the side often makes faded printing easier to read without touching the number itself.
+> That's number twelve. May I take a picture to show my family? I can turn off the flash, and I don't need to be in the photo. It's just to remember where the street was.
+< Personal photos are fine for this map. Hold the phone above the table without resting it on the map or standing on the chair. The shelf by the door has a stand if your hand shakes.
+> There's a card with the map number next to the cover. Should I include that in the photo so I can get the same map again on another day? I might want to check the next street too.
+< Yes. Keep the card beside the map, not on top of it. Take one wide shot with the number card and one close shot of the street. Then leave everything open for me to put away.
+? Where should the soft weights go? | On the blank edges of the map.
+? Why photograph the number card? | To find the same map again on another day.
+! Ask if a personal photo with no flash is allowed. | Is it all right to take a personal photo without flash?
+
+# guesthouse-kitchen | Guesthouse kitchens | 民宿公用厨房
+@ guesthouse-kitchen-freezer-ice-pack-shallow-drawer | 冰袋在民宿公用冰箱，要放哪层才冻得硬？ | Freezing an Ice Pack in a Shared Guesthouse Kitchen | 分清冷藏和冷冻层，并用标签与其他住客的冰袋区分。
++ an ice pack | 保冷冰袋
++ a shallow drawer | 浅抽屉
++ freeze it solid | 冻硬
++ a name label | 姓名标签
+> I put my ice pack in the shared fridge after breakfast. It feels cold now, but it's still soft. We need it for the picnic tomorrow. Is there a freezer I can use as well as the fridge?
+< Yes. Pull out the wide drawer under the fridge door. That's the freezer. Use the shallow tray inside it, the one next to the ice cubes, so the pack can lie flat until it's solid.
+> There are already two blue packs in that tray. Mine is blue too and doesn't have a name printed on it. Do you have any labels that will stay on in the cold?
+< Use one of the white freezer labels from the pencil cup. Dry a corner of the pack first, then write your name and tomorrow's date. A wet corner makes the label peel off.
+> We're leaving before seven and might come back late. Is this kitchen locked overnight? I don't want to freeze the pack and then find the door shut when we need it.
+< The kitchen stays open for guests. The corridor light is on a timer, so press the white button outside the kitchen if it's dark. Don't use the staff door next to it.
+> If the shallow tray is full by tonight, can I move the other packs into the big drawer underneath? I wouldn't like to mix up anyone's things before they leave.
+< Leave their packs where they are. Ask me for the spare tray in the cupboard. There's room for another tray on the left of the cubes, and you can put your pack there.
+? Where is the freezer? | In the wide drawer under the fridge door.
+? Why should the visitor dry one corner? | So the label stays on.
+! Ask for another tray without moving other people's packs. | Do you have a spare tray so I don't have to move the other packs?
+
+# village-bus | Village buses | 乡村公交
+@ village-bus-marker-school-days-vs-regular-weekday | 同一班车标了 S，周一不开学还能坐吗？ | Reading a School-Day Mark on a Village Bus Timetable | 区分正常工作日和上学日班次，查明假期仍运行哪一班。
++ a school-day service | 只在上学日运行的车
++ a public holiday | 公共假日
++ the footnote | 表格脚注
++ an unmarked departure | 没有特殊标记的班次
+> We're trying to get to the lakeside village on Monday. The shelter timetable shows a bus at seven twenty with a small S next to it. Is that a later summer service, or can we use it this week?
+< The S means school days only. There's a note under the table, but it gets covered by the frame here. The schools are on break this week, so that early bus isn't running.
+> There's also an eight fifteen with nothing beside it. It's an ordinary Monday, but the schools are on break. Does that mean the later bus runs as usual, even though the bus at seven twenty doesn't?
+< That's right. The eight fifteen runs on ordinary weekdays. It starts at the fire station and arrives at this shelter a few minutes later. Wait here rather than walking to the stop across the road.
+> We have a walk booked and can't miss it. Is eight fifteen the time at the fire station or the time here? The top of the timetable only says the name of the village.
+< That's the time here. The fire station time is eight ten. It sometimes arrives a little late, but be at the shelter a few minutes before the listed time just in case.
+> Thank you. We're returning after lunch. The afternoon row has a small R on one departure. Does that mean it's a return bus that only takes people going back the way we came?
+< That little letter R means you must call ahead for that departure. The next unmarked bus at three forty doesn't need a reservation. The return stop is beside the village shop, not at the lake gate.
+? Why isn't the seven twenty running this week? | The schools are on break.
+? Which afternoon bus doesn't need a booking? | The unmarked departure at three forty.
+! Ask whether a bus runs during the school break. | Does this bus run during the school break?
+
+# zoo-window | Zoo viewing areas | 动物园观察区
+@ zoo-window-water-otter-reflection-shade-flap | 水獭玻璃倒影太强，在哪能看清水下？ | Looking Past Reflections at an Otter Pool | 分清玻璃倒影和水下区域，听懂遮光帘与更低的观察窗。
++ a reflection in the glass | 玻璃上的倒影
++ the shaded window | 遮光的观察窗
++ the shallow end | 浅水端
++ let your eyes adjust | 让眼睛适应光线
+> The sign says the otters pass right below this window, but all I can see is my own reflection and the bright path behind me. Is there another place where we can actually see them swimming underwater?
+< Try the smaller window just around the corner. It's inside the dark shelter. Give your eyes a few seconds to adjust before you look for movement at the bottom of the pool.
+> My daughter can reach the main window without being lifted. Is the smaller one at the same height? I don't want to put her on the ledge, even if there's room by the glass.
+< The smaller window is lower, so she can stand on the floor. There's a soft black flap above it. You can pull it forward a little to block the light from the path.
+> We can see water clearly now, but only a few fish. Do the otters use this end of the pool, or is there a second window on the other side that faces their feeding area?
+< This is the shallow end. They often come through here on the way to the rocks, but they don't stay long. The feeding area is above water and you can see it from the railing outside.
+> If we wait for a swim past, can I record a few seconds? The phone screen is quite bright in here. I can turn it down, and I won't put the phone right against the glass.
+< That's fine if the flash is off. Stay to one side so other visitors can see too. If the shelter gets busy, watch for a minute and then let the next people have the window.
+? Where is the window with less glare? | Inside the dark shelter around the corner.
+? Where can people see the feeding area? | From the railing outside.
+! Ask how to reduce the glare for a child who can't reach a high window. | Is there a lower window with less glare that my child can use?
