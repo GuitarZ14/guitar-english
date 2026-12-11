@@ -1,0 +1,143 @@
+# repair-counter | Travel gear repair | 旅行装备应急
+@ repair-counter-umbrella-tip-loose-ferrule-check-part | 雨伞末端的小帽掉了，先配哪一件？ | Replacing a Missing Umbrella Tip | 询问布边伞骨帽、试配尺寸与修后收伞方法。
++ a rib tip | 伞骨末端的小帽
++ the fabric has come loose | 伞布松脱了
++ try it without glue | 先不上胶试一下
++ fold it gently | 轻轻收拢
+> The wind caught my umbrella this morning. One point of the fabric is hanging loose, but the metal arm still seems straight. I saw some replacement caps by your till. Are those for the top, or can they fix this corner?
+< Let's look at the corner. The missing piece is a rib tip, the little cap that holds the cloth at the end of the metal arm. Those round caps by the till fit the center pole, so they won't help here.
+> There's a small loop of thread where the cap used to sit. Do you have to sew another loop onto it, or can I keep this one? I'd rather not make a new hole in the cloth.
+< This loop is still sound. I have two narrow caps in a drawer, and one has an eye at the end for that thread. Let me try it without glue first. If it slides off too easily, I'll pick the smaller cap.
+> How long will it take once you find the right size? I need to pick up a parcel around the corner, but I could leave the umbrella here while I go and come back before the rain gets heavier.
+< Give me about twenty minutes. Leave it open on this stand, rather than folded, so the cap can set without the fabric pulling on it. I'll put a card with your initials under the handle.
+> If I have to close it before I get back to my hotel, is there anything special I should do? I normally twist the wet fabric tight and wrap the strap around it as soon as I walk inside.
+< Today just fold it gently and leave the strap loose. At the hotel, set it somewhere it can dry. If that corner slips off again, bring it back and let me see which part moved.
+? Which part is missing? | The tip at the end of a rib.
+? How long should the traveler allow for the repair? | About twenty minutes.
+! Ask the clerk to reuse the old thread loop if it is sound. | Can you reuse this loop if the thread is still strong?
+
+# park-walk | City park walks | 城市公园散步
+@ park-walk-flower-clock-hands-seasonal-face-tall-hedge | 花钟能报时吗？到哪儿才看得全？ | Finding the Best View of a Flower Clock | 确认花钟真在报时、选俯瞰位置并避开台阶。
++ flower beds | 花坛
++ moving hands | 会转动的指针
++ look down on it | 从高处往下看
++ a path without steps | 无台阶步道
+> I came to see the flower clock, but from this gate I can only see a round bed of plants. Does it have hands that actually move, or is the whole thing just a pattern made of flowers?
+< It has moving hands and it shows the time. The numbers are made from plants that change with the season. From this side the low hedge hides the hands. The best view is from the terrace across the lawn.
+> I can see the terrace now. There are stairs by the fountain and a path that goes behind a tall hedge. My father can walk that far, but stairs are hard for him. Do both ways reach the terrace?
+< Yes. Take the path behind the tall hedge. It bends left, then comes up gently to the same terrace. The stairs are shorter, but neither route requires walking across the grass or through the flower beds.
+> There's a small crowd along the middle rail. Is that the only place you can see the whole circle? I'd like to take a photo where I won't block anyone waiting behind us.
+< Walk to the far end of the terrace, near the bench with a blue back. You can look down on the whole clock there. The middle rail is popular because it lines up with the fountain, not because it has a clearer view.
+> The sign says the gardeners work on the clock in the morning. Does the terrace close during that work? We might come back tomorrow when the light is behind the camera instead.
+< The terrace stays open. On Tuesdays, the hands stop briefly at nine while the gardeners check them. If you want the clock working in your video, come after half past nine. The terrace itself opens at eight.
+? What hides the clock hands from the gate? | A low hedge.
+? Where can the visitor get a clear photo without the crowd? | Near the bench with a blue back.
+! Ask for a way to the terrace without steps. | Is there a path to the terrace without any steps?
+
+# ferry-deck | Ferry decks | 渡轮甲板
+@ ferry-deck-windward-side-sheltered-seating-pram | 渡轮上风太大，婴儿车该放在哪？ | Finding a Sheltered Seat on a Ferry | 找背风座、停放婴儿车，确认靠站前的通行时间。
++ the sheltered side | 背风的一侧
++ fold the pram | 收起婴儿车
++ against the rail | 靠栏杆
++ keep the aisle clear | 保持通道畅通
+> We got on at the last stop and sat out here because the baby had just fallen asleep. The wind has picked up since we left the harbor. Is there anywhere outside that's a little more sheltered?
+< Yes, on the other side of the top deck. The wall by the stairwell keeps the wind off two benches. Don't sit next to the gate there, though; that needs to open when we arrive.
+> Can I take the pram along the narrow passage to get there? I can fold it if I have to, but I can't carry the baby and work that latch with one hand.
+< Use the wide passage behind the cabin. There's no step that way, so you can leave it open. If a crew member is going through with a cart, wait beside the yellow line and let them pass first.
+> The space beside the bench looks wide enough, but I can't tell whether it's a walkway. Is it all right to park the pram next to me while the baby is asleep?
+< Park it against the rail in the marked bay and set the brake. That keeps the aisle clear. You can sit on the end of the bench nearest the bay, and you'll still be right beside it.
+> We're getting off at the next island. Does the crowd use these stairs, or is there another way down? A sign says the wide walkway closes sometimes, but I didn't catch the announcement.
+< Wait until the gangway is down. The wide walkway opens for people with prams first; then everyone else can use the stairs. I'll come by the bench and tell you when the crew is ready.
+? Which way can the pram go without using a step? | The wide passage behind the cabin.
+? Where should the pram be parked? | In the marked bay against the rail.
+! Ask a crew member where you can sit out of the wind with a sleeping child. | Is there a sheltered bench where I can keep the pram beside me?
+
+# station-locker | Station lockers | 车站寄存
+@ station-locker-reopen-rental-code-jacket-end-session | 寄存后想中途拿外套，要重新付钱吗？ | Getting Something Out of a Locker Mid-Rental | 分清临时开柜和结束寄存，并按屏幕确认接着使用。
++ mid-rental access | 租用中途开柜
++ keep the session open | 保留这次租用
++ the original access code | 最初的开柜码
++ the locked light | 已锁指示灯
+> I left our bags in a locker this morning and took a picture of the receipt. The sun has gone in and my jacket is in the locker. If I open it now, will I have to pay to leave the bags there again?
+< Not if you choose mid-rental access. On the screen, tap Access Locker, then Keep Rental. The other choice ends the rental. Once you end it, the cabinet is free for the next person, even if your paid time isn't over.
+> The photo shows two six-digit numbers, one at the top and one near the bottom. I wrote down the cabinet number separately. Is the top number the one I have to enter when I come back?
+< Use the bottom number, next to the words Access Code. The top number is the transaction reference and doesn't open anything. If your photo cuts off the bottom, bring it to the desk before trying guesses at the screen.
+> Once I have the jacket, do I need to go back to the same screen? The locker is around the corner from it, and I'd rather not leave the door open while I walk away.
+< Close the door first, right where you are. Press it until the locked light turns green. Then check the screen; it should still show your original end time. You won't be asked to tap your card again.
+> My friend will collect the bags at five if my meeting runs late. Does opening it now give me a new code that I'd need to send her, or can she use the one from this morning?
+< Keeping the rental doesn't change your code. If she is taking everything, she should choose End Rental after checking the cabinet is empty. Have her check the shelf at the top; small things are easy to miss there.
+? Which option keeps the paid time active? | Keep Rental.
+? What color should the locked light turn after closing? | Green.
+! Ask how to retrieve a coat without ending your locker rental. | How do I take my coat out without ending the rental?
+
+# print-collection | Collecting prints | 取印件
+@ print-collection-number-on-sleeve-dry-side-not-lid | 取海报，套筒上两个号码哪个是我的？ | Picking Up a Poster in a Protective Tube | 核对订单号，学会取走未干透的海报而不蹭墨。
++ the number on the sleeve | 外套上的号码
++ let the ink dry | 等墨晾干
++ printed side out | 印刷面朝外
++ take the cap off | 打开端盖
+> I came back for a poster from this morning. The text message said thirty-four. On that stack, one cardboard tube has thirty-four on the cap but a different number on the paper sleeve. Which one should I check?
+< Check the number on the sleeve. We reuse the caps, so those numbers are from old jobs. Yours should be on the second shelf, not on the counter, because it was printed again after we found a pale stripe.
+> I see a tube with my number on the shelf. Before I carry it across town, could I check that the small text at the bottom is dark enough this time? I don't want to scratch the picture by pulling it out. I've only got one hand free. Could you open it for me?
+< I'll take the cap off and unroll just the bottom edge on a clean table. That lets you read the line without touching the part that's still a little fresh. Leave the top tucked into the tube for now.
+> The line looks clear. The rain has started and I need to take a bus, so I'd rather put the cap back on tightly. Is that a problem if the ink hasn't fully dried yet?
+< Keep it capped for the trip, but stand it on its dry end. When you get indoors, take the cap off and let it rest for half an hour. Don't leave it sealed against a warm radiator.
+> At the hotel I'd like to flatten it under some books before packing it for home. Should I put the printed side down against a towel, or keep the paper rolled until tomorrow?
+< Unroll it tomorrow on a smooth, clean surface, printed side up. Place the books over clean spare paper at the edges, not directly on the ink. If you're traveling early, it's safer to leave it rolled.
+? Which number identifies the correct order? | The number on the sleeve.
+? How long should the tube rest open after the bus ride? | Half an hour.
+! Ask the clerk to show the bottom line without pulling the whole poster out. | Could you show me the bottom line without taking the whole poster out?
+
+# waterside-food | Waterside food stops | 水边小吃
+@ waterside-food-order-number-screen-no-sound-separate-drinks | 叫号屏跳过我的号，是不是漏单了？ | Reading a Silent Pickup Screen at a Food Hall | 分清做餐和取餐栏，知道饮料先出怎么拿。
++ the order number | 订单号码
++ in progress | 正在准备
++ ready to collect | 可以领取
++ pick them up separately | 分开领取
+> I ordered sandwiches and two hot drinks, and my receipt says fifty-six. The big screen just showed fifty-eight, but I haven't heard anybody call my number. Is the kitchen skipping orders that aren't ready?
+< We don't call out the numbers in this hall. The screen has two columns. Fifty-eight is on the left, which means they're making it. Your number is on the right under drinks, but the food is still in progress.
+> Shall I wait and pick everything up at once? My friend is looking for a table upstairs, and I can't carry two cups and a tray back up those stairs without making two trips anyway.
+< You can pick them up separately. Take the drinks from the low counter by the window. The sandwiches come from the counter under the menu board. Show the same paper slip each time; don't leave it with the drinks.
+> This screen is hard to read from upstairs. Can I see the numbers on the small screen by the stairs, or is that one only for the stall serving soup today?
+< It only shows the soup stall. If you go upstairs with the drinks first, check the bottom of your receipt. The small square code opens a page that shows when your sandwiches are ready. It doesn't need you to make an account.
+> There's also a check mark beside one drink on the receipt. I ordered one with milk and one without. Will the cups be marked, or should I ask which is which before I move away?
+< The cup without milk has a black dot on the lid. Set it on the tray on its own side, so they don't get mixed up. If the dot has rubbed off, ask the person at the counter before you leave.
+? Where does the traveler collect the drinks? | At the low counter by the window.
+? Which cup has the black dot? | The one without milk.
+! Ask whether you can take the drinks now and collect the sandwiches later. | Can I take the drinks first and come back for the sandwiches?
+
+# accessible-attraction | Accessible attractions | 景点通行
+@ accessible-attraction-quiet-lift-side-entrance-scan-after-level | 找到无障碍入口，还要回正门验票吗？ | Using a Side Lift Without Going Back to the Main Gate | 听懂侧入口门铃、楼层和验票先后。
++ a step-free entrance | 无台阶入口
++ buzz the front desk | 按铃联系前台
++ at entrance level | 在入口那层
++ scan after you get upstairs | 上去后再扫码
+> We booked the first tour of the house, but I can't get my wheelchair through the front gate. There's a ramp around the corner and a door with no ticket machine beside it. Is it for visitors, or only for staff?
+< It's the step-free entrance for visitors. Follow the ramp to the gray door and buzz the front desk. Use the top button on that panel. The bottom one rings the caretaker's flat, so it won't open the entrance.
+> My ticket is on my partner's phone. She can go up the front steps if that's faster. Should she scan both tickets there and meet me inside, or should we stay together at the gray door?
+< Stay together. The lift takes you to entrance level, and there's a scanner beside the desk upstairs. Scan after you get upstairs; if she scans both at the main gate, you'll have to ask someone to reset yours.
+> There are three buttons inside the lift. I see zero, one, and a symbol like a door. The pavement looks level with zero here, so I'm not sure whether entrance level means the first floor or the ground floor.
+< Press one. Zero brings you back to the ramp, and the door symbol holds the doors open while you move in. You don't have to hold it down for the whole ride. The desk is straight ahead at the top.
+> Our guide said to wait by the model of the house. I saw a model through the front window, but there is another one near the lift on the map. Which one is the meeting point for the first group?
+< Use the one next to the lift. The model by the window is part of the exhibition and isn't a meeting point. Tell the desk you've arrived once you've scanned, so the guide knows to pick you up there.
+? Which lift button takes you to the entrance level? | One.
+? Where is the meeting point for the first group? | At the model next to the lift.
+! Your tickets are on one phone. Ask where you can both scan them after using the ramp. | Can we both scan our tickets upstairs if we use the ramp?
+
+# town-bike | Town bike rides | 小镇骑行
+@ town-bike-loose-basket-clip-rental-shared-station-adjust | 租来的车篮一直晃，能自己调吗？ | Securing a Basket on a Rental Bike | 判断固定扣是否扣到底，听懂能在哪里更换。
++ the front basket | 前车篮
++ a mounting clip | 固定卡扣
++ click into place | 咔一声扣到位
++ exchange it at the shop | 到店更换
+> I picked up this rental bike by the square. Every time I go over a bump, the front basket moves from side to side. I haven't put anything heavy in it. Is it meant to move a little?
+< The handle may move, but the basket itself should stay still. Park the bike on its stand and look just beneath the basket. The black clip should sit flush against the bracket, with no gap on either side.
+> There's a gap on the left. I can see a silver screw underneath, but I don't have a tool with me. Would tightening that screw help, or should I wait for somebody from the rental shop?
+< Don't turn the screw. Take the bag out and ask me to check if the basket is resting above its clip. On this model the basket should click into place when it sits correctly. If the clip is cracked, we'll swap the basket instead.
+> I can stay a few minutes. My friend is waiting at the bridge, and we were going to ride back through the station later. If we need a new basket, can I swap it at the bike return machine there?
+< The return machine only takes whole bikes. Come to the staffed shop beside the bridge instead. We'll note the change on your rental slip. That keeps your existing return time, so you don't need to pay for a second rental.
+> My bag has a shoulder strap that tends to hang over the edge. Once the basket is firm, is it fine to leave the strap there, or should I shorten it before I set off?
+< Tuck the whole strap inside the basket; don't let it hang near the wheel. Give the basket a light shake while the bike is still parked. If it shifts again, take the bag out and bring the bike back.
+? Which part can normally move? | The basket handle.
+? Where can the traveler exchange the basket? | At the staffed shop beside the bridge.
+! Ask a rental clerk to check whether your basket clipped in correctly. | Could you check whether this basket has clicked into place?
