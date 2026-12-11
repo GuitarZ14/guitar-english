@@ -1,0 +1,143 @@
+# nature-center | Nature centers | 自然馆参观
+@ nature-center-observation-hive-find-queen-not-red-mark | 玻璃蜂箱里，怎么找到蜂王？ | Finding a Queen in an Observation Hive | 听懂向导的观察提示，分清展柜外标记和蜂王本身。
++ an observation hive | 观察蜂箱
++ behind the glass | 在玻璃另一边
++ look for the longer body | 找身体更长的那只
++ move around to the other side | 绕到另一侧
+> We're looking at the bees through the glass, but I can't tell which one is the queen. There is a red dot in the lower corner. Is that on the queen, or is it painted on the outside of the case?
+< That's on the glass. It marks the bottom of the frame so the guide can point things out from a distance. Start just above the dot and look for a bee with a longer body than the others.
+> I can see a longer one near the wooden strip, but it keeps disappearing behind the others. Can we go around to the back of this case, or does that side have a cover over it?
+< Please go around to the other side; both sides have glass. Use the path by the window rather than squeezing between the case and the stool. You might see the same part of the frame more clearly from there.
+> If the bees don't move, could I knock very gently on the glass to show my friend the right spot? I don't think she can see where I'm pointing from this angle.
+< Please don't knock. Point to the wooden strip without touching the glass. There is also a screen above the case with a live close-up. The left button switches it to the view from the far side.
+> The screen helps. Is the guide going to use it during the talk? We'd like to come back with our daughter after lunch, and she won't be tall enough to see the whole frame.
+< Yes. The next talk is at two. Children can sit on the low bench in front and see that screen. Please arrive five minutes early if you want a place on the bench.
+? What does the red dot mark? | The bottom of the frame on the glass.
+? Which button shows the view from the far side? | The left button.
+! A child cannot see over the case. Ask whether they can watch the talk from the low bench. | Can my child sit on the low bench to see the screen?
+
+# rail-night | Overnight rail | 夜车服务
+@ rail-night-sleeper-sealed-linen-berth-number-extra-blanket | 夜车被褥放在门口，哪包才是自己的？ | Finding Your Bedding on an Overnight Train | 听懂铺号而不是包厢号，问额外毯子和用后被褥去处。
++ a sealed linen pack | 一包封好的床品
++ the berth number | 铺位编号
++ an extra blanket | 额外一条毯子
++ leave it on the bunk | 留在铺位上
+> This is my first overnight train. I booked a lower bunk, and there are two sealed linen packs by the door. Both have our compartment number written on the wrapper. Which one should I take?
+< Check the small number on the corner tag. Twelve is your lower berth and thirteen is the top one. The large number is just the room number. Take the pack with the small twelve, even if it's sitting on top of the other pack.
+> I found it. The packet feels quite thin. Does it include a pillow and a blanket, or is there another shelf somewhere with the thicker things? My friend is in the next compartment and will want to know as well.
+< It contains two sheets and a pillowcase. The pillows are in the long shelf over both bunks. One blanket is already folded at the foot of each bed. If you need an extra one, ask me before eleven.
+> Can I save the sealed pack for my friend if she boards at the next stop? I don't want to put it on the wrong seat and have someone in this room open it by mistake.
+< Leave her pack by the door of her own compartment. Tell me her berth number so I can check that it's there. There is no need to carry it into this room while you wait.
+> When we get off in the morning, should we pull the sheets off and bring them to you, or leave the bed as it is? I can see an empty bag next to the corridor bin.
+< Leave the bedding on your bunk, including the pillowcase. That bag is for rubbish. The cleaning crew collects used bedding after the last passengers leave, so there is nothing to carry down the corridor.
+? What is the number of the lower berth? | Twelve.
+? What should the passenger do with used bedding? | Leave it on the bunk.
+! You have two packs with the same compartment number. Ask the attendant which mark identifies your berth. | Which number tells me this pack belongs to my berth?
+
+# print-workshop | Print workshops | 旅行手作
+@ print-workshop-two-color-registration-corner-dry-paper | 套色版画第二层怎么放，才不会对歪？ | Lining Up Two Colors in a Print Workshop | 看懂定位角、等干再印与避免把纸翻面。
++ a corner guide | 定位角
++ the first layer | 第一层颜色
++ face up | 正面朝上
++ keep the same edge | 同一条边继续对齐
+> My first print has a yellow tree on it. The next block adds blue branches. Do I line the paper up with the drawing I can see, or put it straight against those two small strips on the table?
+< Use the strips as a corner guide. The block has its own marked position, so don't try to match the shapes by eye. Keep the same top and side edges against the strips both times.
+> I wrote a small pencil arrow on the back. Should I turn the white side up so I can see that arrow as I put it down? I'm worried the colors won't land on the same side.
+< Keep the printed side face up when you set it in the guide. Check the arrow first, then turn the paper back without rotating it. Both colors go on the same side. Don't line it up from the corner opposite the arrow.
+> This yellow still looks shiny along the bottom. My friend at the next table is ready to print her blue layer. Is mine ready as well, or should I leave it on the rack for a little longer?
+< Give yours another five minutes. The shiny patch means the first layer is still too wet. Put it on the top rack with your table number facing out so we can find it without lifting other people's prints.
+> While I wait, can I try the blue block on scrap paper? I want to see how dark the ink is without making a mark on the print I'm taking home.
+< Yes. Scrap sheets are in the shallow tray under the table. Put the trial print in the blue recycling box afterward. Keep the yellow print on the rack until the shiny patch is gone.
+? What should line up both times? | The same top and side edges of the paper.
+? Why should the yellow print wait another five minutes? | Part of the ink is still shiny and too wet.
+! The print is still wet, but you want to try the color. Ask where to find spare paper. | Can I test the color on a scrap sheet while my print dries?
+
+# music-jam | Open music sessions | 旅行中的音乐
+@ music-jam-session-borrow-song-binder-number-mark-key | 旅行碰到开放合奏，借到的谱该翻哪页？ | Finding the Right Page at an Open Music Session | 先核对曲目编号和调，再确认什么时候可以加入伴奏。
++ a song binder | 合奏谱夹
++ the song number | 曲目编号
++ the key we are playing in | 这次演奏用的调
++ join in on the second time through | 第二遍再加入
+> I brought my guitar and saw that visitors can join the session. There are two binders on the empty chair. Is one for the people who know the tunes, or can I borrow either one?
+< Take the green binder if you want chord names. The blue one has the melody without chords. They both use the same song numbers, so wait for someone to call a number before you turn the page.
+> The last person called twenty-four, but both pages have the same title. One says D and the other says G. I can play either, but I don't want to start in the wrong key.
+< We're using the one in G tonight. The little yellow clip at the top shows which version the group picked. When you hear the fiddle play the opening, listen once before you add your part.
+> Do you mean come in as soon as the fiddle starts the tune again, or should I wait for you to nod? If I can't hear the exact moment, I'd rather keep things quiet for another round.
+< I'll nod at the start of the second time through. Try just the chords quietly. If we stop after the first round to talk about the speed, wait until we start again rather than continuing on your own.
+> Thanks. Before I go, can I take a photo of the page so I remember the chord changes? I don't plan to take the binder home with me.
+< You can photograph tonight's song sheet for your own practice. Close the binder afterward and leave it on the green shelf by the door, not on the chair. Another group is using this room after us.
+? Which binder contains chord names? | The green binder.
+? What marks the chosen version of the tune? | The small yellow clip at the top.
+! You can play both versions. Ask the group which key they're using before you join. | Are we playing this one in D or G tonight?
+
+# camp-shop | Campsite shops | 露营采购
+@ camp-shop-picnic-cooler-frozen-block-exchange-not-bag-ice | 营地商店能换冰板吗？要不要按块付钱？ | Swapping a Warm Cooler Block at a Campsite | 问清押金换冰板、收旧板的时间和冰袋有什么不同。
++ a cooler block | 保冷冰板
++ an exchange ticket | 换冰板凭条
++ swap it for a frozen one | 换一块冻好的
++ a bag of loose ice | 一袋散冰
+> The block in our cooler has warmed up, and our tent doesn't have a freezer. I saw blue blocks in your freezer by the counter. Do I buy a fresh one each morning, or can I swap this one?
+< If it came from this shop, bring the exchange ticket and swap it for a frozen one. I can see our blue mark on yours. A plain block bought elsewhere won't fit our trays, so we don't swap those.
+> I paid for two at once yesterday, but one is still cold back at the tent. I only brought the warm one. Can I exchange just this one and keep the ticket for the other?
+< Yes. I'll mark one swap and hand the ticket back to you. The ticket stays with you for the whole booking. If you hand both blocks back on your last day, we'll return the deposit then.
+> Can I replace the second one after dinner? We'll be walking most of the day. The sign on the door says the shop is open until eight, but I don't know if the freezer counter has shorter hours.
+< Swap blocks before seven. After that I lock the freezer for the night, even though the shop stays open. The loose ice by the drinks is still for sale, but it's sold by the bag and isn't part of the exchange.
+> For the last morning we'll leave at seven. If the shop isn't open, can I leave the blocks by the office and still get the deposit back?
+< Do the final return the evening before, by seven. We need to count the blocks while you're here and mark the ticket. Nothing needs to go in the freezer after you leave.
+? What shows that the warm block came from this shop? | The shop's blue mark on it.
+? When does the exchange counter close? | At seven, an hour before the shop closes.
+! You leave before the shop opens. Ask if you can return both blocks the night before. | Can I return both blocks this evening and get my deposit back?
+
+# city-bus | City bus rides | 公交出行
+@ city-bus-back-door-green-strip-driver-unlock-not-stop-request | 公交后门停了没开，绿灯亮了该碰哪儿？ | Getting Off at a Touch-Sensitive Bus Door | 区分下车铃、司机解锁和开门触摸条，避免误认坏门。
++ the stop button | 下车铃
++ unlock the rear door | 解锁后门
++ the touch strip | 触摸条
++ step back from the door | 从门边退开
+> We are getting off at the library. I pressed the red stop button, and the bus has stopped. The front door opened, but the rear one didn't. Is everyone supposed to leave at the front of this bus?
+< You can get off here. The driver unlocks the rear door, but it doesn't open by itself. See the green light above it? Touch the yellow strip across the door when the light is on.
+> I touched the handle at the side and nothing happened. Do I push the strip hard, or will a light touch be enough? My hands are full, but I can set my bag down for a moment.
+< A light touch is enough. Use the wide yellow strip in the middle, not the metal edge. Step back after that so the folding door has space. I can hold your bag while you do it.
+> If the light goes off before my friend can touch it, should we press the red button a second time? She's behind me with a small suitcase and may need an extra moment.
+< Call to the driver to hold the door. The red button only asks for a stop. It doesn't unlock anything after the light has gone out. If we're still standing here, the driver can open the door for you.
+> Thanks. Is the library right outside this door? I can see a glass building ahead, but we're by the back of the bus and I can't see the name on the entrance.
+< Get off, turn left, and walk back toward the shelter. The library entrance faces the shelter. The glass building ahead is a bank. You don't need to cross the road.
+? What tells you the rear door is unlocked? | The green light above the door.
+? What does the red button do? | It asks the driver to stop.
+! The door has closed while your companion is still on the bus. Ask the driver for a moment. | Could you hold the rear door, please? My friend is still getting off.
+
+# dining-table | Dining tables | 餐厅日常
+@ dining-table-compressed-hand-towel-dish-water-not-tea | 餐厅送来白色小圆片，原来是擦手巾？ | Unfolding a Compressed Hand Towel at a Restaurant | 确认桌上物品的用途，分清小碟里的水和杯中的饮品。
++ a compressed towel | 压缩擦手巾
++ a shallow dish | 浅碟
++ let it soak up the water | 让它吸点水
++ a place to leave it | 用完搁放处
+> The server left two white tablets in paper sleeves and a dish of water. My friend thought they might be mints. Are they something to eat, or is there a reason they came before the menu?
+< They're compressed hand towels. Please don't eat them. Take one out of its sleeve and put it in the shallow dish of water. It will open up into a small cloth you can use before the meal.
+> Should I pour the hot tea from my cup into the dish, too? There is only a little clear water there, and the towel looks very dry. I don't want to splash the place setting.
+< Use only the water that's already in the dish. There's enough for both towels if you do one at a time. Leave the tea in your cup. Wait for the towel to rise, then pick it up by one corner.
+> Should we open them over the table or over the dish? My phone is right beside my plate and I'd rather not put a wet cloth down next to it by mistake.
+< Hold it over the dish while you unfold it. There's a small dry plate by the napkins for the used towels. Please keep the dish of water free until the last person at your table has used it.
+> A third friend is joining us late. Can we ask for one more towel, or should we give her the leftover water and let her use a paper napkin instead?
+< Ask me when she arrives. I'll bring another sleeve with a fresh dish of water. She can leave the paper napkin for the meal. There is no need to share the old towel or reuse the water.
+? What are the white tablets? | Compressed hand towels.
+? Where do the used towels go? | On the dry plate by the napkins.
+! Your friend didn't get a towel. Ask for another compressed towel with a fresh dish of water. | Could we have one more towel and a fresh dish of water, please?
+
+# reading-room | Local reading rooms | 地方文化查询
+@ reading-room-foldout-atlas-cradle-top-photo-two-halves | 图书馆找到了旧地图，折页太大怎么复制？ | Copying a Foldout Map in a Reading Room | 问清为什么不用平板扫描、如何拍两半和拿到文件。
++ a foldout map | 折叠地图页
++ a book cradle | 书本托架
++ an overhead camera | 上方的拍摄设备
++ leave a little overlap | 留一点重叠
+> I'm looking at a walking route in this old atlas. The map folds out past the edge of the book. Could I take it to the self-service scanner, or does it have to stay in the reading room?
+< Keep it in this room. The spine won't lie flat on that scanner. I'll place the atlas on a book cradle and use the overhead camera here. That way we don't need to press down on the fold.
+> All I need is the stretch from the station to the old bridge, but the little key to the symbols is on another flap. Can we get both that part of the map and the key in one shot?
+< It would be hard to read the small print if we pulled back that far. I'll take two pictures and leave a little overlap in the center. The river bend will appear in both, so you'll know how to put them together.
+> Can you include the sheet number in one picture? I may need to come back for the next section tomorrow, and I won't be able to tell which atlas it was just from the picture of the river.
+< Yes. The number is at the top left of the map. I'll include it in the first picture. I'll also write it on the slip with today's request number in case you want to ask for the same atlas again.
+> Should I wait here for the files? I'm visiting and don't have a reader card. I can bring a flash drive back later if that's the only way to take the pictures with me.
+< You don't need a card or a drive. I'll give you a pickup code on the slip. Before you leave, type it at the desk terminal and choose the download option. Tell me if the second picture doesn't show the key clearly enough.
+? Why is the flat scanner not used? | The atlas spine does not lie flat on it.
+? Which part will appear in both pictures? | The river bend in the middle.
+! You want the route and the key. Ask the staff to keep both readable in separate photos. | Could you take two pictures so I can read both the route and the key clearly?
