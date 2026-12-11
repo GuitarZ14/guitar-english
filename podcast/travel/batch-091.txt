@@ -1,0 +1,143 @@
+# community-sailing | Borrowing a life jacket | 航行体验装备
+@ community-sailing-club-life-jacket-child-size-dock-return | 儿童救生衣应该怎么选？ | Getting a life jacket at a sailing club | 听懂尺码依据、岸边试穿和归还要求。
++ life jacket | 救生衣
++ weight range | 适用体重范围
++ check the fit | 检查是否合身
++ drying rack | 晾晒架
+> We booked the short sailing trip after lunch. My daughter brought a jacket from home, but it is only a rain jacket. The booking email says we can borrow life jackets here. Where should we get hers?
+< Come to the equipment window before walking down to the dock. The adult jackets are on the outside rack, but the children's jackets stay behind the window so we can match each child to the right size.
+> She usually wears clothes for a nine-year-old, but she is a little small for her age. Would you like to know how old she is, or should I tell you what she weighs?
+< Tell me her weight first. These jackets are marked with a weight range, not an age. We will also have her try the jacket on here so one of our staff can check the fit before you go down.
+> We are meeting friends by the water. Can she carry the jacket down and put it on when everybody is ready, or should we finish getting ready before we leave this window?
+< Keep it on once we have checked it, including on the way down the dock. Your guide will meet you at the blue gate and tell the whole group when it is time to board.
+> We may get wet getting off the boat. If the jacket is damp when we come back, should I hand it through this window or put it back on the rack by myself?
+< Leave wet jackets on the drying rack beside the blue gate. Bring the numbered tag back to this window. We use that tag to mark the jacket as returned even when it is still drying.
+? What information does the staff ask for first? | The child's weight.
+? Where should wet jackets be left? | On the drying rack by the blue gate.
+! Ask someone to check a borrowed jacket. | Could you check whether this life jacket fits my daughter?
+
+# photography | Using a small tripod | 景区拍摄
+@ photography-garden-tripod-wide-terrace-permission | 哪里可以架三脚架拍合照？ | Finding a tripod-friendly spot in a garden | 听懂通道限制、观景台开放时段和替代拍摄方式。
++ tripod | 三脚架
++ main path | 主步道
++ terrace | 露台
++ keep the walkway clear | 保持通道畅通
+> We would like one group photo with everyone in it. I have a small tripod in my backpack. The path near the pond looks empty at the moment. May I set it up there for a quick picture?
+< Please keep tripods off the main path, even for a short photo. Visitors come around that bend without being able to see the pond path ahead. Handheld photos are fine there as long as you keep walking space open.
+> Does that mean I need to leave it at the entrance, or is there another place where the legs can stand safely? I would like to get the old stone bridge in the picture if possible.
+< Take it up to the wide terrace beside the tea house. There is a bench facing the bridge and enough space behind it to set up. The narrow steps halfway there are not part of the terrace.
+> We still have time for a walk around the pond first. The main garden closes at five, so would four thirty be a good time to try the terrace, when the light is a little softer?
+< Go before four if you want the tripod shot. The terrace closes an hour earlier than the garden because the tea house staff lock that side gate when they leave. You can still enjoy the pond afterward.
+> If we miss the terrace, could someone at the garden take a photo for us near the pond? I would rather ask than balance my phone on the low stone wall next to the water.
+< Ask the volunteer with the green badge by the pond map. They usually help with quick group photos when it is quiet, and there is a wider spot next to the map where you can all stand.
+? Where can visitors set up a tripod? | On the wide terrace beside the tea house.
+? When does that terrace close? | At four.
+! Ask for a place where a tripod is allowed. | Is there a spot where I can set up a small tripod without blocking anyone?
+
+# restaurant | Sharing dishes at a restaurant | 旅行餐桌
+@ restaurant-round-table-lazy-susan-hot-soup | 圆桌转盘上有什么不该转？ | Using a rotating table at dinner | 听懂热汤放哪、谁在夹菜时先等一下，以及杯子的位置。
++ rotating tray | 转盘
++ serving spoon | 公勺
++ steady | 放稳
++ pass a plate | 递盘子
+> This is our first dinner here with such a big group. I see that the middle of the table turns. Should we put all the dishes on it, or is it meant for only the plates that everyone will share?
+< Use the tray for the shared plates, and keep your own bowls and glasses on the outer edge of the table. I will put the hot soup on the fixed side near me, not on the tray.
+> The soup smells great. We are sitting quite far from it, though. Can we slide the heavy bowl closer to us once the other dishes have arrived, or should we ask for a smaller bowl first?
+< Pass your empty bowl to me and I will serve you. The big bowl is safer if it stays where it is. The short spoon with the wooden handle is for the soup; leave it on the little rest beside the bowl.
+> My friend across the table wants to try the vegetables. If I turn the tray slowly toward her, should I stop as soon as the plate reaches her or keep going so she can choose another dish too?
+< Stop when the dish reaches her and wait while she serves herself. Before you turn it again, watch for anyone already reaching for another plate. If a dish is close, sometimes it is easier just to pass the plate.
+> The tray is nearly full, and the edge of that large fish plate sticks out a little. Are our cups fine beside it, or should we pull them closer to ourselves before anyone turns the tray?
+< Pull the cups back from the tray. I will center the fish plate before I bring another dish. That way neither the plate nor a spoon handle will catch on a glass when the tray moves.
+? Where does the server put the hot soup? | On the fixed part of the table.
+? What should people do while someone is serving herself? | Stop turning the tray and wait.
+! Ask for help getting soup safely. | Could you serve me some soup so we don't have to move the big bowl?
+
+# aquarium | Planning an aquarium visit | 水族馆参观
+@ aquarium-touch-pool-colored-slot-observer-access | 想看但不摸，也要排体验队吗？ | Watching a touch-pool session without taking part | 听懂预约波次、观察位置和湿手后处理。
++ touch pool | 触摸池
++ wristband | 腕带
++ viewing rail | 观览护栏
++ rinse station | 冲洗台
+> We have two children with us. One is excited to try the touch pool, and the other only wants to watch. Do they both need a place in this afternoon's session?
+< Reserve one place for the child who wants to touch. The other child can stand with you behind the viewing rail. The rail is open to regular visitors, so you do not need a second reservation.
+> Our ticket says two twenty, but there are people wearing orange wristbands already standing in line. The child who booked has a blue wristband. Should she wait in the same line now?
+< Orange is the group before yours. Blue wristbands line up by the starfish sign when the next session is called. If nobody has called blue yet, you can look around the nearby tanks without losing her place.
+> Is there a place where the child who is watching can see the guide's hands? From the back of the rail, the adults in front of her are blocking most of the view.
+< The short section beside the ramp is lower, and it faces the guide's end of the pool. Walk around the rail to reach it, rather than stepping across the marked line between groups.
+> After the session, do we leave through the same door? We are going to the café next, so I would like the children to wash and dry their hands before we eat.
+< The group leaves through the side gate. There is a rinse station just after that gate, and the towels are on the shelf above the bins. You can meet them there before heading to the café.
+? Which wristband group is ahead of them? | The orange group.
+? Where can the child who is only watching stand for a better view? | By the lower rail beside the ramp.
+! Ask whether a sibling can watch without a place. | Can her brother watch from the rail without making a reservation?
+
+# historic-site | Visiting a lighthouse | 灯塔参观
+@ historic-site-lighthouse-stair-handover-down-first-enclosed-landing | 灯塔窄楼梯，哪一组先走？ | Taking turns on a lighthouse stair | 听懂上下组交替、候梯位置和不爬楼的看景选择。
++ landing | 楼梯平台
++ coming down | 正在下楼
++ let them pass | 让他们先过
++ ground floor | 一楼
+> We have tickets for the half past eleven lighthouse climb. The rope at the bottom of the stairs is still across the doorway, but it is almost time. Are we meant to start on our own?
+< Please wait for me to move the rope. There is room for only one group on the spiral stair at a time. The group at the top has to come down before I can send your group up.
+> Some people have moved to the small landing outside the stair door. Should we join them there, or does that make it harder for the people coming down to get past us?
+< Wait behind the brass line on the ground floor. The landing is where people turn to leave the stairs, so keep it clear. There is a bench just behind that line if you want to sit.
+> My father is not sure about the climb. Once our group starts, could he turn around halfway and wait for us downstairs if the stair feels too narrow for him?
+< It is better to decide before the group goes up. If he prefers to stay downstairs, the room next to the bench has a live view from the camera on the top deck. He can watch from a chair.
+> That sounds right for him. When we come down, will we meet right by the brass line, or would he be in the way of the next group if he waits for us there?
+< Meet by the big map inside the camera room instead. You will leave by the same stair, and the next group will still be waiting behind the line until everyone in your group is down.
+? Which group goes first? | The group coming down from the top.
+? Where can the father watch the live view? | In the room next to the bench.
+! Ask for an alternative to climbing. | Is there a way to see the view without going up the stairs?
+
+# bakery | Ordering pastry for a train trip | 旅途中买糕点
+@ bakery-custard-tart-carry-flat-separate-box | 两种点心，为什么要分盒装？ | Packing soft and crisp pastries separately | 听懂奶油点心怎么装、盒子拿法和餐具放置。
++ custard tart | 蛋奶挞
++ crisp | 酥脆的
++ keep it flat | 平着拿
++ napkin | 餐巾纸
+> We have a train to catch and would like to take two custard tarts and two crisp pastries with us. Can you put all four in one bag, or is that a bad idea for the tarts?
+< I would put the tarts in a shallow box and use a paper bag for the crisp pastries. The tops of the tarts are soft. If the pastries slide against them in a bag, the tops can get stuck to the paper.
+> We will carry one shopping bag between us on the walk to the station. Is the tart box strong enough to go underneath our water bottles, or should I keep it out of that bag?
+< Keep the box flat and put it on top if you use the shopping bag. There is a cardboard insert that stops the tarts sliding from side to side, but the lid can still bend if a bottle presses on it.
+> The train has fold-down tables. I think we will eat there, not on the walk. Could you give us a couple of napkins and two little forks without putting them on top of the tarts?
+< I will slip the forks and napkins into the outside pocket of the shopping bag. That way you can get to them without opening the pastry box before the train has left the station.
+> Good. These two pastries look similar, but one has an almond filling and the other is plain. Could you mark the plain one so my friend can find hers straight away without opening both bags?
+< I will use separate small bags. The plain pastry will go in the one with the blue sticker. The almond pastry will go in the unmarked bag. I will repeat that as I hand them over.
+? How should the tart box be carried? | Flat, on top of the other things.
+? Which bag holds the plain pastry? | The one with the blue sticker.
+! Ask for separate packing so two pastries don't get mixed up. | Could you put these in separate bags and mark the plain one?
+
+# refill-shop | Refilling a travel bottle | 旅行用品补充
+@ refill-shop-empty-bottle-tare-cap-on-receipt | 自带瓶子灌洗发水，怎么按量收费？ | Refilling shampoo by weight | 听懂空瓶去皮、清洁要求和小票标签。
++ refill | 补充灌装
++ weigh the empty bottle | 称空瓶
++ subtract | 扣除
++ screw cap | 旋盖
+> I am traveling with a small bottle and I have nearly run out of shampoo. The jars here look like you can buy just enough for a few days. Can I use my bottle instead of buying a new one?
+< Yes, if the bottle is clean and dry inside. We can weigh an empty bottle before filling it, so you only pay for what we add. There is no minimum amount for this shampoo.
+> There are still a few drops of the old shampoo inside. Should I rinse it at the sink in the corner, or can you simply fill on top of what is left?
+< Please do not mix the two. A quick rinse would leave water behind, so either bring a dry bottle back later or choose one of the clean small bottles in the basket. We can weigh that one now.
+> I will use the smallest one, with the screw cap. When you weigh it empty, should I take the cap off? I do not want the weight of the cap to get charged as shampoo.
+< Keep the cap on for the first weight. We put it back on before we weigh the full bottle, too. The register subtracts the first weight, so the cap does not change what you pay.
+> I am also carrying a small bottle of body wash that looks just like this one. Do you have a way to label this refill so I can tell them apart when I get to the hotel?
+< I can stick a shampoo label on the side. The receipt also shows the product name and the amount you bought. I will wipe the outside before putting the label on, so it stays put.
+? Why does the shop weigh the empty bottle? | So the customer only pays for the shampoo added.
+? Should the cap be on for the empty weight? | Yes, keep it on.
+! Ask to buy only a small amount in a clean bottle. | Could I buy just a little shampoo in this clean, dry bottle?
+
+# cinema | Picking cinema seats abroad | 旅行时看电影
+@ cinema-open-captions-shows-english-dialogue-description | 想看带英文字幕的场次，选哪场？ | Finding an open-captioned cinema screening | 听懂字幕有无、显示位置和场次更改。
++ open captions | 全场可见字幕
++ screening | 放映场次
++ sound cue | 声音提示
++ at an angle | 斜着看
+> I would like to watch this film tonight while I am in town. I can follow most of the English, but I sometimes miss whole lines when people speak quietly. Is there a show with English captions?
+< The six forty show has open captions. They are on the screen for everyone. The eight ten show is the same film but it does not show captions on the screen. Look for the small letters O C beside the time.
+> Are those captions just for the parts spoken in another language, or will they show the lines that the characters say in English too? I do not need a translation into another language.
+< They will show the English dialogue too. You may also see short sound cues, such as a door closing when it happens outside the picture. Nothing needs to be set up on your phone.
+> My friend has already picked seats right at the side because it is easier to get out from there. Are the captions easy to read from those seats, or would the middle of the room be better?
+< The aisle in row six is closer to the middle. You would still have a way out, but you would not have to read the bottom of the screen at such an angle. I can see two seats there.
+> The booking we have is for eight ten, and I have not paid for snacks yet. Do we need to buy the new tickets first and ask for our money back afterward?
+< Bring up the original booking number and I can switch both tickets here before you pay for anything else. I will show you the new time and the seat numbers on the updated receipt before you go.
+? Which showing has open captions? | The six forty showing.
+? What does the traveler need in order to switch tickets? | The original booking number.
+! Ask for an aisle seat with a readable view of the captions. | Is there an aisle seat near the middle where I can read the captions easily?
