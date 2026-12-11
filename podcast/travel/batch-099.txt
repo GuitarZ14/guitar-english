@@ -1,0 +1,143 @@
+# rail-museum | Rail museums | 铁路博物馆
+@ rail-museum-roundhouse-turntable-marked-view-rotation | 机车转盘演示在哪边看，不会被柱子挡？ | Watching a Turntable Demonstration at a Rail Museum | 听清观演位置、等待标线和演示结束后的开放路线。
++ a railway turntable | 铁路转盘
++ a clear view of the rails | 能看清铁轨的位置
++ behind the painted line | 在地面标线后
++ line up with the track | 和轨道对齐
+> The board says there's a turntable demonstration in a few minutes. I see two groups waiting, one by the tall doors and another by the round window. Where can I actually see the rails moving?
+< Stand by the round window for that view. The tall doors are where the guide explains the engine. From the window side you can see the ends of the rails line up, without the pillar blocking them.
+> My son wants to get closer to see how the track moves. There's a yellow line by the floor and a darker line nearer the rail. Is the darker one for visitors who are staying for the demonstration?
+< Stay behind the yellow line. The dark line marks the edge of the moving platform. There is a low viewing step near the second post if your son can't see over the rail.
+> Does the engine roll right over the turntable while it is turning? We're deciding whether to use the camera now or save the last bit of battery for a better moment.
+< First the table turns empty so everyone can see the track move. The little engine comes on after it stops and lines up again. Wait for the guide to raise a hand if you want both in the same shot.
+> We came in through the workshop, but I need to return a listening headset at the front desk. Can I leave by the round window after the demonstration? It looks like there is a door behind the curtain.
+< Use the side door beside the tall doors once the guide opens it. The door behind the curtain leads to staff space. Follow the signs for the gift shop; the desk is just before it.
+? Which side gives the clearest view of the moving rails? | The round window side.
+? What happens before the little engine moves onto the table? | The table stops and lines up with the track.
+! Ask where a short child can stand without crossing the yellow line. | Is there a viewing step my child can use without crossing the yellow line?
+
+# watch-repair | Watch repair counters | 旅行便民修理
+@ watch-repair-loose-band-pin-width-travel-counter | 表带掉下来，别急着换整条 | Fixing a Watch Band with a Missing Pin | 区分表带和连接针，确认试戴和备用零件。
++ the strap came off | 表带掉下来了
++ a spring bar | 弹簧针
++ the gap between the lugs | 表耳之间的空隙
++ try it on before you go | 走之前戴上试试
+> My watch was fine when I packed it. This morning one end of the strap came off while I was putting it on. The leather isn't torn, but I can't see what held it to the watch. Can it be fixed today?
+< Yes, if all that's missing is the spring bar. That's the little pin that goes through the end of the strap. The watch still has both lugs, so I can measure the gap and try one from this box.
+> The strap has a number stamped on the back. Do you need that number, or the measurement from the watch itself? I saw spare pins in a shop near the train station, but they came in several lengths.
+< I'll use the width between the lugs. The stamped number helps, but it doesn't tell me whether we need a straight pin or a curved one. This watch takes a straight pin, and I have the right width here.
+> Could I pick it up after lunch? I have a bus at one, and I don't want to leave it here if the whole job takes longer than that.
+< It should only take a few minutes. You can wait by the counter. I'll put a soft cloth under the face so it doesn't get scratched, and check the pin at the other end while I'm at it.
+> If the old pin turns up at the hotel, should I put it in my bag as a spare? I might find it when I shake out the sleeve of my jacket.
+< Bring it by if you're unsure. If one small end no longer springs back, don't reuse it. For now, try the watch on and gently pull the strap once to check that both ends stay seated.
+? What part is probably missing? | A spring bar.
+? Which shape of pin does this watch take? | A straight pin.
+! Ask the repairer to check the other end of the strap as well. | Could you check the pin at the other end too?
+
+# guesthouse-games | Guesthouse games | 民宿桌游
+@ guesthouse-games-puzzle-missing-piece-record-tray-storage | 民宿拼图没拼完，能留到明早吗？ | Leaving a Puzzle in Progress at a Guesthouse | 分清可留的托盘、姓名卡和发现缺片如何登记。
++ a puzzle in progress | 没拼完的拼图
++ slide it onto the tray | 把它平移到托盘上
++ a missing piece | 缺失的一片
++ label it with your room number | 标上房间号
+> We started this puzzle after dinner, but the lights in the lounge go off at ten. Do we have to put all the pieces back tonight, or is there a way to keep what we've finished?
+< You can leave a puzzle in progress on one of the flat trays. Take a tray from the shelf under the window. The deep ones by the door are for breakfast dishes, so they stay downstairs.
+> This part is quite large. If I lift it, the corners will come apart. Could I slide it onto the tray instead? The table has a cloth, and I don't want the pieces to get caught on it.
+< Put the tray next to the edge and move the finished section on its backing board. The board should lift the puzzle above the cloth. Keep unjoined pieces in a small paper cup so they can't slide off.
+> Do I write my name on the box or on the tray? We go out early tomorrow and probably won't sit down to finish it until after the morning walk.
+< Put your room number on a card at the front of the tray. I'll keep it in the cupboard until noon. Leave the box with the tray so nobody starts the same puzzle on another table.
+> There may be one piece missing from the top edge. I don't want the next guests to think we lost it. Should I count every piece now, or just mention it when we bring the tray back?
+< No need to count tonight. Put a note in the box if you finish and it's still missing. Write where the gap is, such as top edge near the blue roof. We'll check underneath the shelf tomorrow.
+? Which trays are used to keep an unfinished puzzle? | The flat ones under the window.
+? Until when will the tray be kept? | Until noon.
+! Ask where to leave a note if a corner piece is still missing. | Where should I leave a note about a missing corner piece?
+
+# travel-wash | Packing wash items | 旅行洗漱
+@ travel-wash-shampoo-bar-tin-draining-insert-damp-packing | 固体洗发皂还湿，装盒前怎么处理？ | Packing a Damp Shampoo Bar for the Next Stop | 找可取出的沥水托，确认途中与到店后怎么放。
++ a shampoo bar | 固体洗发皂
++ a draining insert | 沥水托
++ wipe the tin dry | 把盒子擦干
++ leave the lid ajar | 把盒盖留一条缝
+> This shampoo bar has to go back in my bag before checkout. It stuck to the bottom of its tin yesterday. There's a raised piece inside this other tin. Is that for the bar to sit on?
+< Yes, that's a separate draining insert. Set the bar on top so it doesn't sit in water. You can lift the insert out by the little tab along the short side when you need to wipe the tin dry.
+> The bar is still quite wet after my shower, and the taxi will be here soon. Would wrapping it in a hotel tissue stop it sticking, or would the paper just get soft and tear?
+< Don't wrap it in tissue. Dab the bottom with a clean cloth, then lay it on the insert. If there's water left in the tin, pour it out before you close the lid for the ride.
+> The lid on this tin seems loose on one side. Could I carry it slightly open so air can get in? It will be in an outer pocket beside my phone charger.
+< Close it fully for the journey and put it in the wash bag, away from the charger. At the next hotel you can leave the lid ajar until the bar dries. This tin isn't a sealed bottle.
+> When I get there, can I set the bar and its insert on the bathroom shelf together? The shelf is narrow, so I'd rather not leave the whole tin beside the tap overnight.
+< Use the insert over the soap dish and set the tin on a dry shelf. Keep the bar out of the shower spray, or it may stay damp all night.
+? What keeps the bar above the water? | The draining insert.
+? Where should the tin go for the ride? | In the wash bag, away from the charger.
+! Ask how to lift the insert out without pushing on the bar. | Where do I lift the insert so I don't have to press the bar?
+
+# weather-station | Visitor weather stations | 气象观测站
+@ weather-station-rain-gauge-bottle-scale-daily-reading | 观测站的雨量筒为什么不能用手拿起来看？ | Reading a Rain Gauge at a Visitor Station | 认准当天读数和演示筒，分清记录与倒水。
++ a rain gauge | 雨量筒
++ at eye level | 与视线齐平
++ the daily reading | 当日读数
++ the practice gauge | 练习用的量筒
+> The guide said we could record how much rain fell here last night. I see two clear tubes on the fence and a notebook under the roof. Is either tube all right to read for the visitor record?
+< Use the taller tube with the blue ring. That's our working rain gauge. The short tube is for practice. It's on a low rail so children can try reading it with water from a jug.
+> The water is a little below the ten line. From above, it looks almost on the line. Could I lift the tube up to read it at eye level, or should I move to the other side?
+< Leave it on the fence and lower your head until you're looking straight at the level. Read the scale on the front. If you lift the tube, the water moves and the reading may change.
+> I can see nine now. The last number in the book is twelve, with today's date already next to it. Should I replace that number or add mine to the bottom of the same page?
+< Use a new row in the visitor column and write the time as well. The number in the staff column was taken early this morning before the gauge was emptied. It records a different part of the day.
+> My nephew would like to pour out our nine after we write it down. Can he empty the tall one, or is it better to let him try with the practice tube?
+< Use the practice tube only. We'll empty the working tube at the next scheduled reading. Your nephew can pour the practice water into the bucket marked Return Water, not onto the steps.
+? Which tube gives the official reading? | The taller tube with the blue ring.
+? What should you write with the reading in the visitor column? | The time.
+! Ask how to see the water line without moving the tube. | Where should I stand to read the water without moving the gauge?
+
+# photo-booth | Photo booths | 旅行自助拍照亭
+@ photo-booth-double-strip-separate-output-ready-light | 拍照亭只出来一条，第二张去哪儿拿？ | Finding Both Photo Strips at a Photo Booth | 确认取片口、完成灯，以及忘拿时的查找线索。
++ a photo strip | 一条连拍照片
++ the pickup slot | 出片口
++ wait for the green light | 等绿灯亮
++ the session number | 本次拍照编号
+> We paid for two strips and finished the four pictures. One strip came out near my knee, but nothing else has arrived. Did I choose one copy by mistake, or does the second copy come out later?
+< There are two pickup slots on this booth. The one inside is for the first strip. Look for the smaller slot on the outside wall, below the screen. That's where the second strip comes out.
+> I saw that slot, but there is a clear cover over it. I don't want to pull it if it's meant to stay closed. The light above it is still orange and the screen says printing.
+< Wait for the green light. The cover opens on its own when the strip is ready. If you lift it early, it might bend the paper. There is a small ledge to catch the strip.
+> My friend already took the first strip to our table. If I walk away before this one comes out, will I need to scan our receipt again to print another copy?
+< You don't need another print yet. If it is left in the slot for two minutes, the attendant clears it and puts it in the lost-print tray. Show the session number on the receipt, not the time on your phone photo.
+> There are pictures from two booths in this area. If we have to come back later, is the booth number on the receipt too? Both of them have the same blue curtain.
+< Yes, it is at the top next to the date. This is booth three. Keep the receipt until you have both strips; the booth number helps the attendant look in the right tray.
+? Where does the second strip come out? | In the slot below the screen on the outside wall.
+? Which number identifies their photo session? | The session number on the receipt.
+! Ask the attendant to check the lost-print tray without charging for another print. | Could you check the lost-print tray before I pay for another copy?
+
+# mobility-shop | Travel mobility shops | 旅行助行用品
+@ mobility-shop-cane-tip-worn-rubber-size-station | 手杖底下橡胶垫磨了，到店怎么配？ | Replacing a Worn Rubber Tip on a Walking Cane | 区分新旧胶头、量手杖外径、确认店员装好。
++ the rubber tip | 橡胶脚垫
++ the outside diameter | 外径
++ seat it all the way | 完全套到位
++ keep the spare dry | 备用件保持干燥
+> The rubber at the bottom of my walking cane has split down one side. I brought the piece that came off, but it doesn't have a size printed on it. Is that enough to find a replacement?
+< We'll measure the outside diameter of the cane itself. Old rubber can stretch, so I won't use the split tip as a guide. Please sit here while I take the cane to the measuring counter.
+> The shelf has two black tips that look the same from above. One tag says indoor, and the other has a picture of a wet path. Which is the right one for walking around town today?
+< I'll show you the outdoor one in your size. Its base is wider. Let me fit it at the counter and make sure the cane seats all the way in. Don't walk on the split tip again.
+> Could I try how it feels before buying a second one to carry? The floor near the door is wet, and I don't want to test it in the entrance while people are coming in.
+< Use the dry mat beside the counter and take a few steps while I'm here. If it doesn't feel steady, stop and tell me. The spare can stay sealed in its bag until you need it.
+> Where should I keep that spare? I have a side pouch for my wet umbrella, and the main bag is already full. I don't mind carrying it in my coat if that's better.
+< Keep it dry in your coat or the inside of the bag. I'll circle the size on your receipt too. If you need another later, show that number instead of taking the new tip off to measure.
+? What does the shop measure to choose a tip? | The outside diameter of the cane.
+? Where can the traveler test the newly fitted tip? | On the dry mat beside the counter.
+! Ask a clerk to fit the tip before you try it. | Could you fit the tip before I try walking with it?
+
+# inn-room | Historic inn rooms | 老旅馆房间
+@ inn-room-draft-stopper-window-sill-door-safety | 老旅馆窗缝漏风，布条应该放哪边？ | Using a Draft Stopper in an Old Inn | 分清窗台布条与门下用法，确认不挡暖气和关窗。
++ a draft from the window | 窗缝吹进来的风
++ a draft stopper | 挡风布条
++ along the sill | 沿窗台放
++ keep the vent clear | 别挡通风口
+> There is cold air coming through the bottom of the window in our room. I found a long cloth roll on the chair. Is it an extra pillow, or is it meant to go along the window sill?
+< It's a draft stopper for the window. Put it along the inside sill with the soft side against the bottom of the frame. It should sit flat; don't wedge it between the pieces of glass.
+> The window handle is turned to the side, and I can still feel a little air at the corner. Should I try turning it farther, or is there a second latch somewhere on the other side?
+< The handle should point down when the window is closed. If it won't turn easily, leave it and tell us. The part on the other side is a painted hook from the old shutters, not a latch.
+> My friend wants to put the spare roll along the bottom of the room door too, because we can hear people walking down the hall. Is that allowed, or do you need a gap under the door?
+< Use the roll only at the window. Keep the space by the door clear. For hallway noise, I can offer a room at the end of the corridor after breakfast, but nothing is free there tonight.
+> We'll stay here tonight. The window is above the heater, and I can see a narrow opening at the back of the sill. Should the roll cover that opening as well to stop the cold air?
+< Keep the vent clear. Set the roll closer to the window frame so it doesn't touch the heater. If the room is still cold in half an hour, call the desk and we'll come check the window.
+? What is the cloth roll on the chair for? | Stopping a draft at the window.
+? When might a quieter room be available? | After breakfast.
+! Ask for help if the window handle won't turn down. | Could someone check the window? The handle won't turn down easily.
