@@ -1,0 +1,143 @@
+# street-fair | Street events | 旅行活动
+@ street-fair-reusable-cup-return-any-green-window | 街市买饮料：押金杯能换摊退吗？ | Returning a Deposit Cup at a Street Fair | 听清活动杯与私人杯的区别、归还范围和退款方式。
++ cup deposit | 杯子押金
++ return window | 归还窗口
++ the festival logo | 节庆标志
++ no receipt needed | 不需要小票
+> I bought this lemonade by the music stage, and the price board said there was a deposit for the cup. We're heading out through the garden exit. Do I have to go back to the lemonade stall for my money?
+< No, any green return window at this fair can take that cup. Look at the bottom: the little sun is this year's festival logo. The canvas stalls sell drinks, but they don't all handle returns when they're busy.
+> My friend has a cup the same size from a coffee truck outside the fair. Hers has a tree printed on it. Could we return both together, or would they send us to separate places?
+< The tree cup goes back to the truck. It isn't part of our deposit system. For the sun cup, pour any leftover drink into the small sink by the window first. You can leave its lid on after that.
+> I paid for the drink and cup with one tap. I can find the charge on my phone, but I don't have a receipt. Will they need me to tap the same card to put the deposit back?
+< Not at this event. The return window gives you two euros in cash for each festival cup. No receipt needed. Keep hold of the cup until you reach the staff rather than dropping it in one of the recycling bins.
+> Is the window actually outside the gate? I'd like to return it just before we leave. I don't want to go out, find that it's on this side, and then have to buy another entry ticket.
+< It's inside, just to the right of the garden gate. The green sign faces into the fair. Return your cup there before you go through, then keep walking straight out to the bus stop.
+? What do you look for on a cup from the fair? | A little sun on the bottom.
+? How does the window repay each deposit? | It gives you two euros in cash.
+! You bought your drink by a food tent but are leaving from another gate. Ask if you can return the cup there. | Can I return this festival cup at the green window by that gate?
+
+# hotel-breakfast | Hotel routines | 住宿沟通
+@ hotel-breakfast-jam-shared-toaster-gluten-free-separate-table | 酒店早餐：无麸质面包该用哪台烤面包机？ | Finding the Separate Toaster at Breakfast | 不只确认面包成分，还问清烤机和工具是否共用。
++ regular toaster | 普通烤面包机
++ crumbs from other bread | 其他面包的碎屑
++ a sealed pack | 一包未拆封的食品
++ a clean pair of tongs | 一把干净的夹子
+> I found the gluten-free bread on the breakfast list, but there are only rolls in the basket. I have to avoid even crumbs from other bread. Is there a place to toast a separate slice without putting it in that big machine?
+< Yes. Please leave the basket and the regular toaster alone. We keep the gluten-free bread at the service desk in a sealed pack, and there's a separate small toaster behind the desk that only staff use for it.
+> Could I see the pack before you open it? I'm also wondering about the butter by the jam bowls. I saw someone take a knife straight from their toast and put it back on the butter plate.
+< Of course. I'll bring the pack over, and you can read the label. Instead of the shared butter, I can give you a sealed single portion with a wrapped knife. The large jam bowls are shared as well.
+> That works. I have a short bus ride after breakfast, so I don't need more than one slice. Is the small toaster free now, or should I get my fruit first and come back in a few minutes?
+< It's free. I'll use a clean pair of tongs and carry the toast out on its own plate. You don't have to wait here at the counter. Just tell me which table you're sitting at when you put your fruit down.
+> We're sitting at table six, beside the window. On our last morning we'll be leaving when breakfast starts. If we need the same thing then, would it be better to ask at the front desk the night before?
+< Yes, tell the front desk before nine tonight. They can set aside a sealed pack for you to take, but ask for it untoasted if you're leaving before the breakfast staff open this service desk.
+? Where is the separate toaster? | Behind the breakfast service desk.
+? What kind of butter does the staff member offer? | A sealed single portion.
+! You need a slice to take away before breakfast starts. Ask for an unopened pack. | Could you set aside a sealed pack for me to pick up before breakfast?
+
+# fossil-beach | Coastal nature | 户外参观
+@ fossil-beach-loose-stones-permission-photo-scale | 海滩捡到像化石的石头，能带走吗？ | Asking What Can Be Taken from a Fossil Beach | 区分松散石块和基岩，听清特殊发现该怎么记录和上报。
++ a loose pebble | 一颗松散的小石子
++ embedded in the rock | 嵌在岩石里
++ leave it in place | 留在原处
++ something for scale | 用来比大小的参照物
+> I found two stones by the old slipway. There's a tiny shell shape in a loose gray pebble and a much bigger spiral in the flat rock beside it. I'd like something small to take home. Are both off limits?
+< At this beach, you may keep one ordinary loose pebble from the shingle area by the steps. But don't chip anything that is embedded in the rock. The flat slab by the slipway stays where it is, even if you can see a crack in it.
+> The one I picked up came from the edge of that shingle area. If the gray pebble has a tiny shell print, is that still an ordinary pebble, or should I bring it here to let someone take a look first?
+< That kind of little shell is common here, so this one is fine. If you find something unusual, like a line of bones or a clear footprint, leave it in place and come back to this desk with a photo. Don't try to wash it first.
+> When I photograph the spiral, how can you tell how big it is? I don't have a ruler. I do have a coin and a paper map with the steps, the slipway, and the next bay marked on it.
+< Put the coin on the flat rock beside the spiral for scale, then take it away. Take a second photo from a few steps back so we can see the slipway and work out exactly where you were standing.
+> That makes sense. If I come back another day with my niece, can we join the guided walk without collecting anything? She likes finding shapes, but I'd rather not give her a bag and turn it into a race.
+< Of course. The guide points things out and carries a few examples for visitors to handle. The next walk meets at the top of the steps, not down by the slipway. Give us your name at the desk if you want two places.
+? What can the visitor pick up from the shingle area? | One ordinary loose pebble.
+? What should the second picture show? | The slipway and the location from farther back.
+! You see a fossil shape in a slab. Ask if you should leave it where it is and send a photo. | Should I leave it in place and bring you a photo?
+
+# theater-quiet | Theater visits | 演出观众服务
+@ theater-quiet-exit-intermission-side-aisle-return-ticket | 看戏想中途出去，选哪边才方便回来？ | Choosing an Aisle Seat for a Quiet Exit | 问清能离席的位置、中场前何时可返回和验票方式。
++ an aisle seat | 靠过道的座位
++ step out quietly | 安静地暂时离开
++ wait for a scene change | 等换场时再进
++ keep your ticket handy | 把票放在手边
+> There are two seats left in row H, one at each end. I sometimes need to step out for a few minutes in a long show. Which end would let me leave without walking between people or crossing in front of the stage?
+< Take H twelve, on the right as you look at the stage. The right-hand aisle leads to a padded door at the back. The left aisle also gets you out, but its door opens right beside the stage. That's our late entrance when the show isn't running.
+> If I need to go out before the break, can I come back through the padded door as soon as I feel ready? Or will I have to stand in the lobby until the interval, even if I'm only gone for a minute?
+< Tell our usher when you leave. They'll wait outside the door with you and let you back at the next scene change. Tonight there are two of those in the first half. If you leave during the last scene, you'll need to wait for the interval.
+> Would I have to show my ticket again? My partner has both tickets on one phone, and I'd rather leave the phone with her in case she wants to walk out later too.
+< Before the show, show the tickets to the usher at that door and ask for a return slip for H twelve. Keep the little paper slip handy. It won't get you in at the main doors from the street; it only works at the padded door on this floor.
+> Thank you. Is there a bench to wait on, or should I be ready to stand? I saw a chair on the map next to the right-hand door, but I couldn't tell if it's set aside for the usher.
+< There's a bench around the corner by the water tap. Sit there if you need to. Just stay where you can see the usher, because they won't call out loudly when the house lights are down.
+? Which seat is best for leaving quietly? | H twelve, on the right as you look at the stage.
+? When can the usher let you back in before the interval? | At the next scene change.
+! Your companion is keeping the phone with both tickets. Ask for a paper slip so you can return on your own. | Could I get a return slip for my seat? My partner is keeping the phone.
+
+# cable-car | Mountain sightseeing | 户外换乘
+@ cable-car-summit-round-trip-downhill-ride-use-lower-station | 缆车上山后走到中途站，还能坐回去吗？ | Riding Down from the Middle Cable-Car Station | 计划一段下山徒步时，确认中途上车、车厢停靠和末班时间。
++ a round-trip ticket | 往返票
++ the middle station | 中途站
++ change cabins | 换车厢
++ the last downhill cabin | 最后一班下山车厢
+> We've got return tickets to the summit, but after lunch we'd like to walk part of the way down and take the cable car for the steep last bit. Can we get back on at the middle station with these tickets, or are we tied to the summit stop?
+< You can board at the middle station on the return part of the ticket. It counts as your one trip down. Don't scan at the summit after lunch unless you mean to ride down from there. The scanner records that you've started the return.
+> The trail map shows a building with a lift symbol and another one with a little mountain bike next to it. Are those two sides of the same station, or do we need to keep walking past one of the buildings?
+< The bike symbol is the loading shed. Walk past it and look for the stone building with the blue roof. There's a down arrow over the lower entrance. Some people climb the steps to the uphill platform and have to come back down again.
+> Do all the downhill cabins stop there? We can be quite slow with photo stops, so if there are fewer chances to catch a cabin from there, I'd rather turn off the trail at the earlier fork.
+< Most stop, but check the board for a white stripe on the cabin number. A striped cabin stops at the middle station. The last downhill cabin you can board there is at four forty, even though cars are still coming down after five.
+> We'll aim for four fifteen. If it's foggy up there, we might just ride down from the summit instead. Would we need to trade these tickets at a desk, or can we decide once we've seen the weather?
+< You can decide later without changing the ticket. Just pick one station for the return and scan only when you actually board. If you choose the walk, keep the trail map open until you see the blue roof.
+? Which entrance leads to the downhill platform? | The lower entrance with the down arrow.
+? What's the last downhill time you can board at the middle station? | Four forty.
+! The clouds are low and your friend wants to skip the walk. Check if the original ticket still works from the summit. | Can we use these same tickets to ride down from the summit instead?
+
+# fish-auction | Working fishing ports | 参观和购物
+@ fish-auction-gallery-visitor-hands-no-retail-next-door | 渔港拍卖能参观吗？想买一条鱼去哪？ | Watching a Fish Auction from the Visitor Gallery | 分清参观者和买家入口、拍卖时的规矩以及散客怎么买。
++ a visitor gallery | 参观台
++ registered buyers | 登记过的买家
++ a whole crate | 整筐
++ a retail counter | 零售柜台
+> I came to watch the morning fish auction. There are two doors beside the ice machine, and everyone with rubber boots is going through the wider one. Should I follow them? I'd like to see the sale and maybe buy one fish for dinner.
+< Take the narrow door and go up the stairs to the visitor gallery. The wide door leads straight onto the wet floor for registered buyers and staff. From upstairs you'll be able to see the numbers on the crates without getting in anyone's way.
+> I have a small camera. Can I take a picture of the fish from the rail? I know I shouldn't use a flash, but is it all right to lift the camera above my head if there's somebody in front?
+< Keep the camera below the top rail during the sale. Please don't reach over or wave to get anyone's attention. If you want a higher angle, there's a raised step at the back of the gallery. You can stand on that once there's room.
+> About buying just one fish: do they sell a single small one at the end, or will all the trays go out through the loading door together? I don't have much room in the fridge at my apartment.
+< Downstairs, each bid is for a whole crate. But there's a retail counter in the next building with a green shutter. It usually opens twenty minutes after the final lot, and they'll sell you a single fish from that morning's catch.
+> I'll wait there afterward. If the fish is too big for my pan, can I ask at the counter for it to be cut into two pieces? I have a small cool bag but no proper knife back at the apartment.
+< Yes, tell them the size of your pan before they wrap it. That counter can cut it and put a little ice in a separate bag. The door by the green shutter has a line on the ground for customers, so don't wait in front of the loading door.
+? Which door leads to the visitor gallery? | The narrow door beside the ice machine.
+? When does the retail counter normally open? | Twenty minutes after the final lot.
+! You want one small fish, not a crate. Ask someone to point out the shop for individual customers. | Where's the retail counter if I just want one small fish?
+
+# miniature-railway | Model exhibitions | 室内亲子参观
+@ miniature-railway-museum-red-signal-operator-cycle-station-button | 模型火车按钮亮了，为什么不能马上再按？ | Taking a Turn at a Model Railway Display | 听懂一轮演示什么时候结束，以及哪个按钮由观众使用。
++ the visitor button | 观众可按的按钮
++ complete a circuit | 跑完一圈
++ a steady light | 常亮的灯
++ the reset switch | 复位开关
+> My son pressed the button at the front of the model railway. The little train went under the bridge, and now we can't see it. Another family is waiting. Do we press the button again to bring it out, or is it still running somewhere in the back?
+< It's still moving. The track goes behind the mountain and back through the glass station. The red signal by the tunnel looks like a stop sign, but on this model it tells visitors that the current circuit isn't finished yet.
+> When it gets to the glass station, should we tell the next child to go ahead? They may not reach the small button and there's a second switch lower down next to the box, nearer the floor.
+< Wait until the round light on the front button goes steady green. The train makes a short stop at the glass station first, then rolls into the siding. The lower switch belongs to the operator. Please don't use it to start the train.
+> All right. Is there a stool we can move over to the front? There's one by the window, but if we put it right across the entrance to the gallery there won't be room for a chair to get past.
+< Leave that stool by the window. There's a low blue step tucked under the railing on the left, right by the visitor button. Someone can press from there without standing in the walkway. Put it back under the rail when you're done.
+> What if the light never comes back on? I heard something click under the bridge just now. If the engine has stopped, should I tell someone at the ticket desk or just leave it for the next group?
+< Give it a full minute. If it still isn't green, tell the person at the model workshop desk, not the ticket desk. They'll check the train from the back and use the reset switch if they need it.
+? What shows that the next visitor can start the train? | A steady green light on the front button.
+? Where is the step for a shorter visitor? | Tucked under the rail to the left of the button.
+! The visitor button hasn't gone green for over a minute. Explain what happened to the worker at the model desk. | The train went behind the mountain, and the button hasn't gone green again.
+
+# skate-rink | Ice-rink rentals | 冰场租借
+@ skate-rink-blade-guards-bench-before-mat-ice-gate | 租来的冰鞋有刀套，要在哪里脱掉？ | Taking Skate Guards Off at the Right Place | 分清穿鞋区、橡胶垫与冰面，知道刀套要放哪和归还时怎么装。
++ blade guards | 冰刀保护套
++ the rubber mat | 橡胶垫
++ the ice gate | 冰场入口闸门
++ hook it over the heel | 从后端套住
+> We rented these skates at the desk. They came with long black covers over the blades. Is it okay to put the skates on here by the lockers, or should we carry them to the seats next to the ice?
+< You can put them on here, but keep the blade guards on until you reach the rubber mat. The strip of gray floor by the lockers is concrete. It would damage the uncovered blades and be slippery to walk on.
+> Is the rubber mat the black path all the way to the ice gate? I see a bench on it, but my friend is already at the gate. Can she take both covers off there without blocking people who are coming back?
+< Use the bench, not the gate. The black path is rubber, and that bench sits just off the busy part. Once the guards are off, you can walk from the bench across that path to the ice. Never step onto the ice with the guards still on.
+> Can we leave the covers under the bench? Mine look just like the ones the next group is holding. I'd rather not spend time searching for my pair when we come off the ice after the lesson.
+< Put them in a numbered cubby above the bench instead. You don't need a key. Use one cubby for each pair, and take a photo of the number if you want. The shelf beside the gate is for the instructor's own gear.
+> When I get back, the blades may have water on them. Do I put the covers straight back on at the bench? I don't want to carry wet skates across the lobby if the desk expects us to dry them completely first.
+< Wipe off the loose ice with the towel by the cubbies, then hook each guard over the heel before you cross the concrete. The rental desk will dry the blades properly after you hand the skates over.
+? Where should you remove the guards? | At the bench on the rubber path, not at the gate.
+? How can you find your guards after skating? | Remember the number of the cubby where you put them.
+! Your friend is wearing the guards at the gate, ready to step onto the ice. Tell them where to remove the guards and what to do with them. | Take the guards off at the bench and put them in a numbered cubby first.
