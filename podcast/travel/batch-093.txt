@@ -1,0 +1,143 @@
+# seaside-nature | Visiting a beach nature desk | 到海边自然中心咨询
+@ seaside-nature-empty-shell-or-inhabited-return | 沙滩捡到的贝壳，怎么确认里面没住客？ | Checking a shell before taking it home | 练习说明发现在何处，区分观察、归还和携带。
++ rock pool | 潮池
++ live snail | 活海螺
++ right where you found it | 就在原来捡到的地方
++ leave it behind | 把它留下
+> I picked up this little spiral shell beside the path to the beach. Something moved when I turned it over. I was going to keep it, but now I am wondering if there is a live animal inside. Can you have a look?
+< Set it down in this shallow tray for a minute. See that little dark plate closing the opening? That is part of the live snail. The shell may look dry on the outside, but it is not empty.
+> Should I put it in this bucket of water by the desk while I finish the other part of the trail? I picked it up near a rock pool, not out of the open sea.
+< The bucket is fresh water for cleaning the trays. Do not put it in there. Take it right back to the same rock pool edge and set it gently on the wet rock where you saw it.
+> I only have a small paper bag. Can I use it for the short walk back, or is it better to carry the tray? I can see the pool from the steps, so I will be back in a few minutes.
+< Take the tray and keep it level. Please bring the tray back to this desk afterward so the next visitor can use it. If you find another shell with the same little plate, leave that one where it is.
+> I would still like a small souvenir. Does this beach allow people to take any empty shells, or would you prefer I just photograph the ones I find on the path?
+< Here we ask visitors to leave all shells, even empty ones, on the beach. There is a little display of common shells by the exit. Take a photo there or photograph one right where you find it.
+? What showed the shell was occupied? | A dark plate closed the opening.
+? Where should the snail go back? | On the wet rock where it was found.
+! Explain to a beach volunteer where you found a living shell. | I found it beside this rock pool and think there is a snail inside. 
+
+# roller-rink | Renting skates abroad | 在国外租轮滑鞋
+@ roller-rink-quads-front-stopper-first-session | 第一次在轮滑馆租鞋，鞋头刹车怎么问？ | Understanding rental skates and the practice strip | 练习确认鞋型、训练区和更换鞋码的流程。
++ quad skates | 两排四轮的轮滑鞋
++ toe stop | 鞋头刹车块
++ practice strip | 练习道
++ snug at the heel | 后跟贴合
+> I would like to join the first session this afternoon. I have only used skates with all the wheels in one line. The pair on your counter has a rubber block at the front. Is that the type everyone wears here?
+< Those are quad skates, with two wheels on each side. We rent those in the afternoon. The block is a toe stop. If you are new to quads, ask the floor coach to show you how to use it before you join the main rink.
+> I would rather try the skates without other people passing me. I can see a red gate and a blue gate. Which gate gets me to a place where I can stand still and get used to them?
+< The blue gate leads to the practice strip, not the main rink. There is a rail along it. The coach usually stands near the middle of that strip at the start of a session, and it does not cost extra to ask for help.
+> These feel snug at the heel, but my toes touch the front even when I stand up straight. Should I loosen the laces first, or exchange them before I go through the gate? I do not want to leave marks if they are the wrong size.
+< Bring them back here for the next size before you go in. Keep your rental slip with you. Try the other pair on the rubber floor by the bench and check whether your heel lifts when you bend your knees.
+> My partner is coming in later and wants to take a quick video. Can they walk onto the practice strip in ordinary shoes to film, or should they stay outside the gate?
+< They can watch through the low barrier from the bench area. Ordinary shoes are not allowed on either skating surface. Tell them to stand back from the blue gate so people can come in and out easily.
+? Which gate leads to the practice strip? | The blue gate.
+? What should the visitor keep for a size exchange? | The rental slip.
+! Ask where to test the new size before entering. | Where can I try this bigger pair before I go onto the rink?
+
+# night-market | Eating at a night market | 在夜市吃饭
+@ night-market-shared-seating-table-marker-stall-delivery | 夜市拼桌，摊主怎么把菜送对？ | Using a table marker in a night market | 听懂共享座位和不同摊位的送餐、取餐方式。
++ shared table | 共用桌
++ table marker | 桌号牌
++ carry it yourself | 自己端
++ order number | 订单号
+> I ordered noodles at the first stall and want to get dumplings here too. The noodle seller gave me this green table marker. Can I put both orders under the same number so my friend and I can eat together?
+< You can sit at the same table, but we do not use the green markers. Those are only for the noodle stall. You collect dumplings here when we call the number on your receipt, then take them to your table yourself.
+> There is no room by the noodle stall. I saw an empty table under the orange lights near the drinks stand. Is that table for people buying drinks, or can anyone with food from the market sit there?
+< The tables under the orange lights are shared. The two small tables inside the drinks stand belong to that stall. Put your green marker upright at the edge of a shared table so the noodle server can see it from the aisle.
+> While I wait here for my dumplings, my friend can sit with the marker. If that table is taken before she gets there, can she move to the next one without telling the noodle seller again?
+< That is fine if she has not been served yet. The server looks for the green marker rather than a fixed number painted on a table. Just do not put it beside another green marker on the same table, or the server may ask whose order is whose.
+> My hearing is not great in this crowd. If I miss your call, is there a place I can check whether my dumplings are ready without interrupting everyone else who is ordering?
+< Look at the little screen above the pickup end, not the one above the cash box. Ready numbers stay there for a few minutes. If yours is on that screen, show your receipt at the end with the bamboo trays.
+? Who uses the green table marker? | The noodle stall.
+? Where are the shared tables? | Under the orange lights.
+! Ask if two orders from different stalls can be eaten together. | Can we sit at a shared table if our food comes from different stalls?
+
+# seed-swap | Joining a seed exchange away from home | 旅途中逛社区换种活动
+@ seed-swap-open-packet-local-sowing-label | 社区换种活动，没带种子也能参加吗？ | Reading the labels at a local seed swap | 学会问能不能参加、怎么看播种标签、能不能只做记录。
++ seed swap | 种子交换会
++ sow by | 最晚播种时间
++ growing notes | 种植说明
++ take a picture of the label | 拍下标签
+> I passed the garden and saw a sign for a seed swap. I am just visiting and have nothing to swap today. Can I still have a look? I would like to learn what people grow in the little plots here.
+< You are welcome to look. Anyone can watch and ask questions. The open green tray is for people who did not bring anything; the closed boxes on the other table are packets people set aside for named swaps.
+> The packet I can see has two dates. One says collected in September and the other says sow by April. Does that second date tell me when someone put it on the table, or when it needs to go into the soil?
+< The second date is a growing note. It is the latest month the gardener recommends putting those seeds in the soil here. It may be different where you live, so check what local gardeners say before you try it at home.
+> I leave the country tomorrow, so I will not put any seeds in my bag. Is it all right to photograph the packets and the planting notes? I could look for the same variety when I get home.
+< Please photograph the notes on the big board instead of the packets. Some packets have the gardener's phone number on the back. The board shows the variety, the recommended month and which bed you can see it in.
+> I see that the one I like is in bed seven. Can I walk over there by myself? I do not want to wander onto somebody's plot if there is a marked route for visitors.
+< Stay on the gravel path and look from the little wooden sign at the end of bed seven. It has a drawing of the mature plant. The gate beside the bed is for gardeners, not a way out for visitors.
+? Which tray is for visitors who did not bring seeds? | The open green tray.
+? Where should the visitor photograph the notes? | On the big board.
+! Ask how to see a plant without stepping onto the bed. | Can I see that variety from the path without going into the bed?
+
+# cat-cafe | Visiting a cat cafe on a trip | 旅行时去猫咖
+@ cat-cafe-resting-shelf-room-timer-swap | 猫都在睡，猫咖的半小时从什么时候算？ | Choosing when to start a cat cafe visit | 听懂休息区、计时起点和换到下一场的条件。
++ resting shelf | 休息架
++ let them come to you | 等它们主动靠近
++ session starts | 场次开始
++ move to the next slot | 改到下个场次
+> I booked half an hour in the cat room, and I am a little early. I can see two cats on the high shelf through the window. Are they on a break, or can visitors go up to them when the door opens?
+< The shelf is their resting area. Please leave the cats up there alone, even if they look awake. You can sit on the mat by the blue wall and let a cat come to you instead.
+> If we sit here longer and wait for them to wake up, does our half hour count from the time printed on the ticket or from the moment we actually go through the door? We have nothing else planned until dinner.
+< It starts at the time printed on your ticket. If you want to wait, I can move both of your places to the next slot at four thirty. There are two open places right now. Decide before your original slot begins.
+> Let's take the later slot. My friend already ordered a hot drink at the counter. Can she bring the covered cup into the cat room, or should she drink it while we wait for the new time?
+< Leave hot drinks in this front room, even with a lid. There is a little shelf with numbers under the clock. Put the cup on the number that matches your wristband if she wants to finish it afterward.
+> Can we just show the same paper ticket at the door when it is time? I do not want to get in the first group by mistake if someone calls our original time from the other room.
+< I will cross out the old time and stamp the new one in purple. Wait here until the staff member calls four thirty. You can also match the purple mark on the card by the door before entering.
+? When does the half hour normally start? | At the time printed on the ticket.
+? Where do hot drinks stay? | In the front room.
+! Ask to move two bookings to a later slot. | Could you move both our places to the four thirty slot?
+
+# street-portrait | Ordering a portrait at a street fair | 在街集请人画像
+@ street-portrait-two-people-one-sitting-photo-later | 朋友得先走，双人速写还能画在同一张纸上吗？ | Arranging a two-person portrait when one person leaves | 学会约定现场坐多久、参考照片角度和取画方式。
++ sit for a portrait | 坐着当画像模特
++ reference photo | 参考照片
++ head and shoulders | 头部加肩膀
++ keep it flat | 平放别折
+> My friend and I would like one of your pencil portraits on a single sheet. She has to leave for a museum tour in fifteen minutes. Do we both have to sit here until the whole picture is done?
+< For a head and shoulders drawing, I can start with her for the first ten minutes. Then she can leave and you can take this seat. I need to decide how close together to place you before she goes.
+> I have a photo of both of us standing by the river, but our faces are in shadow. Would it help to take another photo now? We want the drawing to look like we were both here, not like two separate passport pictures.
+< Take one from where I am sitting, with both of you facing this side of the square. The angle is more useful than a close shot of one face. I will only look at the photo on your screen, so there is no need to send it to me.
+> She would like to see the drawing before it goes into a bag, but the museum tour will not finish until four. Do you stay here in the afternoon, or should I pick it up and show it to her later?
+< I leave this spot at three. You can collect it yourself after twenty past two and ask me to leave the cover open. Then she can see the paper later without you having to take it out on the street.
+> It might rain on our walk back. Do you have a tube, or would rolling it make a crease? I only have a fabric bag with a bottle and a guidebook in it.
+< I can put it between two pieces of stiff card and into a clear sleeve. Keep it flat and carry the bottle in the other hand. If the sleeve gets wet, wipe it before opening it back at your hotel.
+? Who does the artist draw first? | The friend who has to leave.
+? What time does the artist leave this spot? | At three.
+! Ask to keep a pencil drawing flat for the walk back. | Could you put it between two pieces of card so it stays flat?
+
+# silent-disco | Trying a silent disco on a trip | 旅行时参加静音舞会
+@ silent-disco-headphone-color-channel-group-switch | 耳机亮不同颜色，是不是没在听同一首歌？ | Getting on the same channel at a silent disco | 分清耳机频道、音量和故障，约定两人一起换台。
++ switch channels | 切换频道
++ a steady light | 常亮的灯
++ volume wheel | 音量滚轮
++ spare pair | 备用耳机
+> My sister and I picked up our headphones at the festival tent. We are standing side by side, but she is dancing much faster than I am. Mine has a blue light and hers has a green one. Are we listening to the same music?
+< No, those lights show different channels. Blue is the older dance music and green is the faster set. There is also a red channel with slower songs. All three are playing at the same time in this tent.
+> I tried turning the wheel on the side, but it only made my song louder. Is there a separate channel button? I would rather not press and hold anything in case it turns the whole set off.
+< Press the small square button once each time you want to change channels. It is behind the volume wheel. The light will change color and then stay on. Leave the round power button alone while you are dancing.
+> If we want to switch together in the middle of a song, is there an easy way to check without taking our headphones off? She is wearing hers backward and cannot see her own light without a mirror.
+< Look at each other's lights and agree on a color first. If hers blinks quickly and goes out, that is different from changing channels. Bring that headset to this desk and we can give her a spare pair.
+> Do we need to stop dancing right when the last song ends and return them here? There is another table by the gate with a pile of headphones. I cannot tell if it is for people arriving or people leaving.
+< Return them to the gate table on your way out. That table is only for returns. Keep both pairs with you until you reach it rather than leaving them on the bench by the dance floor.
+? Which channel plays the faster set? | The green channel.
+? Which button changes the channel? | The small square button.
+! Ask how to get two headsets onto the same channel. | How can we set both headsets to the same color?
+
+# city-heat | Finding a cooling point in a city | 夏天旅行去城市临时降温点
+@ city-heat-misting-arch-bottle-refill-two-symbols | 广场喷雾能凉快，往哪儿接饮用水？ | Telling misting and drinking water apart | 用英语辨认图标、喷雾暂停规律和不淋湿设备的路线。
++ misting arch | 喷雾拱门
++ refill a bottle | 给水瓶续水
++ drinking-water tap | 饮水龙头
++ stand clear | 站到范围外
+> I saw the temporary cooling point on the map and came over from the museum. There is a metal arch spraying water and a little tap beside it. Can I refill my bottle here, or is the water only for cooling off?
+< Refill it at the blue drinking-water tap by the benches. The silver fitting by the arch is for staff to connect the spray hose. The blue tap has a picture of a bottle above it instead of a cloud.
+> I have a camera hanging around my neck. If I walk to the bench along the stone path, will I pass through the spray? I want to wait for my friend there without getting the camera wet.
+< Take the longer path behind the planters. The short stone path cuts right through the arch. If there is a breeze, keep the planters between you and the spray until you are level with the blue tap.
+> It has just stopped spraying. My friend is still on her way, and I want to tell her how long she should wait at the arch. Is the system off for the afternoon, or does it turn itself back on in a minute?
+< It runs for thirty seconds and then pauses for two minutes. The little white light stays on during the pause. If that light goes dark, check the notice by the benches before telling her to wait.
+> We are meeting a guide here later. Can our group stand under the arch when it is between sprays, or should we choose somewhere nearby with enough shade to wait without blocking the path?
+< Use the shade sail past the last bench. It is off the path and the guide can see it from the museum steps. Please leave the space around the arch clear so people can step out when the spray starts.
+? What picture marks drinking water? | A bottle.
+? How long is the pause between sprays? | Two minutes.
+! Ask for a route to the tap that avoids the mist. | How can I get to the drinking-water tap without walking through the mist?
