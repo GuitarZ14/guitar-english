@@ -1,0 +1,143 @@
+# glass-studio | Glass studios | 玻璃工坊
+@ glass-studio-color-in-hot-glass-cooling-pickup | 玻璃工坊刚做好的挂饰，今天就能带走吗？ | Collecting a Glass Ornament After It Cools | 听懂出炉颜色不是成品颜色，确认隔天领取与订单标记。
++ a cooling oven | 缓慢冷却炉
++ look orange while hot | 热的时候看着是橙色
++ collect it tomorrow | 明天取
++ the order number | 订单号
+> We watched the maker finish this small ornament and put it inside another oven. I chose blue, but the glass looked bright orange. Did I point to the wrong color on the card before the demonstration?
+< You picked blue. All the glass looks warmer while it's hot. That second oven cools it slowly, so it won't crack as it gets closer to room temperature. You'll see the blue clearly after it cools.
+> I thought the second oven was only for a few minutes. We have a train at six this evening. Is there any chance we could collect it on our way to the station?
+< Not tonight. The glass stays in the cooling oven until morning. If you're already leaving town, you can choose a ready-made blue ornament from the display instead, or ask the shop about sending yours later.
+> My sister will be here tomorrow, so it could be collected rather than sent. Can she bring a photo of my receipt, or will the person at the desk need the original?
+< A clear photo is enough, as long as we can see the order number and the blue square printed beside it. I'll write your sister's name on the pickup list now.
+> Will she need to come through the workshop door that we used today? She won't have a demonstration ticket, and the front of the building has two entrances that look almost the same.
+< Use the shop entrance next to the blue sign. Collection opens at eleven. She doesn't need to book a demonstration or pay again to collect the ornament.
+? Why did the hot glass look orange? | Hot glass looks warmer in color.
+? When does collection open? | At eleven the next morning.
+! Ask if a friend can show a photo of the receipt. | Can my friend collect it with a photo of my receipt?
+
+# guesthouse-screen | Guesthouse rooms | 民宿房间
+@ guesthouse-screen-window-mesh-track-not-latch | 窗子能开，纱窗怎么往回合？ | Closing a Separate Insect Screen at a Guesthouse | 分清玻璃窗与纱窗各自的滑轨，确认用哪个拉手。
++ an insect screen | 纱窗
++ the inside track | 里侧滑轨
++ a slim pull tab | 细小的拉片
++ leave a gap in the glass | 玻璃窗留点缝
+> The glass window opens, but when I slide it across, the mesh moves a little with it. I'd like to leave some air coming in without letting bugs into the room. Are they meant to be connected?
+< They're separate. The mesh goes along the inside track. There's a small felt strip between them, which can pull it a little when you slide the glass quickly. Hold the narrow frame, not the mesh itself.
+> I can see a large metal catch on the glass and a tiny plastic tab at the bottom of the screen. Which one should I use to close the mesh while the glass stays open a little?
+< Use the plastic tab on the screen. Slide it toward the wall until the soft edge touches the frame. You don't have to move the big catch unless you want to lock the glass.
+> I moved it, but there seems to be a little gap at the very top. The bottom looks completely shut. Should I push on the top of the screen to make it meet the frame?
+< Please don't push on it. That dark line is the seal on the frame. I can check it with you while the room is still light and tell you whether it really is open at the top.
+> Thanks. If we go out later, can I leave the glass open just a little with the screen shut? The room faces the lane and we might not be back until after dinner.
+< Please close and lock the glass whenever you go out. The mesh is just for insects. If you want airflow while you're away, use the little vent above the door, which stays open by itself.
+? Which tab moves the screen? | The small plastic tab at the bottom.
+? What is the dark line the guest sees? | The seal on the frame.
+! Ask how to leave the screen shut while the glass is open. | How do I close the screen without closing the glass window?
+
+# audio-headset | Exhibition audio equipment | 展馆讲解设备
+@ audio-headset-one-ear-pad-loose-replace-at-desk | 展馆耳机少了耳垫，是单耳模式还是坏了？ | Swapping a Guide Headset with a Loose Ear Pad | 确认双耳耳机配件缺失，并把已选讲解语言保留在原机上。
++ a loose ear pad | 松脱的耳垫
++ the audio player | 讲解播放器
++ keep the language setting | 保留语言设置
++ a padded headset | 带耳垫的耳机
+> I picked up an audio guide at the front desk. The left side of the headset has a soft pad, but the right side has a hard ring. Is that because it's set for listening with one ear?
+< No, both sides of that headset should have the same padding. The other pad may have come loose in the case. Let me swap the headset before you start the first gallery.
+> I've already chosen English on the player and found track seven. If you swap the headset, will I have to go back through the language menu and select the track all over again?
+< Keep the same player. I'll just unplug the headset and plug in another one. The player remembers the track and language even when there's nothing in the headphone socket.
+> This pair feels better. Is there a way to test both sides without playing track seven here? The sign by the desk asks visitors to keep the audio quiet near the entrance.
+< Use the headphone test under the settings menu. It says left and right at a low level. You can keep the volume where it is and close the test without changing your place on the tour.
+> Both sides work now. When we finish, does this new headset go back into the same numbered case? I see a matching number on the player, but there's no number on the headset.
+< Put them together in the case with the player's number. Hand the case to the return desk by the exit. You don't need to go back to the entrance to return it.
+? Why did one side feel hard? | The ear pad was missing.
+? Will changing the headset reset the language? | No, the same player keeps the setting.
+! Ask to test both sides at low volume. | Can I test both sides without turning up the volume?
+
+# tactile-stop | Accessible bus stops | 公交无障碍设施
+@ tactile-stop-braille-stop-code-not-bus-route | 公交牌上的盲文数字，是站号还是线路号？ | Using a Tactile Stop Code to Hear Bus Arrivals | 分清站点编号与线路号，听懂查询当站到车和临时停靠点。
++ a tactile label | 凸字标签
++ the stop code | 站点编号
++ enter the route number | 输入线路号
++ an audible arrival update | 语音到站提示
+> The bus shelter has a small plate with raised numbers, and there's a phone number printed below it. My friend uses Braille and is trying to find out whether this is where the number eight stops. Is that raised number the route?
+< That's the stop code. This shelter serves more than one route, so a single route number wouldn't tell you which stop you're at. The code tells the phone service where you are.
+> So if we call the printed number, should we listen for a menu that asks which bus we want first? The nearest shelter across the street looks almost the same as this one.
+< Enter the stop code first. Then you can enter the route number or listen to all arrivals for this side of the road. The stop across the street has a different code.
+> It says the eight is stopping at a temporary pole today. Is that still on this side? We can see a small notice by the shelter but the arrow points along the pavement, not across the road.
+< Stay on this side and go past the bakery. The temporary pole is next to the green bench. It doesn't have a raised label yet, so let me know if you'd like me to walk there with you.
+> We can get there, thanks. The phone says the bus is due in seven minutes. Will the driver announce which number it is when they pull in, even if the stop has changed?
+< These buses can make an outside announcement at a stop. If you don't hear it, ask the driver before getting on. The six also uses the temporary pole, and it goes the other way around the park.
+? What does the raised number identify? | The stop, not a single bus route.
+? Where is the temporary pole? | Beside the green bench past the bakery.
+! Ask whether the temporary stop is on the same side of the road. | Is the temporary stop still on this side of the road?
+
+# ceramic-gallery | Ceramic galleries | 陶瓷展售
+@ ceramic-gallery-fine-crackle-decoration-display-label | 陶杯表面有细纹，是装饰还是要换一只？ | Checking What a Crackle-Glaze Cup Is For | 询问釉面细纹的用途，以店家明确的装饰或饮用标记为准。
++ fine lines in the glaze | 釉面细纹
++ for display only | 仅供陈列
++ suitable for drinks | 可以装饮料
++ a loose tag | 单独挂上的标签
+> This pale cup has a pattern of tiny lines all over it. I like the look, but I'd like to give it to someone who drinks tea every day. Are the lines part of the design, or should I pick a different cup?
+< Those lines are part of the glaze on this display piece. The card under it says for display only. We have cups that are intended for drinks on the lower shelf, with a different label.
+> The lower shelf has a blue cup with lines on the outside and a smooth white inside. I can see two loose tags behind it. How can I tell which one goes with this cup?
+< Look at the small number on the base. This one is twelve. The tag marked twelve says suitable for hot drinks. The other tag belongs to the tall vase behind it, not to this cup.
+> That's the label I want. Can you include it with the gift, but leave the price off? The person I'm buying it for might think it's decoration if they see those lines and nothing else.
+< I'll add a small care card that has the maker's name and what the cup is for. The price is on the receipt, which I'll hand to you separately. You can put the care card inside the gift box.
+> Does the maker have a matching small plate that goes with this cup? I don't want to pick one just because it has the same shade of blue if it's supposed to stay on a wall.
+< The small plate beside the blue cup is meant for serving food. Its own card will tell you that. The hanging pieces are on the far wall and have hooks already attached.
+? What is the pale cup for? | It is for display only.
+? How can the customer match the blue cup to the right tag? | Use the number on the base.
+! Ask for the care card without the price. | Could you include the care card but leave out the price?
+
+# water-station | Bottle refill stations | 饮水补给点
+@ water-station-sensor-clear-bottle-hand-paper-flag | 透明水瓶放上去没出水，怎样对准感应区？ | Using a Sensor Refill Tap with a Clear Bottle | 辨认感应区与停用提示，确认透明瓶怎么放和何时换水台。
++ a bottle sensor | 水瓶感应器
++ a clear water bottle | 透明水瓶
++ the refill area | 水瓶加水区
++ the tap is out of use | 水龙头暂停使用
+> My bottle fits under the nozzle, but nothing comes out when I set it down. The screen above it is on, so I don't think the machine is off. Is there a button somewhere that I need to press?
+< This refill tap uses a sensor, not a button. Put the bottle closer to the back of the refill area. See the small black dot halfway up? That's what needs to see the bottle.
+> My bottle is clear, and it has a solid blue label around the middle. The label is facing me now. Would it help if I turn that side toward the black dot?
+< Yes, turn the blue label toward it and hold the bottle still. Center the mouth under the nozzle before you move it closer, so the water goes inside rather than down the side.
+> That worked in the small station. We also saw a taller refill point across the hall with a loose yellow card over the base. Is that card showing where to put taller bottles?
+< No, that card means the taller tap is out of use today. The next working one is by the big windows, past the lockers. It has more space if your companion has a taller bottle.
+> I'll tell them. When I take my bottle away, there's a little stream for about a second. Is that normal, or do I have to switch anything off before I go?
+< It'll stop by itself as soon as the sensor clears. If it keeps running, tell the help desk next to the windows. Don't put anything in the slot to try to stop it.
+? Which part of the clear bottle should face the sensor? | The solid blue label.
+? What does the yellow card mean? | That refill tap is out of use.
+! Ask where there is a working station for a taller bottle. | Is there a working refill tap with room for a taller bottle?
+
+# cottage-table | Holiday cottage furniture | 度假屋家具
+@ cottage-table-extension-leaf-in-side-cupboard | 度假屋餐桌想多坐两人，加长板藏在哪？ | Asking to Extend the Table at a Holiday Cottage | 分清加长板与普通隔板，听懂主人来帮忙和席位安排。
++ an extension leaf | 餐桌加长板
++ slide the ends apart | 把两端拉开
++ a matching wooden board | 一块同样木纹的板
++ put the table back | 把餐桌复原
+> Two friends are coming to eat with us at the cottage tonight. The dining table only seats four, but the picture in the house folder shows a longer one. Is this table different, or is there a piece you can add?
+< It's the same table. There's an extension leaf in the low side cupboard. It matches the wood on the table. Don't use the white shelf in the tall cupboard; that's for storing plates.
+> I see the board standing behind the folded tablecloth. It looks quite heavy. Should we put one person at each end, or is there a catch underneath that we have to release first?
+< Please leave it for me rather than pulling on it. There are two small locks underneath. I can stop by at five to release them, slide the ends apart, and fit the leaf for you.
+> Five is good. Are the two extra chairs in the hall the ones for the table? One looks a little lower, with a padded seat, and the other is a folding chair by the coat rack.
+< Use the folding chair and the one beside the hall mirror, which you may not have noticed. Leave the padded chair where it is. The extra places are at the sides once the leaf is fitted.
+> Should we put the table back the way we found it before we check out tomorrow? We're leaving early and may need to get the suitcases out around the end of it.
+< Leave it extended. I'll put it back after you go. There's a wider path to the door past the window, so take the suitcases out that way instead.
+? Where is the extension leaf? | In the low side cupboard, behind the tablecloth.
+? Who will put the table back? | The host, after the guests leave.
+! Ask if the host can fit the extension before dinner. | Could you fit the extension before we eat tonight?
+
+# street-chess | Public chess tables | 公园棋桌
+@ street-chess-rotating-board-white-square-right-corner | 公园的棋盘会转，怎么摆回开局方向？ | Setting Up the Board at a Public Chess Table | 听懂棋盘右下浅格、棋子借用方式及归还时不混入另一副。
++ a light square | 浅色格
++ the bottom right corner | 右下角
++ a quarter turn | 转四分之一圈
++ the piece tray | 棋子托盘
+> We borrowed chess pieces at the park kiosk, and this board is set into the table. It turns on a round base. When I sit on this side, there's a dark square in the bottom right corner. Have I taken the wrong seat?
+< The seat is fine. Turn the board a quarter turn so there's a light square in the bottom right corner. Your friend should get the same light square at their right-hand corner across from you.
+> It moved easily and now the corners look right. Does the board turn during the game too? There's a little thumb knob below the edge, and we don't want to move the whole position when we lean in.
+< Tighten that knob by hand once the board faces the way you want. It holds the base in place. Leave it gently tightened when you're done, so the next people can turn it without tools.
+> We have all the pieces, but there are two trays on the table. One has a painted number four, and the other is plain. Which tray belongs to the set from the kiosk?
+< Your set goes in the numbered tray. The plain tray is a spare for anybody bringing their own pieces. Keep your pieces in the numbered one so the kiosk can count them when you return it.
+> The sign says the kiosk closes at four thirty. If we finish ten minutes after that, is there a safe place to return the tray without leaving it on this table?
+< Bring it to the blue returns window by the park gate. Someone stays there until five. Let them know it's a full set from table four so they can mark it off the list.
+? Which color goes in each player's bottom right corner? | A light square.
+? Which tray should go back to the kiosk? | The numbered tray.
+! Ask where to return the set after the kiosk closes. | Where can we return the chess set after the kiosk closes?
