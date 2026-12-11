@@ -1,0 +1,143 @@
+# music-shop | Trying a loop pedal on a trip | 旅行时逛琴行
+@ music-shop-loop-pedal-blank-slot-demo-preserve | 试循环效果器，怎么不盖掉店里的示范？ | Using an empty slot to try a loop pedal | 听懂示范和空白槽区别、录制提示，以及试奏后怎么还给店员。
++ loop pedal | 循环效果器
++ empty slot | 空白存储位
++ record light | 录制指示灯
++ save the loop | 保存循环
+> I play acoustic guitar and would like to try a loop pedal while I am in town. There is already a short rhythm playing on the one by the counter. Is that something another customer recorded, or is it a shop example?
+< That is our example in slot one. Please leave it there. I can stop the example and switch this unit to slot three, which is empty. You can record a few bars into that slot without writing over the example.
+> I only want to hear what a simple chord pattern sounds like when it repeats. I do not need to save anything. How can I tell the pedal has started recording rather than simply playing an empty loop?
+< Watch the light beside the switch. On this unit it shows red while you are recording. When you finish the last beat and tap the switch again, that first pass ends and it plays the loop back to you.
+> If I start a second too late, I would rather try the same four bars again than add more notes on top. Do I have to remove the first try before I record it again?
+< Stop the loop and call me over. I can clear the unsaved attempt from slot three. Please do not touch the save button while we are testing. That will make it clear which memory we are working in.
+> Once I have finished, should I turn it off or switch it back to the example myself? I would like the next person to hear the same demo that was playing when I came in.
+< Tell me you are done and leave it on slot three. I will stop and clear the test, then switch it back to slot one. You can leave the guitar cable where it is for the next person.
+? Which slot is clear for the customer to try? | Slot three.
+? What color is the light while recording on this pedal? | Red.
+! Ask for an empty slot without clearing a shop demo. | Could you give me a blank slot to try without clearing your example loop?
+
+# print-workshop | Making a sun print | 旅行中的手作体验
+@ print-workshop-sunprint-test-strip-cloud-delay | 阴天还能做蓝晒体验吗？ | Trying a test strip at a sun-print workshop | 听懂小样与正式纸区分、曝光可信号和成品取回。
++ test strip | 测试纸条
++ exposure | 曝光
++ keep it still | 保持不动
++ drying rack | 晾干架
+> My friend booked us a sun-print session this morning. The pictures in the window look as if the paper turns blue. But the courtyard is cloudy today. Does that mean we should come back in the afternoon instead?
+< We can still try the courtyard. I will start with a small test strip, rather than guessing how long your large sheet needs. Keep the large sheet in its dark folder until we know what the light is doing.
+> I brought a leaf from the path outside. It has curled up at the edges. Can I use it on the test strip, or would that make it hard to see whether the paper is getting enough light?
+< Start with this flat paper shape on the strip. It makes an easy edge to compare. Use your leaf on the big sheet, under a clear cover, so the leaf stays still while you carry it outside.
+> Two groups have put prints on the long bench. If our patch of light disappears, may I move the board over to the other end where I can see a brighter patch on the ground?
+< Leave the board on the bench and tell me when the patch goes dark. I am timing your test. Moving the board halfway through would make it harder to compare the two results.
+> We have another visit right after this, but may be able to come back to the workshop later. Can we put the finished print straight into the folder when it has been rinsed?
+< Leave the damp print on the drying rack with your name beside it. Come back after two. If you have to leave before then, ask at the desk and we can give you a flat carrying board instead.
+? What should stay in the dark folder at first? | The large sheet.
+? When can they return for the drying print? | After two.
+! Ask where to put a damp print until pickup. | Where can I leave this print to dry until I come back?
+
+# dance-social | Joining a dance class | 旅行时参加舞蹈体验
+@ dance-social-beginner-rotation-lead-follow-tags | 单人来上舞课，跟谁搭档？ | Joining partner practice without a partner | 听懂领舞跟舞选择、换搭档信号和旁观方式。
++ lead | 领舞
++ follow | 跟舞
++ rotate partners | 轮换搭档
++ watch a round | 先看一轮
+> I signed up for the beginner dance class while I am in town. I am here alone. The people waiting outside seem to have come in pairs. Do I need to find a partner before the lesson starts?
+< No. We change partners during the practice. At the desk you choose whether you want to lead or follow for the first part. Take a green tag to lead or a white tag to follow.
+> My friend usually leads when we try this at home, but I would like to learn what the other person is doing. Could I start with a white tag and try leading later rather than choosing for the whole class?
+< Yes. Start with white and swap tags at the break if you like. Please make the change then rather than during a round, because the instructor uses the colors to line up both groups evenly.
+> I have not heard the music before. If I miss a step, I might want to watch for a minute. Would standing out for one round leave somebody without a partner for a long time?
+< Let the instructor know before we rotate. You can watch from the end of the line. One of our helpers can step in for that round, and you can rejoin when you are ready.
+> That helps. How will I know when to move to the next person? At the last class I attended, the signal was hard to hear once the music had started and everyone was talking.
+< Watch the instructor's hand. When the music stops and she raises one hand, the green group takes one place to the right. White tags stay in place. There is no need to move while the music is playing.
+? Which tag is for a follower? | The white tag.
+? Who moves right when the instructor signals? | The group with green tags.
+! Ask to watch one rotation before joining again. | Could I watch one round and then get back in line?
+
+# golf-range | Visiting a driving range | 旅行时体验高尔夫练习场
+@ golf-range-one-bucket-two-people-single-bay-mat | 两个人能共用一筐练习球吗？ | Sharing one bay at a driving range | 听懂击球位、球筐兑换和轮换站位。
++ driving range | 高尔夫练习场
++ hitting bay | 击球位
++ ball machine | 出球机
++ behind the line | 在线后面
+> We have never been to this driving range. There are two of us, and we only want to try a few swings each. Do we have to buy two buckets of balls if we share a single hitting bay?
+< One small bucket is fine for two people sharing a bay. The bay is booked by time, not by how many buckets you buy. Only one person should be in front of the safety line at a time.
+> The screen at the entrance shows several empty bays. My friend plays left-handed. Are the mats all the same, or should we choose somewhere where we can both stand comfortably?
+< Choose bay twelve. Its mat can be used from either side, and the basket stand can slide away from the swing area. The two bays by the wall have less room on the left.
+> I see a large number on the paper ticket, and there is a second number underneath. Which one goes into the ball machine? I do not want to use up a code meant for the bay door.
+< Use the short number printed below the bay number. Put the empty bucket under the slot before entering it. The machine drops the whole small bucket's worth at once, so keep the bucket in place until it stops.
+> If we finish early and still have balls left, can we carry them to another bay with a nicer view, or do they need to stay where we started? We are not planning to take them home.
+< Keep them in the bucket at bay twelve unless the desk moves your booking. When you are finished, set the bucket on the low shelf behind the safety line. The next person may have booked the other bay already.
+? Which bay is better for both players? | Bay twelve.
+? Which number goes into the ball machine? | The short number below the bay number.
+! Ask for one bay suitable for either hand. | Could we share a bay that works for both right- and left-handed players?
+
+# library-visit | Returning an oversized library book | 旅行时使用图书馆
+@ library-visit-oversize-book-return-afterhours-staff-cart | 大开本塞不进还书口，去哪儿还？ | Returning a large art book outside desk hours | 听懂归还权限、落地推车位置、留凭据。
++ return slot | 还书投递口
++ oversized book | 大开本图书
++ staff cart | 工作人员用的推车
++ check it in | 登记归还
+> I borrowed this large art book with a visitor card earlier this week. We are leaving town tomorrow morning. The return slot outside looks too narrow for it, and the lending desk sign says the desk has closed. What should I do?
+< Please do not force it through the slot. The desk is closed, but the building is open for an evening talk. A staff member at the entrance can take oversized books until the talk begins at seven.
+> There are two people near the entrance. One is selling tickets for the talk, and the other is standing beside a small cart. Do I hand the book to the person with the cart?
+< Yes, the staff member with the blue badge and the cart. Show your library card so they can scan the book under your name. The event volunteer cannot check it in at the ticket table.
+> I brought the cloth bag that came with the book, and I left the paper bookmark inside. Do you need either item to be returned with it, or should I take the book out first?
+< Keep the bag with the book, but take your own bookmark out before you hand it over. The cart has a flat lower shelf for large books, so the staff member can put the whole bag there without bending the cover.
+> Would it be possible to get a return receipt tonight? We will be on the road by the time the normal desk opens tomorrow, and I would like to have something that shows I handed it in.
+< Ask them for the small printed slip after the scan. It shows the title and the time it was checked in. Keep it with your travel papers until you have left town.
+? Who can take large books until seven? | The staff member with the blue badge and the cart.
+? What does the printed return slip show? | The title and the check-in time.
+! Ask for proof that you returned an oversized book. | Could I have a receipt showing that I returned this large book today?
+
+# ferry-overnight | Taking an overnight ferry | 旅行时坐夜船
+@ ferry-overnight-cabin-knock-breakfast-departure-buffer | 夜船快到港时，会叫醒客舱乘客吗？ | Arranging a cabin wake-up on an overnight ferry | 听懂船上叫醒服务、房卡外的早餐口令和下船集合提醒。
++ cabin | 客舱
++ wake-up knock | 敲门叫醒
++ arrival announcement | 到港广播
++ foot passenger | 徒步上下船的乘客
+> This is our first overnight ferry. We have a little cabin near the back and the boat gets in early. Is there a wake-up call, or should we set our phones and hope the alarm is loud enough?
+< There is an arrival announcement, but it can be quiet near the back. We can put you on the wake-up list for a knock at your cabin door. It is not a call to your phone.
+> Our ticket says the ship is due at six forty. We want time to pack and grab something warm to drink. Could the knock be about forty minutes before arrival, rather than just as everyone is leaving?
+< The cabin round starts at six. I will put cabin twenty-three on that round. If we arrive late, we still knock at six unless you ask us to take your cabin off the list tonight.
+> We are not bringing a car. If we go straight to the café first, do we have to get in line with drivers afterward, or is the way off the ship different for us?
+< Foot passengers wait in the lounge by the big window, not on the car deck. The crew will call foot passengers after the ramp is ready. You do not need to go down to the cars to find the exit.
+> Good. We have a breakfast voucher attached to our ticket, but the ticket is on my partner's phone. If she goes to the lounge while I pick up our drinks, will I need to have her phone with me?
+< Take this printed breakfast slip instead. It has your cabin number and two drinks marked on it. Give the slip to the café, then take your drinks back to the lounge before the crew calls you.
+? How does the wake-up service work? | A knock at the cabin door.
+? Where do foot passengers wait? | In the lounge by the big window.
+! Ask for enough time to pack before leaving a ferry. | Could you wake us early enough to pack before the ferry arrives?
+
+# stationery-shop | Testing a fountain pen | 旅行时买文具
+@ stationery-shop-fountain-pen-nib-postcard-paper-test | 钢笔在样纸上好写，明信片上也一样吗？ | Trying two nib widths on postcard paper | 听懂笔尖粗细、试写两种纸和干燥前如何拿。
++ fine nib | 细笔尖
++ medium nib | 中等笔尖
++ coated paper | 有涂层的纸
++ smudge | 把没干的墨迹蹭花
+> I would like to buy a fountain pen for writing postcards on this trip. The two pens in the case look the same from a distance. Is one finer than the other, and can I try them before choosing?
+< These are the fine and medium nibs from the same pen series. Try both on the plain pad here first. The medium line is wider, but the difference can look bigger or smaller depending on the paper.
+> On this pad, the medium one feels nice. The postcard I bought next door has a shiny back, though. May I test a small dot on a leftover card rather than marking the one I want to send?
+< Try the spare card with the grey edge. It has a coated surface like yours. Write a short line with each pen and give the ink a moment before testing whether it smudges.
+> The medium line looks darker, but I can still smudge it with my finger. I want to write a long address before I walk to the post office. Which of the two would you pick for the address?
+< I would use the fine nib for the small address box. It leaves a thinner line on this card, so there is space for the apartment number. I would still let the ink dry before stacking it against another card.
+> I will take the fine one. Could you leave both test cards on the counter for a moment? I would like to compare the dry lines before I add an extra pen for my friend.
+< Of course. I have written F and M beside the two samples on the plain pad, and the fine sample is the top line on the grey-edged card. Take a look again when the ink has dried.
+? Which nib does the seller recommend for the small address box? | The fine nib.
+? Which card matches the traveler's coated postcard? | The spare card with the grey edge.
+! Ask to try writing on scrap paper with a similar coating. | Could I try this pen on a scrap with the same coating as my postcard?
+
+# seaside-arcade | Playing an arcade game | 旅行时逛海边游戏厅
+@ seaside-arcade-blue-tokens-red-prize-ticket-credit | 游戏机和兑奖机要用不同代币吗？ | Choosing the right tokens at an arcade | 听懂代币、兑奖票和机器卡住时该怎么办。
++ token | 代币
++ prize ticket | 兑奖票
++ coin slot | 投币口
++ machine number | 机器编号
+> We have fifteen minutes before we meet our friends, and my son wants to try the little basketball game. The machine at the door sells blue tokens. Are those the same ones we need for the game?
+< Blue tokens start the basketball game. The red paper tickets are different. You get those as prizes from some games, then feed them into the counting machine if you want to save points for a prize.
+> I see a small number two beside the slot, but the screen says one game. Does it cost two tokens to start one game, or does putting two in mean we have to play two games?
+< Two tokens pay for one round, with one ball return and one timer. Let the first token drop before you put the second in. The green start button lights up when both have been counted.
+> If one token goes in but the green button never lights up, should I keep adding tokens? I do not want to pay for several rounds while trying to get the first one started.
+< Check whether the display shows one credit. If it does not show the token, stop and tell the attendant the machine number on the side. We can check the slot before you put in anything else.
+> After the game, if we win only a handful of tickets, could we keep them for another visit? We have a bus to catch and may not have enough time to choose a prize today.
+< Take them to the counting machine near the prize desk. It prints a small points slip you can bring back this week. Do not put the tickets into the blue-token machine by the entrance.
+? How many tokens start the basketball game? | Two blue tokens.
+? Where is the ticket counting machine? | Near the prize desk.
+! Tell the attendant a machine accepted a token without counting it. | This machine took my token, but the display didn't give me a credit. Could you check it?
