@@ -1,0 +1,137 @@
+# outdoors | Outdoor Activities | 户外活动
+@ outdoors-bike-valet-split-tag-back-gate | 夜市寄放自行车，散场后去哪儿取？ | Picking Up a Bicycle from a Night Market Valet | 听懂寄存凭条、关门时间和散场后的取车路线。
++ claim tag | 取车凭条
++ keep your half | 留着自己那一半
++ last collection | 最晚取车时间
++ rear gate | 后门
+> Hi, can I leave my bicycle here while I go around the night market? I've brought a lock, but all the racks along the street look full. I don't want to leave it against a fence if it might block one of the food stalls.
+< Yes, this is the bike valet. I'll tie one half of a numbered tag to your handlebars. Keep the other half with you. You don't need to lock the bicycle inside our fenced area, and you can take any loose bags with you.
+> Does the ticket have to stay dry? There's a good chance of rain, and the pocket on the outside of my jacket isn't waterproof. I can take a picture now if a photo is enough to get the bike back.
+< Keep the paper in an inside pocket. A photo can help if the tag gets damaged, but we ask a supervisor to check it. The normal pickup is quicker: show your half, and we'll match it to the half on the bike.
+> The concert ends around nine thirty. Will I be able to get back in through this entrance then? This is the first time I've come from the riverside, so I'm not sure which gates stay open after the audience leaves.
+< After nine, pickup moves to the rear gate by the green fence. Walk past the public toilets and turn left at the flower stall. The bike area stays staffed until ten, even after the market stalls have started packing.
+> So the entrance here closes earlier, but I still have until ten to pick up my bike. Is there any charge if I bring the claim tag and collect it at the other gate?
+< No, the service is free at either gate. Before you leave, turn on your front light. The rear lane is open to pedestrians as well, so please walk the bike all the way to the main road.
+? What time is the last bicycle pickup? | Ten.
+? Where does pickup move after nine? | To the rear gate by the green fence.
+! Ask what to do if your ticket tears and you only have a photo. | My claim tag tore, but I still have a photo. Could a supervisor check it for me?
+@ outdoors-disc-golf-loan-first-tee-lost-disc | 第一次玩飞盘高尔夫，去哪儿开球、丢盘怎么办？ | Borrowing a Disc at a Park Course | 听懂起点标志、行人优先和遗失飞盘的处理方法。
++ tee sign | 开球区标牌
++ wait until the path is clear | 等路上没人再投
++ go around on the path | 沿小路绕过去
++ hand it in | 交到工作人员手里
+> Hi, we saw people throwing discs into metal baskets at the park yesterday. We'd like to try one short round before lunch. Neither of us has played before, and we don't have anything to throw. Is the disc shown on the sign available to borrow?
+< Yes. At the visitor hut you can borrow one disc each for free. Start with these softer ones. The orange ones are easier to spot in the grass, so I'd take those today instead of the green ones.
+> Thank you. We walked past two baskets on the way here, but I couldn't work out which was the first. Do we start beside the big park map or somewhere else? We don't want to get between people who are already playing.
+< Go past the map to the blue tee sign by the drinking fountain. That's hole one. The basket you passed near the entrance is the last hole. At the start, look both ways, because a footpath crosses between the tee and the basket.
+> If someone is just walking through, do they stop and wait for us to throw, like on a sports field? There seem to be a lot of people with dogs, and I don't think they all know a game is going on.
+< You wait, not them. Throw only when the path is clear. If your disc goes into the rose bed, don't climb through the plants to get it. Go around on the path and see whether you can reach it from the edge.
+> And if we can't, do you want us to leave a note? The person in front of us said they found a disc under a bench. It has initials on it, but there's no phone number.
+< Tell us which hole it was, and we'll look when the course is quiet. You can hand a found disc in here. Bring the borrowed discs back to this hut before noon; the bin next to the map is for litter, not for returns.
+? What colour discs does the worker recommend? | Orange.
+? Where is the first tee? | By the drinking fountain, at the blue sign.
+! Ask where to hand in a disc you found on the fourth hole. | I found this disc on hole four. Should I hand it in at the visitor hut?
+@ outdoors-gorge-rope-bridge-green-disc-one-direction | 峡谷吊桥口的圆牌转绿了，所有人都能走吗？ | Taking Turns on a Footbridge Over a Gorge | 分清对岸来人和本岸放行的信号，问清队伍在哪里等。
++ our side of the bridge | 吊桥的我们这一侧
++ turn the disc | 把圆牌转过来
++ behind the painted line | 在地上画的线后面
++ wait for the whole group | 等整组人都过去
+> Excuse me, the small disc by the bridge has just turned green, but I can see people walking toward us. Does green mean I can go now? The sign is in another language, and I don't want to step onto the bridge in the wrong direction.
+< Look at the large disc on this post, the one beside you. That is the signal for our side. The small green one you saw is across the gorge. From here you can see both signals, but you only need to follow the one on your side.
+> Our disc is still red. There's a white line across the path and a little space with a bench off to the right. Shall I wait right behind the line, or stand in the space beside the bench?
+< Wait in the space by the bench until the group from the far side has passed. People coming off the bridge need the middle of the path. Once the last person is clear, I'll turn our disc. Then you can move up to the painted line.
+> My friend is still taking a picture at the view point. If our signal changes before she gets back, can I go first and have her join me on the bridge? We're planning to stop halfway for a photo anyway.
+< I'd cross together on the next turn. Please don't stop halfway: this bridge is too narrow to pass someone comfortably. There's a wider platform on the other side where you can take a picture without holding anyone up.
+> Got it. If we let people behind us go first, where should we stand so nobody thinks we're next? And should we follow them if our disc is still green when my friend comes down?
+< Stay beside the bench and tell me you're waiting for someone. Don't follow a group after it has set off, even if the disc hasn't turned yet. I'll let you know when the next group can leave, and I'll make sure you two are together.
+? Which disc should you follow? | The large disc on the post on your side.
+? Where can you take a photo without blocking the bridge? | On the wider platform across the bridge.
+! Your friend hasn't reached the line. Tell the attendant that you'll wait for the next group. | I'm waiting for my friend. Can we go together with the next group? We'll wait beside the bench.
+
+# heritage | Heritage and History | 历史文化
+@ heritage-cemetery-map-plot-row-same-surname | 墓园里遇到同姓纪念碑，怎样找对位置？ | Finding the Right Memorial Plot | 听懂地块、排号与同姓记录的区别。
++ plot number | 地块编号
++ from the path | 从小路上数
++ maiden name | 婚前姓氏
++ stone marker | 石质标记
+> Good morning. I'm trying to find the memorial for my great-grandmother. I wrote down her name from a family letter, but there are two people with the same surname on this map. I would rather ask before leaving flowers at the wrong place.
+< Of course. Use the year and the plot number as well as the surname. Do you have the year from the letter? The woman by the chapel has the same surname, but she died almost thirty years later.
+> The letter says May nineteen thirty-two, but it also gives a different first name than the one in our family book. The letter calls her Annie, while the book has Ann. Is it possible they are still the same entry?
+< Quite possibly. We have one Ann in that year, with Annie written in brackets and her maiden name listed underneath. The map is marked B, row four, plot twelve. Start from the lower path, not from the chapel stairs.
+> Is row four easy to spot? The photograph I've seen is an old black-and-white one, and most of the stones in that picture look the same height. I don't think I can use the photograph to tell the rows apart.
+< There's a low square stone marked B at the start of the path. Walk past the first three rows and turn right at the fourth opening. Plot twelve is between two small trees. Please stay on the path while you're checking names.
+> That helps a lot. Can I leave these flowers in the paper they came in? There is a strong wind this morning, and I'd rather not leave anything behind that might end up over in a different plot.
+< Take the paper off and use the small holder if the plot has one. There's a recycling bin by the chapel stairs for the wrapping. You're welcome to take a photo for your family once you've checked the name and the date.
+? From which path should the visitor count the rows? | From the lower path.
+? What should the visitor take off the flowers? | The wrapping paper.
+! Ask whether the initials on a stone match the entry in the record book. | Could you check whether these initials match the entry in your record book?
+@ heritage-letterpress-workshop-backwards-type-proof-date | 手摇印刷体验里，字块为什么是反的？ | Checking a Proof at a Letterpress Workshop | 不在字块上猜正反，先看试印确认拼写和日期格式。
++ a proof on scrap paper | 用废纸试印的一张样稿
++ mirror image | 镜像、左右反过来的样子
++ spell the month out | 把月份用单词写全
++ the right way round | 方向正确、不是反的
+> Hi, I booked the short letterpress session. I want to print “A day in York,” with the date below. The letters on the tray look backwards. Should I turn them around?
+< Leave them as they are for now. The raised face of each letter is a mirror image. Once we press ink onto the paper, it reads the right way round. We'll print a proof on scrap paper first, so you can check both lines before we touch your good card.
+> I wrote five, seven for the date. I mean the fifth of July, not the seventh of May. Can we write it so nobody reads the month wrong?
+< Yes, “5 July,” with no year. It will fit on the second line. Do you want the words on the top line centered or set to the left?
+> I'd like both lines centered. On this first proof, the date looks right, but “York” is a little close to the word before it. Is there a way to give it more room without making the letters smaller? I like how easy the large letters are to read.
+< We can add a thin space between “in” and “York.” A space block sits below the faces of the letters, so it leaves a gap without putting a mark on the paper. Then we'll print one more proof to make sure the full line is still centered.
+> The second proof looks much better. I only need one copy. Can I put it straight in my envelope, or should I leave it flat for a while?
+< Use this flat card carrier for the first ten minutes. Keep the printed side up and don't let the card rub against your bag. Then it can go in your envelope.
+? Why do the letters look backwards on the tray? | The raised letter faces are mirror images, so they print the right way round.
+? What will the instructor put between “in” and “York”? | A thin space block that won't leave a mark.
+! Ask to spell out a date and check it on a proof before printing the final card. | Could we write the month out, please? I'd like to check it on a proof before we print the card.
+
+# attractions | Attractions and Visits | 景点参观
+@ attractions-whispering-gallery-opposite-wall-position | 回音廊怎么站，轻声也能被另一端听见？ | Trying the Whispering Gallery | 听懂石墙定点站位、墙面朝向和安静测试的方法。
++ across the gallery | 在长廊的另一边
++ face the wall | 面向墙壁
++ sound carries | 声音能传出很远
++ take turns | 轮流
+> Hi, is this the room on the map that says “whispering gallery”? My friend and I tried talking across the middle, and it just sounded like any other big room. We must be standing in the wrong places.
+< That's right. Look for two brass circles beside the curved wall, one by the window and one by the far door. One person stands at each circle. The effect is much clearer there than in the middle of the floor.
+> Do we face each other when we speak? The circle by the window is a little behind the bench, so once I stand there, I can't see my friend's face without turning my whole body around.
+< Face the wall, not your friend. Speak softly in its direction, without touching it. Your friend should lean slightly toward the wall at the other circle. Try a short word like “ticket” rather than calling someone's name loudly across the room.
+> We might need to try again. There are several people taking pictures by the far door right now. Can we stand a little further along the wall and still hear the words, or should we wait until that circle is free?
+< Please wait for the circle. Even one step away can make the whisper harder to hear. The photographers are waiting for a guide, who'll take them downstairs in about two minutes. You won't have to wait long.
+> Okay. Is it all right if I record my friend hearing the word for the first time? I won't film the people beside the door. I'll just hold my phone low so it doesn't get in anybody's way.
+< A short clip is fine if your friend agrees. Turn your flash off, and take turns with anyone waiting behind you. The sound carries to the landing, too, so please keep your voice down when you go back out.
+? What marks the two places to stand? | Two brass circles beside the curved wall.
+? Which way should the speaker face? | Toward the wall.
+! Ask whether you should wait for the circle to be free. | Someone is standing on the far circle. Should we wait there for our turn?
+
+# hotels | Hotels and Stays | 酒店住宿
+@ hotels-guesthouse-shower-red-pull-cord-light-switch | 浴室里垂着两根绳，哪根才是灯的开关？ | Telling a Shower Alarm Cord from a Light Switch | 看标记区分求助绳和灯绳，误拉后把房号和情况说清。
++ pull cord | 拉绳
++ raised light symbol | 凸起的灯光标记
++ set it off by accident | 不小心触发了它
++ room number | 房号
+> Hi, could you show me how to turn on the light over the shower? There are two cords inside the bathroom. One is short and white, and the other is red and goes nearly all the way to the floor. I thought they might control different lights.
+< In this room, the short white cord turns on the ceiling light. The long red cord is a call alarm, not a switch. It hangs low so someone can reach it from the floor. Don't tie it up or tuck it behind anything.
+> Thanks. My father is staying with me and doesn't see colors very well in dim light. Is there a way to tell which cord is which without going just by the color? I want him to find the right one when I'm out getting breakfast.
+< The white handle has a raised light symbol and is right beside the door. The alarm cord is by the shower with two flat rings instead of a handle. If your father prefers, I'll also show him the small switch beside the mirror. That one is just for the mirror light.
+> There's a little red light above the bathroom door now. I did pull the long cord once before I came down. Nobody needs help. Should I pull it again to turn the alarm off, or is there someone I need to tell?
+< Leave the cord alone and tell reception in person, as you're doing now. Give us your room number and say you pulled it by accident and everyone is okay. We'll check the room with you and reset it from the panel. Pulling it a second time won't cancel the call.
+> We're in room twelve on the ground floor. I'll wait here while you check the panel. If it happens again after reception closes, should I leave a note on the counter or call the number printed on the desk card?
+< Call the duty number on the desk card. Say the room number first so the person on duty knows which call to check. But right now you don't need to call anyone else. I'll go back with you, show you the two controls, and make sure the cord is hanging freely.
+? What helps the guest identify the ceiling-light cord by touch? | A raised light symbol on the handle.
+? Will pulling the red cord a second time cancel the call? | No. The staff reset it from a panel.
+! Call the desk after pulling the wrong cord. Give your room number and explain whether anyone needs help. | This is room twelve. I pulled the shower alarm cord by accident. Everyone is okay. Can you reset it?
+
+# food | Food and Drinks | 餐饮
+@ food-bakery-two-numbers-order-token-after-payment | 面包店有两个号码，哪个是取餐号？ | Following Two Queues at a Busy Bakery | 听懂排队号、付款后取餐号与拿错袋子的处理。
++ pull a number | 取一个排队号码
++ order number | 取餐单号
++ pickup shelf | 取餐架
++ read out the number | 把号码念出来
+> Hi, is this line for ordering? I took a paper number from the little red machine by the door, but the screen above the shelf is showing a different set of numbers. People who arrived after me are already walking away with bags.
+< You're in the right place. The paper number from the red machine is for ordering. Watch the small screen by the till. The wider screen over the pickup shelf is for orders that have already been paid for.
+> So once I pay, does my existing number move over to the wide screen, or do I have to take another paper number? I'm ordering bread now, but I'm also waiting for a coffee I paid for at the side window.
+< After you pay for the bread, you'll get a new order number on your receipt. It'll start with the letter B. The coffee number starts with C and is on the small slip from the window. The two orders won't be put together.
+> Great, I have C six, then. Can I leave the bread line for a moment if the coffee is ready before my paper number gets called? There are still three people ahead of me on the small screen.
+< Yes. Keep the paper ticket and stay close enough to hear us read out the number. We'll leave your coffee on the pickup shelf for five minutes. After that, the barista moves it behind the counter to clear space.
+> If I see a bag with my number but the label has a different bread listed, should I take it to the till? My friend picked up a bag at another shop and only realised later that it belonged to someone else.
+< Ask the person at the pickup shelf to check it before you leave. Don't open a sealed bag yourself. If the label is wrong, they can print a new one and match it to your receipt without sending you to the back of the queue.
+? What letter begins the bread order number? | B.
+? How long is the coffee left on the shelf? | Five minutes.
+! Ask whether you should wait at the till or the shelf after you pay for a sandwich. | I've paid for a sandwich. Should I wait by the till or at the pickup shelf?
