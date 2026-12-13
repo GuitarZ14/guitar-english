@@ -1,0 +1,141 @@
+# hotels | Hotels | 酒店民宿
+@ hotels-boot-jack-guesthouse-heel-side-mat | 旅店门口这块带缺口的木板，怎么用来脱靴子？ | Using a Boot Jack at a Guesthouse Door | 听懂脱靴器、脚跟卡位和泥靴的摆放处。
++ a boot jack | 脱靴器
++ the heel of the boot | 靴子的后跟
++ a long shoehorn | 长柄鞋拔
++ the rubber mat | 橡胶垫
+> Sorry, I'm trying not to track mud into the hall. I can get my right boot off by hand, but the left one is stuck. Is this wooden thing on the mat meant to help with boots?
+< Yes, it's a boot jack. The forked end should point toward you. Put your right foot on the flat end to hold it still, then rest the heel of the left boot in the gap.
+> I have the heel in place, but when I pull forward, the whole board slides a bit. Should I try it on the wooden floor instead? The door is behind me and I don't want to block it.
+< Keep the board on the rubber mat and stand closer to the wall, by the rail. Hold the rail for balance and lift your foot straight up. The board holds the boot; you don't need to pull forward.
+> That worked. There's also a long piece of metal hanging from the rail. Is that for getting the boot off more easily next time, or should I leave it right where it is?
+< That's a shoehorn, for getting your foot back into a shoe without crushing the heel. Hang it back on the small hook if you borrow it. The boot jack stays on the mat.
+> Understood. Where would you like me to leave both muddy boots? The shelf on the left looks clean, but there's a darker tray under the bench that already has some water in it.
+< Leave them in that tray under the bench. The clean shelf is for indoor shoes. If you need to walk across the hall now, there are slippers in the basket between the tray and the wall.
+? Which way should the forked end point? | Toward the person taking off the boot.
+? What is the metal shoehorn for? | Putting a shoe back on without crushing the heel.
+! Ask where to leave muddy boots before walking across the hall. | Where can I leave these muddy boots before I go across the hall?
+@ hotels-duvet-cover-width-left-inside-corner-ties | 民宿的被子缩在被套里，怎么找到系角的带子？ | Fixing a Duvet That Has Slipped Inside Its Cover | 听懂被套内角、横竖尺寸和固定办法。
++ a duvet cover | 被套
++ the inside corner | 内侧的角
++ the short edge | 短边
++ tie it loosely | 松松地系上
+> Hi, I made the bed after breakfast, but the duvet has slipped down inside the cover. One top corner is almost empty, and the other feels like there's twice as much filling. Is there an easy way to put it back?
+< That cover has a tie in each inside corner at the far end. Open the buttons and reach inside before you shake anything. If a tie came loose, holding the corner from the outside won't pull the duvet with it.
+> I've found one tie, but the duvet corner next to it doesn't have a loop. There are two little loops on the edge nearest me. Have I turned the duvet sideways without realizing it?
+< It sounds like it. The loops are on the short edge of the duvet, and that edge goes across the bed, near the pillows. Turn the duvet a quarter turn so the loops meet the ties at the closed end.
+> Both loops are at the top now. Should I tie a hard knot so it won't move again tonight, or can I get away with a bow? I'd rather not leave it difficult for whoever changes the bedding tomorrow.
+< A loose bow on each loop is enough. After tying them, take both closed corners and give the duvet one gentle shake over the bed. Check that the bottom edge lies flat along the opening before you do up the buttons.
+> That's much better. I also found a folded blanket at the foot of the bed. Is it meant to go inside this same cover if I get cold later, or should I just lay it on top?
+< Just lay the blanket on top. It's wider than this duvet and would bunch up inside the cover. If the room still feels cold, the second blanket is in the low cupboard, not in the laundry basket.
+? Where are the loops on the duvet? | On its short edge.
+? Where is the second blanket? | In the low cupboard.
+! Tell the host the filling has slipped to one side of the duvet cover. | The duvet has slipped to one side inside its cover.
+
+# botanic-garden | Botanic Garden | 植物园参观
+@ botanic-garden-grafted-pear-tree-tag-tape-source-branch | 同一棵梨树挂两块牌，哪一枝是哪种梨？ | Matching Two Labels on a Grafted Pear Tree | 听懂嫁接、树枝标记与观察方向。
++ a grafted branch | 嫁接枝
++ just above the join | 刚好在接口上方
++ trace it back | 顺着它往回找
++ the original branch | 原来的树枝
+> I stopped to read the sign by this pear tree, but I can see two names on it. One is drawn near the top, and the other is near the roots. Are those the names of two trees, or two parts of this one?
+< They're both on this tree. The smooth branch on your left was grafted onto the original tree. Follow that branch down until you see a slightly thicker spot where the two kinds of wood meet.
+> I think I see the join, but there's a red ribbon on the branch that crosses in front of it. Does that red ribbon mark the branch with the kind of pear shown in the top picture?
+< The red ribbon just shows where a helper will prune later. The thin white tie just above the join marks the grafted branch from the top picture. It looks hidden until you stand beside the post.
+> There are still a few small pears on the branches. Can you tell which type a pear is by its color alone right now? They all look pretty green to me, even on the lower branch.
+< Not at this stage. The grafted pears will have a rougher skin when they're ripe, but now it's easier to trace each fruit back to its branch. Don't pick one to compare; there are photos on the back of the sign.
+> I'll look at the pictures. Is there a way to take a photo of the crossing branches without stepping over the low chain? From this angle, the white tie and the red ribbon look almost on top of each other.
+< Walk around to the little bench, staying outside the chain. From there, the two branches separate in the picture. The afternoon light will catch the white tie and make the join easier to see.
+? What shows where the tree will be pruned? | The red ribbon.
+? Why should the visitor stand beside the bench? | To get the two branches apart in the picture.
+! Ask the guide to show where the grafted branch joins the original tree. | Could you show me where that branch joins the original tree?
+
+# chapel-visit | Chapel Visit | 小礼拜堂参观
+@ chapel-visit-hymn-numbers-board-not-page-service-bulletin | 礼拜堂墙上的数字，是页码还是歌号？ | Finding the Hymn Number in a Chapel Book | 听懂歌号、页码和当天节目单的对应。
++ a hymn number | 赞美诗编号
++ the running order | 节目顺序
++ at the top of the page | 页顶
++ follow along | 跟着看
+> We're here for the short chapel concert. I picked up the little program at the door, and it says there will be a hymn we can join. Are the three numbers on the wall the pages to turn to?
+< Those are hymn numbers, not page numbers. For today, use only the middle one, number eighty-six. The two numbers next to it are still on the board from this morning's service.
+> I opened the book at page eighty-six, and the title doesn't match the program. There are little numbers in the lower corners and larger ones right above the first line of music. Which should I look at?
+< Look for the larger number above the music. In this edition, hymn eighty-six is on page ninety-three. It starts halfway down the page, just below a short piece with a similar title.
+> Found it. The program lists an organ solo right before the hymn. When the organ changes to this tune, should I start singing, or will someone at the front tell us when to come in?
+< Wait for the choir director to lift her hand. The organist plays the first line by herself once. You can listen to the tune and follow the words, then join when the director turns to face the seats.
+> That helps. There's also a second verse on the facing page. The program doesn't say to sing the whole hymn. Does everyone turn the page, or do we stay with the first verse this afternoon?
+< Just the first verse this afternoon. Leave the book open as it is, so there won't be a rush of pages during the quiet part. If you want to keep the small program afterward, that's fine.
+? Which hymn number is for the concert? | Number eighty-six, in the middle of the board.
+? Who gives the audience the signal to start? | The choir director.
+! Ask for the page that contains hymn eighty-six in this edition. | Which page has hymn eighty-six in this edition?
+
+# rental | Car Rental | 租车自驾
+@ rental-convertible-wind-deflector-rear-seat-fold | 敞篷租车后排那块网板，载人前要怎么处理？ | Folding a Wind Deflector Before Using the Rear Seats | 听懂挡风网、空载后排和收纳位置。
++ a wind deflector | 挡风网
++ behind the front seats | 在前座后面
++ lock it into place | 把它卡到位
++ a padded sleeve | 带软垫的收纳套
+> Before I leave the rental lot, could you show me what this mesh frame behind the front seats is for? It looks like a small luggage cover, but it stands almost upright when I lift it.
+< It's the wind deflector, for when you drive with the roof down and nobody in the back. It cuts the draft around the front seats. The lower piece rests flat over the empty rear seats.
+> I'm picking up two friends from the station this afternoon. Can I just fold the standing part flat to make space for them, or will the bottom piece still be in the way of their seats?
+< Take the whole frame out before anyone sits behind you. With the car parked, fold the upright part down first, then slide both side catches inward. Lift the frame once both catches are free.
+> It feels lighter than I expected. Can it lie loose in the boot for the rest of the day? We've got soft bags rather than suitcases, and I'm not sure if the mesh catches on zips.
+< Put it in the padded sleeve beside the left wall of the boot. Keep the thin edge toward the hinge of the sleeve, then lay it across the floor. Put the bags beside it rather than on top.
+> After I drop them off, can I put it back if I'm driving alone again? I'd like to be sure there's a simple way to tell that both sides are actually locked into place.
+< Yes, do it while parked again. When you press the catches outward, both little tabs should sit flush with the frame. Give each corner a light tug. If either end lifts, don't drive with it fitted; put it back in the sleeve.
+? What is the mesh frame for? | Reducing the draft around the front seats.
+? What has to come out before the friends use the back seats? | The whole wind deflector frame.
+! Ask to see how to store the deflector before collecting two passengers. | Could you show me where this goes before I pick up two passengers?
+
+# outdoors | Outdoors | 户外活动
+@ outdoors-running-track-staggered-start-public-outer-lane | 旅行时去公园跑道，为什么各圈起跑线不在一排？ | Reading the Staggered Lines at a Public Track | 听懂分道起跑线，并确认散客可以用哪条道。
++ a staggered start | 错开的起跑位置
++ the outside lanes | 外侧跑道
++ one full lap | 完整一圈
++ cross at the gap | 从缺口穿过去
+> I'm staying nearby and I thought I'd run a few laps before breakfast. The marks on this part of the track aren't in a straight line. Do I use the one closest to the entrance, or is each one for a different lane?
+< Each curved lane has its own starting mark for the one-lap race. The runners outside have farther to go around the bends, so they start ahead. For an easy run, you don't need to start at any of those marks.
+> Thanks. I'd like to spend about twenty minutes out here. Can I use the inside lane if I'm going slowly, or does the group with the red shirts need it for their practice this morning?
+< Give that group the first three lanes until eight. Lane four is their passing lane, so keep that clear too. Casual runners can use lanes five and six. Stay in a single lane around the bends.
+> There's someone walking slowly ahead of me in lane five. Can I move out to lane six to pass, then move back right away? I don't want to surprise anyone coming behind us on the curve.
+< Look over your shoulder on the straight before you move. Leave space before going back into five. If six isn't clear, wait behind the walker until you can pass without cutting in front of anybody.
+> And when I'm done, is it all right to walk straight across the track toward the gate near the drinking fountain? That looks like the shortest way back to the footpath.
+< Use the gap in the railing by the big clock instead. There's a marked crossing there, and runners can see you from the straight. The gate by the fountain is for staff and stays locked during practice.
+? Why do the outer lanes start ahead in a one-lap race? | They cover more distance around the bends.
+? Where should a visitor cross the track to leave? | At the gap by the big clock.
+! Ask which lanes are open for an easy run during team practice. | Which lanes can I use for an easy run while the team is training?
+
+# rail | Rail | 火车与长途
+@ rail-heritage-coach-window-air-slot-rain-tilt | 老车厢想透气，下雨时该开哪扇小窗？ | Ventilating a Heritage Coach Without Letting Rain In | 听懂小气窗、迎风侧和关窗卡扣。
++ a narrow vent | 窄气窗
++ tilt it inward | 向内倾开
++ on the sheltered side | 在背风的一侧
++ click the catch shut | 扣上卡扣
+> It's getting warm in this old railway coach. Is there a window we can open a little? The big pane beside me has a handle, but rain is coming across the platform in that direction.
+< Leave the big pane shut in rain. The narrow vent above the seats on the other side can tilt inward. That's the sheltered side today, so I'd start with just one notch on that vent.
+> The metal tab at the top won't move when I pull it. Is there a second latch near the frame? I don't want to force anything, since the little glass panel has a crack in the paint around it.
+< Press the small tab upward first, then pull it gently toward you. The window will rest at the first stop by itself. If it doesn't move with light pressure, leave it and I'll come over.
+> It opened. I can feel some air now, but my friend's reading right underneath it. If the wind changes when we curve around the lake, what should I watch for before water reaches her book?
+< Watch the painted ledge just below the vent. If you see drops collecting on the inside edge, close the vent. There's also a dry bench near the middle door if she prefers to sit away from any draft.
+> The train is about to stand under the covered platform for ten minutes. Can I open the vent another notch while we wait, or does water drip off that roof onto this side too?
+< Keep it at one notch. The roof ends right above this coach, so water can spill off the edge when the train stops. If that happens, push the glass back until the catch clicks. Then you can let go.
+? Which window should the traveler start with? | The narrow vent on the sheltered side.
+? How can the traveler tell the catch is shut? | It makes a click.
+! Ask whether the small vent may be opened one notch while it is raining. | Is it okay to open this little vent one notch in the rain?
+
+# travel | Travel | 村镇与市集
+@ travel-market-yogurt-two-part-lid-granola-crunch | 市集买两层酸奶杯，脆麦片什么时候倒？ | Keeping the Granola Crisp in a Two-Part Yogurt Cup | 听懂分装盖、冷藏和分开搅拌的用法。
++ a snap-on lid | 卡扣盖
++ keep the topping separate | 把配料分开装
++ tip it in | 把它倒进去
++ half at a time | 一次用一半
+> I'd like one of those yogurt cups to take on the walk. The one in front has a little dome over the lid. Is that extra yogurt in there, or does it come with a topping I need to open separately?
+< It's a dry compartment with toasted oats. The yogurt is sealed underneath. Leave the two parts together until you're ready to eat; it keeps the oats from going soft during the walk.
+> The dome seems to turn, but I'm not sure if it's a screw cap. If I pull at the top, will I lift the foil off the yogurt by mistake? I'd like to open the dry part without spilling anything.
+< Hold the cup at the rim and press the clear side tab with your thumb. The dome snaps off on its own. Turn it over to see the oats; don't pull the yellow foil until the cup is upright on a flat surface.
+> My friend and I will share it at a bench later. If we only eat half at first, can we pour in half the oats and keep the rest in the dome? We'd like the second part to stay crunchy as well.
+< Yes. Pour some into the paper bowl I'll give you, then scoop half the yogurt into that bowl. Don't mix the oats into the travel cup itself if you plan to leave half for later.
+> Once I peel the foil, what keeps the remaining yogurt from spilling in my bag? I won't be walking much farther, but the path is uneven and I need both hands free for the last bit.
+< I'll give you a spare flat lid for the yogurt cup. Push around the rim until it sits evenly, then carry the cup upright in the outside pocket. The dome is for the oats, not a seal once the foil is off.
+? What is inside the little dome? | Toasted oats.
+? What closes the cup after the foil has been removed? | A spare flat lid.
+! Ask for a separate bowl and a lid so you can share the yogurt later. | Could I have a separate bowl and a lid so we can share this later?
