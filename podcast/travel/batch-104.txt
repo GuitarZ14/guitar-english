@@ -1,0 +1,142 @@
+# attractions | Attractions and Visits | 景点参观
+@ attractions-relay-view-handoff-without-crossing | 看接力赛，在哪一侧能看清交棒？ | Watching a Relay Handoff from the Right Side | 听懂观众通道、交接区边线和看台方位。
++ handoff zone | 接力棒交接区
++ on the far side | 在对面那一侧
++ go around the outside | 从场地外侧绕过去
++ keep the walkway clear | 别占着人行通道
+> Excuse me, can you help me read this little map? I promised to film my friend's daughter taking the baton, but from this side of the track I mostly see the backs of the coaches. She's running in the second relay, not the one that's lining up now.
+< In that case, go to the far side. See the two blue marks next to lane three? That's the handoff zone you'll want to see. The stands by the finish are much taller, but they're too far away if you want to film the actual moment she gets the baton.
+> Can I take that short path straight across the grass? I see the gate standing open by the white tent. I'm worried that if I walk all the way around, they'll call the next group while I'm still looking for somewhere to stand.
+< That's open for the runners, not the crowd. Go around the outside, behind the food van, and use the ramp opposite the green flags. It only takes about three minutes. The first relay has two more heats, so you have time.
+> Great. Once I'm over there, is that short fence the best place to wait? I don't want to get in anybody's way, and I only need enough room to hold my phone up for a few seconds.
+< Follow it to the last blue post. There's a little area set back from the path, just before the ramp turns. Stand there rather than next to the sign, so people can still get past you. You don't need to lean over the rail.
+> So I should look for the last blue post, not the green flags once I've reached the other side. Got it. Do they announce which lane each team is in before the race?
+< They announce the team names, but not always the lanes. Look at the sheet clipped to the rail while you're waiting. It has the lane numbers for each heat.
+? Who can use the gate by the white tent? | The runners, not the crowd.
+? Where should the visitor stand to get a view without blocking anyone? | In the area set back from the path at the last blue post.
+! Ask a volunteer how to reach the opposite side without going through the athletes' gate. | Excuse me, is there a spectator route to the far side? I'd like to see the handoff without getting in the runners' way.
+
+@ attractions-theatre-audio-description-live-track-neckband | 剧院的口述影像会盖住台词吗？ | Collecting an Audio Description Headset | 听懂现场口述影像、座位变化和领设备的时间，不把它当成翻译耳机。
++ audio description | 口述影像
++ between the lines of dialogue | 在台词的空当
++ collect a headset | 领取耳机
++ keep your original seats | 保留原来的座位
+> Hi. I saw “audio described” next to tonight's play. My sister can hear the actors, but she has trouble seeing what's happening at the back of the stage. Is this the service she needs, or is it a translation?
+< It's a description, not a translation. A narrator tells her about important movements and changes on stage between the lines of dialogue. The actors' voices still come from the stage, as usual. She can adjust how loud the description is on her own headset.
+> We already have two tickets in row H. The website asked about access seats, and I skipped that box. Do we need to exchange our tickets to use the headsets?
+< No, you can keep your original seats. The receiver works in that row. The box you saw was for people who want a seat close to the aisle. If you want to test the sound first, staff can do that at the desk before you go in.
+> Where's the desk? We were going to enter from the side door because we're coming from the bus stop. Do we need to go to the front entrance instead?
+< The side door is fine. Once you're inside, look for the access desk beside the stairs, not the ticket desk in the main lobby. It opens forty minutes before the show. We suggest coming at least twenty minutes early so your sister can try the headset without rushing.
+> All right, we'll take the earlier bus. Can she wear just one earbud? She likes to keep one ear free so she can hear what's happening in the room.
+< Yes. We have a single-ear headset as well as the usual pair. Ask for it when you collect the receiver. After the show, hand both pieces to the person at the side door. You don't need to walk back to the desk.
+? When does the narrator speak? | In the gaps between the actors' lines.
+? Where should the visitor return the receiver? | To the staff member at the side door.
+! Ask whether a single-ear headset is available and whether your existing seats will work with it. | Do you have a single-ear headset for the audio description, and will it work in the seats we've already booked?
+
+# crafts | Crafts and Workshops | 手工体验
+@ crafts-dark-cloth-removable-embroidery-outline | 深色布上描刺绣图样，用哪支笔？ | Transferring an Embroidery Pattern to Dark Cloth | 试出在深色布上看得清、绣完可去掉的线，并确认擦除顺序。
++ show up against the fabric | 在这块布上看得清
++ trace the outline | 描出图案轮廓
++ press lightly | 轻轻按着描
++ test it on a scrap | 先在一块碎布上试
+> Hi, I'm joining the drop-in embroidery session. I'd like to put this small bird on my navy pouch. I can see the shape clearly on the paper, but when I put the pouch over it, I can't see anything through the cloth. How do I get the drawing onto it?
+< For dark cloth, we'll use this pale transfer sheet. You'll be able to see the lines the moment you lift the paper. The permanent pen at the end of the table is for signing the sample cards, so don't use it on the pouch.
+> Which side goes down? The sheet looks almost white on both sides. I'd like to leave a little space below the bird for my initials, so I don't want to press down until I know it's in the right place.
+< Put the slightly shiny side against the cloth, then set the drawing on top. Clip all three layers together on the left. Test one short line on a scrap first; if it's too faint, go over it once more instead of pressing really hard.
+> Does the pale line have to disappear before I put the thread in? I'm planning to use orange on the wings. There might be a tiny bit of white left outside the stitches if I don't follow the line exactly.
+< Leave it until the stitching's finished. Then dab the visible line with a damp cloth. Don't rub the thread back and forth. The first time, dab the line you made on the scrap, just to see how much water you need.
+> Okay, I'll try a wing on a scrap, not the whole bird. Is there a way to check it without moving the drawing out of place before I finish the rest?
+< Leave the clip on and lift the other edge like a book cover. If your wing looks right, lower the sheet again and trace the rest, starting from the top.
+? Which side of the transfer sheet should touch the fabric? | The slightly shiny side.
+? When can the visitor dab off the transfer line? | After finishing the stitching.
+! Ask how to check a transferred heart without losing its position. | Could I lift one edge and keep the clip on while I check the outline?
+
+# food | Food and Cafés | 餐饮与咖啡馆
+@ food-open-air-film-popcorn-kernels-or-ready-tub | 露天电影买爆米花，袋装和桶装有何区别？ | Is This Popcorn Ready to Eat? | 区分生玉米粒和现成零食，听清小份容量、调味和携带方式。
++ kernels | 还没爆开的玉米粒
++ ready to eat | 可以直接吃
++ a small tub | 一小桶
++ seasoning on the side | 调味料另外放
+> Hi. Is the small bag by the sign the same popcorn you're scooping into those tubs? My daughter's already in her seat, and I was going to bring her something to share with her cousin. The bag would be easier to carry with our jackets and drinks.
+< That bag is full of kernels, so it's not ready to eat. It's from a farm round here and people buy it to pop at home. For the film, you want one of the open tubs. I can put a lid on it while you carry it across the lawn.
+> Ah, okay. I nearly picked up the wrong thing. Would one small tub be enough for two kids to share? I don't want them having a whole tub each right before dinner, but they both want to try it.
+< One small tub is fine. We can also give you two paper cups, so they don't have to pass the tub along the row. The popcorn in this warmer is plain. If you want salt or cinnamon sugar, tell me before I close the lid.
+> One of them likes cinnamon and the other doesn't. Can we get a little on the side instead of mixing it into the whole thing? And do I fill the cups here, or can I take them over empty?
+< I'll put the cinnamon sugar in a little paper packet, and you can take the cups empty. Use the lid until you've reached your seats. There's a gap between the benches next to the yellow lantern, if you need somewhere to stop and hand things out.
+> That solves it. One plain small tub, two cups and cinnamon on the side, please. I might buy the farm kernels afterward. Will this stall still be open when the film ends?
+< We'll close when the credits start. If you want a bag for home, buy it now or stop by the farm shop tomorrow morning. There's no need to open the bag tonight.
+? Why isn't the bag by the sign a snack for the film? | It contains kernels that still need to be popped.
+? How does the visitor order the cinnamon sugar? | On the side, in a little packet.
+! Order plain popcorn for two people sharing and ask for the salt separately. | One small plain popcorn, please. Could I have two cups and the salt on the side?
+
+# essentials | Essentials and Help | 生活服务
+@ essentials-raincoat-snap-inner-seam-travel-repair | 雨衣按扣掉了，能只换一颗吗？ | Replacing One Snap on a Raincoat | 说明按扣哪里松了，问能否沿用原孔，并确认临时扣法和取件时间。
++ the top snap | 最上面那颗按扣
++ use the existing hole | 沿用原来的孔
++ hold the flap closed | 把挡雨门襟扣住
++ ready for pickup | 可以来取了
+> Hi. The top snap on my raincoat came off on the bus. I've still got both little pieces in the pocket. I can zip the coat up, but this flap keeps blowing open at my neck. Can you fix just that one snap?
+< Let me look at the inside. The cloth hasn't torn, and the hole hasn't stretched. I can use the existing hole. If I moved the snap to a new spot, I'd leave an extra hole in the part that catches the rain.
+> That's good. Could you put the same pieces back in? I'd rather have one that matches, but the color isn't that important if those pieces won't stay on.
+< The cap is fine, but the little post underneath has bent. It won't grip again. I've got a dark grey replacement that fits the other half of your snap. You can try closing it before I set it in place.
+> This one closes easily. I'm meeting my friends at the station at four. If it won't be ready until tomorrow, I can leave it with you after our walk instead. I've got an umbrella with me.
+< I can have it ready for pickup at half past three. Until then, if you wear it out, the next snap down will hold most of the flap closed. Don't use a safety pin through the outer cloth; it'll leave two holes.
+> Half past three works. I'll use the umbrella now and leave the coat here. Do I need to bring the receipt when I come back? My bag's already full of tiny bits of paper.
+< A photo of this numbered ticket is fine. The coat goes on the rack with the matching number. Just show me the photo at the counter, and we'll check that the new snap holds before you go.
+? Which part is bent? | The little post under the cap.
+? What can the visitor show to pick up the coat? | A photo of the numbered ticket.
+! Ask if a loose snap can be replaced without making a new hole. | Could you replace this snap using the existing hole? It still lines up with the other half.
+
+# dining | Food and Dining | 餐饮
+@ dining-high-chair-removable-tray-table-end | 儿童餐椅的托盘能拆吗，坐哪儿不挡过道？ | Fitting a High Chair at the Table | 学会问托盘能否取下、儿童餐椅能否靠桌，以及婴儿车该放哪里。
++ take the tray off | 把托盘取下来
++ pull the chair up to the table | 把椅子拉到桌边
++ leave the aisle clear | 给过道留出空间
++ fold the stroller | 把婴儿车折起来
+> Hi. Do you have a high chair we could use? Our little girl wants to eat at the table with us. This one has a tray across the front, and I'm not sure whether it will fit under the edge of the table.
+< We can take the tray off this model. The chair itself is a little higher than our regular chairs, though. At the round tables there's a bar underneath, so there isn't enough room to pull it in all the way.
+> Would the square table by the window work? There are four of us, including her. We don't mind sitting a bit farther from the door if that gives us more space.
+< That one works if the high chair goes at the window end. I'll take away the chair there so you have room. The other end has to stay clear because the servers come through with hot plates.
+> Thanks. Where should I put the stroller? It folds flat, but I'd rather not leave it at the entrance. My daughter's hat and jacket are in the basket, so I'd still like to reach them.
+< If you fold it, you can stand it in the little recess behind the last table, next to the wall. Please don't leave it under the coat hooks. People step back there when they take their coats down.
+> I'll get her jacket out first and put the stroller by the wall. Can we keep the tray nearby, in case she changes her mind and wants to use it after all?
+< I'll leave it on the low shelf by the menus. Just ask and I'll clip it back on. Let me bring a small cup too; the tall glasses are hard for her to reach from that seat.
+? Why won't the high chair pull in all the way at a round table? | A bar underneath gets in the way.
+? Which end of the square table should the high chair go at? | The window end.
+! Ask whether you can remove the tray and move the chair closer without blocking anyone. | Could we take the tray off and pull the high chair up to the table somewhere out of the aisle?
+
+# shopping | Shopping and Payments | 购物付款
+@ shopping-camera-counter-film-advance-lever-wont-move | 胶片相机拨不动了，是拍完了还是卡住了？ | Asking About a Stuck Film Advance Lever | 向店员描述拨杆和计数窗，让人先检查再取胶卷，不把「卡住」当成「坏了」。
++ advance lever | 过片拨杆
++ frame counter | 张数计数窗
++ don't force it | 别硬掰
++ rewind the film | 把胶卷倒回暗盒
+> Hi. Could you take a look at this camera? The little lever stopped halfway after I took a photo in the square. The number says thirty-six. Does that mean the roll is finished, or does the lever need fixing?
+< Thirty-six is a clue, not a guarantee. Which roll did you load? Some rolls have fewer frames, and sometimes a camera will let you take one extra picture. I wouldn't try to push the lever the rest of the way.
+> I've got the empty carton in my bag. It says thirty-six here, next to the little picture of a roll. Should I open the back so you can see if there's any film left?
+< Leave the back shut for now. If the film is at the end, the exposed part is still out of its cartridge. I can check this model at the counter first. If the film is just finished, I'll rewind it before taking it out.
+> Thanks. I brought a second roll because I'm taking a walking tour in twenty minutes. If the camera itself is fine, could you help me load the new roll before I go?
+< Yes. Wait right here a moment. If it rewinds normally, we'll load the new roll and check that the rewind knob turns on the first advance. That's how we tell the film has caught, instead of assuming from the counter alone.
+> That would help. I don't need to leave the old roll for developing today. Could you mark it as used so I don't put it back in the camera by mistake?
+< Of course. I'll put the old roll in this grey canister and write “used” across the lid. Your unopened roll is in the yellow carton. Keep those separate and you'll know which one to leave at a lab later.
+? What number is showing on the frame counter? | Thirty-six.
+? How will the shop mark the old roll? | The clerk will write “used” on the grey canister lid.
+! Ask a camera shop to check the lever without opening the back before the film is safe. | The advance lever won't move. Could you check it without opening the back until the film is safely wound in?
+
+# kite-workshop | Kite-making workshops | 风筝工坊
+@ kite-workshop-fold-frame-carry-on-paper-skin | 手作风筝怎么装进登机箱？ | Packing a Handmade Kite for the Flight Home | 听懂拆哪根杆、纸面怎么卷，以及回家组装时用什么找准位置。
++ crossbar | 横杆
++ slide out of the pockets | 从小套里抽出
++ roll it loosely | 松松地卷起来
++ pencil mark | 铅笔记号
+> I love the kite we made, but I've only got a small carry-on bag. If I fold the paper down the middle, will it still fly once I get home?
+< Try not to fold it. A hard crease can split when the wind pulls on it. You can take the frame apart instead. See the short crossbar going from left to right? Its ends slide out of those little cloth pockets. Leave the long stick down the middle in place for now.
+> The crossbar's out. Now the kite feels floppy, but that long stick is still too long for my bag. Is it glued to the paper? I don't want to tear what I just painted.
+< It's held by two loops, not glue. Lift the bottom loop off first and slide the stick down, away from the top point. I'll hold the paper flat. The long stick actually comes in two pieces. Pull them straight apart at the brass joint rather than twisting them.
+> I have a tube from a poster shop. Is that a good place for the paper? I used a lot of paint on the blue part, and it still feels a little tacky.
+< Use the tube, but let that patch dry in the rack first. Give it twenty more minutes and check the edge with a finger. Then roll the paper loosely around a clean sheet with the painted side facing out. Put the sticks in your bag on their own so they don't press into the roll.
+> When I put it back together, how do I tell which way the crossbar goes? I can see the pockets, but I can't remember where it crossed the long stick.
+< Look for the little pencil mark on the long stick. The middle of the crossbar should sit right over it. I'll put a blue dot on the end that goes in the blue pocket, too. Take a photo once we've set it back up, before we pack it away.
+? Which stick comes out first? | The short crossbar.
+? What shows where the two sticks cross? | A pencil mark on the long stick.
+! Ask the instructor to show you how to pack the painted paper without making a crease. | Could you show me how to pack the painted paper without folding it?
