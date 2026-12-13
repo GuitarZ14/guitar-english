@@ -1,0 +1,143 @@
+# outdoors | Outdoors | 户外活动
+@ outdoors-tide-pool-bucket-return-same-pool | 潮池里的小螃蟹可以带到别处吗？ | Returning a Crab to the Same Tide Pool | 听懂观察桶的用法、原地放回和潮水变化。
++ tide pool | 退潮后留下的岩石水池
++ keep it submerged | 让它一直浸在水里
++ return it to the same pool | 放回原来的潮池
++ the tide is coming in | 开始涨潮了
+> My daughter spotted a tiny crab next to that flat rock. Is she allowed to put it in the clear bucket for a closer look? We borrowed the bucket from the guide and haven't put anything in it yet.
+< Yes, but scoop up some water from that exact pool first. Keep the crab submerged, and place the bucket in the shade beside you. A small amount of water warms up surprisingly quickly in a clear bucket.
+> There's a deeper pool next to the path, with a much better view from above. Can we take the bucket there and let the crab go when we're finished? The rocks are easier to walk on over there.
+< Put it back in the same pool where you found it. The next pool looks similar, but the water can be warmer or saltier. You can stand on the flat stone here and look through the side of the bucket.
+> All right. We were going to spend another twenty minutes taking pictures. Is the water already coming in, or do we have time to walk across to those other rocks where the big gull is standing?
+< The tide is coming in. Stay on this side of the orange marker and be back on the path by eleven thirty. The channel beyond that marker fills before the pools we're standing near, so don't use it as a shortcut.
+> Then we'll put the crab back now and take our pictures from the path. Where do I leave the bucket so the next family can use it? I can rinse the sand out over here if that's easier.
+< Leave it upside down in the blue crate at the top of the steps. The guide will rinse it there. Please don't empty water from one tide pool into another on your way up.
+? Where should the family release the crab? | In the same pool where they found it.
+? When should they be back on the path? | By eleven thirty.
+! Ask a guide whether you can look at a small shrimp without moving it to a different pool. | Can I have a closer look at this shrimp if I use water from this pool and put it back right here?
+
+# hotels | Hotels | 酒店民宿
+@ hotels-hotel-in-room-safe-held-door-keypad-warning | 保险箱门还没关严，密码设好了吗？ | Setting a Hotel Safe Code with the Door Open | 学会描述电子保险箱的提示，听懂先开门试码还是先关门。
++ leave the door open | 让门保持打开
++ test the code | 测试密码
++ slide the bolt back | 让锁舌缩回
++ a low battery warning | 低电量提示
+> Hi, I'm in room four twelve, and I can't tell if I set the code on the safe correctly. It beeped once, but the door is still open. I want to leave my passport here before I go out, so I don't want to guess.
+< Keep the door open for now. Enter four digits and press the blue lock button. With the door open, you should be able to see the bolt slide out. That lets you test the new code without locking anything inside.
+> It did come out. Now there's a short message on the little screen. It says the battery is low. Do I try the code anyway, or should I wait before putting my things inside?
+< Please don't put your things inside yet. First enter the same four digits and press the green open button. Once the bolt slides back, leave the door open. I'll send someone to replace the batteries this afternoon.
+> That worked, but I'll be at a museum this afternoon. My train tickets are on my phone, but I'd rather not carry my passport and backup cards there if there is another place to leave them for a few hours.
+< You can bring them to the front desk. We'll put them in a sealed envelope in our safe. Keep the claim slip we'll give you. The night staff can get the envelope out as well, so you don't have to be back before we change shifts.
+> Can I send my brother down to pick it up if I get back after him? He's staying in this room as well, but I'm the one who checked in and my name is the only one printed on the room card.
+< Yes, if you bring him with you when you leave the envelope and we add him to the claim slip. Otherwise, please collect it yourself. He won't be able to get it just by giving your room number.
+? What should the guest do after the safe bolt slides back? | Leave the door open.
+? What does the guest need to keep for pickup? | The claim slip.
+! Ask the front desk whether two guests can be listed on a claim slip for one bag. | My brother may be back before me. Could you put both our names on the claim slip so either of us can collect this bag?
+
+# transport | Local Transport | 市内交通
+@ transport-tram-folding-bike-fold-before-board-gap-between-seats | 折叠车上有轨电车，能上去再折吗？ | Bringing a Folding Bike on a City Tram | 练习询问上车前折车、转向固定和下车时机。
++ fold it before boarding | 上车前折好
++ strap the wheels together | 用带子固定两个轮子
++ stand in the open area | 站到空旷的区域
++ keep the doorway clear | 保持车门畅通
+> Excuse me, does this tram take folding bikes? The ramp is narrow and the platform is wet. I can fold mine, but I was hoping to do it inside the tram where there's somewhere flat to put it down.
+< Fold it before boarding, please. Use the flat area by the ticket machine, away from the platform edge. If you have a strap, put it around both wheels so the bike can't swing open as you lift it.
+> The tram that's coming has two sets of doors near the front. Which one is best? I don't need the ramp, but with a bag in one hand I probably can't lift the bike up a big step.
+< Use the second set, beside the bicycle sign. The first set has a step. Once you're inside, stand in the open area to the right. If somebody needs that space for a wheelchair, move back to the gap between the facing seats.
+> I need to get off at Willow Lane. Do the doors open on the same side there? I don't want to be holding the bike in the way while everyone else is trying to get off.
+< At Willow Lane the doors open on the other side. Stay where you are until the tram stops. Let people around you step out first. Then carry the bike across and get out through the doors with the red handle.
+> Got it. Can I open the bike on that platform, or is there a wider place beyond the stop? I'm riding to the canal and I don't want to send the back wheel over the platform line by mistake.
+< Take it through the little gate to the street before opening it. There's a wide paved spot beside the canal map, past the bus shelter. From there you can walk the bike to the ramp down to the water.
+? Where should the traveler fold the bike? | By the ticket machine, away from the platform edge.
+? Which side opens at Willow Lane? | The other side.
+! Ask a driver where to put your folded bike without blocking the door. | Where can I stand with this folded bike and still keep the doorway clear?
+
+# food | Food & Drink | 餐饮
+@ food-market-smoked-salt-finishing-grain-crush-at-table | 买烟熏盐，粗粒要先放进研磨瓶吗？ | Buying a Smoked Salt with the Right Grain Size | 区分粗盐和薄盐片，听清哪种适合撒在菜上。
++ flaky salt | 片状盐
++ crush it between your fingers | 用手指捏碎
++ add it at the end | 最后再加
++ a refill pouch | 补充装小袋
+> Hi, I'm looking for something to take home for my brother. He makes eggs on toast most mornings. Is the bag at the front the same smoked salt as the crystals in the little bowl, or are they meant for different things?
+< They're smoked over the same wood, but the grains are different. The crystals in the bowl are hard and coarse. The flat flakes in the bag are thin enough to crush between your fingers and sprinkle over the eggs.
+> He has a glass grinder for pepper, but I don't know if it can handle pieces this big. If I choose the flakes, do I need to buy a little grinder too, or can he just use them out of the bag?
+< No grinder needed for the flakes. Take a small pinch and add it at the end. If you put it in the pan first, the flakes dissolve, and you won't get that little crunch when you bite into the toast.
+> Can I try the flakes on one of these plain crackers? I've never bought smoked salt. I like a little smoky flavor, but I don't want the whole breakfast to taste as if it came off a grill.
+< Try the silver packet on the left. That's the mild batch. The copper packet on the right was smoked for longer. On one cracker you'll only need two or three flakes to decide if you like it.
+> I'll take the mild one. The small pouch doesn't seem to have a zip, though. After opening it, would it be better to move the salt into a dry jar, or keep it in the original paper?
+< A dry jar with a lid is best. The pouch is just a refill. There's a blank sticker in the bag if you want to write the name on his jar, so he won't mix it up with ordinary salt.
+? Which salt can you crush between your fingers? | The thin flakes.
+? Which packet has the milder flavor? | The silver one on the left.
+! Ask for a mild finishing salt that doesn't need a grinder. | Do you have a mild salt I can sprinkle on at the end without using a grinder?
+
+# attractions | Attractions | 景点参观
+@ attractions-garden-mist-house-protect-camera-fog-bench | 温室一喷雾，相机起雾了怎么办？ | Keeping a Camera Dry in a Mist House | 听懂温室喷雾的时段、遮蔽长椅和出入口方向。
++ the mist starts automatically | 喷雾会自动启动
++ a covered bench | 有顶棚的长椅
++ let the lens clear | 等镜头雾气散去
++ the arrows point one way | 箭头指向单向路线
+> Hi, are the orchids in the next room? I can see them through the glass, but the door says mist house. I have a small camera and would like to take pictures without getting it wet.
+< Yes. The mist starts every twenty minutes. It lasts about ninety seconds, and the sign just inside tells you when the next cycle begins. There is a covered bench halfway round where the spray doesn't reach.
+> The sign says the next cycle is at ten past eleven. That's only two minutes away. Should I wait outside, or is the first part dry enough to walk through while the mist is coming on?
+< I'd wait outside. The first part gets mist from both sides, and the floor can be slick just after it stops. From here you can see the ceiling pipes, so you'll know when the spray has finished.
+> Last time I went from cold air into a warm greenhouse, the lens fogged up almost straight away. If I see that again, should I wipe the lens with a cloth before I go farther inside?
+< You can stand just inside the door, out of everyone's way, and give the lens a few minutes to clear by itself. Keep the camera in its bag until you reach the covered bench if you're not ready to use it.
+> And can I come back out this door after I get the picture? My friend is waiting by the drinking fountain, and I promised not to make her walk all the way around with me.
+< The arrows point one way. Take the exit by the fern wall and turn left in the courtyard. The fountain is closer to that exit than it is to this entrance, so you'll meet her faster that way.
+? How long does each mist cycle last? | About ninety seconds.
+? Which exit is closer to the drinking fountain? | The one by the fern wall.
+! Ask where to wait until your lens clears without blocking the entrance. | Is there somewhere I can wait for my lens to clear without blocking anyone coming in?
+
+# rail | Rail Travel | 火车出行
+@ rail-station-piano-signup-five-minute-slot-move-paper-clip | 火车站的公共钢琴，想弹一首怎么排？ | Signing Up to Play a Station Piano | 听懂登记时段、错过顺延和把钢琴留给下一位。
++ put your name down | 登记名字
++ a five-minute slot | 五分钟的时段
++ keep the passage clear | 别挡住通道
++ take the clip off | 取下夹子
+> Hi, is the piano free for anyone to play? I've got half an hour before my train, and there's a stool in front of it, but the lid over the keys is down and there's a sheet on the wall.
+< It is. Put your name down for a five-minute slot. The next opening is at ten twenty-five. The clip on the left is showing which slot we're on now, so don't write on a line above it.
+> Ten twenty-five works if my platform doesn't change. Do I need to be right beside the piano before my turn? I'd like to step across to the big departure board to check when they post the platform.
+< You can go and check. If you're not here one minute into the slot, I'll move the clip down and let the next person take a turn. When you come back, sign up on the first empty line rather than crossing anyone out.
+> My friend wants to record from a few steps away. There's a patch of empty floor near the snack kiosk. Is she allowed to stand there, or will she be in the way when the next train unloads?
+< Ask her to stand by the window on the piano side of the yellow line. That keeps the passage clear. The kiosk side looks empty now, but that's where people line up for the elevator as soon as a train comes in.
+> Thanks. When I'm done, should I close the lid again or leave it open if the next person is already here? I'm taking my backpack with me and don't want to leave the bench in the middle of the walkway.
+< Leave the key cover up if they're ready. Just slide the stool back toward the piano. If nobody has booked the next slot, close the cover and take the clip off the sheet. I'll put it back when somebody signs up.
+? How long can each person play? | Five minutes.
+? Where should the friend stand to record? | By the window, on the piano side of the yellow line.
+! Ask to put your name down again after missing a turn. | I missed my slot while checking the departure board. Can I put my name on the first empty line?
+
+# repairs | Repairs and Services | 维修与便民服务
+@ repairs-tailor-suit-jacket-temporary-basting-remove-before-photo | 旅行带来的西装后摆缝着，是剪掉还是留着？ | Checking the Temporary Stitch on a Suit Jacket | 学会向裁缝说明后开衩、临时线与真正的缝线。
++ the back vent | 西装后开衩
++ a temporary stitch | 临时固定的线
++ a loose end | 松出来的线头
++ leave the seam alone | 不要动那道缝线
+> Hi, I'm going to a wedding here tomorrow, and I took this jacket out of the suitcase for the first time. The little opening at the back is stitched shut with a cross. Is that something I should leave in?
+< The loose cross over the back vent is a temporary stitch. It keeps the two sides flat in the shop. You can remove it before wearing the jacket, but leave the tight seam just above it alone.
+> That makes sense. There's also a white thread sticking out beside the left pocket. Is the pocket sewn shut for the same reason? I only need somewhere to put a folded card, not a phone or a wallet.
+< Let me look from the inside. That pocket is just a flap, with no pocket bag underneath it. The white end is part of the seam, so don't pull it. There is a real pocket on the inside of the jacket for your card.
+> Would you take the cross off for me? I have a tiny sewing kit in my hotel room, but the scissors in it are blunt. I don't want to nick the blue fabric an hour before we have to be ready.
+< I can do it at the counter in a minute. You don't have to leave the jacket. Hold it by the shoulders while I lift the loose stitch away from the cloth. After that, check that the vent hangs flat when you put it on.
+> Thanks. We have pictures outside at four. It was folded into a square all night, and there's a crease across the back. Should I hang it from the little loop in the collar on the way to the hotel?
+< Use a wide hanger that supports both shoulders, not the loop. At the hotel, hang it up as soon as you get there. Leave the back vent hanging free rather than folding it back into the suitcase.
+? Which stitch should be removed? | The loose cross over the back vent.
+? Where can the traveler put the card? | In the real pocket inside the jacket.
+! Ask a tailor which stitches are temporary before you wear a coat. | Could you show me which stitches are just for display and which ones I should leave alone?
+
+# crafts | Crafts and Workshops | 手工体验
+@ crafts-weaving-workshop-uneven-edge-last-row-undo-loop | 小织机上布边越织越窄，哪一行该拆？ | Fixing a Narrow Edge on a Small Weaving Frame | 听懂织线拉太紧的表现、只拆最后一行以及怎么留下布边。
++ the edge is pulling in | 布边往里收
++ undo the last row | 拆掉最后一行
++ leave a small loop | 留个小弯
++ press the row down gently | 轻轻把这一行压下去
+> Excuse me, I think my little coaster is turning into a triangle. The first few rows reach both sides of the frame, but the last blue row is narrower. Have I missed a thread at the edge?
+< The outer thread is still there. You pulled the blue yarn too tight when you turned at the side. See how the left edge is pulling in? It will be easier to fix if you undo only the last row while it is loose.
+> Can I pull from this short end by the clip? I'm worried that if I undo the blue line from the wrong side, the red row underneath it will start coming out too. The two ends are close together.
+< Hold the red end under the clip. Use the thicker needle to lift the blue loop at the left side, then pull the blue yarn back toward the right. Stop when you've reached the last right-hand turn. The red row should stay in place.
+> That's much wider now. When I weave the blue row again, how much extra thread should I leave at the turn? If there is a big loop, won't it catch on a mug when I use the coaster?
+< Leave a small loop about the width of the needle. Press the row down gently before you tighten the edge. When you get to the other side, smooth the small loop with your finger rather than pulling it tight.
+> I'd like to finish the rest at the hotel. Do I have to take the whole piece off the frame before I leave, or can I borrow it until tomorrow? I want the last three rows to match.
+< Borrow the frame in the cloth sleeve, then bring it back by noon tomorrow. Thread the needle through the sleeve on the outside, not through the coaster, so you don't pull any of the rows while carrying it.
+? Which row should the visitor undo? | Only the last blue row.
+? How much of a loop should they leave at the turn? | About the width of the needle.
+! Ask an instructor how to keep both edges straight while weaving. | Could you watch how I turn at the edge? I want to keep it straight without pulling the yarn too tight.
