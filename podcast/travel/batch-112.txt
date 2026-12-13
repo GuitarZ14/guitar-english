@@ -1,0 +1,159 @@
+# camping | Campsites | 露营
+@ camping-damp-flysheet-morning-shelter-return | 帐篷外层还是湿的，退营位前在哪里晾？ | Drying a Tent Fly Before Checking Out | 听懂湿外帐的临时晾晒处、还营位时间和分装做法。
++ the flysheet | 外帐
++ the drying rail | 晾晒横杆
++ take down the inner tent | 拆下内帐
++ a separate wet bag | 单独装湿东西的袋子
+> We have to leave our pitch by ten. The inside of the tent is dry, but the flysheet is still wet from the morning dew. Is there somewhere we can hang just the flysheet while we pack the rest of our things?
+< There's a covered drying rail behind the wash block. It gets a little morning sun from the side. Take down the inner tent first and bring just the wet flysheet over, so you don't leave the whole pitch occupied.
+> I can see two rails from here. The low one has towels on it, and there are clips hanging from the higher one. Is the high rail for camping gear, or are both rails shared?
+< Use the higher one for the flysheet and take any two free clips. Keep the bottom edge off the path so people can walk underneath. The low rail is for clothes and towels only.
+> Can it stay there after ten if we've already cleared our pitch? We're not leaving the village until eleven, and we can come straight back after getting something to eat.
+< You can leave it on the rail until half past ten, but put your pitch number on one of the clips. It's just so we can find you if someone needs to move it out of the way.
+> If the corners are still damp when it's time to go, should we roll the flysheet up with the dry inner tent? We've got an empty bag from the spare groundsheet if it needs to stay apart.
+< Use that spare bag for the damp sheet and keep it separate for the journey. When you get to your next stop, take it out to dry. Bring the borrowed clips back to the hook beside the rail.
+? Which rail should the traveler use? | The higher rail behind the wash block.
+? How late can the flysheet stay there? | Until half past ten.
+! Ask if you can leave your flysheet on the drying rail after clearing the pitch. | Can I leave my flysheet on the drying rail after I've cleared the pitch?
+
+# outdoors | Outdoors | 户外
+@ outdoors-gaiters-boot-fit-strap-under-arch-zip-outside | 雨天徒步借来的绑腿，扣环朝哪边？ | Fitting Borrowed Gaiters Over Hiking Boots | 听懂绑腿左右、鞋底带的位置和归还方法。
++ a pair of gaiters | 一副户外绑腿
++ the arch of the boot | 靴底的足弓位置
++ the lace hook | 鞋带挂钩
++ the buckle on the outside | 朝外的扣环
+> I borrowed these gaiters because the grass is still wet. They both look the same to me, but one strap is shorter than the other. How do I tell which one goes on my left boot?
+< Look at the little buckle on each strap, not the length. The buckle should sit on the outside of the boot. If both buckles are touching between your ankles, you've put the gaiters on the wrong feet.
+> Right, that puts the buckles away from each other. Should I pass the strap under the heel? There's a better-looking gap a bit farther forward, but I'm not sure if it's supposed to sit there.
+< Pass it under the arch, between the heel and the front part of the sole. The strap should lie flat there. It shouldn't run right under the part of the heel that hits the ground as you walk.
+> The front has a tiny metal hook at the bottom. Do I clip that through a hole in the boot, or put it over one of the lower laces? I don't want the front to lift every time I take a step.
+< Clip it over a low lace, where it can hold the front down. Then walk a few steps on the mat here. If the gaiter turns on your leg, pull the strap a little tighter and try again.
+> They're sitting much better now. Will the desk still be open at five? I can shake most of the mud off outside and bring them back, but they'll probably still be wet.
+< We'll be open until six. Put wet gaiters in the marked blue bin by the desk, not back on this shelf with the dry ones. Tell us your name so we can mark the pair as returned.
+? How can you tell the left gaiter from the right one? | The buckle should face out on each boot.
+? Where should the strap sit? | Flat under the arch of the boot.
+! Ask where to return gaiters that are still wet from the walk. | Where should I leave these gaiters if they're still wet when I get back?
+
+# hotels | Hotels | 酒店民宿
+@ hotels-trouser-press-hotel-service-crease-suit-bag | 酒店房间这个熨裤架，可以拿来压外套吗？ | Checking What the Hotel Trouser Press Is For | 听懂熨裤架和客房熨衣服务的区别，说明需要压线还是熨整件。
++ a trouser press | 熨裤架
++ the crease down each leg | 两条裤腿上的裤线
++ a soft jacket | 一件软面料外套
++ the garment bag | 挂衣防尘袋
+> There's a flat wooden-looking frame against the wall in my room. I'm here for a family dinner tonight and my trousers are wrinkled from the flight. Is that the room's ironing board, or something different?
+< That's a trouser press, not an ironing board. It's meant for pressing the legs of trousers flat and keeping the crease down each leg. If you've never used one, I can send a colleague up to help.
+> Please do. I also brought a soft jacket, and the sleeves are quite crumpled. Would the same press flatten those, or is it better to have the jacket done separately? I don't want lines down the sleeves.
+< Don't put the jacket in the trouser press. The laundry desk can check the fabric and press the sleeves separately without a crease. They handle jackets downstairs, but someone can look at it in your room first.
+> The dinner is at seven, and we're meeting in the lobby at half past six. If they can't do the jacket by then, I'd rather keep it in the room and wear my other one. Can they confirm the timing before taking it?
+< Yes. Leave it hanging loose on the closet door so the colleague can see it. They'll tell you whether it can be back by six. If the timing doesn't work, just ask them to leave it where it is.
+> Thanks. If they do take it downstairs, I'd like it back on a hanger. They folded a shirt for me yesterday, and I don't want a new fold across the back of this jacket.
+< I'll add a note now. If you send it down, we'll return it on a hanger in a garment bag. For now, keep both pieces in the room and I'll have someone come by in the next few minutes.
+? Which piece can go in the room's press? | The trousers, not the jacket.
+? What does the guest want checked before the jacket is taken away? | Whether it can be returned by six.
+! Ask for a jacket to be brought back on a hanger, not folded. | Could you bring the jacket back on a hanger rather than folding it?
+
+# market | Markets | 市集
+@ market-coconut-stall-young-coconut-spoon-split-after-drinking | 市集买了椰子，喝完还能请摊主劈开吗？ | Asking a Coconut Seller to Split the Shell After Drinking | 听懂喝完椰子水后请摊主开壳，分清嫩果肉和硬壳。
++ a young coconut | 嫩椰子
++ split the shell | 劈开椰壳
++ scoop out the flesh | 挖出椰肉
++ the bucket for empty shells | 放空椰壳的桶
+> I'd like one coconut to drink while we look around the market. The smaller ones are already on ice. Can I eat anything inside after I've finished the water, or is it just sold as a drink?
+< Those are young coconuts, so the flesh inside is still soft. I'll open a small hole for the straw now. If you bring it back once you've finished drinking, I can split the shell so you can scoop out the flesh.
+> Is it better if I finish here, or can I come back after walking through the fruit section? I don't want to stand in front of the counter while other people are trying to order.
+< Take it with you. Come back to the right side of the stall, by the basket of straws. That way you don't need to join the main line again just to have the shell opened.
+> I'm back, but there's a little water left at the bottom. Could you pour that into a cup before you open it all the way? It's too low for the straw to reach.
+< Sure. I'll drain it into this paper cup first. Then I'll split the coconut and give you the halves on a tray. Use this spoon to scoop the white flesh; the brown parts of the shell stay on the tray.
+> Great. If we sit on the bench over there, do we bring the empty shells and the tray all the way back to you, or can we leave everything by the bench?
+< Please bring the tray back here. There's a bucket just below the counter for empty shells. The paper cup can go in the bin beside the bench, so you don't need to carry that back.
+? When will the seller split the shell? | When the visitor comes back after drinking.
+? Where should the empty shells go? | In the bucket under the stall counter.
+! Ask the seller to pour the remaining coconut water into a cup before splitting the shell. | Could you pour what's left into a cup before you split the shell?
+
+# shopping | Shopping | 购物
+@ shopping-storage-pepper-mill-adjusting-ring-refill-travel-lock | 买可调粗细的胡椒磨，底下两个圈转哪个？ | Telling the Two Rings Apart on a Pepper Mill | 区分研磨粗细刻度、打开填料的接缝和外出防漏盖。
++ the adjusting ring | 调节粗细的旋环
++ the filling seam | 补充胡椒粒的接缝
++ a coarse grind | 粗颗粒研磨
++ the dust cap | 防尘挡粉盖
+> I'm buying a little pepper mill for the apartment we're renting. This one has two rings near the bottom. I can see Fine and Coarse on the smaller ring, but I can't tell which part opens for refilling.
+< The small ring only changes the grind. Turn it toward Coarse if you want bigger pieces. The joint above it is the filling seam. Hold the body and unscrew it there to put in whole peppercorns.
+> I thought the clear cover at the bottom might be the door for putting the pepper in. It came off very easily, but I can see the grinding part behind it. Should I keep that little cover?
+< Yes, that's the dust cap. Take it off before grinding, and put it back before carrying the mill inside a bag. It catches the bits of pepper that would otherwise fall out after use.
+> Can I try this one at the counter? We usually cook with finely ground pepper, but I want to check how much it takes to turn the ring before I buy it. I don't want to force it and break the thread.
+< Try this display mill over the paper tray. The small ring has three stops, so you'll feel a click at each one. You don't need to twist beyond the last click to get the coarsest setting.
+> That works. We're leaving the apartment on Friday. If I buy a small bag of peppercorns too, should I fill the mill now or leave the bag closed until we've taken the train?
+< You can leave the bag sealed for the train and fill the mill at the apartment. I'll put the peppercorns and the mill in separate sleeves so the packet doesn't rub against the metal ring.
+? Which ring changes the grind size? | The smaller one near the bottom.
+? What is the clear cover for? | It catches leftover pepper when you carry the mill.
+! Ask to try the display pepper mill at the coarse setting. | Could I try the display mill on the coarse setting?
+@ shopping-paper-fan-display-pleats-fold-from-guard-travel-sleeve | 夏天买纸折扇，怎么合上才不会夹坏扇面？ | Folding a Paper Fan Without Crushing the Pleats | 听懂扇面折痕、外侧护片和装进旅行套的方向。
++ a folding paper fan | 一把纸折扇
++ the pleats | 折痕
++ the outer guard | 外侧护片
++ a snug sleeve | 贴合尺寸的保护套
+> It's hot on the walking tour, so I'm looking for a small fan that will fit in my shoulder bag. This paper one looks light, but when I close the display one, the last fold keeps sticking out to the side.
+< Let me show you on this sample. Keep one hand near the bottom pin and guide the outer guard with the other. Follow the existing folds rather than pinching the paper edge. It should close without much force.
+> I was holding it by the decorated edge, so that's probably why it caught. Is the dark piece on the back made to protect the paper, or is it just part of the design?
+< That dark piece is the outer guard. There is one on each side. When the fan is properly closed, those two pieces should meet with the paper between them, instead of a paper fold lying over the outside.
+> This one closes nicely now. Do you have a case that isn't very bulky? My bag also has a water bottle, and I'd rather not let the fan rub against its metal cap.
+< This fabric sleeve fits quite closely. Slide the fan in with the bottom pin going in first. If you put the wider end in first, the mouth of the sleeve can catch the corners of the paper.
+> Good. I want a second one as a gift, but that one will stay in my suitcase until I get home. Is the paper sleeve it came in enough if I keep it with the postcards?
+< For the gift, I'll leave it in the paper sleeve and put a stiff card beside it. Keep it flat between your postcards and the case wall, not at the bottom under your shoes.
+? What should you guide when closing the paper fan? | The outer guard, while following the existing folds.
+? Which end goes into the fabric sleeve first? | The end with the bottom pin.
+! Ask if there's a thin sleeve that fits a folding paper fan. | Have you got a slim sleeve for this folding paper fan?
+
+# old-town | Old Town | 老城
+@ old-town-gate-carved-date-wall-board-restoration | 老城门上为什么刻着两个不同的年份？ | Reading the Two Dates on an Old Town Gate | 听懂原门建造年份、后期修缮年份和导览牌的位置。
++ the carved date | 刻在石头上的年份
++ the restoration date | 修缮年份
++ the original arch | 原来的拱门
++ a small guide board | 小导览牌
+> I'm walking the old town route and took a photo of this gate. There's a year cut into the stone above the arch and a much later one on the bronze plate beside it. Which year should I use when I label the photo?
+< The carved date is when this stone arch was built. The date on the bronze plate is when the gate was restored. For a label about the gate itself, use the older date and mention the later repairs only if you need them.
+> I can just make out the first three numbers on the stone. The last one is hard to read from the road. Is there a little board somewhere with the full date written clearly? I don't want to guess it from my picture.
+< Yes. There's a small guide board inside the gate, on the left, just past the stone bench. Look for the short line in bold below the sketch. That gives the full year of the original arch.
+> The board also mentions a wooden gate that used to stand here. Does the older date on the stone refer to the wooden gate, or did the wooden one go before this arch was built?
+< The wooden gate came first. It stood a few steps farther in. The year you're looking for is for the stone arch you can see now, not for the first gate that ever stood on this lane.
+> That's clear. Is it better to photograph the board too, or do you have a map that includes the same information? We're stopping at two other old gates before we go back to the station.
+< Ask for the walking map at the blue tourist kiosk in the square. Pick the version with little drawings of all three gates. The foldout town map without the drawings only shows where the roads go.
+? What does the later date on the bronze plate show? | The year the gate was restored.
+? Where can you read the full date of the stone arch? | In bold below the sketch on the guide board inside the gate.
+! Ask which of two dates refers to construction rather than restoration. | Which of these dates is when the gate was built, rather than when it was restored?
+
+# crafts | Craft Markets | 手作市集
+@ crafts-lavender-sachet-market-tie-loop-drawer-not-tea | 这袋薰衣草能泡茶吗，还是放衣柜的香囊？ | Choosing a Lavender Sachet at a Craft Market | 分清衣柜香囊和茶叶，选挂环或平袋以及送礼包装。
++ a lavender sachet | 薰衣草香囊
++ a hanging loop | 挂环
++ a flat sachet for a drawer | 放抽屉里的扁香囊
++ keep the scent in | 留住香味
+> I'm looking for a little gift that doesn't take up much room in a suitcase. These cloth bags smell like lavender. Are they like big tea bags, or are they made to put somewhere in the house?
+< These are lavender sachets for a room or a drawer, not for tea. This batch is marked for scent only. We don't sell anything for drinking at this stall, but the tea shop across the lane does.
+> A drawer sachet would be good. My sister doesn't have much space in her closet. The small one has a ribbon loop, and the thick one has a nice blue pattern. Which would lie flatter?
+< The light blue one at the back is made flat for a drawer. The little ribbon on this one is a hanging loop, so that one is better on a closet rail or on the back of a door.
+> I'll take the flat one, then. We're not going home until next week. Can you close it up in a bag so it doesn't perfume everything in my suitcase before I give it to her?
+< I'll slide it into this plain zip bag and press it shut. That will keep the scent in better than the open paper gift sleeve. I'll give you the paper sleeve separately so you can put it on before you hand over the gift.
+> Thanks. There's no printed label on the cloth itself. Could you leave the small card inside the paper sleeve, so she sees it's for a drawer as soon as she opens it?
+< Of course. I'll put the card in with the sleeve, with the writing facing out. Keep the sachet inside its zip bag until you're ready to give it to her; you don't need to open the cloth bag at any stage.
+? Are these sachets sold for drinking as tea? | No. They are for adding scent to a room or drawer.
+? Which package keeps the scent from spreading in the suitcase? | The closed zip bag.
+! Ask for a flat sachet gift for keeping in a drawer. | Have you got a flat sachet that would fit in a drawer?
+
+# pool | Public Pools | 公共泳池
+@ pool-pass-through-changing-cubicle-two-doors-lock-bar | 泳池更衣小间怎么有两扇门？ | Using a Pass-Through Changing Cubicle at a Pool | 听懂入口和泳池出口用哪扇门、插销如何锁两边，以及毛巾带到哪儿。
++ a pass-through cubicle | 可以从两边进出的更衣间
++ the locking bar | 锁门横杆
++ the dry side | 干区一侧
++ the poolside lockers | 靠泳池一侧的储物柜
+> We're here for the open swim. There are little changing cubicles along this corridor, but the one I opened has a door at each end. Is it for two people sharing, or do you walk through it to get to the pool?
+< It's a pass-through cubicle for one person or one family at a time. You enter from this dry corridor, change inside, and leave through the other door on the pool side. That keeps outdoor shoes away from the pool deck.
+> I can see a single bar right in the middle. Does it lock both doors, or do I have to go around and check the far door separately before taking off my clothes?
+< Pull both doors shut and lower that bar. It locks both sides here. Give each handle a gentle check first. If one door doesn't catch, use another cubicle and tell the desk which one isn't working.
+> Once I've changed, can I leave my dry clothes here and use this same cubicle after swimming? I don't see a shelf through the far door, and my bag would fit under this bench.
+< Take everything with you. The cubicles stay available for other swimmers. There are lockers along the wall as soon as you step out on the pool side. Keep your towel in your hand if you want it by the deck.
+> Thanks. When we're leaving, do we walk back in the same direction? I'll have wet clothes and I wasn't sure whether there's a separate exit after the lockers.
+< After swimming, enter a free cubicle from the pool side and come out here on the dry side after changing. The bench in this corridor is where you can put your outdoor shoes back on before you leave.
+? How do you lock both doors of the cubicle? | Shut both doors and lower the locking bar.
+? Where are the lockers? | Along the wall after coming out on the pool side.
+! Ask whether the cubicle locks both doors at once. | Does this bar lock both doors at the same time?
