@@ -1,0 +1,46 @@
+/* Per-chunk pronunciation cues stay out of the sentence, glossary and blind-listening UI. */
+.cs-toolbar {display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.cs-toolbar>.field {margin:0;display:flex;align-items:center;gap:14px;flex:1 1 345px}
+.cs-toolbar .field .segments {margin:0;flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cs-toolbar .segments button {padding:8px 5px;font-size:14px}
+.cs-option {display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:14px;color:#a73f2d;font-weight:750;cursor:pointer;margin-left:auto}
+.cs-option input[type="checkbox"] {accent-color:#ad422d;height:17px;width:17px;min-height:0;margin:0;padding:0;cursor:pointer}
+.chunk-copy .cs-mark {display:inline;min-width:0;min-height:0;padding:2px 3px;border:0;border-radius:5px;line-height:1.65;font:inherit;font-weight:inherit;white-space:nowrap;vertical-align:baseline;color:var(--cs-ink);background:var(--cs-chip);position:relative}
+.cs-link {--cs-ink:#a13c2a;--cs-chip:#f9e2d7;--cs-paper:#fcf2eb;--cs-line:#efcfbe}
+.cs-weak {--cs-ink:#88501a;--cs-chip:#f6e8cf;--cs-paper:#fdf6e9;--cs-line:#e7d4ad}
+.cs-mark:hover,.cs-mark[aria-expanded="true"] {box-shadow:0 0 0 1px var(--cs-ink) inset}
+.chunk-list .chunk-copy .en:has(.cs-mark) {line-height:1.7}
+.cs-detail {margin:12px 0 2px 42px;background:var(--cs-paper);border:1px solid var(--cs-line);padding:12px 17px 15px;border-radius:13px;color:var(--ink)}
+.cs-head,.cs-actions {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cs-head {position:relative;padding-right:30px;min-height:36px}
+.cs-head .cs-badge {background:var(--cs-chip);color:var(--cs-ink);font-size:13px;font-weight:750;border-radius:100px;padding:3px 12px}
+.cs-head b {color:var(--cs-ink);font-size:21px}
+.cs-sounds {font-family:"Arial",sans-serif;color:#4c5d68;font-size:16px}
+.cs-head [data-cs-close] {position:absolute;right:-9px;top:50%;transform:translateY(-50%);border:0;background:transparent;padding:0;min-width:42px;min-height:42px;color:#5d675f;font-size:23px;font-weight:500}
+.cs-detail p {font-size:16px;margin:7px 0 13px;color:var(--ink);line-height:1.6}
+.cs-actions button {min-height:42px;padding:8px 17px;border-radius:24px;border:1px solid transparent;font-size:15px;font-weight:700;background:#eee5d9;color:var(--ink)}
+.cs-actions [data-cs-play] {background:#aa402b;color:#fff;min-width:133px}
+.cs-actions [data-cs-repeat][aria-pressed=true] {background:var(--ink);color:white}
+.cs-rate {font-size:13px;color:#526674}
+.cs-error:not(:empty) {margin-top:8px;font-size:14px;color:#9c351d}
+@media (max-width:760px){
+ .cs-toolbar {display:grid;grid-template-columns:1fr auto;gap:4px;margin-bottom:4px}
+ .cs-toolbar>.field {display:contents}
+ .cs-toolbar .segments {grid-row:2;grid-column:1/-1}
+ .cs-toolbar .cs-option {grid-column:2;grid-row:1}
+ .cs-toolbar .field .segments button {padding:6px 2px;font-size:13px}
+ .cs-detail {margin:10px 0 0;padding:10px 12px 14px}
+ .cs-detail p {font-size:15px}
+ .cs-head {gap:7px}
+ .cs-head b {font-size:18px}
+ .cs-sounds {font-size:14px}
+ .cs-actions {gap:8px}
+ .cs-actions button {min-height:44px;padding:8px 14px}
+ .cs-actions [data-cs-play] {min-width:120px}
+ .chunk-list .chunk-copy:has(.cs-mark) {gap:7px}
+ .chunk-list .audio-player.inline:has(.cs-mark) {grid-template-columns:1fr 44px 44px;align-items:center}
+ .chunk-list .audio-player.inline:has(.cs-mark) .audio-status {grid-column:1/-1;grid-row:1}
+ .chunk-list .audio-player.inline:has(.cs-mark) .audio-toggle {grid-column:3;grid-row:2}
+ .chunk-list .audio-player.inline:has(.cs-mark) .chunk-playback-settings {grid-column:2;grid-row:2}
+ .chunk-list .audio-player.inline:has(.cs-mark) .chunk-playback-settings[open] {grid-column:1/3}
+}

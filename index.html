@@ -415,6 +415,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
  .topright #top-profile{max-width:min(35vw,132px);font-size:13px}
 }
 </style>
+<link rel="stylesheet" href="./ui/connected-speech.css?v=1">
 </head>
 <body>
 <header class="top"><div class="brand"><svg class="brand-symbol" viewBox="65 15 230 210" role="img" aria-label="Guitar English"><image href="./logo.svg" width="1280" height="250"/></svg><span class="brand-label">GUITAR ENGLISH</span><b></b></div><div class="topright"><button id="top-settings" data-t="settings" aria-label="学习设置" hidden><span class="settings-label">设置</span></button><span id="top-guest" class="top-guest">游客</span><button id="top-profile" data-t="profile" aria-label="个人中心" hidden><span class="profile-label" id="top-profile-name"></span></button><button id="pause-top" data-action="pause" hidden>暂停 / 退出</button></div></header>
@@ -457,6 +458,7 @@ html.home-progress-scroll-lock{overflow:hidden;scrollbar-gutter:stable}
 <script src="./ui/podcast-glosses.js?v=1"></script>
 <script src="./podcast/travel/index.js?v=travel-b103"></script>
 <script src="./audio/heart-v1/map.js?v=onset-full-v1"></script>
+<script src="./ui/connected-speech.js?v=1"></script>
 <script src="./audio/heart-vocab-v1/map.js?v=late-reply-onsets-v3"></script>
 <script src="./vocabulary/daily-v1.js"></script>
 <script src="./vocabulary/travel-v1.js"></script>
@@ -2182,6 +2184,7 @@ function stopAudio(){
  audioStatus();
 }
 function audioStatus(){
+ window.GEConnectedSpeech?.sync();
  document.querySelectorAll('.audio-player').forEach(function(el){
   var active=audio.source&&audio.source.id===el.dataset.audioId,phase=active?audio.phase:'idle',running=phase==='playing'||phase==='loading',status=active?audio.state:el.classList.contains('keyword-audio')?'播放发音':'准备播放';
   el.dataset.phase=phase;
@@ -2207,6 +2210,7 @@ function startAudio(source,index){
 function playAudioPart(){
  var source=audio.source;if(!source)return;
  if(audio.index===0&&!source.iterationStarted){if(source.beforePlay&&!source.beforePlay()){audio.phase='ended';audio.state='已达到重播上限';audioStatus();return}source.iterationStarted=true}
+ if(source.connectedClip){playHeartClip(source,source.connectedClip,'connected-v1');return}
  var spoken=source.segments[audio.index].replace(/^(?:Teacher|Student):\s*/i,'').trim(),course=window.HEART_AUDIO_V1,words=window.HEART_VOCAB_V1;
  var vocab=/^(?:word-|keyword:|bank-expression:)/.test(source.id),directory='heart-v1',clip=course&&Object.prototype.hasOwnProperty.call(course,spoken)?course[spoken]:null;
  if(vocab&&words&&Object.prototype.hasOwnProperty.call(words,spoken)){directory='heart-vocab-v1';clip=words[spoken]}
@@ -2232,6 +2236,7 @@ function playHeartClip(source,clip,directory){
  audio.current=source.chunkIndexes?source.chunkIndexes[audio.index]:-1;audioStatus();
  function fallback(){
   if(token!==audio.token)return;
+  if(source.connectedClip){audioFailure('原声片段暂时无法播放，请重试。');return}
   clearTimeout(audio.timer);detachTrainingMedia();(source.skippedClips||(source.skippedClips={}))[audio.index]=true;playSystemSpeech(source,true);
  }
  m.preload='auto';m.src='./audio/'+directory+'/'+clip+'.mp3';m.playbackRate=D.rate/0.8;
@@ -2779,8 +2784,10 @@ function lessonNotes(id,scope,visibleVocabulary){
 }
 function chunksUI(s){
  var d=lessonData(ses.ids[ses.i]),chunks=d&&d.c,r=itemState(),sub=r.subtitles||'both',single=chunks&&chunks.length===1;
- var rows=chunks?chunks.map(function(x,i){return '<div class="audio-chunk-entry" data-chunk-row="'+i+'">'+audioUI({id:'chunk:'+i,sharedRate:true,text:x[0],label:single?'短句整体':'意群 '+(i+1),proof:false,chunkIndexes:[i],compact:true,inline:true,content:'<div class="row chunk-copy"><span class="pill blue">'+(i+1)+'</span><div class="grow">'+(sub!=='none'?'<b class="en">'+esc(x[0])+'</b>':'意群 '+(i+1))+(sub==='both'?'<p>'+esc(x[1])+'</p>':'')+'</div></div>'})+'</div>'}).join(''):'<div class="feedback"><b>此句意群待补充</b><p>暂时使用完整原句听读；不会按固定词数机械切分。</p></div>';
- return card(sub==='none'?'<p>字幕已隐藏，可播放意群或完整原句。</p>':'<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,sub==='both')+'</div>'+lessonArt()+'</div>')+'<div class="split wideleft mt"><div class="col chunk-main">'+card(field('字幕','subtitles',[['both','英文和中文'],['en','仅英文'],['none','隐藏字幕']],sub)+(single?'<p class="tiny mt">这句适合整体听读，不需要硬拆。</p>':'')+'<div class="chunk-list">'+rows+'</div>')+button('进入辅助听力','next','primary full chunk-next')+'</div><div class="col chunk-side">'+card('<h2>播放控制</h2>'+audioUI({id:'chunk-original',sharedRate:true,text:d?d.spoken:s.e,label:'完整原句',proof:false})+(chunks&&!single?'<h3 class="mt">顺序连续听读</h3>'+audioUI({id:'chunk-sequence',sharedRate:true,segments:chunks.map(function(x){return x[0]}),chunkIndexes:chunks.map(function(x,i){return i}),label:'全部意群 · 顺序播放',proof:false}):''))+card('<div class="row"><span class="iconbox gold">'+icon('bulb')+'</span><div class="grow"><h3>学习小贴士</h3><p>'+(single?'先整句听一遍，再试着跟读。':'先听懂每个意群，再听完整句子。')+'</p></div></div>')+'</div></div>';
+ var cues=window.GEConnectedSpeech?.lesson(chunks,sub),subtitleTools=field('字幕','subtitles',[['both','英文和中文'],['en','仅英文'],['none','隐藏字幕']],sub);
+ if(cues)subtitleTools='<div class="cs-toolbar">'+subtitleTools+cues.tools+'</div>';
+ var rows=chunks?chunks.map(function(x,i){return '<div class="audio-chunk-entry" data-chunk-row="'+i+'">'+audioUI({id:'chunk:'+i,sharedRate:true,text:x[0],label:single?'短句整体':'意群 '+(i+1),proof:false,chunkIndexes:[i],compact:true,inline:true,content:'<div class="row chunk-copy"><span class="pill blue">'+(i+1)+'</span><div class="grow">'+(sub!=='none'?'<b class="en">'+(cues?cues.marked(x[0]):esc(x[0]))+'</b>':'意群 '+(i+1))+(sub==='both'?'<p>'+esc(x[1])+'</p>':'')+'</div></div>'})+'</div>'}).join(''):'<div class="feedback"><b>此句意群待补充</b><p>暂时使用完整原句听读；不会按固定词数机械切分。</p></div>';
+ return card(sub==='none'?'<p>字幕已隐藏，可播放意群或完整原句。</p>':'<div class="row sentence-art"><div class="grow">'+sentenceBlock(s,sub==='both')+'</div>'+lessonArt()+'</div>')+'<div class="split wideleft mt"><div class="col chunk-main">'+card(subtitleTools+(single?'<p class="tiny mt">这句适合整体听读，不需要硬拆。</p>':'')+'<div class="chunk-list">'+rows+'</div>')+button('进入辅助听力','next','primary full chunk-next')+'</div><div class="col chunk-side">'+card('<h2>播放控制</h2>'+audioUI({id:'chunk-original',sharedRate:true,text:d?d.spoken:s.e,label:'完整原句',proof:false})+(chunks&&!single?'<h3 class="mt">顺序连续听读</h3>'+audioUI({id:'chunk-sequence',sharedRate:true,segments:chunks.map(function(x){return x[0]}),chunkIndexes:chunks.map(function(x,i){return i}),label:'全部意群 · 顺序播放',proof:false}):''))+card('<div class="row"><span class="iconbox gold">'+icon('bulb')+'</span><div class="grow"><h3>学习小贴士</h3><p>'+(cues?cues.tip:single?'先整句听一遍，再试着跟读。':'先听懂每个意群，再听完整句子。')+'</p></div></div>')+'</div></div>';
 }
 
 function hintUI(s){var r=itemState(),k=keywords(s),c=chunkData(ses.ids[ses.i]);return card('<div class="row"><span class="iconbox gold">'+icon('bulb')+'</span><div class="grow"><h2>听不懂？获取提示</h2><p>已使用 '+r.hint+' / 4 级提示</p></div></div>'+[k.map(function(x){return esc(x[0])}).join(' · ')||s.w.map(esc).join(' · '),k.map(function(x){return esc(x[0])+'：'+esc(x[1])}).join('；')||'请返回整句学习查看词义。',c?c.map(function(x){return esc(x[0])}).join(' / '):esc(s.e)+'（意群数据待补充）',c?c.map(function(x){return esc(x[0])+'：'+esc(x[1])}).join('<br>')+'<p>'+esc(s.z)+'</p>':esc(s.z)].map(function(x,i){return '<div class="hint"><div class="row"><b class="n">'+(i+1)+'</b><div class="grow"><b>'+['显示英文关键词','显示关键词中文含义','显示完整英文意群','显示分段解析与完整翻译'][i]+'</b><p class="smalltext">'+(r.hint>i?x:'点击下一次提示后展开')+'</p></div>'+icon(r.hint>i?'check':'chevron')+'</div></div>'}).join('')+button(r.hint<4?'显示下一级提示':'提示已全部展开','hint','primary full',r.hint>=4?'disabled':'')+'<p class="tiny mt">提示不会让学习失败；查看提示后不计入独立盲听。</p>','hint-panel')}
