@@ -1,0 +1,143 @@
+# shopping | Shopping | 购物
+@ shopping-outdoor-shop-map-waterproof-folding-size | 下雨时哪种地图更方便边走边看？ | Choosing a Paper Map for a Rainy Walk | 听懂防水程度、折叠尺寸和纸地图的标记方法。
++ water resistant | 防泼水的
++ folds down to pocket size | 能折到口袋大小
++ a laminated sheet | 覆膜纸张
++ mark a route | 标出路线
+> Hi. I'd like a paper map for tomorrow's walk. My phone won't last all day, and the forecast says rain in the afternoon. Are these two maps made of the same paper?
+< They're different. The flat one is fully laminated, but it won't fold. The one in the blue cover can stand a little rain and fits in a coat pocket. It also shows the footpaths more clearly.
+> I'll be outside for nearly three hours. If the paper gets wet, will it tear as soon as I open it? I might be looking at the same corner each time.
+< A little rain won't tear it, but I wouldn't hold it open in a downpour. Fold it so tomorrow's section is on the outside before you leave. That way you won't have to unfold it on the trail.
+> Oh, I only need the hill path and the route down to the old station. Do both show up on a single section, or would I have to flip the whole map every time I switch between them?
+< Both are on the same side, on the bottom right. I can fold it to the right size first and put a little pencil circle around the station. Pencil won't run if the page gets damp.
+> Great. I don't want to carry anything as large as the flat one. Does the pocket map also show the little footbridge where the two routes meet? That's where my friend will be waiting.
+< Yes, it's the short black line above the station, next to the river bend. I'll mark that too. Slide the map into the inside pocket of your coat when the rain gets heavier.
+? Which map fits in a coat pocket? | The map in the blue cover.
+? What will the shopkeeper use to mark the station? | A pencil.
+! Ask for a pocket-size map and have the trail marked before you leave. | Do you have a pocket-size map, and could you mark this walking route on it?
+
+# rail | Rail | 火车与长途
+@ rail-platform-split-carriage-stops-short-board-front | 同一站台有两趟车，怎样上对这一趟？ | Boarding the Front of a Shared Train Platform | 听懂站台分段、电子牌和车次方向。
++ the front section | 前段
++ the boarding zone | 候车区
++ a separate departure | 另一趟车
++ double-check the destination | 再核对一下终点
+> Excuse me, my ticket says platform eight, but I can see a local train at this end and another train farther down. The one nearest me has its doors open. Is that the train to the coast?
+< No, that's the local service to the airport. Platform eight is long enough for two short trains. The coastal train is at the front section, past the sign marked eight A.
+> Am I supposed to walk through this train to get there? I see people stepping on, and from here the two trains almost look joined. I couldn't see a gap until you pointed it out.
+< Stay on the platform and walk beside the local train. When you reach the tall clock, you'll see a blue zone sign overhead. Don't board until the small screen shows Harbor Town.
+> Right. My seat is in coach B. If I walk all the way to the front first, will I need to come back along the train again? I've got a heavy bag and I'd prefer only one walk.
+< Coach B will be the second coach of your train, just beyond the clock. You needn't walk to the very end of the platform. Look for the letter B beside the second set of doors.
+> Thank you. The local train is leaving soon. Does that mean mine will move into this space afterward, or should I go to the clock even if the track by me becomes empty?
+< Go to the clock now. Your train will depart from where it already is and won't move up. You've still got seven minutes, so there's no need to run with the bag.
+? Where is coach B in the coastal train? | It's the second coach.
+? Will the coastal train move to the airport train's space? | No. It will leave from where it is.
+! Ask whether the open train at your end of the platform is yours. | Is the train with its doors open the one for Harbor Town?
+
+# tech | Devices | 网络与设备
+@ tech-phone-case-thick-wireless-charger-audible-check | 手机放上旅馆的充电板，怎么确认真在充？ | Checking a Wireless Charger Through a Phone Case | 听懂手机壳、充电图标和借线的选择。
++ a charging pad | 充电板
++ the charging symbol | 充电图标
++ take off the case | 取下手机壳
++ a wired charger | 有线充电器
+> Excuse me, can I use the round pad on this lounge table to charge my phone? I left my cable upstairs. The light on the pad is on, but the battery number hasn't moved.
+< You can use it. The small light only tells you the pad has power. When your phone is actually charging, there should be a little lightning symbol beside the battery on the phone screen.
+> There isn't one. Mine usually works with a wireless charger at home. Should I put it farther toward the edge, or is it this thick case getting in the way? It has a ring on the back.
+< Try it without the case, screen up and centered on the pad. The metal ring can keep the phone too far away. Leave the screen awake for a moment so you can see whether the symbol appears.
+> It appeared for a second and then went away. I don't want to leave it here until I know it's charging steadily. Is a cable available to borrow instead, even if I'm only here for fifteen minutes?
+< There's a USB-C cable in the bottom drawer by the water station. The wall socket under the table works. Plug it in there, not into the pad, and you can keep your phone case on.
+> Perfect, that fits my phone. Do I have to show a room key or sign anything to borrow it? I planned to take it with me to the seats near the front window.
+< No key or form, but please keep it at this table. The seats by the window have no sockets. When you're done, put it back in the drawer rather than leaving it plugged in.
+? What shows that the phone is actually charging? | A lightning symbol beside the battery.
+? Where should the guest return the cable? | To the bottom drawer by the water station.
+! Ask for a cable when the charging pad won't charge your phone steadily. | Could I borrow a cable? My phone keeps disconnecting from the charging pad.
+
+# food | Food | 餐厅与饮食
+@ food-restaurant-menu-weight-raw-cooked-skewer-shared | 菜单按重量卖，标的是上桌的重量吗？ | Ordering by Weight at a Grill Counter | 听懂计价单位、生重和几个人分吃。
++ priced per hundred grams | 每一百克计价
++ weighed before grilling | 烧烤前称重
++ a bone-in cut | 带骨的一块肉
++ bring a separate plate | 另外拿一个盘子
+> Hi. The board says eight euros per hundred grams. I first thought eight euros was the price for one piece. Before we decide, could you tell me how much this particular piece really costs?
+< Of course. This one weighs three hundred grams before it goes on the grill, so the price is twenty-four euros. It doesn't include the bread basket, but you don't have to order bread.
+> Thanks. Does that weight include the bone? We're trying to get enough for two people to share, but we already ate a little lunch and don't want to order a large plate each.
+< Yes, this is a bone-in cut. If you'd rather have more meat for your money, look at the smaller boneless cut beside it. That one is two hundred grams and is easier to divide.
+> We'll take the boneless one. Could you show us the amount before it's cooked so we know what we're getting? The two of us are happy to share it with the salad from our table.
+< Sure. I'll put it on the scale in front of you. Once you say yes, the cook will grill it whole, rest it briefly, and then cut it into strips for sharing.
+> Perfect. Please bring an extra plate so we don't have to move the whole board back and forth. Can you place the sauce in a little cup? We're not sure both of us want it.
+< No problem. One serving, two plates, and sauce on the side. I'll show you the final weight and price on the scale before the kitchen starts, so the bill won't surprise you.
+? Is the meat weighed before or after grilling? | Before grilling.
+? What type of meat do the travelers choose? | The smaller boneless cut.
+! Ask a server to show the weight and total price before cooking. | Could you show me the weight and total price before you cook it?
+
+# hotels | Hotels | 酒店民宿
+@ hotels-luggage-hotel-raincoat-hanger-drip-bathroom | 雨衣还在滴水，寄存前能先挂一会儿吗？ | Drying a Wet Raincoat Before Leaving a Hotel | 听懂短时挂放、雨水与寄存行李的区分。
++ a dripping raincoat | 还在滴水的雨衣
++ a coat rail | 挂衣杆
++ a numbered clip | 带号码的夹子
++ collect it separately | 分开领取
+> Hello. I've checked out and I'm leaving my suitcase until lunch. My raincoat is still dripping, though. Can I hang it somewhere instead of packing it, or do you only store things that are in bags?
+< We have a short coat rail over a drip tray near the back door. You can leave the coat there while you're at breakfast. Wet clothes can't go in the luggage room because it has a wooden floor.
+> Thanks. The coat is black and so are several others on that rail. How will I know which one is mine when I come back? There isn't a label with my name inside.
+< We'll add a numbered clip to the hanger and give you a matching tag. Keep it separate from the suitcase ticket; those two numbers aren't related and the coat won't be taken into the luggage room.
+> Will someone still be at this desk after eleven? I'd like to collect the coat first, in case it's still raining, and come back for the suitcase later when my taxi arrives.
+< Yes, that's fine. The desk is open all day. Take the tag to the breakfast-room entrance for the coat; that's closest to the rail. For the suitcase, bring the luggage ticket here as usual.
+> Can I leave the hood hanging loose so it will dry inside? I don't know if you need coats to be tied up to keep them from touching the wall or the other coats.
+< Leave it loose. I'll put your hanger on the end near the tray so both sides can dry. If it's still damp, we have a spare reusable bag you can take for the taxi.
+? Why can't a wet coat go into the luggage room? | It has a wooden floor.
+? Where should the guest go to collect the coat? | To the breakfast-room entrance.
+! Ask if you can collect a wet coat and a suitcase separately. | Can I pick up my coat first and come back for the suitcase later?
+
+# outdoors | Outdoors | 户外活动
+@ outdoors-picnic-reservation-covered-pavilion-windward-number | 野餐棚订了三号，桌上牌子怎么不是三？ | Finding the Right Table Under a Shared Picnic Shelter | 听懂棚号、桌号和下雨时的座位安排。
++ a covered pavilion | 有顶的野餐棚
++ a table marker | 桌号牌
++ a booking time slot | 预订时段
++ the sheltered side | 避风的一侧
+> Hello. We booked pavilion number three for a picnic, but every table under that roof has a different number. Are we supposed to find table three, or does our booking cover the whole shelter?
+< Number three names the shelter, not the table. Your confirmation also has a letter. If it says three C, follow the letters fixed to the benches rather than the small numbers on the cooking stands.
+> It does say three C. Our friends will arrive at noon, but the wind is blowing right across the table marked C now. Can we wait at the empty table on the other side without changing our booking?
+< You can wait at table A until noon. Another group booked it from noon, so don't put your food out there. Table C is yours from eleven thirty, and you can move over as soon as you like.
+> Got it. If there's heavy rain after lunch, are there any side panels we can pull down? We have paper cups and I don't want them blowing along the path into the grass.
+< The clear panel on the north side can come down. Ask the park attendant beside the gate to lower it; the other sides must stay open. The panel will help with the wind coming off the lake.
+> Thanks. If I send our friends directions, should I say to come through the gate beside the playground or through the car park? I don't see the shelter number from the playground path.
+< Tell them to walk in from the car park. Number three is painted on the back of the post facing that path. They can follow that path to the roof, then look for the letter C on the bench.
+? What does the number three identify? | The pavilion, not a table.
+? Who can lower the clear panel? | The park attendant by the gate.
+! Ask if you can wait at another table until your friends arrive. | Is it okay to wait at this table until the rest of our group gets here?
+
+# transport | Transport | 交通
+@ transport-plaza-walking-meet-fountain-entrance-duplicate-clock | 两个广场都有喷泉，发定位要怎么约才不会走错？ | Describing the Right Fountain as a Meeting Point | 听懂同名地标、步行入口和可识别的参照物。
++ a meeting point | 集合点
++ a low stone fountain | 一座低矮的石喷泉
++ the archway entrance | 拱门入口
++ pin the exact spot | 标出准确地点
+> Excuse me. I'm meeting my walking group at the fountain at half past two. The map shows a fountain here and another one behind the market. Both are called the town fountain in the messages I got.
+< Can you see an entrance name in the message? The old fountain by the market is round. The one in this square is lower and long, with a stone bench along one side. Both are easy to mix up.
+> It says to wait by the archway, where the guide can see us from the visitor desk. I can't find the desk on the map, and I came into this square through a narrow street beside a bakery.
+< You're in the right square, but on the bakery side. Walk along the long fountain to the far end. The archway is across from the stone bench, and the visitor desk is just inside it.
+> My sister is joining us but she's coming from the market. If I send her the square's name, is that enough? I don't want her to see the round fountain first and wait there.
+< Send her the archway on the map, not just the name of the square. Tell her to look for the visitor desk's red flag. Once she reaches the flag, she can see the long fountain across the square.
+> Great. It's ten past two now, so we've got twenty minutes. If they call our names before she arrives, is it better to stand by the fountain or wait at the desk?
+< Stay outside the archway where the guide can see you. You don't have to check in at the desk unless you still need to buy a ticket. The group will gather next to the bench before leaving.
+? What shape is the fountain by the market? | It's round.
+? What should the traveler send her sister? | The exact spot of the archway on the map.
+! Ask someone to confirm a meeting point by giving a visible landmark. | Is this the fountain by the visitor desk with the red flag?
+
+# culture | Culture | 景点与体验
+@ culture-mural-tile-corner-original-reproduction-weather | 墙上的老壁画是哪一块？为什么有两张一样的？ | Finding the Original Tile Mural Behind a Replica | 听懂复制品、原件保护和观看位置。
++ a full-size replica | 等大复制品
++ the original tiles | 原版瓷砖
++ under cover | 在遮蔽处
++ the missing corner | 缺掉的一角
+> Hi. Our guidebook says the tile mural is on this street, but the one on the corner looks brand new. Is this the old picture people come here to see, or did we turn down the wrong lane?
+< You're on the right street. The picture at the corner is a full-size replica. The original tiles were moved under cover because rain got into the edges and a few pieces started coming loose.
+> Is the original in the museum now? We've only got twenty minutes before our bus, so we aren't looking for a whole exhibition. We just want to see what's different about the older piece.
+< It isn't in the museum. Walk through the arch beside the bakery and turn right into the courtyard. The tiles are on the wall just inside. The courtyard is open, and there's no ticket.
+> Great. How can I tell the difference without reading the whole sign in the courtyard? I can't read the local language well enough to pick out which parts have been restored.
+< Look at the bottom left corner. The original is missing two tiles there; those gaps were left empty on purpose. The copy shows the complete image based on an old photograph.
+> Thanks. I'd like to photograph both from the same distance so I can compare them later. Is it all right to step forward to the wall in the courtyard if nobody else is looking?
+< Take the photo from behind the low rail, even if it's quiet. There's a mark on the ground directly in front of the tiles, so you can line them up without going any closer.
+? Why were the original tiles moved? | Rain got in and some tiles started coming loose.
+? How many tiles are missing from the original? | Two.
+! Ask where the original is after finding a replica outside. | If this is a replica, where can I see the original tiles?
