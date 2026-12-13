@@ -1,0 +1,143 @@
+# shopping | Shopping | 购物
+@ shopping-perfume-counter-card-label-wait-before-comparing | 香水试纸一多就分不清，怎么试比较准？ | Comparing Two Perfumes on Labeled Paper Strips | 听懂试纸标记、等待香味变化和小瓶选择。
++ a paper tester strip | 香水试纸
++ write the name on the end | 把名字写在一端
++ give it a few minutes | 等上几分钟
++ a travel spray | 旅行装喷瓶
+> Hello. I want a small perfume I can use on holiday. I tried the blue bottle a minute ago, but now both paper strips in my hand smell similar. Could I start again without spraying anything on my skin?
+< Of course. I'll write the names at the dry ends before I spray them. Hold the strips from that end and keep the wet tips apart. If the tips touch, the two scents can mix.
+> The one with the green label smells much sharper right now. Is that how it will smell all afternoon? I'm looking for something soft, not a strong lemon scent that everyone will notice at lunch.
+< That's the very first smell. Try both again in about five minutes. The green one gets softer; the one in the blue bottle keeps more of its cedar smell. You can walk around while you wait.
+> Is there somewhere to put the strips while I look at the other shelves? If I slide them into the same pocket, I suppose they'll end up touching again. My bag is already full of receipts.
+< Put them in the two slots on this card. The little divider keeps the tips apart. Take it with you to the back of the shop, where the window is open and there are no other bottles being sprayed.
+> I think the green one is right for me after all. The little glass bottle I can see has a yellow tag. Is it the travel size of the same one, or is that a different scent?
+< The yellow tag marks a different scent. For this one, ask for the green travel spray from the drawer. It holds ten milliliters. I'll show you the name on the box before you pay.
+? What keeps the wet tips from touching? | The divider on the card.
+? How long does the shopkeeper suggest waiting? | About five minutes.
+! Ask to compare two scents with labeled strips instead of spraying your wrist. | Could I try them on two labeled strips? I'd rather not spray my wrist.
+
+# hotels | Hotels | 酒店民宿
+@ hotels-hostel-room-reading-light-lower-switch-blackout-curtain | 青旅晚上看书，哪盏灯不会照到别人？ | Using a Bunk Reading Light Without Lighting the Room | 区分床位阅读灯与房间大灯，问熄灯和晚归路线。
++ a reading light | 阅读灯
++ the top bunk | 上铺
++ point it at the wall | 把灯朝墙拨
++ the corridor light stays on | 走廊的灯整晚亮着
+> Hi. I've just been assigned bed six in the shared room. I need to read the train instructions tonight, but the switch by the door looks like it turns on all the ceiling lights. Is there a small light for my bed?
+< Yes. Bed six is the top bunk on the right. Feel under the little shelf by the pillow. The round button there switches on just your reading light. The square button on the wall beside the ladder is for the whole room.
+> Should I pull the curtain all the way around the bed? I don't want the light to shine toward the person opposite me, but it's warm up there and I'd like to leave a bit of air coming in.
+< You can leave a small gap at the foot of the bed. Turn the lamp head toward the wall, not across the room. The curtain along the side will block most of the light if the lamp is facing your pillow end.
+> We're going out after dinner. If the room is dark when I get back, how can I see the ladder without waking everyone? My phone will probably be out of battery by then.
+< The corridor light stays on. Keep the room door open just long enough to find the reflective strip on the bottom step. There is another short strip halfway up the ladder, beside the handrail.
+> Thanks. When are the ceiling lights supposed to go off? We could check the train information together downstairs instead, if the common room isn't closing early tonight.
+< The room goes quiet at eleven, and the common room stays open until midnight. If you need to talk through your plans, use the tables near the kitchen rather than the little sofa outside the dorm.
+? Which switch controls the reading light? | The round one under the shelf.
+? How late can they use the common room? | Until midnight.
+! Ask a hostel how to read in bed without bothering other guests. | Is there a way to use the reading light without shining it into the other bunks?
+
+# transport | Transport | 市内交通
+@ transport-cable-car-wind-hold-flat-walk-bus-transfer-shelter | 缆车因风暂停，怎样换乘巴士回城？ | Taking the Bus When a Cable Car Pauses for Wind | 听清暂停不等于停运、换乘票和不走陡坡的路线。
++ on hold because of the wind | 因风暂时停开
++ a one-way bus transfer | 单程巴士换乘券
++ the flat way round | 平坦的绕行路线
++ keep the original ticket | 保留原票
+> Hi. The sign says the cable car is on hold. We have a return ticket and need to get down before our dinner booking. Does on hold mean it's closed for the day, or could it start again soon?
+< It's on hold because of the wind. We'll check again at five, but we can't promise it will restart then. If you need to leave now, bring your cable car ticket to this desk and I'll give you a one-way bus transfer.
+> We need to meet our friends in town at six. Is the bus the one I can see below the steps? My dad can walk quite far on level ground, but those steps are steep and they look wet.
+< That's a staff bus. For the town bus, take the flat way round behind the café. Follow the blue line on the ground to the shelter with the glass roof. The walk takes six or seven minutes without using any steps.
+> How often does it come? If one has just left, we might stay inside for a hot drink. There are two timetables over there, and one of them has a sign that says weekend service.
+< Use the timetable with the orange border today. The next two buses leave at twenty past four and ten to five. Please be under the shelter a few minutes early, because the driver doesn't wait at the stop.
+> We'll go straight there, then. Do I give the driver the transfer slip only or the original ticket too? I'm keeping the two tickets in different pockets so I don't mix them up.
+< Show both. The driver keeps the bus transfer and hands the original ticket back. In town, get off at the library stop; it is closer to the restaurants than the final stop by the station.
+? When will staff check the cable car again? | At five.
+? Which line on the ground leads to the bus shelter? | The blue line.
+! Ask for a way to the replacement bus that doesn't use steps. | Could you show me the way to the bus without going down those steps?
+
+# essentials | Travel Essentials | 旅行日常
+@ essentials-travel-alarm-clock-24-hour-silent-tick-demo | 旅行闹钟显示 7:00，怎么确定是早上响？ | Checking the Morning Alarm on a Travel Clock | 听懂 12 小时和 24 小时显示、闹钟时间与实际时间、试响方式。
++ the alarm time | 闹钟设定时间
++ switch to twenty-four-hour time | 切换到 24 小时制
++ set the alarm for one minute from now | 把闹钟设到一分钟以后
++ put it in the off position | 把开关拨到关闭
+> Hi, I'd like a little travel clock without a loud ticking sound. I set this one to seven, but the display just says seven zero zero. How can I tell whether the alarm is going to ring in the morning or in the evening?
+< The tiny letters beside the alarm time show morning or evening. This one is set to evening. Press the format button on the back once. It changes both the clock and the alarm to twenty-four-hour time.
+> Now it says nineteen hundred. I know that's evening, but is it showing the current time or still showing the alarm? I don't want to change the clock by mistake because we're catching an early tour bus tomorrow.
+< When you can see the little bell at the top, you're looking at the alarm time. Hold the bell button until the hour flashes, then change it to zero seven. A short press of the same button takes you back to the current time.
+> Could I hear the alarm before I choose this model? My partner sleeps right next to me, so I'd prefer something that starts softly. I don't want to wait until tomorrow morning to find out.
+< We can test the display model. Set its alarm for one minute from now. It starts with two soft beeps and gets louder if you don't press a button. The other model starts at full volume.
+> I'll take this one. Is there a way to make sure the alarm doesn't go off in my bag when I'm packing? I can leave it set for seven without turning the alarm on yet, can't I?
+< Yes. Put the small slider on the side in the off position. That keeps your setting but stops the alarm ringing. Slide it back tonight and check that the bell symbol appears beside the time.
+? Which display means seven in the evening? | Nineteen hundred.
+? What happens when the slider is off? | The clock remembers the alarm time but won't ring.
+! Ask to try a travel alarm that starts quietly. | Could I hear how this alarm starts? I need one that won't wake my partner straight away.
+
+# crafts | Crafts and Workshops | 手工体验
+@ crafts-shadow-puppet-workshop-near-screen-outline-sharp | 皮影怎么忽大忽小？移动手还是移动灯？ | Making a Sharp Shadow in a Puppet Workshop | 听懂灯、幕布和影偶之间的位置，练习调整而不挡到旁边同学。
++ the edge looks fuzzy | 边缘看起来模糊
++ move it closer to the screen | 把它往幕布挪近
++ keep the lamp where it is | 灯留在原处
++ hold it by the stick | 握住控制杆
+> Excuse me. My paper rabbit looked small and clear before, but now its ears seem to fill half the screen. I didn't cut a bigger shape. What changed when I moved my hand closer to the lamp?
+< When the puppet is nearer the lamp, its shadow gets bigger. If you move the rabbit closer to the white screen, the shadow will shrink and the edges will look clearer. Keep the lamp where it is.
+> I can see the ears now, but my hand is also in the picture. Am I supposed to hold the rabbit by this clear stick at the bottom, or can I hold it by its back if I keep my fingers still?
+< Hold it by the stick and keep your fingers below the bottom of the screen. Try standing a little to the left of the lamp instead of right behind it. That gives the person beside you space for the fox.
+> We want the rabbit to come into view first and the fox to appear bigger. Can we put both puppets right against the same screen when they meet, or will that make them the same size?
+< Leave the rabbit near the screen and let the fox stand a little closer to the lamp. The fox's outline will grow without you cutting a new puppet. Keep it out of the rabbit's beam until the rabbit reaches the blue mark.
+> That's working. We have one more turn before the next group comes in. Afterward, should I put the paper shapes in the box with the spare sticks or leave them on the table for the others to try?
+< Hang the finished puppets on the low rail by their loops. Spare sticks go in the box. Turn the lamp off when you're done, but let it cool where it is; I'll move it after the next group leaves.
+? What makes the rabbit's shadow smaller? | Moving the puppet closer to the screen.
+? When should the fox move into the light? | After the rabbit reaches the blue mark.
+! Ask how to stop your hand showing in a shadow picture. | Where should I hold the stick so my hand doesn't show on the screen?
+
+# devices | Devices | 数码设备
+@ devices-rental-portable-fan-clip-stand-lock-travel | 租来的小风扇夹不住桌边，怎么改成底座用？ | Using a Clip-On Fan on a Flat Stand | 听懂夹子和底座的区别、哪档可以边充边用及归还配件。
++ a clip-on fan | 夹式小风扇
++ the edge is too thick | 边缘太厚
++ snap the base on | 把底座卡上
++ run it on the lowest setting | 用最低档运行
+> Hi. We borrowed this little fan for our table at the outdoor craft market. The clip opens, but the wooden edge is too thick. Is there another way to stand it up without it falling over as it turns?
+< Yes. Take the flat base from the pouch. Line up the two little arrows and snap the base on underneath the clip. Keep all four rubber feet on the table so the fan won't slide with the vibration.
+> I've got the base on now. The fan head is pointing up toward the roof of the stall. Can I tip it downward, or does turning the head also unlock the clip on the bottom?
+< The two parts move separately. Hold the base with one hand and tip the round head with the other. Stop at the first click if you want it to blow across the table rather than directly into your face.
+> It works, but one of the little lights beside the switch is flashing. I brought a power bank. Can I keep the fan running while the cable is plugged in, or do I have to stop using it to recharge?
+< It can run while charging on the lowest setting. At higher speeds this model pauses charging. Use the short cable from the pouch and keep it behind the base so nobody catches it when they reach across the table.
+> Perfect. When I return it, do you want the base left on the fan? My friend is taking our other things home, so I want to make sure I give you everything that belongs to the rental.
+< Take the base off and put it next to the short cable in the pouch. The label on the pouch lists those two parts. Bring the fan and the pouch back here before the market closes at five.
+? What should be lined up before fitting the base? | The two small arrows.
+? Which speed works while charging? | The lowest setting.
+! Ask to use a fan on a stand because the clip doesn't fit. | The clip won't fit our table. Is there a stand I can use instead?
+
+# food | Food & Drink | 餐饮
+@ food-market-tortilla-warm-count-stack-wrapper-fold | 买刚做好的玉米饼，怎么带走还不变硬？ | Buying a Warm Stack of Tortillas to Take Away | 区分按张买和按袋买，听懂纸包、尺寸和软硬。
++ sold by the piece | 按张卖
++ a slightly bigger size | 大一点的尺寸
++ wrap the stack in paper | 用纸包好一摞
++ keep it loosely folded | 松松地折住封口
+> Hi. We're getting lunch from a few different stalls. Do you sell these warm tortillas by the piece, or do I have to buy one of the bags of twelve? There are three of us, and none of us wants a whole bag.
+< I can count out as many as you want. The bags by the cash box are cool and already sealed. The warm ones are on the blue tray, and I wrap them in paper after counting them.
+> Which size would you use for a taco? I can see some quite small ones in front. One of my friends has a lot of filling and tends to tear the tortilla when she folds it.
+< Take the slightly bigger ones from the back of the tray. They are the same thickness as the small ones. You can fold them without pushing all the filling out, as long as you don't overfill them.
+> Let's get six of those. We probably won't eat until we've found a shady table across the square. Should I put the paper pack straight into my bag, or is it better to let the warm tortillas breathe a little?
+< Keep the paper loosely folded at the top for the first few minutes. Steam can get out that way. Don't put the whole pack under your bottle, or the bottom ones will stick together.
+> If we have a couple left, could we get them warmed again if we come back in an hour? They might be nice with the beans we're buying for later.
+< I can warm them on the flat grill while I'm at this stall. I leave for the afternoon break at two. If you come back after that, the stall with the striped roof has a grill too.
+? Where are the warm tortillas? | On the blue tray.
+? Why should the top of the paper stay loosely folded? | To let the steam out.
+! Ask for a small number of tortillas rather than a full bag. | Could I have just four warm tortillas from the tray instead of a sealed bag?
+
+# social | Social Situations | 旅行闲聊
+@ social-walking-tour-group-photo-private-guest-link-face-blur | 步行团合照只想给团员，不想发公开账号，怎么说？ | Sharing a Walking-Tour Photo Privately | 练习说明公开与团内分享的区别、遮脸和链接有效期。
++ post it publicly | 公开发布
++ only share it with the group | 只和团员分享
++ blur my face | 把我的脸打码
++ the link expires tonight | 链接今晚失效
+> Hi. You took a group photo by the old bridge. I enjoyed the walk, and I'd like to have the picture. I just don't want my face on the tour company's public page if there's another way to share it.
+< Sure. We took a private group photo and then another with just the people who agreed to be on the public page. You're only in the first one. I can give today's group a private link without posting that photo publicly.
+> Do I have to give you an email address? My phone doesn't have any data until I get back to the hotel. I could take a picture of a code now and open it when I get the Wi-Fi.
+< No email needed. The square code is on the back of the little route card. Under it there's also a short address you can type later. Don't use the code on the front; that one opens our public page.
+> If a friend sends it to somebody outside the group, would that person be able to open it as well? I know we can't control every copy, so I'd rather agree on what we can all share.
+< Anyone with the link can open it until it expires tonight. I'll ask the group not to pass it on. If you want a separate copy that people can share later, I can blur your face and send that copy through the same link.
+> A blurred copy would be useful. I'll download the private one for myself after dinner. What time tonight does the link stop working? Our table isn't booked until eight.
+< It works until eleven. There'll be two buttons: original for your own album and blurred copy for sharing. If you only want your own picture, use the first button and save it to your phone before eleven.
+? Which side of the card has the private link? | The back.
+? When does the link expire? | At eleven tonight.
+! Tell a guide you want a private copy but don't want the picture on a public account. | Could I get a copy just for myself? Please don't post the version with my face.
