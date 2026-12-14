@@ -67,3 +67,21 @@
 .podcast-line-zh{display:none;margin-top:3px;padding-left:1em;color:var(--muted);font-size:.94em}
 .podcast-show-zh .podcast-line-zh{display:block}
 .podcast-player .podcast-quiz-evidence-zh{color:var(--muted);font-weight:400;margin:.35rem 0 0 12px}
+
+/* Keep the transcript language switch next to the section title. */
+.podcast-transcript[open]:has(.podcast-zh-toggle:not([hidden])){position:relative}
+.podcast-transcript[open]:has(.podcast-zh-toggle:not([hidden]))>summary{
+  padding:9px 120px 7px 0;
+  margin-bottom:6px;
+  box-sizing:border-box;
+}
+.podcast-transcript[open] .podcast-zh-toggle:not([hidden]){
+  position:absolute;right:0;top:10px;min-height:44px;max-width:112px;
+  padding:7px 12px;border:1px solid #876440;border-radius:9px;
+  color:#34291e;background:#f4dfb6;font-size:15px;font-weight:700;white-space:nowrap;
+}
+.podcast-transcript[open] .podcast-zh-toggle:not([hidden]):hover{background:#ecd2a1}
+.podcast-transcript[open] .podcast-zh-toggle[aria-pressed=true]:not([hidden]){
+  color:#fffaf1;background:#6d4b2d;border-color:#6d4b2d;
+}
+.podcast-transcript[open] .podcast-zh-toggle:focus-visible{outline:2px solid #65421f;outline-offset:2px}
