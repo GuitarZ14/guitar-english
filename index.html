@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>吉他老师英语训练营</title>
+<title>Rainy · 语律</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;700&display=swap" rel="stylesheet">
 
@@ -2246,14 +2246,37 @@ function playHeartClip(source,clip,directory){
  m.onerror=fallback;audio.timer=setTimeout(fallback,12000);
  try{var p=m.play();if(p&&p.catch)p.catch(fallback)}catch(e){fallback()}
 }
+// Explicit US pronunciation must never choose the first installed macOS novelty voice.
+function localAccentVoice(locale,preferred,voices){
+ var novelty=/(?:^|[.\s])(?:Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Fred|Good News|Hysterical|Jester|Junior|Kathy|Organ|Princess|Ralph|Superstar|Trinoids|Whisper|Wobble|Zarvox)(?:[.\s(（]|$)/i;
+ var code=String(locale||'').trim().replace(/_/g,'-').toLowerCase();
+ var candidates=Array.from(voices||[]).filter(function(v){
+  return v.localService===true&&String(v.lang||'').trim().replace(/_/g,'-').toLowerCase()===code&&!novelty.test(String(v.name||'').trim())&&!novelty.test(String(v.voiceURI||'').trim())&&!/novelty/i.test(String(v.voiceURI||''));
+ });
+ var selected=candidates.find(function(v){return v.name===preferred});
+ if(selected)return selected;
+ function score(v){
+  var n=v.name||'',s=v.default?1:0;
+  if(/Premium|Enhanced|Neural|Natural|Siri/i.test(n))s+=30;
+  if(/compact/i.test(n))s-=20;
+  if(/Samantha|Ava|Allison|Alex|Tom|Nicky|Susan|Zira|Aria|Jenny|Guy|Joanna|Ryan|David|Mark/i.test(n))s+=10;
+  return s;
+ }
+ return candidates.slice().sort(function(a,b){return score(b)-score(a)})[0]||null;
+}
 function playSystemSpeech(source,fallback){
  detachTrainingMedia();
  if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){audioFailure('当前浏览器无法播放语音');return}
- var voice=pickVoice();
+ var voice=pickVoice(),localeCode=String(source.locale||'').trim().replace(/_/g,'-').toLowerCase();
  if(source.locale){
-  var matched=speechSynthesis.getVoices().filter(function(v){return v.localService===true&&v.lang.replace('_','-').toLowerCase()===source.locale.toLowerCase()});
-  voice=matched.find(function(v){return v.name===D.voice})||matched[0];
-  if(!voice){audioFailure('设备未安装可用的'+(source.locale==='en-GB'?'英式':'美式')+'声音');return}
+  var available=speechSynthesis.getVoices();
+  if(localeCode==='en-us'){
+   voice=localAccentVoice(localeCode,D.voice,available);
+  }else{
+   var matched=available.filter(function(v){return v.localService===true&&String(v.lang||'').trim().replace(/_/g,'-').toLowerCase()===localeCode});
+   voice=matched.find(function(v){return v.name===D.voice})||matched[0];
+  }
+  if(!voice){audioFailure('设备未安装可用的'+(localeCode==='en-gb'?'英式':'美式')+'声音');return}
  }else if(source.localVoiceOnly){
   var local=enVoices().filter(function(v){return v.localService===true});
   if(!local.length){audioFailure('这台设备还没有可用的本地英语声音');return}
@@ -2263,7 +2286,7 @@ function playSystemSpeech(source,fallback){
  audio.utterance=u;audio.phase='loading';audio.current=source.chunkIndexes?source.chunkIndexes[audio.index]:-1;audio.state=fallback?'示范音频暂不可用，正在准备系统朗读…':'正在准备声音…';
  if(voice){u.voice=voice;u.lang=voice.lang}else u.lang='en-US';u.rate=D.rate;audioStatus();
  audio.timer=setTimeout(function(){if(token===audio.token)audioFailure('准备声音超时，请重试')},12000);
- u.onstart=function(){if(token!==audio.token)return;clearTimeout(audio.timer);audio.phase='playing';audio.state=(source.locale?'正在播放 · '+(source.locale==='en-GB'?'英式':'美式')+'设备朗读':source.localVoiceOnly?'正在播放 · 设备朗读':fallback?'正在播放 · 系统朗读':'正在播放')+(source.segments.length>1?' · 第 '+(audio.index+1)+' / '+source.segments.length+' 段':'');audioStatus()};
+ u.onstart=function(){if(token!==audio.token)return;clearTimeout(audio.timer);audio.phase='playing';audio.state=(source.locale?'正在播放 · '+(localeCode==='en-gb'?'英式':'美式')+'设备朗读':source.localVoiceOnly?'正在播放 · 设备朗读':fallback?'正在播放 · 系统朗读':'正在播放')+(source.segments.length>1?' · 第 '+(audio.index+1)+' / '+source.segments.length+' 段':'');audioStatus()};
  u.onpause=function(){if(token!==audio.token)return;clearTimeout(audio.transitionTimer);audio.phase='paused';audio.state='已暂停';audioStatus()};
  u.onresume=function(){if(token!==audio.token)return;clearTimeout(audio.transitionTimer);audio.phase='playing';audio.state='正在播放';audioStatus()};
  u.onend=function(){finishAudioPart(source,token)};
